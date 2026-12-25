@@ -1,0 +1,2487 @@
+{
+  "attack1": {
+    "sat_soundness_checked": 15,
+    "by_n": [
+      {
+        "n": 50,
+        "m": 213,
+        "trials": 8,
+        "methods": {
+          "fl1": {
+            "proved": 0,
+            "avg_m2": 0.0,
+            "avg_alpha2": 0.0,
+            "avg_m2_open": 0.0,
+            "avg_rounds": 1.0,
+            "avg_time_ms": 1.0
+          },
+          "stalm1": {
+            "proved": 0,
+            "avg_m2": 0.75,
+            "avg_alpha2": 0.015,
+            "avg_m2_open": 0.75,
+            "avg_rounds": 1.5,
+            "avg_time_ms": 54.0
+          },
+          "fl2_1pass": {
+            "proved": 0,
+            "avg_m2": 8.62,
+            "avg_alpha2": 0.173,
+            "avg_m2_open": 8.62,
+            "avg_rounds": 1.0,
+            "avg_time_ms": 38.4
+          },
+          "fl2_star": {
+            "proved": 8,
+            "avg_m2": 141.0,
+            "avg_alpha2": 2.82,
+            "avg_m2_open": null,
+            "avg_rounds": 1.5,
+            "avg_time_ms": 52.4
+          },
+          "stalm2": {
+            "proved": 8,
+            "avg_m2": 654.88,
+            "avg_alpha2": 13.098,
+            "avg_m2_open": null,
+            "avg_rounds": 2.0,
+            "avg_time_ms": 62.0
+          },
+          "fl3_guided": {
+            "proved": 8,
+            "avg_m2": 654.88,
+            "avg_alpha2": 13.098,
+            "avg_m2_open": null,
+            "avg_rounds": 2.0,
+            "avg_time_ms": 61.6
+          }
+        }
+      },
+      {
+        "n": 60,
+        "m": 256,
+        "trials": 8,
+        "methods": {
+          "fl1": {
+            "proved": 0,
+            "avg_m2": 0.0,
+            "avg_alpha2": 0.0,
+            "avg_m2_open": 0.0,
+            "avg_rounds": 1.0,
+            "avg_time_ms": 1.2
+          },
+          "stalm1": {
+            "proved": 0,
+            "avg_m2": 0.38,
+            "avg_alpha2": 0.006,
+            "avg_m2_open": 0.38,
+            "avg_rounds": 1.25,
+            "avg_time_ms": 65.9
+          },
+          "fl2_1pass": {
+            "proved": 0,
+            "avg_m2": 2.12,
+            "avg_alpha2": 0.035,
+            "avg_m2_open": 2.12,
+            "avg_rounds": 1.0,
+            "avg_time_ms": 53.2
+          },
+          "fl2_star": {
+            "proved": 6,
+            "avg_m2": 185.62,
+            "avg_alpha2": 3.094,
+            "avg_m2_open": 1.5,
+            "avg_rounds": 3.12,
+            "avg_time_ms": 169.0
+          },
+          "stalm2": {
+            "proved": 6,
+            "avg_m2": 1618.0,
+            "avg_alpha2": 26.967,
+            "avg_m2_open": 1.5,
+            "avg_rounds": 4.0,
+            "avg_time_ms": 239.7
+          },
+          "fl3_guided": {
+            "proved": 8,
+            "avg_m2": 1712.62,
+            "avg_alpha2": 28.544,
+            "avg_m2_open": null,
+            "avg_rounds": 4.75,
+            "avg_time_ms": 284.5
+          }
+        }
+      },
+      {
+        "n": 70,
+        "m": 298,
+        "trials": 8,
+        "methods": {
+          "fl1": {
+            "proved": 0,
+            "avg_m2": 0.0,
+            "avg_alpha2": 0.0,
+            "avg_m2_open": 0.0,
+            "avg_rounds": 1.0,
+            "avg_time_ms": 1.5
+          },
+          "stalm1": {
+            "proved": 0,
+            "avg_m2": 0.25,
+            "avg_alpha2": 0.004,
+            "avg_m2_open": 0.25,
+            "avg_rounds": 1.25,
+            "avg_time_ms": 90.7
+          },
+          "fl2_1pass": {
+            "proved": 0,
+            "avg_m2": 1.12,
+            "avg_alpha2": 0.016,
+            "avg_m2_open": 1.12,
+            "avg_rounds": 1.0,
+            "avg_time_ms": 72.8
+          },
+          "fl2_star": {
+            "proved": 0,
+            "avg_m2": 2.5,
+            "avg_alpha2": 0.036,
+            "avg_m2_open": 2.5,
+            "avg_rounds": 2.12,
+            "avg_time_ms": 158.1
+          },
+          "stalm2": {
+            "proved": 0,
+            "avg_m2": 2.5,
+            "avg_alpha2": 0.036,
+            "avg_m2_open": 2.5,
+            "avg_rounds": 2.12,
+            "avg_time_ms": 171.7
+          },
+          "fl3_guided": {
+            "proved": 7,
+            "avg_m2": 3143.5,
+            "avg_alpha2": 44.907,
+            "avg_m2_open": 0.0,
+            "avg_rounds": 5.38,
+            "avg_time_ms": 585.0
+          }
+        }
+      },
+      {
+        "n": 80,
+        "m": 341,
+        "trials": 8,
+        "methods": {
+          "fl1": {
+            "proved": 0,
+            "avg_m2": 0.0,
+            "avg_alpha2": 0.0,
+            "avg_m2_open": 0.0,
+            "avg_rounds": 1.0,
+            "avg_time_ms": 1.7
+          },
+          "stalm1": {
+            "proved": 0,
+            "avg_m2": 0.5,
+            "avg_alpha2": 0.006,
+            "avg_m2_open": 0.5,
+            "avg_rounds": 1.5,
+            "avg_time_ms": 143.8
+          },
+          "fl2_1pass": {
+            "proved": 0,
+            "avg_m2": 1.5,
+            "avg_alpha2": 0.019,
+            "avg_m2_open": 1.5,
+            "avg_rounds": 1.0,
+            "avg_time_ms": 94.2
+          },
+          "fl2_star": {
+            "proved": 1,
+            "avg_m2": 62.5,
+            "avg_alpha2": 0.781,
+            "avg_m2_open": 1.57,
+            "avg_rounds": 2.0,
+            "avg_time_ms": 189.7
+          },
+          "stalm2": {
+            "proved": 1,
+            "avg_m2": 678.25,
+            "avg_alpha2": 8.478,
+            "avg_m2_open": 1.57,
+            "avg_rounds": 2.25,
+            "avg_time_ms": 241.6
+          },
+          "fl3_guided": {
+            "proved": 6,
+            "avg_m2": 3433.0,
+            "avg_alpha2": 42.913,
+            "avg_m2_open": 0.0,
+            "avg_rounds": 6.12,
+            "avg_time_ms": 896.8
+          }
+        }
+      },
+      {
+        "n": 90,
+        "m": 383,
+        "trials": 8,
+        "methods": {
+          "fl1": {
+            "proved": 0,
+            "avg_m2": 0.0,
+            "avg_alpha2": 0.0,
+            "avg_m2_open": 0.0,
+            "avg_rounds": 1.0,
+            "avg_time_ms": 1.9
+          },
+          "stalm1": {
+            "proved": 0,
+            "avg_m2": 0.25,
+            "avg_alpha2": 0.003,
+            "avg_m2_open": 0.25,
+            "avg_rounds": 1.25,
+            "avg_time_ms": 151.0
+          },
+          "fl2_1pass": {
+            "proved": 0,
+            "avg_m2": 0.62,
+            "avg_alpha2": 0.007,
+            "avg_m2_open": 0.62,
+            "avg_rounds": 1.0,
+            "avg_time_ms": 121.0
+          },
+          "fl2_star": {
+            "proved": 0,
+            "avg_m2": 0.62,
+            "avg_alpha2": 0.007,
+            "avg_m2_open": 0.62,
+            "avg_rounds": 1.38,
+            "avg_time_ms": 162.1
+          },
+          "stalm2": {
+            "proved": 0,
+            "avg_m2": 0.62,
+            "avg_alpha2": 0.007,
+            "avg_m2_open": 0.62,
+            "avg_rounds": 1.38,
+            "avg_time_ms": 178.5
+          },
+          "fl3_guided": {
+            "proved": 1,
+            "avg_m2": 353.75,
+            "avg_alpha2": 3.931,
+            "avg_m2_open": 0.43,
+            "avg_rounds": 2.12,
+            "avg_time_ms": 663.6
+          }
+        }
+      },
+      {
+        "n": 100,
+        "m": 426,
+        "trials": 8,
+        "methods": {
+          "fl1": {
+            "proved": 0,
+            "avg_m2": 0.0,
+            "avg_alpha2": 0.0,
+            "avg_m2_open": 0.0,
+            "avg_rounds": 1.0,
+            "avg_time_ms": 2.1
+          },
+          "stalm1": {
+            "proved": 0,
+            "avg_m2": 0.62,
+            "avg_alpha2": 0.006,
+            "avg_m2_open": 0.62,
+            "avg_rounds": 1.5,
+            "avg_time_ms": 226.0
+          },
+          "fl2_1pass": {
+            "proved": 0,
+            "avg_m2": 0.75,
+            "avg_alpha2": 0.007,
+            "avg_m2_open": 0.75,
+            "avg_rounds": 1.0,
+            "avg_time_ms": 148.0
+          },
+          "fl2_star": {
+            "proved": 0,
+            "avg_m2": 0.75,
+            "avg_alpha2": 0.007,
+            "avg_m2_open": 0.75,
+            "avg_rounds": 1.62,
+            "avg_time_ms": 239.5
+          },
+          "stalm2": {
+            "proved": 0,
+            "avg_m2": 0.75,
+            "avg_alpha2": 0.007,
+            "avg_m2_open": 0.75,
+            "avg_rounds": 1.62,
+            "avg_time_ms": 261.8
+          },
+          "fl3_guided": {
+            "proved": 1,
+            "avg_m2": 491.0,
+            "avg_alpha2": 4.91,
+            "avg_m2_open": 0.71,
+            "avg_rounds": 2.62,
+            "avg_time_ms": 863.3
+          }
+        }
+      }
+    ],
+    "trajectories": {
+      "n60_fl2_star_inst0": {
+        "status": "PROVED_UNSAT",
+        "traj_m2": [
+          4,
+          198
+        ],
+        "final_alpha2": 3.3
+      },
+      "n60_stalm2_inst0": {
+        "status": "PROVED_UNSAT",
+        "traj_m2": [
+          3,
+          14
+        ],
+        "final_alpha2": 11.35
+      },
+      "n70_fl2_star_inst0": {
+        "status": "OPEN",
+        "traj_m2": [
+          1,
+          1
+        ],
+        "final_alpha2": 0.0143
+      },
+      "n70_stalm2_inst0": {
+        "status": "OPEN",
+        "traj_m2": [
+          1,
+          1
+        ],
+        "final_alpha2": 0.0143
+      },
+      "n80_fl2_star_inst0": {
+        "status": "OPEN",
+        "traj_m2": [
+          1,
+          1
+        ],
+        "final_alpha2": 0.0125
+      },
+      "n80_stalm2_inst0": {
+        "status": "OPEN",
+        "traj_m2": [
+          1,
+          1
+        ],
+        "final_alpha2": 0.0125
+      }
+    }
+  },
+  "attack2": {
+    "soundness_planted_sat": [
+      {
+        "n": 20,
+        "m": 89,
+        "mult": 1.0,
+        "UB": 186.12,
+        "W": 89.0,
+        "ratio": 2.0912,
+        "lam_M": 0.7997
+      },
+      {
+        "n": 20,
+        "m": 179,
+        "mult": 2.0,
+        "UB": 310.54,
+        "W": 179.0,
+        "ratio": 1.7349,
+        "lam_M": 1.6294
+      },
+      {
+        "n": 20,
+        "m": 537,
+        "mult": 6.0,
+        "UB": 616.05,
+        "W": 537.0,
+        "ratio": 1.1472,
+        "lam_M": 4.2125
+      },
+      {
+        "n": 20,
+        "m": 716,
+        "mult": 8.0,
+        "UB": 788.66,
+        "W": 716.0,
+        "ratio": 1.1015,
+        "lam_M": 6.7213
+      },
+      {
+        "n": 30,
+        "m": 164,
+        "mult": 1.0,
+        "UB": 390.52,
+        "W": 164.0,
+        "ratio": 2.3812,
+        "lam_M": 0.9711
+      },
+      {
+        "n": 30,
+        "m": 329,
+        "mult": 2.0,
+        "UB": 569.86,
+        "W": 329.0,
+        "ratio": 1.7321,
+        "lam_M": 1.6319
+      },
+      {
+        "n": 30,
+        "m": 986,
+        "mult": 6.0,
+        "UB": 1215.95,
+        "W": 986.0,
+        "ratio": 1.2332,
+        "lam_M": 4.892
+      },
+      {
+        "n": 30,
+        "m": 1315,
+        "mult": 8.0,
+        "UB": 1473.3,
+        "W": 1315.0,
+        "ratio": 1.1204,
+        "lam_M": 6.1848
+      }
+    ],
+    "density_sweep_3sat": [
+      {
+        "n": 20,
+        "label": "4.26n",
+        "m": 85,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 2.034,
+        "avg_UB_LQ": 106.6,
+        "avg_UB_T": 66.3,
+        "avg_lamM": 0.8018,
+        "avg_ms": 799.2
+      },
+      {
+        "n": 20,
+        "label": "8n",
+        "m": 160,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 1.3878,
+        "avg_UB_LQ": 133.5,
+        "avg_UB_T": 88.5,
+        "avg_lamM": 1.4273,
+        "avg_ms": 763.1
+      },
+      {
+        "n": 20,
+        "label": "n^1.4",
+        "m": 66,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 2.2781,
+        "avg_UB_LQ": 91.9,
+        "avg_UB_T": 58.4,
+        "avg_lamM": 0.6213,
+        "avg_ms": 766.5
+      },
+      {
+        "n": 20,
+        "label": "1.0*n^1.5",
+        "m": 89,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 1.9281,
+        "avg_UB_LQ": 103.4,
+        "avg_UB_T": 68.2,
+        "avg_lamM": 0.8419,
+        "avg_ms": 782.3
+      },
+      {
+        "n": 20,
+        "label": "2.0*n^1.5",
+        "m": 179,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 1.3884,
+        "avg_UB_LQ": 156.4,
+        "avg_UB_T": 92.1,
+        "avg_lamM": 1.5557,
+        "avg_ms": 793.4
+      },
+      {
+        "n": 20,
+        "label": "3.0*n^1.5",
+        "m": 268,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 1.1923,
+        "avg_UB_LQ": 206.2,
+        "avg_UB_T": 113.4,
+        "avg_lamM": 2.3739,
+        "avg_ms": 815.5
+      },
+      {
+        "n": 20,
+        "label": "4.0*n^1.5",
+        "m": 358,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.9756,
+        "avg_UB_LQ": 214.8,
+        "avg_UB_T": 133.7,
+        "avg_lamM": 3.2524,
+        "avg_ms": 953.9
+      },
+      {
+        "n": 20,
+        "label": "5.0*n^1.5",
+        "m": 447,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.8693,
+        "avg_UB_LQ": 243.8,
+        "avg_UB_T": 144.2,
+        "avg_lamM": 3.7979,
+        "avg_ms": 975.7
+      },
+      {
+        "n": 20,
+        "label": "6.0*n^1.5",
+        "m": 537,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.8028,
+        "avg_UB_LQ": 269.3,
+        "avg_UB_T": 161.3,
+        "avg_lamM": 4.7665,
+        "avg_ms": 1005.0
+      },
+      {
+        "n": 30,
+        "label": "4.26n",
+        "m": 128,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 2.409,
+        "avg_UB_LQ": 198.4,
+        "avg_UB_T": 109.9,
+        "avg_lamM": 0.7187,
+        "avg_ms": 1438.5
+      },
+      {
+        "n": 30,
+        "label": "8n",
+        "m": 240,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 1.7993,
+        "avg_UB_LQ": 283.7,
+        "avg_UB_T": 148.1,
+        "avg_lamM": 1.3156,
+        "avg_ms": 1566.5
+      },
+      {
+        "n": 30,
+        "label": "n^1.4",
+        "m": 117,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 2.5893,
+        "avg_UB_LQ": 201.0,
+        "avg_UB_T": 102.0,
+        "avg_lamM": 0.6154,
+        "avg_ms": 1410.9
+      },
+      {
+        "n": 30,
+        "label": "1.0*n^1.5",
+        "m": 164,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 2.3078,
+        "avg_UB_LQ": 256.7,
+        "avg_UB_T": 121.7,
+        "avg_lamM": 0.8644,
+        "avg_ms": 1474.8
+      },
+      {
+        "n": 30,
+        "label": "2.0*n^1.5",
+        "m": 329,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 1.634,
+        "avg_UB_LQ": 369.5,
+        "avg_UB_T": 168.1,
+        "avg_lamM": 1.6548,
+        "avg_ms": 1644.1
+      },
+      {
+        "n": 30,
+        "label": "3.0*n^1.5",
+        "m": 493,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 1.3176,
+        "avg_UB_LQ": 443.8,
+        "avg_UB_T": 205.8,
+        "avg_lamM": 2.4854,
+        "avg_ms": 1857.4
+      },
+      {
+        "n": 30,
+        "label": "4.0*n^1.5",
+        "m": 657,
+        "cert": 0,
+        "trials": 3,
+        "cholesky": 0,
+        "avg_ratio": 1.2009,
+        "avg_UB_LQ": 555.6,
+        "avg_UB_T": 233.4,
+        "avg_lamM": 3.158,
+        "avg_ms": 2330.5
+      },
+      {
+        "n": 30,
+        "label": "5.0*n^1.5",
+        "m": 822,
+        "cert": 2,
+        "trials": 3,
+        "cholesky": 2,
+        "avg_ratio": 0.9488,
+        "avg_UB_LQ": 522.3,
+        "avg_UB_T": 256.8,
+        "avg_lamM": 3.8466,
+        "avg_ms": 3060.0
+      },
+      {
+        "n": 30,
+        "label": "6.0*n^1.5",
+        "m": 986,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.8843,
+        "avg_UB_LQ": 579.8,
+        "avg_UB_T": 291.0,
+        "avg_lamM": 4.8772,
+        "avg_ms": 3685.6
+      },
+      {
+        "n": 40,
+        "label": "4.26n",
+        "m": 170,
+        "cert": 0,
+        "trials": 2,
+        "cholesky": 0,
+        "avg_ratio": 2.691,
+        "avg_UB_LQ": 302.7,
+        "avg_UB_T": 154.7,
+        "avg_lamM": 0.6245,
+        "avg_ms": 2611.8
+      },
+      {
+        "n": 40,
+        "label": "8n",
+        "m": 320,
+        "cert": 0,
+        "trials": 2,
+        "cholesky": 0,
+        "avg_ratio": 2.0421,
+        "avg_UB_LQ": 450.1,
+        "avg_UB_T": 203.4,
+        "avg_lamM": 1.0604,
+        "avg_ms": 2930.9
+      },
+      {
+        "n": 40,
+        "label": "n^1.4",
+        "m": 175,
+        "cert": 0,
+        "trials": 2,
+        "cholesky": 0,
+        "avg_ratio": 2.7551,
+        "avg_UB_LQ": 329.2,
+        "avg_UB_T": 153.0,
+        "avg_lamM": 0.6062,
+        "avg_ms": 2724.5
+      },
+      {
+        "n": 40,
+        "label": "1.0*n^1.5",
+        "m": 253,
+        "cert": 0,
+        "trials": 2,
+        "cholesky": 0,
+        "avg_ratio": 2.2738,
+        "avg_UB_LQ": 393.2,
+        "avg_UB_T": 182.0,
+        "avg_lamM": 0.852,
+        "avg_ms": 2723.8
+      },
+      {
+        "n": 40,
+        "label": "2.0*n^1.5",
+        "m": 506,
+        "cert": 0,
+        "trials": 2,
+        "cholesky": 0,
+        "avg_ratio": 1.5414,
+        "avg_UB_LQ": 531.8,
+        "avg_UB_T": 248.1,
+        "avg_lamM": 1.5704,
+        "avg_ms": 3675.3
+      },
+      {
+        "n": 40,
+        "label": "3.0*n^1.5",
+        "m": 759,
+        "cert": 0,
+        "trials": 2,
+        "cholesky": 0,
+        "avg_ratio": 1.3406,
+        "avg_UB_LQ": 711.6,
+        "avg_UB_T": 305.9,
+        "avg_lamM": 2.3867,
+        "avg_ms": 4827.8
+      },
+      {
+        "n": 40,
+        "label": "4.0*n^1.5",
+        "m": 1012,
+        "cert": 0,
+        "trials": 2,
+        "cholesky": 0,
+        "avg_ratio": 1.2383,
+        "avg_UB_LQ": 897.4,
+        "avg_UB_T": 355.7,
+        "avg_lamM": 3.2125,
+        "avg_ms": 6244.5
+      },
+      {
+        "n": 40,
+        "label": "5.0*n^1.5",
+        "m": 1265,
+        "cert": 2,
+        "trials": 2,
+        "cholesky": 1,
+        "avg_ratio": 0.9607,
+        "avg_UB_LQ": 816.5,
+        "avg_UB_T": 397.7,
+        "avg_lamM": 4.0232,
+        "avg_ms": 9780.3
+      },
+      {
+        "n": 40,
+        "label": "6.0*n^1.5",
+        "m": 1518,
+        "cert": 2,
+        "trials": 2,
+        "cholesky": 1,
+        "avg_ratio": 0.9022,
+        "avg_UB_LQ": 940.7,
+        "avg_UB_T": 427.8,
+        "avg_lamM": 4.6662,
+        "avg_ms": 10793.6
+      }
+    ],
+    "density_sweep_3xor": [
+      {
+        "n": 20,
+        "label": "4.26n",
+        "m": 85,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.7883,
+        "avg_lamM": 0.793,
+        "avg_ms": 613.1
+      },
+      {
+        "n": 20,
+        "label": "n^1.4",
+        "m": 66,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.9145,
+        "avg_lamM": 0.6502,
+        "avg_ms": 660.2
+      },
+      {
+        "n": 20,
+        "label": "0.8*n^1.5",
+        "m": 72,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.8666,
+        "avg_lamM": 0.6793,
+        "avg_ms": 587.3
+      },
+      {
+        "n": 20,
+        "label": "1.0*n^1.5",
+        "m": 89,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.7749,
+        "avg_lamM": 0.8366,
+        "avg_ms": 605.3
+      },
+      {
+        "n": 20,
+        "label": "2.0*n^1.5",
+        "m": 179,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.5155,
+        "avg_lamM": 1.5411,
+        "avg_ms": 651.4
+      },
+      {
+        "n": 30,
+        "label": "4.26n",
+        "m": 128,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.8826,
+        "avg_lamM": 0.7229,
+        "avg_ms": 1594.7
+      },
+      {
+        "n": 30,
+        "label": "n^1.4",
+        "m": 117,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.9245,
+        "avg_lamM": 0.6664,
+        "avg_ms": 1583.3
+      },
+      {
+        "n": 30,
+        "label": "0.8*n^1.5",
+        "m": 131,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.8193,
+        "avg_lamM": 0.6423,
+        "avg_ms": 1570.0
+      },
+      {
+        "n": 30,
+        "label": "1.0*n^1.5",
+        "m": 164,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.7646,
+        "avg_lamM": 0.8925,
+        "avg_ms": 1560.3
+      },
+      {
+        "n": 30,
+        "label": "2.0*n^1.5",
+        "m": 329,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 3,
+        "avg_ratio": 0.5186,
+        "avg_lamM": 1.6551,
+        "avg_ms": 1846.2
+      },
+      {
+        "n": 40,
+        "label": "4.26n",
+        "m": 170,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 1,
+        "avg_ratio": 0.9019,
+        "avg_lamM": 0.5885,
+        "avg_ms": 2653.8
+      },
+      {
+        "n": 40,
+        "label": "n^1.4",
+        "m": 175,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 1,
+        "avg_ratio": 0.9037,
+        "avg_lamM": 0.6364,
+        "avg_ms": 2698.4
+      },
+      {
+        "n": 40,
+        "label": "0.8*n^1.5",
+        "m": 202,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 1,
+        "avg_ratio": 0.8176,
+        "avg_lamM": 0.6901,
+        "avg_ms": 2728.1
+      },
+      {
+        "n": 40,
+        "label": "1.0*n^1.5",
+        "m": 253,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 1,
+        "avg_ratio": 0.7421,
+        "avg_lamM": 0.8965,
+        "avg_ms": 2856.8
+      },
+      {
+        "n": 40,
+        "label": "2.0*n^1.5",
+        "m": 506,
+        "cert": 3,
+        "trials": 3,
+        "cholesky": 1,
+        "avg_ratio": 0.498,
+        "avg_lamM": 1.6109,
+        "avg_ms": 3342.7
+      }
+    ],
+    "hybrid_inflation": [
+      {
+        "n": 20,
+        "m_orig": 85,
+        "avg_m2": 60.0,
+        "avg_m3": 431.8,
+        "tot_over_n15": 5.498,
+        "enr_cert": 0,
+        "enr_ratio": 1.6656,
+        "enr_lamM": 5.984,
+        "null_cert": 4,
+        "null_ratio": 0.7239,
+        "null_lamM": 3.742,
+        "lamM_spike_vs_null": 1.599
+      },
+      {
+        "n": 30,
+        "m_orig": 128,
+        "avg_m2": 63.0,
+        "avg_m3": 796.0,
+        "tot_over_n15": 5.228,
+        "enr_cert": 0,
+        "enr_ratio": 2.5781,
+        "enr_lamM": 9.4768,
+        "null_cert": 4,
+        "null_ratio": 0.8218,
+        "null_lamM": 3.9568,
+        "lamM_spike_vs_null": 2.395
+      },
+      {
+        "n": 40,
+        "m_orig": 170,
+        "avg_m2": 48.5,
+        "avg_m3": 971.0,
+        "tot_over_n15": 4.03,
+        "enr_cert": 0,
+        "enr_ratio": 3.0136,
+        "enr_lamM": 7.6663,
+        "null_cert": 1,
+        "null_ratio": 1.1705,
+        "null_lamM": 3.0553,
+        "lamM_spike_vs_null": 2.509
+      }
+    ]
+  },
+  "attack3": {
+    "benchmarks": [
+      {
+        "name": "PHP(5,5) [SAT]",
+        "expected": "SAT",
+        "n_vars": 25,
+        "n_clauses": 55,
+        "wl_lit_classes": 2,
+        "wl_cl_classes": 2,
+        "trivial_aut": false,
+        "gens_found": 18,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=5, fix=1)",
+            "vars_before": 25,
+            "vars_after": 16,
+            "cl_before": 55,
+            "cl_after": 28,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=4, fix=7)",
+            "vars_before": 16,
+            "vars_after": 9,
+            "cl_before": 28,
+            "cl_after": 12,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=3, fix=13)",
+            "vars_before": 9,
+            "vars_after": 4,
+            "cl_before": 12,
+            "cl_after": 4,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "polarity-orbit(19<->-19)",
+            "vars_before": 4,
+            "vars_after": 0,
+            "cl_before": 4,
+            "cl_after": 0,
+            "status_after": "SAT"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "SAT",
+          "decisions": 10,
+          "conflicts": 0,
+          "time_ms": 0.1
+        },
+        "wl_symbreak": {
+          "status": "SAT",
+          "decisions": 87,
+          "conflicts": 5,
+          "gens": 18,
+          "sb_clauses": 601,
+          "total_ms": 771.9
+        },
+        "wl_orbitreduce": {
+          "status": "SAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 4,
+          "total_ms": 44.6
+        },
+        "wl_full": {
+          "status": "SAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 4,
+          "total_ms": 44.6,
+          "res_gens": 0,
+          "res_sb": 0
+        }
+      },
+      {
+        "name": "PHP(6,6) [SAT]",
+        "expected": "SAT",
+        "n_vars": 36,
+        "n_clauses": 96,
+        "wl_lit_classes": 2,
+        "wl_cl_classes": 2,
+        "trivial_aut": false,
+        "gens_found": 24,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=6, fix=1)",
+            "vars_before": 36,
+            "vars_after": 25,
+            "cl_before": 96,
+            "cl_after": 55,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=5, fix=8)",
+            "vars_before": 25,
+            "vars_after": 16,
+            "cl_before": 55,
+            "cl_after": 28,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=4, fix=15)",
+            "vars_before": 16,
+            "vars_after": 9,
+            "cl_before": 28,
+            "cl_after": 12,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "clause-orbit(len=3, fix=22)",
+            "vars_before": 9,
+            "vars_after": 4,
+            "cl_before": 12,
+            "cl_after": 4,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 5,
+            "reason": "polarity-orbit(29<->-29)",
+            "vars_before": 4,
+            "vars_after": 0,
+            "cl_before": 4,
+            "cl_after": 0,
+            "status_after": "SAT"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "SAT",
+          "decisions": 15,
+          "conflicts": 0,
+          "time_ms": 0.1
+        },
+        "wl_symbreak": {
+          "status": "SAT",
+          "decisions": 138,
+          "conflicts": 4,
+          "gens": 24,
+          "sb_clauses": 958,
+          "total_ms": 2314.6
+        },
+        "wl_orbitreduce": {
+          "status": "SAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 5,
+          "total_ms": 120.5
+        },
+        "wl_full": {
+          "status": "SAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 5,
+          "total_ms": 120.5,
+          "res_gens": 0,
+          "res_sb": 0
+        }
+      },
+      {
+        "name": "Ramsey R(3,3) N=5 [SAT]",
+        "expected": "SAT",
+        "n_vars": 10,
+        "n_clauses": 20,
+        "wl_lit_classes": 1,
+        "wl_cl_classes": 1,
+        "trivial_aut": false,
+        "gens_found": 12,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "polarity-orbit(1<->-1)",
+            "vars_before": 10,
+            "vars_after": 9,
+            "cl_before": 20,
+            "cl_after": 17,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=3, fix=8)",
+            "vars_before": 9,
+            "vars_after": 8,
+            "cl_before": 17,
+            "cl_after": 14,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=2, fix=-9)",
+            "vars_before": 8,
+            "vars_after": 7,
+            "cl_before": 14,
+            "cl_after": 11,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "clause-orbit(len=2, fix=-4)",
+            "vars_before": 7,
+            "vars_after": 0,
+            "cl_before": 11,
+            "cl_after": 0,
+            "status_after": "SAT"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "SAT",
+          "decisions": 6,
+          "conflicts": 2,
+          "time_ms": 0.1
+        },
+        "wl_symbreak": {
+          "status": "SAT",
+          "decisions": 19,
+          "conflicts": 0,
+          "gens": 12,
+          "sb_clauses": 191,
+          "total_ms": 79.7
+        },
+        "wl_orbitreduce": {
+          "status": "SAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 4,
+          "total_ms": 5.9
+        },
+        "wl_full": {
+          "status": "SAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 4,
+          "total_ms": 5.9,
+          "res_gens": 0,
+          "res_sb": 0
+        }
+      },
+      {
+        "name": "Ramsey R(3,4) N=8 [SAT]",
+        "expected": "SAT",
+        "n_vars": 28,
+        "n_clauses": 126,
+        "wl_lit_classes": 2,
+        "wl_cl_classes": 2,
+        "trivial_aut": false,
+        "gens_found": 25,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=6, fix=1)",
+            "vars_before": 28,
+            "vars_after": 27,
+            "cl_before": 126,
+            "cl_after": 111,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=6, fix=14)",
+            "vars_before": 27,
+            "vars_after": 26,
+            "cl_before": 111,
+            "cl_after": 97,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=6, fix=23)",
+            "vars_before": 26,
+            "vars_after": 25,
+            "cl_before": 97,
+            "cl_after": 84,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "clause-orbit(len=2, fix=-25)",
+            "vars_before": 25,
+            "vars_after": 24,
+            "cl_before": 84,
+            "cl_after": 78,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 5,
+            "reason": "clause-orbit(len=2, fix=-17)",
+            "vars_before": 24,
+            "vars_after": 23,
+            "cl_before": 78,
+            "cl_after": 72,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 6,
+            "reason": "clause-orbit(len=2, fix=-7)",
+            "vars_before": 23,
+            "vars_after": 22,
+            "cl_before": 72,
+            "cl_after": 67,
+            "status_after": "OPEN"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "SAT",
+          "decisions": 49,
+          "conflicts": 24,
+          "time_ms": 0.8
+        },
+        "wl_symbreak": {
+          "status": "SAT",
+          "decisions": 126,
+          "conflicts": 4,
+          "gens": 25,
+          "sb_clauses": 850,
+          "total_ms": 479.5
+        },
+        "wl_orbitreduce": {
+          "status": "SAT",
+          "decisions": 20,
+          "conflicts": 7,
+          "layers": 6,
+          "total_ms": 164.5
+        },
+        "wl_full": {
+          "status": "SAT",
+          "decisions": 28,
+          "conflicts": 5,
+          "layers": 6,
+          "res_gens": 1,
+          "res_sb": 46,
+          "total_ms": 191.0
+        }
+      },
+      {
+        "name": "Grötzsch M4-e 3-COL [SAT]",
+        "expected": "SAT",
+        "n_vars": 33,
+        "n_clauses": 101,
+        "wl_lit_classes": 14,
+        "wl_cl_classes": 23,
+        "trivial_aut": false,
+        "gens_found": 5,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=3, fix=1)",
+            "vars_before": 33,
+            "vars_after": 26,
+            "cl_before": 101,
+            "cl_after": 67,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=2, fix=5)",
+            "vars_before": 26,
+            "vars_after": 21,
+            "cl_before": 67,
+            "cl_after": 46,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=2, fix=-31)",
+            "vars_before": 21,
+            "vars_after": 20,
+            "cl_before": 46,
+            "cl_after": 42,
+            "status_after": "OPEN"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "SAT",
+          "decisions": 5,
+          "conflicts": 0,
+          "time_ms": 0.1
+        },
+        "wl_symbreak": {
+          "status": "SAT",
+          "decisions": 65,
+          "conflicts": 0,
+          "gens": 5,
+          "sb_clauses": 359,
+          "total_ms": 398.3
+        },
+        "wl_orbitreduce": {
+          "status": "SAT",
+          "decisions": 16,
+          "conflicts": 0,
+          "layers": 3,
+          "total_ms": 19.5
+        },
+        "wl_full": {
+          "status": "SAT",
+          "decisions": 16,
+          "conflicts": 0,
+          "layers": 3,
+          "res_gens": 0,
+          "res_sb": 0,
+          "total_ms": 20.3
+        }
+      },
+      {
+        "name": "PHP_5 (6->5) [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 30,
+        "n_clauses": 81,
+        "wl_lit_classes": 2,
+        "wl_cl_classes": 2,
+        "trivial_aut": false,
+        "gens_found": 24,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=5, fix=1)",
+            "vars_before": 30,
+            "vars_after": 20,
+            "cl_before": 81,
+            "cl_after": 45,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=4, fix=7)",
+            "vars_before": 20,
+            "vars_after": 12,
+            "cl_before": 45,
+            "cl_after": 22,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=3, fix=13)",
+            "vars_before": 12,
+            "vars_after": 6,
+            "cl_before": 22,
+            "cl_after": 9,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "clause-orbit(len=2, fix=19)",
+            "vars_before": 6,
+            "vars_after": 0,
+            "cl_before": 9,
+            "cl_after": 0,
+            "status_after": "UNSAT"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "UNSAT",
+          "decisions": 220,
+          "conflicts": 166,
+          "time_ms": 7.8
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 25,
+          "conflicts": 11,
+          "gens": 24,
+          "sb_clauses": 992,
+          "total_ms": 1517.7
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 4,
+          "total_ms": 70.0
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 4,
+          "total_ms": 70.0,
+          "res_gens": 0,
+          "res_sb": 0
+        }
+      },
+      {
+        "name": "PHP_6 (7->6) [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 42,
+        "n_clauses": 133,
+        "wl_lit_classes": 2,
+        "wl_cl_classes": 2,
+        "trivial_aut": false,
+        "gens_found": 25,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=6, fix=1)",
+            "vars_before": 42,
+            "vars_after": 30,
+            "cl_before": 133,
+            "cl_after": 81,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=5, fix=8)",
+            "vars_before": 30,
+            "vars_after": 20,
+            "cl_before": 81,
+            "cl_after": 45,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=4, fix=15)",
+            "vars_before": 20,
+            "vars_after": 12,
+            "cl_before": 45,
+            "cl_after": 22,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "clause-orbit(len=3, fix=22)",
+            "vars_before": 12,
+            "vars_after": 6,
+            "cl_before": 22,
+            "cl_after": 9,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 5,
+            "reason": "clause-orbit(len=2, fix=29)",
+            "vars_before": 6,
+            "vars_after": 0,
+            "cl_before": 9,
+            "cl_after": 0,
+            "status_after": "UNSAT"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "UNSAT",
+          "decisions": 1147,
+          "conflicts": 932,
+          "time_ms": 128.6
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 30,
+          "conflicts": 18,
+          "gens": 25,
+          "sb_clauses": 880,
+          "total_ms": 1210.1
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 5,
+          "total_ms": 179.4
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 5,
+          "total_ms": 179.4,
+          "res_gens": 0,
+          "res_sb": 0
+        }
+      },
+      {
+        "name": "PHP_7 (8->7) [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 56,
+        "n_clauses": 204,
+        "wl_lit_classes": 2,
+        "wl_cl_classes": 2,
+        "trivial_aut": false,
+        "gens_found": 25,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=7, fix=1)",
+            "vars_before": 56,
+            "vars_after": 42,
+            "cl_before": 204,
+            "cl_after": 133,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=6, fix=9)",
+            "vars_before": 42,
+            "vars_after": 30,
+            "cl_before": 133,
+            "cl_after": 81,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=5, fix=17)",
+            "vars_before": 30,
+            "vars_after": 20,
+            "cl_before": 81,
+            "cl_after": 45,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "clause-orbit(len=4, fix=25)",
+            "vars_before": 20,
+            "vars_after": 12,
+            "cl_before": 45,
+            "cl_after": 22,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 5,
+            "reason": "clause-orbit(len=3, fix=33)",
+            "vars_before": 12,
+            "vars_after": 6,
+            "cl_before": 22,
+            "cl_after": 9,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 6,
+            "reason": "clause-orbit(len=2, fix=41)",
+            "vars_before": 6,
+            "vars_after": 0,
+            "cl_before": 9,
+            "cl_after": 0,
+            "status_after": "UNSAT"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "UNSAT",
+          "decisions": 6119,
+          "conflicts": 4815,
+          "time_ms": 2638.1
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 44,
+          "conflicts": 25,
+          "gens": 25,
+          "sb_clauses": 1036,
+          "total_ms": 2536.0
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 6,
+          "total_ms": 409.8
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 6,
+          "total_ms": 409.8,
+          "res_gens": 0,
+          "res_sb": 0
+        }
+      },
+      {
+        "name": "PHP_8 (9->8) [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 72,
+        "n_clauses": 297,
+        "wl_lit_classes": 2,
+        "wl_cl_classes": 2,
+        "trivial_aut": false,
+        "gens_found": 25,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=8, fix=1)",
+            "vars_before": 72,
+            "vars_after": 56,
+            "cl_before": 297,
+            "cl_after": 204,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=7, fix=10)",
+            "vars_before": 56,
+            "vars_after": 42,
+            "cl_before": 204,
+            "cl_after": 133,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=6, fix=19)",
+            "vars_before": 42,
+            "vars_after": 30,
+            "cl_before": 133,
+            "cl_after": 81,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "clause-orbit(len=5, fix=28)",
+            "vars_before": 30,
+            "vars_after": 20,
+            "cl_before": 81,
+            "cl_after": 45,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 5,
+            "reason": "clause-orbit(len=4, fix=37)",
+            "vars_before": 20,
+            "vars_after": 12,
+            "cl_before": 45,
+            "cl_after": 22,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 6,
+            "reason": "clause-orbit(len=3, fix=46)",
+            "vars_before": 12,
+            "vars_after": 6,
+            "cl_before": 22,
+            "cl_after": 9,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 7,
+            "reason": "clause-orbit(len=2, fix=55)",
+            "vars_before": 6,
+            "vars_after": 0,
+            "cl_before": 9,
+            "cl_after": 0,
+            "status_after": "UNSAT"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "TIMEOUT",
+          "decisions": 11038,
+          "conflicts": 8192,
+          "time_ms": 6073.6
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 121,
+          "conflicts": 68,
+          "gens": 25,
+          "sb_clauses": 1192,
+          "total_ms": 4977.7
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 7,
+          "total_ms": 832.1
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 7,
+          "total_ms": 832.1,
+          "res_gens": 0,
+          "res_sb": 0
+        }
+      },
+      {
+        "name": "PHP_9 (10->9) [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 90,
+        "n_clauses": 415,
+        "wl_lit_classes": 2,
+        "wl_cl_classes": 2,
+        "trivial_aut": false,
+        "gens_found": 25,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=9, fix=1)",
+            "vars_before": 90,
+            "vars_after": 72,
+            "cl_before": 415,
+            "cl_after": 297,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=8, fix=11)",
+            "vars_before": 72,
+            "vars_after": 56,
+            "cl_before": 297,
+            "cl_after": 204,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=7, fix=21)",
+            "vars_before": 56,
+            "vars_after": 42,
+            "cl_before": 204,
+            "cl_after": 133,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "clause-orbit(len=6, fix=31)",
+            "vars_before": 42,
+            "vars_after": 30,
+            "cl_before": 133,
+            "cl_after": 81,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 5,
+            "reason": "clause-orbit(len=5, fix=41)",
+            "vars_before": 30,
+            "vars_after": 20,
+            "cl_before": 81,
+            "cl_after": 45,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 6,
+            "reason": "clause-orbit(len=4, fix=51)",
+            "vars_before": 20,
+            "vars_after": 12,
+            "cl_before": 45,
+            "cl_after": 22,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 7,
+            "reason": "clause-orbit(len=3, fix=61)",
+            "vars_before": 12,
+            "vars_after": 6,
+            "cl_before": 22,
+            "cl_after": 9,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 8,
+            "reason": "clause-orbit(len=2, fix=71)",
+            "vars_before": 6,
+            "vars_after": 0,
+            "cl_before": 9,
+            "cl_after": 0,
+            "status_after": "UNSAT"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "TIMEOUT",
+          "decisions": 9896,
+          "conflicts": 6784,
+          "time_ms": 6038.4
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 279,
+          "conflicts": 158,
+          "gens": 25,
+          "sb_clauses": 1348,
+          "total_ms": 9180.1
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 8,
+          "total_ms": 1594.2
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 8,
+          "total_ms": 1594.2,
+          "res_gens": 0,
+          "res_sb": 0
+        }
+      },
+      {
+        "name": "Ramsey R(3,3) N=6 [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 15,
+        "n_clauses": 40,
+        "wl_lit_classes": 1,
+        "wl_cl_classes": 1,
+        "trivial_aut": false,
+        "gens_found": 18,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "polarity-orbit(1<->-1)",
+            "vars_before": 15,
+            "vars_after": 14,
+            "cl_before": 40,
+            "cl_after": 36,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=3, fix=10)",
+            "vars_before": 14,
+            "vars_after": 13,
+            "cl_before": 36,
+            "cl_after": 32,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=2, fix=-12)",
+            "vars_before": 13,
+            "vars_after": 12,
+            "cl_before": 32,
+            "cl_after": 28,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "clause-orbit(len=2, fix=-4)",
+            "vars_before": 12,
+            "vars_after": 11,
+            "cl_before": 28,
+            "cl_after": 24,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 5,
+            "reason": "polarity-orbit(2<->-2)",
+            "vars_before": 11,
+            "vars_after": 0,
+            "cl_before": 24,
+            "cl_after": 0,
+            "status_after": "UNSAT"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "UNSAT",
+          "decisions": 26,
+          "conflicts": 20,
+          "time_ms": 0.4
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 1,
+          "conflicts": 2,
+          "gens": 18,
+          "sb_clauses": 409,
+          "total_ms": 267.1
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 5,
+          "total_ms": 12.4
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 5,
+          "total_ms": 12.4,
+          "res_gens": 0,
+          "res_sb": 0
+        }
+      },
+      {
+        "name": "Ramsey R(3,4) N=9 [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 36,
+        "n_clauses": 210,
+        "wl_lit_classes": 2,
+        "wl_cl_classes": 2,
+        "trivial_aut": false,
+        "gens_found": 25,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=6, fix=1)",
+            "vars_before": 36,
+            "vars_after": 35,
+            "cl_before": 210,
+            "cl_after": 189,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=6, fix=16)",
+            "vars_before": 35,
+            "vars_after": 34,
+            "cl_before": 189,
+            "cl_after": 169,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=6, fix=27)",
+            "vars_before": 34,
+            "vars_after": 33,
+            "cl_before": 169,
+            "cl_after": 150,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "clause-orbit(len=2, fix=-30)",
+            "vars_before": 33,
+            "vars_after": 32,
+            "cl_before": 150,
+            "cl_after": 143,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 5,
+            "reason": "clause-orbit(len=2, fix=-20)",
+            "vars_before": 32,
+            "vars_after": 31,
+            "cl_before": 143,
+            "cl_after": 136,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 6,
+            "reason": "clause-orbit(len=2, fix=-6)",
+            "vars_before": 31,
+            "vars_after": 30,
+            "cl_before": 136,
+            "cl_after": 129,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 7,
+            "reason": "clause-orbit(len=3, fix=-34)",
+            "vars_before": 30,
+            "vars_after": 29,
+            "cl_before": 129,
+            "cl_after": 124,
+            "status_after": "OPEN"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "UNSAT",
+          "decisions": 15132,
+          "conflicts": 13057,
+          "time_ms": 7216.2
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 144,
+          "conflicts": 115,
+          "gens": 25,
+          "sb_clauses": 1000,
+          "total_ms": 939.7
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 221,
+          "conflicts": 189,
+          "layers": 7,
+          "total_ms": 331.8
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 199,
+          "conflicts": 157,
+          "layers": 7,
+          "res_gens": 1,
+          "res_sb": 76,
+          "total_ms": 408.4
+        }
+      },
+      {
+        "name": "Grötzsch M4 3-COL [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 33,
+        "n_clauses": 104,
+        "wl_lit_classes": 6,
+        "wl_cl_classes": 8,
+        "trivial_aut": false,
+        "gens_found": 11,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=3, fix=31)",
+            "vars_before": 33,
+            "vars_after": 25,
+            "cl_before": 104,
+            "cl_after": 65,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=2, fix=17)",
+            "vars_before": 25,
+            "vars_after": 21,
+            "cl_before": 65,
+            "cl_after": 49,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=2, fix=-9)",
+            "vars_before": 21,
+            "vars_after": 20,
+            "cl_before": 49,
+            "cl_after": 43,
+            "status_after": "OPEN"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "UNSAT",
+          "decisions": 27,
+          "conflicts": 23,
+          "time_ms": 0.9
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 4,
+          "conflicts": 5,
+          "gens": 11,
+          "sb_clauses": 867,
+          "total_ms": 737.5
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 5,
+          "conflicts": 4,
+          "layers": 3,
+          "total_ms": 31.1
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 5,
+          "conflicts": 4,
+          "layers": 3,
+          "res_gens": 0,
+          "res_sb": 0,
+          "total_ms": 31.7
+        }
+      },
+      {
+        "name": "Mycielski M5 3-COL [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 69,
+        "n_clauses": 305,
+        "wl_lit_classes": 14,
+        "wl_cl_classes": 24,
+        "trivial_aut": false,
+        "gens_found": 11,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=3, fix=67)",
+            "vars_before": 69,
+            "vars_after": 55,
+            "cl_before": 305,
+            "cl_after": 206,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=2, fix=65)",
+            "vars_before": 55,
+            "vars_after": 48,
+            "cl_before": 206,
+            "cl_after": 159,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=2, fix=-12)",
+            "vars_before": 48,
+            "vars_after": 47,
+            "cl_before": 159,
+            "cl_after": 149,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "clause-orbit(len=2, fix=-6)",
+            "vars_before": 47,
+            "vars_after": 46,
+            "cl_before": 149,
+            "cl_after": 139,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 5,
+            "reason": "clause-orbit(len=2, fix=-9)",
+            "vars_before": 46,
+            "vars_after": 45,
+            "cl_before": 139,
+            "cl_after": 130,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 6,
+            "reason": "clause-orbit(len=2, fix=-5)",
+            "vars_before": 45,
+            "vars_after": 0,
+            "cl_before": 130,
+            "cl_after": 0,
+            "status_after": "UNSAT"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "UNSAT",
+          "decisions": 34,
+          "conflicts": 30,
+          "time_ms": 2.0
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 4,
+          "conflicts": 5,
+          "gens": 11,
+          "sb_clauses": 1164,
+          "total_ms": 3624.9
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 6,
+          "total_ms": 114.1
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 0,
+          "conflicts": 0,
+          "layers": 6,
+          "total_ms": 114.1,
+          "res_gens": 0,
+          "res_sb": 0
+        }
+      },
+      {
+        "name": "Mycielski M5 4-COL [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 92,
+        "n_clauses": 307,
+        "wl_lit_classes": 14,
+        "wl_cl_classes": 18,
+        "trivial_aut": false,
+        "gens_found": 11,
+        "layers_log": [
+          {
+            "layer": 1,
+            "reason": "clause-orbit(len=4, fix=89)",
+            "vars_before": 92,
+            "vars_after": 77,
+            "cl_before": 307,
+            "cl_after": 222,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 2,
+            "reason": "clause-orbit(len=3, fix=86)",
+            "vars_before": 77,
+            "vars_after": 69,
+            "cl_before": 222,
+            "cl_after": 181,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 3,
+            "reason": "clause-orbit(len=2, fix=-16)",
+            "vars_before": 69,
+            "vars_after": 68,
+            "cl_before": 181,
+            "cl_after": 173,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 4,
+            "reason": "clause-orbit(len=2, fix=-8)",
+            "vars_before": 68,
+            "vars_after": 67,
+            "cl_before": 173,
+            "cl_after": 165,
+            "status_after": "OPEN"
+          },
+          {
+            "layer": 5,
+            "reason": "clause-orbit(len=2, fix=-11)",
+            "vars_before": 67,
+            "vars_after": 66,
+            "cl_before": 165,
+            "cl_after": 157,
+            "status_after": "OPEN"
+          }
+        ],
+        "raw_cdcl": {
+          "status": "UNSAT",
+          "decisions": 4562,
+          "conflicts": 3553,
+          "time_ms": 1238.3
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 187,
+          "conflicts": 140,
+          "gens": 11,
+          "sb_clauses": 1164,
+          "total_ms": 6314.4
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 72,
+          "conflicts": 58,
+          "layers": 5,
+          "total_ms": 217.5
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 72,
+          "conflicts": 58,
+          "layers": 5,
+          "res_gens": 0,
+          "res_sb": 0,
+          "total_ms": 220.3
+        }
+      },
+      {
+        "name": "Rand 3-SAT n=30 [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 30,
+        "n_clauses": 128,
+        "wl_lit_classes": 60,
+        "wl_cl_classes": 128,
+        "trivial_aut": true,
+        "gens_found": 0,
+        "layers_log": [],
+        "raw_cdcl": {
+          "status": "UNSAT",
+          "decisions": 35,
+          "conflicts": 27,
+          "time_ms": 0.9
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 35,
+          "conflicts": 27,
+          "gens": 0,
+          "sb_clauses": 0,
+          "total_ms": 2.1
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 35,
+          "conflicts": 27,
+          "layers": 0,
+          "total_ms": 2.6
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 35,
+          "conflicts": 27,
+          "layers": 0,
+          "res_gens": 0,
+          "res_sb": 0,
+          "total_ms": 3.8
+        }
+      },
+      {
+        "name": "Rand 3-SAT n=50 [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 50,
+        "n_clauses": 213,
+        "wl_lit_classes": 100,
+        "wl_cl_classes": 213,
+        "trivial_aut": true,
+        "gens_found": 0,
+        "layers_log": [],
+        "raw_cdcl": {
+          "status": "UNSAT",
+          "decisions": 82,
+          "conflicts": 74,
+          "time_ms": 3.9
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 82,
+          "conflicts": 74,
+          "gens": 0,
+          "sb_clauses": 0,
+          "total_ms": 5.9
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 64,
+          "conflicts": 48,
+          "layers": 0,
+          "total_ms": 6.0
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 64,
+          "conflicts": 48,
+          "layers": 0,
+          "res_gens": 0,
+          "res_sb": 0,
+          "total_ms": 8.0
+        }
+      },
+      {
+        "name": "Rand 3-SAT n=70 [UNSAT]",
+        "expected": "UNSAT",
+        "n_vars": 70,
+        "n_clauses": 298,
+        "wl_lit_classes": 140,
+        "wl_cl_classes": 298,
+        "trivial_aut": true,
+        "gens_found": 0,
+        "layers_log": [],
+        "raw_cdcl": {
+          "status": "UNSAT",
+          "decisions": 124,
+          "conflicts": 111,
+          "time_ms": 8.0
+        },
+        "wl_symbreak": {
+          "status": "UNSAT",
+          "decisions": 124,
+          "conflicts": 111,
+          "gens": 0,
+          "sb_clauses": 0,
+          "total_ms": 10.8
+        },
+        "wl_orbitreduce": {
+          "status": "UNSAT",
+          "decisions": 124,
+          "conflicts": 111,
+          "layers": 0,
+          "total_ms": 11.9
+        },
+        "wl_full": {
+          "status": "UNSAT",
+          "decisions": 124,
+          "conflicts": 111,
+          "layers": 0,
+          "res_gens": 0,
+          "res_sb": 0,
+          "total_ms": 14.7
+        }
+      }
+    ]
+  },
+  "total_time_s": 561.72
+}

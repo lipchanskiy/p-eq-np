@@ -1,0 +1,6642 @@
+{
+  "total_sec": 7.5145175459911115,
+  "part1_structured": [
+    {
+      "name": "PC3-MUS (10v,19cl,UNSAT)",
+      "n_vars": 10,
+      "n_clauses": 19,
+      "model_count": 0,
+      "sdd_spec_peak_nodes": 61,
+      "sdd_spec_peak_elems": 115,
+      "sdd_spec_peak_ddnnf": 51,
+      "sdd_spec_final_nodes": 0,
+      "sdd_spec_final_ddnnf": 0,
+      "sdd_lin_peak_nodes": 82,
+      "robdd_spec_peak_nodes": 82,
+      "robdd_nat_peak_nodes": 33,
+      "ratio_vs_bdd_spec": 0.7439024390243902,
+      "ratio_ddnnf_vs_bdd_spec": 0.6219512195121951,
+      "ratio_vs_bdd_nat": 1.8484848484848484,
+      "sdd_ms": 2.851701996405609
+    },
+    {
+      "name": "PC3-MUS - 1cl (10v,SAT)",
+      "n_vars": 10,
+      "n_clauses": 18,
+      "model_count": 32,
+      "sdd_spec_peak_nodes": 54,
+      "sdd_spec_peak_elems": 102,
+      "sdd_spec_peak_ddnnf": 46,
+      "sdd_spec_final_nodes": 39,
+      "sdd_spec_final_ddnnf": 30,
+      "sdd_lin_peak_nodes": 40,
+      "robdd_spec_peak_nodes": 40,
+      "robdd_nat_peak_nodes": 35,
+      "ratio_vs_bdd_spec": 1.35,
+      "ratio_ddnnf_vs_bdd_spec": 1.15,
+      "ratio_vs_bdd_nat": 1.542857142857143,
+      "sdd_ms": 2.8009749948978424
+    },
+    {
+      "name": "PHP_3 (12v,22cl,UNSAT)",
+      "n_vars": 12,
+      "n_clauses": 22,
+      "model_count": 0,
+      "sdd_spec_peak_nodes": 61,
+      "sdd_spec_peak_elems": 117,
+      "sdd_spec_peak_ddnnf": 44,
+      "sdd_spec_final_nodes": 0,
+      "sdd_spec_final_ddnnf": 0,
+      "sdd_lin_peak_nodes": 39,
+      "robdd_spec_peak_nodes": 39,
+      "robdd_nat_peak_nodes": 41,
+      "ratio_vs_bdd_spec": 1.564102564102564,
+      "ratio_ddnnf_vs_bdd_spec": 1.1282051282051282,
+      "ratio_vs_bdd_nat": 1.4878048780487805,
+      "sdd_ms": 2.4377099907724187
+    },
+    {
+      "name": "Tseitin-Prism V=8 (12v,SAT)",
+      "n_vars": 12,
+      "n_clauses": 32,
+      "model_count": 32,
+      "sdd_spec_peak_nodes": 121,
+      "sdd_spec_peak_elems": 255,
+      "sdd_spec_peak_ddnnf": 91,
+      "sdd_spec_final_nodes": 84,
+      "sdd_spec_final_ddnnf": 65,
+      "sdd_lin_peak_nodes": 85,
+      "robdd_spec_peak_nodes": 85,
+      "robdd_nat_peak_nodes": 67,
+      "ratio_vs_bdd_spec": 1.423529411764706,
+      "ratio_ddnnf_vs_bdd_spec": 1.0705882352941176,
+      "ratio_vs_bdd_nat": 1.8059701492537314,
+      "sdd_ms": 7.377603993518278
+    },
+    {
+      "name": "Tseitin-Prism V=8 (12v,UNSAT)",
+      "n_vars": 12,
+      "n_clauses": 32,
+      "model_count": 0,
+      "sdd_spec_peak_nodes": 119,
+      "sdd_spec_peak_elems": 248,
+      "sdd_spec_peak_ddnnf": 90,
+      "sdd_spec_final_nodes": 0,
+      "sdd_spec_final_ddnnf": 0,
+      "sdd_lin_peak_nodes": 85,
+      "robdd_spec_peak_nodes": 85,
+      "robdd_nat_peak_nodes": 67,
+      "ratio_vs_bdd_spec": 1.4,
+      "ratio_ddnnf_vs_bdd_spec": 1.0588235294117647,
+      "ratio_vs_bdd_nat": 1.7761194029850746,
+      "sdd_ms": 9.922078999807127
+    },
+    {
+      "name": "Tseitin-Prism V=12 (18v,UNSAT)",
+      "n_vars": 18,
+      "n_clauses": 48,
+      "model_count": 0,
+      "sdd_spec_peak_nodes": 202,
+      "sdd_spec_peak_elems": 465,
+      "sdd_spec_peak_ddnnf": 147,
+      "sdd_spec_final_nodes": 0,
+      "sdd_spec_final_ddnnf": 0,
+      "sdd_lin_peak_nodes": 209,
+      "robdd_spec_peak_nodes": 209,
+      "robdd_nat_peak_nodes": 329,
+      "ratio_vs_bdd_spec": 0.9665071770334929,
+      "ratio_ddnnf_vs_bdd_spec": 0.7033492822966507,
+      "ratio_vs_bdd_nat": 0.6139817629179332,
+      "sdd_ms": 15.74776999768801
+    },
+    {
+      "name": "Tseitin-Prism V=16 (24v,UNSAT)",
+      "n_vars": 24,
+      "n_clauses": 64,
+      "model_count": 0,
+      "sdd_spec_peak_nodes": 292,
+      "sdd_spec_peak_elems": 687,
+      "sdd_spec_peak_ddnnf": 181,
+      "sdd_spec_final_nodes": 0,
+      "sdd_spec_final_ddnnf": 0,
+      "sdd_lin_peak_nodes": 297,
+      "robdd_spec_peak_nodes": 297,
+      "robdd_nat_peak_nodes": 1385,
+      "ratio_vs_bdd_spec": 0.9831649831649831,
+      "ratio_ddnnf_vs_bdd_spec": 0.6094276094276094,
+      "ratio_vs_bdd_nat": 0.2108303249097473,
+      "sdd_ms": 26.025511004263535
+    },
+    {
+      "name": "Tseitin-Prism V=20 (30v,UNSAT)",
+      "n_vars": 30,
+      "n_clauses": 80,
+      "model_count": 0,
+      "sdd_spec_peak_nodes": 386,
+      "sdd_spec_peak_elems": 903,
+      "sdd_spec_peak_ddnnf": 245,
+      "sdd_spec_final_nodes": 0,
+      "sdd_spec_final_ddnnf": 0,
+      "sdd_lin_peak_nodes": 655,
+      "robdd_spec_peak_nodes": 655,
+      "robdd_nat_peak_nodes": 5609,
+      "ratio_vs_bdd_spec": 0.5893129770992367,
+      "ratio_ddnnf_vs_bdd_spec": 0.37404580152671757,
+      "ratio_vs_bdd_nat": 0.06881797111784632,
+      "sdd_ms": 35.368864992051385
+    },
+    {
+      "name": "Tseitin-Expander V=8 (12v,SAT)",
+      "n_vars": 12,
+      "n_clauses": 32,
+      "model_count": 32,
+      "sdd_spec_peak_nodes": 65,
+      "sdd_spec_peak_elems": 124,
+      "sdd_spec_peak_ddnnf": 47,
+      "sdd_spec_final_nodes": 63,
+      "sdd_spec_final_ddnnf": 45,
+      "sdd_lin_peak_nodes": 49,
+      "robdd_spec_peak_nodes": 49,
+      "robdd_nat_peak_nodes": 87,
+      "ratio_vs_bdd_spec": 1.3265306122448979,
+      "ratio_ddnnf_vs_bdd_spec": 0.9591836734693877,
+      "ratio_vs_bdd_nat": 0.7471264367816092,
+      "sdd_ms": 4.1619590047048405
+    },
+    {
+      "name": "Tseitin-Expander V=8 (12v,UNSAT)",
+      "n_vars": 12,
+      "n_clauses": 32,
+      "model_count": 0,
+      "sdd_spec_peak_nodes": 64,
+      "sdd_spec_peak_elems": 124,
+      "sdd_spec_peak_ddnnf": 47,
+      "sdd_spec_final_nodes": 0,
+      "sdd_spec_final_ddnnf": 0,
+      "sdd_lin_peak_nodes": 49,
+      "robdd_spec_peak_nodes": 49,
+      "robdd_nat_peak_nodes": 87,
+      "ratio_vs_bdd_spec": 1.3061224489795917,
+      "ratio_ddnnf_vs_bdd_spec": 0.9591836734693877,
+      "ratio_vs_bdd_nat": 0.735632183908046,
+      "sdd_ms": 3.371106999111362
+    },
+    {
+      "name": "Tseitin-Expander V=10 (15v,UNSAT)",
+      "n_vars": 15,
+      "n_clauses": 40,
+      "model_count": 0,
+      "sdd_spec_peak_nodes": 123,
+      "sdd_spec_peak_elems": 257,
+      "sdd_spec_peak_ddnnf": 91,
+      "sdd_spec_final_nodes": 0,
+      "sdd_spec_final_ddnnf": 0,
+      "sdd_lin_peak_nodes": 87,
+      "robdd_spec_peak_nodes": 87,
+      "robdd_nat_peak_nodes": 179,
+      "ratio_vs_bdd_spec": 1.4137931034482758,
+      "ratio_ddnnf_vs_bdd_spec": 1.0459770114942528,
+      "ratio_vs_bdd_nat": 0.6871508379888268,
+      "sdd_ms": 8.907278999686241
+    },
+    {
+      "name": "Tseitin-Expander V=12 (18v,UNSAT)",
+      "n_vars": 18,
+      "n_clauses": 48,
+      "model_count": 0,
+      "sdd_spec_peak_nodes": 159,
+      "sdd_spec_peak_elems": 338,
+      "sdd_spec_peak_ddnnf": 111,
+      "sdd_spec_final_nodes": 0,
+      "sdd_spec_final_ddnnf": 0,
+      "sdd_lin_peak_nodes": 147,
+      "robdd_spec_peak_nodes": 147,
+      "robdd_nat_peak_nodes": 287,
+      "ratio_vs_bdd_spec": 1.0816326530612246,
+      "ratio_ddnnf_vs_bdd_spec": 0.7551020408163265,
+      "ratio_vs_bdd_nat": 0.554006968641115,
+      "sdd_ms": 12.744199004373513
+    },
+    {
+      "name": "Tseitin-Expander V=14 (21v,UNSAT)",
+      "n_vars": 21,
+      "n_clauses": 56,
+      "model_count": 0,
+      "sdd_spec_peak_nodes": 227,
+      "sdd_spec_peak_elems": 515,
+      "sdd_spec_peak_ddnnf": 153,
+      "sdd_spec_final_nodes": 0,
+      "sdd_spec_final_ddnnf": 0,
+      "sdd_lin_peak_nodes": 225,
+      "robdd_spec_peak_nodes": 225,
+      "robdd_nat_peak_nodes": 363,
+      "ratio_vs_bdd_spec": 1.008888888888889,
+      "ratio_ddnnf_vs_bdd_spec": 0.68,
+      "ratio_vs_bdd_nat": 0.6253443526170799,
+      "sdd_ms": 18.449999013682827
+    }
+  ],
+  "part1_circuits": {
+    "spn": [
+      {
+        "rounds": 1,
+        "bit_sizes_sdd": [
+          11,
+          12,
+          13,
+          12,
+          11,
+          12,
+          13,
+          12
+        ],
+        "bit_sizes_bdd": [
+          7,
+          8,
+          9,
+          8,
+          7,
+          8,
+          9,
+          8
+        ],
+        "peak_sdd": 22,
+        "peak_sdd_elems": 30,
+        "peak_bdd": 11,
+        "ratio": 2.0,
+        "trace_sdd": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 1,
+            "nodes": 11,
+            "elems": 16,
+            "ddnnf": 11,
+            "models": 128,
+            "forced_vars": 0
+          },
+          {
+            "step": 2,
+            "bit": 1,
+            "bit_val": 1,
+            "nodes": 12,
+            "elems": 18,
+            "ddnnf": 11,
+            "models": 64,
+            "forced_vars": 0
+          },
+          {
+            "step": 3,
+            "bit": 2,
+            "bit_val": 0,
+            "nodes": 9,
+            "elems": 11,
+            "ddnnf": 9,
+            "models": 32,
+            "forced_vars": 1
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 1,
+            "nodes": 7,
+            "elems": 8,
+            "ddnnf": 5,
+            "models": 16,
+            "forced_vars": 4
+          },
+          {
+            "step": 5,
+            "bit": 4,
+            "bit_val": 1,
+            "nodes": 22,
+            "elems": 30,
+            "ddnnf": 17,
+            "models": 8,
+            "forced_vars": 4
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 1,
+            "nodes": 21,
+            "elems": 27,
+            "ddnnf": 16,
+            "models": 4,
+            "forced_vars": 4
+          },
+          {
+            "step": 7,
+            "bit": 6,
+            "bit_val": 0,
+            "nodes": 20,
+            "elems": 27,
+            "ddnnf": 14,
+            "models": 2,
+            "forced_vars": 5
+          },
+          {
+            "step": 8,
+            "bit": 7,
+            "bit_val": 0,
+            "nodes": 18,
+            "elems": 22,
+            "ddnnf": 11,
+            "models": 1,
+            "forced_vars": 8
+          }
+        ]
+      },
+      {
+        "rounds": 2,
+        "bit_sizes_sdd": [
+          42,
+          41,
+          39,
+          40,
+          38,
+          38,
+          36,
+          39
+        ],
+        "bit_sizes_bdd": [
+          39,
+          38,
+          36,
+          37,
+          34,
+          35,
+          32,
+          36
+        ],
+        "peak_sdd": 42,
+        "peak_sdd_elems": 81,
+        "peak_bdd": 39,
+        "ratio": 1.0769230769230769,
+        "trace_sdd": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 0,
+            "nodes": 42,
+            "elems": 81,
+            "ddnnf": 42,
+            "models": 128,
+            "forced_vars": 0
+          },
+          {
+            "step": 2,
+            "bit": 1,
+            "bit_val": 1,
+            "nodes": 38,
+            "elems": 73,
+            "ddnnf": 37,
+            "models": 64,
+            "forced_vars": 0
+          },
+          {
+            "step": 3,
+            "bit": 2,
+            "bit_val": 0,
+            "nodes": 36,
+            "elems": 64,
+            "ddnnf": 31,
+            "models": 32,
+            "forced_vars": 0
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 0,
+            "nodes": 24,
+            "elems": 36,
+            "ddnnf": 20,
+            "models": 16,
+            "forced_vars": 0
+          },
+          {
+            "step": 5,
+            "bit": 4,
+            "bit_val": 0,
+            "nodes": 40,
+            "elems": 71,
+            "ddnnf": 31,
+            "models": 8,
+            "forced_vars": 0
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 0,
+            "nodes": 33,
+            "elems": 53,
+            "ddnnf": 25,
+            "models": 4,
+            "forced_vars": 1
+          },
+          {
+            "step": 7,
+            "bit": 6,
+            "bit_val": 1,
+            "nodes": 23,
+            "elems": 33,
+            "ddnnf": 17,
+            "models": 2,
+            "forced_vars": 4
+          },
+          {
+            "step": 8,
+            "bit": 7,
+            "bit_val": 1,
+            "nodes": 18,
+            "elems": 22,
+            "ddnnf": 11,
+            "models": 1,
+            "forced_vars": 8
+          }
+        ]
+      },
+      {
+        "rounds": 3,
+        "bit_sizes_sdd": [
+          72,
+          72,
+          68,
+          70,
+          70,
+          69,
+          69,
+          70
+        ],
+        "bit_sizes_bdd": [
+          69,
+          69,
+          71,
+          68,
+          71,
+          72,
+          71,
+          70
+        ],
+        "peak_sdd": 72,
+        "peak_sdd_elems": 162,
+        "peak_bdd": 69,
+        "ratio": 1.0434782608695652,
+        "trace_sdd": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 0,
+            "nodes": 72,
+            "elems": 162,
+            "ddnnf": 68,
+            "models": 128,
+            "forced_vars": 0
+          },
+          {
+            "step": 2,
+            "bit": 1,
+            "bit_val": 0,
+            "nodes": 69,
+            "elems": 149,
+            "ddnnf": 63,
+            "models": 64,
+            "forced_vars": 0
+          },
+          {
+            "step": 3,
+            "bit": 2,
+            "bit_val": 1,
+            "nodes": 58,
+            "elems": 120,
+            "ddnnf": 49,
+            "models": 32,
+            "forced_vars": 0
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 1,
+            "nodes": 48,
+            "elems": 90,
+            "ddnnf": 39,
+            "models": 16,
+            "forced_vars": 0
+          },
+          {
+            "step": 5,
+            "bit": 4,
+            "bit_val": 0,
+            "nodes": 46,
+            "elems": 85,
+            "ddnnf": 35,
+            "models": 8,
+            "forced_vars": 0
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 0,
+            "nodes": 41,
+            "elems": 71,
+            "ddnnf": 30,
+            "models": 4,
+            "forced_vars": 0
+          },
+          {
+            "step": 7,
+            "bit": 6,
+            "bit_val": 1,
+            "nodes": 28,
+            "elems": 42,
+            "ddnnf": 20,
+            "models": 2,
+            "forced_vars": 3
+          },
+          {
+            "step": 8,
+            "bit": 7,
+            "bit_val": 0,
+            "nodes": 18,
+            "elems": 22,
+            "ddnnf": 11,
+            "models": 1,
+            "forced_vars": 8
+          }
+        ]
+      },
+      {
+        "rounds": 4,
+        "bit_sizes_sdd": [
+          69,
+          70,
+          71,
+          70,
+          70,
+          71,
+          69,
+          70
+        ],
+        "bit_sizes_bdd": [
+          71,
+          72,
+          75,
+          72,
+          76,
+          74,
+          72,
+          75
+        ],
+        "peak_sdd": 69,
+        "peak_sdd_elems": 157,
+        "peak_bdd": 71,
+        "ratio": 0.971830985915493,
+        "trace_sdd": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 0,
+            "nodes": 69,
+            "elems": 157,
+            "ddnnf": 65,
+            "models": 128,
+            "forced_vars": 0
+          },
+          {
+            "step": 2,
+            "bit": 1,
+            "bit_val": 0,
+            "nodes": 69,
+            "elems": 153,
+            "ddnnf": 64,
+            "models": 64,
+            "forced_vars": 0
+          },
+          {
+            "step": 3,
+            "bit": 2,
+            "bit_val": 1,
+            "nodes": 66,
+            "elems": 136,
+            "ddnnf": 56,
+            "models": 32,
+            "forced_vars": 0
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 0,
+            "nodes": 58,
+            "elems": 112,
+            "ddnnf": 44,
+            "models": 16,
+            "forced_vars": 0
+          },
+          {
+            "step": 5,
+            "bit": 4,
+            "bit_val": 1,
+            "nodes": 50,
+            "elems": 91,
+            "ddnnf": 37,
+            "models": 8,
+            "forced_vars": 0
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 0,
+            "nodes": 40,
+            "elems": 69,
+            "ddnnf": 29,
+            "models": 4,
+            "forced_vars": 0
+          },
+          {
+            "step": 7,
+            "bit": 6,
+            "bit_val": 0,
+            "nodes": 25,
+            "elems": 37,
+            "ddnnf": 17,
+            "models": 2,
+            "forced_vars": 5
+          },
+          {
+            "step": 8,
+            "bit": 7,
+            "bit_val": 1,
+            "nodes": 18,
+            "elems": 22,
+            "ddnnf": 11,
+            "models": 1,
+            "forced_vars": 8
+          }
+        ]
+      }
+    ],
+    "mult": [
+      {
+        "label": "Mult 3x3 (6b) M=35=5*7",
+        "w": 3,
+        "M": 35,
+        "expected_cnt": 2,
+        "bit_sizes_sdd": [
+          2,
+          11,
+          23,
+          26,
+          22,
+          12
+        ],
+        "bit_sizes_bdd": [
+          2,
+          7,
+          14,
+          20,
+          17,
+          7
+        ],
+        "peak_sdd": 14,
+        "peak_sdd_elems": 19,
+        "peak_bdd": 8,
+        "ratio": 1.75,
+        "trace_sdd": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 1,
+            "nodes": 14,
+            "elems": 19,
+            "ddnnf": 12,
+            "models": 9,
+            "forced_vars": 2
+          },
+          {
+            "step": 2,
+            "bit": 1,
+            "bit_val": 1,
+            "nodes": 13,
+            "elems": 17,
+            "ddnnf": 11,
+            "models": 4,
+            "forced_vars": 2
+          },
+          {
+            "step": 3,
+            "bit": 2,
+            "bit_val": 0,
+            "nodes": 13,
+            "elems": 19,
+            "ddnnf": 11,
+            "models": 2,
+            "forced_vars": 4
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 0,
+            "nodes": 13,
+            "elems": 19,
+            "ddnnf": 11,
+            "models": 2,
+            "forced_vars": 4
+          },
+          {
+            "step": 5,
+            "bit": 4,
+            "bit_val": 0,
+            "nodes": 13,
+            "elems": 19,
+            "ddnnf": 11,
+            "models": 2,
+            "forced_vars": 4
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 1,
+            "nodes": 13,
+            "elems": 19,
+            "ddnnf": 11,
+            "models": 2,
+            "forced_vars": 4
+          }
+        ]
+      },
+      {
+        "label": "Mult 3x3 (6b) M=37 prime",
+        "w": 3,
+        "M": 37,
+        "expected_cnt": 0,
+        "bit_sizes_sdd": [
+          2,
+          11,
+          23,
+          26,
+          22,
+          12
+        ],
+        "bit_sizes_bdd": [
+          2,
+          7,
+          14,
+          20,
+          17,
+          7
+        ],
+        "peak_sdd": 14,
+        "peak_sdd_elems": 19,
+        "peak_bdd": 8,
+        "ratio": 1.75,
+        "trace_sdd": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 1,
+            "nodes": 14,
+            "elems": 19,
+            "ddnnf": 12,
+            "models": 9,
+            "forced_vars": 2
+          },
+          {
+            "step": 2,
+            "bit": 1,
+            "bit_val": 0,
+            "nodes": 13,
+            "elems": 17,
+            "ddnnf": 11,
+            "models": 5,
+            "forced_vars": 2
+          },
+          {
+            "step": 3,
+            "bit": 2,
+            "bit_val": 1,
+            "nodes": 11,
+            "elems": 14,
+            "ddnnf": 8,
+            "models": 2,
+            "forced_vars": 4
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 0,
+            "nodes": 11,
+            "elems": 14,
+            "ddnnf": 8,
+            "models": 2,
+            "forced_vars": 4
+          },
+          {
+            "step": 5,
+            "bit": 4,
+            "bit_val": 0,
+            "nodes": 0,
+            "elems": 0,
+            "ddnnf": 0,
+            "models": 0,
+            "forced_vars": 0
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 1,
+            "nodes": 0,
+            "elems": 0,
+            "ddnnf": 0,
+            "models": 0,
+            "forced_vars": 0
+          }
+        ]
+      },
+      {
+        "label": "Mult 4x4 (8b) M=143=11*13",
+        "w": 4,
+        "M": 143,
+        "expected_cnt": 2,
+        "bit_sizes_sdd": [
+          2,
+          11,
+          25,
+          58,
+          63,
+          61,
+          54,
+          33
+        ],
+        "bit_sizes_bdd": [
+          2,
+          7,
+          14,
+          34,
+          50,
+          57,
+          40,
+          15
+        ],
+        "peak_sdd": 27,
+        "peak_sdd_elems": 43,
+        "peak_bdd": 16,
+        "ratio": 1.6875,
+        "trace_sdd": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 1,
+            "nodes": 27,
+            "elems": 43,
+            "ddnnf": 25,
+            "models": 49,
+            "forced_vars": 2
+          },
+          {
+            "step": 2,
+            "bit": 1,
+            "bit_val": 1,
+            "nodes": 17,
+            "elems": 23,
+            "ddnnf": 13,
+            "models": 24,
+            "forced_vars": 2
+          },
+          {
+            "step": 3,
+            "bit": 2,
+            "bit_val": 1,
+            "nodes": 22,
+            "elems": 31,
+            "ddnnf": 17,
+            "models": 12,
+            "forced_vars": 2
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 1,
+            "nodes": 25,
+            "elems": 37,
+            "ddnnf": 20,
+            "models": 6,
+            "forced_vars": 2
+          },
+          {
+            "step": 5,
+            "bit": 4,
+            "bit_val": 0,
+            "nodes": 24,
+            "elems": 33,
+            "ddnnf": 18,
+            "models": 4,
+            "forced_vars": 2
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 0,
+            "nodes": 24,
+            "elems": 33,
+            "ddnnf": 18,
+            "models": 4,
+            "forced_vars": 2
+          },
+          {
+            "step": 7,
+            "bit": 6,
+            "bit_val": 0,
+            "nodes": 24,
+            "elems": 33,
+            "ddnnf": 18,
+            "models": 4,
+            "forced_vars": 2
+          },
+          {
+            "step": 8,
+            "bit": 7,
+            "bit_val": 1,
+            "nodes": 23,
+            "elems": 33,
+            "ddnnf": 17,
+            "models": 2,
+            "forced_vars": 4
+          }
+        ]
+      },
+      {
+        "label": "Mult 4x4 (8b) M=149 prime",
+        "w": 4,
+        "M": 149,
+        "expected_cnt": 0,
+        "bit_sizes_sdd": [
+          2,
+          11,
+          25,
+          58,
+          63,
+          61,
+          54,
+          33
+        ],
+        "bit_sizes_bdd": [
+          2,
+          7,
+          14,
+          34,
+          50,
+          57,
+          40,
+          15
+        ],
+        "peak_sdd": 27,
+        "peak_sdd_elems": 43,
+        "peak_bdd": 15,
+        "ratio": 1.8,
+        "trace_sdd": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 1,
+            "nodes": 27,
+            "elems": 43,
+            "ddnnf": 25,
+            "models": 49,
+            "forced_vars": 2
+          },
+          {
+            "step": 2,
+            "bit": 1,
+            "bit_val": 0,
+            "nodes": 23,
+            "elems": 33,
+            "ddnnf": 19,
+            "models": 25,
+            "forced_vars": 2
+          },
+          {
+            "step": 3,
+            "bit": 2,
+            "bit_val": 1,
+            "nodes": 22,
+            "elems": 30,
+            "ddnnf": 17,
+            "models": 12,
+            "forced_vars": 2
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 0,
+            "nodes": 23,
+            "elems": 31,
+            "ddnnf": 18,
+            "models": 6,
+            "forced_vars": 2
+          },
+          {
+            "step": 5,
+            "bit": 4,
+            "bit_val": 1,
+            "nodes": 23,
+            "elems": 31,
+            "ddnnf": 18,
+            "models": 4,
+            "forced_vars": 2
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 0,
+            "nodes": 18,
+            "elems": 22,
+            "ddnnf": 12,
+            "models": 2,
+            "forced_vars": 6
+          },
+          {
+            "step": 7,
+            "bit": 6,
+            "bit_val": 0,
+            "nodes": 18,
+            "elems": 22,
+            "ddnnf": 12,
+            "models": 2,
+            "forced_vars": 6
+          },
+          {
+            "step": 8,
+            "bit": 7,
+            "bit_val": 1,
+            "nodes": 0,
+            "elems": 0,
+            "ddnnf": 0,
+            "models": 0,
+            "forced_vars": 0
+          }
+        ]
+      },
+      {
+        "label": "Mult 5x5 (10b) M=437=19*23",
+        "w": 5,
+        "M": 437,
+        "expected_cnt": 2,
+        "bit_sizes_sdd": [
+          2,
+          11,
+          23,
+          54,
+          104,
+          139,
+          151,
+          131,
+          88,
+          47
+        ],
+        "bit_sizes_bdd": [
+          2,
+          7,
+          14,
+          34,
+          71,
+          140,
+          170,
+          135,
+          78,
+          27
+        ],
+        "peak_sdd": 44,
+        "peak_sdd_elems": 75,
+        "peak_bdd": 25,
+        "ratio": 1.76,
+        "trace_sdd": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 1,
+            "nodes": 35,
+            "elems": 55,
+            "ddnnf": 33,
+            "models": 225,
+            "forced_vars": 2
+          },
+          {
+            "step": 2,
+            "bit": 1,
+            "bit_val": 0,
+            "nodes": 32,
+            "elems": 48,
+            "ddnnf": 27,
+            "models": 113,
+            "forced_vars": 2
+          },
+          {
+            "step": 3,
+            "bit": 2,
+            "bit_val": 1,
+            "nodes": 34,
+            "elems": 48,
+            "ddnnf": 28,
+            "models": 56,
+            "forced_vars": 2
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 0,
+            "nodes": 39,
+            "elems": 61,
+            "ddnnf": 33,
+            "models": 28,
+            "forced_vars": 2
+          },
+          {
+            "step": 5,
+            "bit": 4,
+            "bit_val": 1,
+            "nodes": 44,
+            "elems": 75,
+            "ddnnf": 38,
+            "models": 14,
+            "forced_vars": 2
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 1,
+            "nodes": 43,
+            "elems": 69,
+            "ddnnf": 33,
+            "models": 4,
+            "forced_vars": 2
+          },
+          {
+            "step": 7,
+            "bit": 6,
+            "bit_val": 0,
+            "nodes": 27,
+            "elems": 39,
+            "ddnnf": 19,
+            "models": 2,
+            "forced_vars": 8
+          },
+          {
+            "step": 8,
+            "bit": 7,
+            "bit_val": 1,
+            "nodes": 27,
+            "elems": 39,
+            "ddnnf": 19,
+            "models": 2,
+            "forced_vars": 8
+          },
+          {
+            "step": 9,
+            "bit": 8,
+            "bit_val": 1,
+            "nodes": 27,
+            "elems": 39,
+            "ddnnf": 19,
+            "models": 2,
+            "forced_vars": 8
+          },
+          {
+            "step": 10,
+            "bit": 9,
+            "bit_val": 0,
+            "nodes": 27,
+            "elems": 39,
+            "ddnnf": 19,
+            "models": 2,
+            "forced_vars": 8
+          }
+        ]
+      },
+      {
+        "label": "Mult 5x5 (10b) M=439 prime",
+        "w": 5,
+        "M": 439,
+        "expected_cnt": 0,
+        "bit_sizes_sdd": [
+          2,
+          11,
+          23,
+          54,
+          104,
+          139,
+          151,
+          131,
+          88,
+          47
+        ],
+        "bit_sizes_bdd": [
+          2,
+          7,
+          14,
+          34,
+          71,
+          140,
+          170,
+          135,
+          78,
+          27
+        ],
+        "peak_sdd": 45,
+        "peak_sdd_elems": 77,
+        "peak_bdd": 27,
+        "ratio": 1.6666666666666667,
+        "trace_sdd": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 1,
+            "nodes": 35,
+            "elems": 55,
+            "ddnnf": 33,
+            "models": 225,
+            "forced_vars": 2
+          },
+          {
+            "step": 2,
+            "bit": 1,
+            "bit_val": 1,
+            "nodes": 24,
+            "elems": 34,
+            "ddnnf": 19,
+            "models": 112,
+            "forced_vars": 2
+          },
+          {
+            "step": 3,
+            "bit": 2,
+            "bit_val": 1,
+            "nodes": 34,
+            "elems": 48,
+            "ddnnf": 28,
+            "models": 56,
+            "forced_vars": 2
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 0,
+            "nodes": 39,
+            "elems": 61,
+            "ddnnf": 33,
+            "models": 28,
+            "forced_vars": 2
+          },
+          {
+            "step": 5,
+            "bit": 4,
+            "bit_val": 1,
+            "nodes": 45,
+            "elems": 77,
+            "ddnnf": 39,
+            "models": 14,
+            "forced_vars": 2
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 1,
+            "nodes": 44,
+            "elems": 75,
+            "ddnnf": 38,
+            "models": 10,
+            "forced_vars": 2
+          },
+          {
+            "step": 7,
+            "bit": 6,
+            "bit_val": 0,
+            "nodes": 30,
+            "elems": 45,
+            "ddnnf": 22,
+            "models": 4,
+            "forced_vars": 2
+          },
+          {
+            "step": 8,
+            "bit": 7,
+            "bit_val": 1,
+            "nodes": 0,
+            "elems": 0,
+            "ddnnf": 0,
+            "models": 0,
+            "forced_vars": 0
+          },
+          {
+            "step": 9,
+            "bit": 8,
+            "bit_val": 1,
+            "nodes": 0,
+            "elems": 0,
+            "ddnnf": 0,
+            "models": 0,
+            "forced_vars": 0
+          },
+          {
+            "step": 10,
+            "bit": 9,
+            "bit_val": 0,
+            "nodes": 0,
+            "elems": 0,
+            "ddnnf": 0,
+            "models": 0,
+            "forced_vars": 0
+          }
+        ]
+      },
+      {
+        "label": "Mult 6x6 (12b) M=3127=53*59",
+        "w": 6,
+        "M": 3127,
+        "expected_cnt": 2,
+        "bit_sizes_sdd": [
+          2,
+          11,
+          23,
+          59,
+          114,
+          236,
+          302,
+          321,
+          284,
+          226,
+          174,
+          104
+        ],
+        "bit_sizes_bdd": [
+          2,
+          7,
+          14,
+          34,
+          71,
+          167,
+          342,
+          498,
+          466,
+          282,
+          150,
+          59
+        ],
+        "peak_sdd": 64,
+        "peak_sdd_elems": 118,
+        "peak_bdd": 39,
+        "ratio": 1.641025641025641,
+        "trace_sdd": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 1,
+            "nodes": 51,
+            "elems": 83,
+            "ddnnf": 47,
+            "models": 961,
+            "forced_vars": 2
+          },
+          {
+            "step": 2,
+            "bit": 1,
+            "bit_val": 1,
+            "nodes": 36,
+            "elems": 50,
+            "ddnnf": 27,
+            "models": 480,
+            "forced_vars": 2
+          },
+          {
+            "step": 3,
+            "bit": 2,
+            "bit_val": 1,
+            "nodes": 37,
+            "elems": 60,
+            "ddnnf": 27,
+            "models": 240,
+            "forced_vars": 2
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 0,
+            "nodes": 44,
+            "elems": 72,
+            "ddnnf": 34,
+            "models": 120,
+            "forced_vars": 2
+          },
+          {
+            "step": 5,
+            "bit": 4,
+            "bit_val": 1,
+            "nodes": 57,
+            "elems": 98,
+            "ddnnf": 43,
+            "models": 60,
+            "forced_vars": 2
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 1,
+            "nodes": 64,
+            "elems": 118,
+            "ddnnf": 50,
+            "models": 30,
+            "forced_vars": 2
+          },
+          {
+            "step": 7,
+            "bit": 6,
+            "bit_val": 0,
+            "nodes": 63,
+            "elems": 112,
+            "ddnnf": 44,
+            "models": 12,
+            "forced_vars": 2
+          },
+          {
+            "step": 8,
+            "bit": 7,
+            "bit_val": 0,
+            "nodes": 62,
+            "elems": 108,
+            "ddnnf": 44,
+            "models": 10,
+            "forced_vars": 2
+          },
+          {
+            "step": 9,
+            "bit": 8,
+            "bit_val": 0,
+            "nodes": 62,
+            "elems": 108,
+            "ddnnf": 44,
+            "models": 10,
+            "forced_vars": 2
+          },
+          {
+            "step": 10,
+            "bit": 9,
+            "bit_val": 0,
+            "nodes": 48,
+            "elems": 78,
+            "ddnnf": 33,
+            "models": 4,
+            "forced_vars": 2
+          },
+          {
+            "step": 11,
+            "bit": 10,
+            "bit_val": 1,
+            "nodes": 41,
+            "elems": 68,
+            "ddnnf": 25,
+            "models": 2,
+            "forced_vars": 6
+          },
+          {
+            "step": 12,
+            "bit": 11,
+            "bit_val": 1,
+            "nodes": 41,
+            "elems": 68,
+            "ddnnf": 25,
+            "models": 2,
+            "forced_vars": 6
+          }
+        ]
+      },
+      {
+        "label": "Mult 6x6 (12b) M=3137 prime",
+        "w": 6,
+        "M": 3137,
+        "expected_cnt": 0,
+        "bit_sizes_sdd": [
+          2,
+          11,
+          23,
+          59,
+          114,
+          236,
+          302,
+          321,
+          284,
+          226,
+          174,
+          104
+        ],
+        "bit_sizes_bdd": [
+          2,
+          7,
+          14,
+          34,
+          71,
+          167,
+          342,
+          498,
+          466,
+          282,
+          150,
+          59
+        ],
+        "peak_sdd": 66,
+        "peak_sdd_elems": 116,
+        "peak_bdd": 36,
+        "ratio": 1.8333333333333333,
+        "trace_sdd": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 1,
+            "nodes": 51,
+            "elems": 83,
+            "ddnnf": 47,
+            "models": 961,
+            "forced_vars": 2
+          },
+          {
+            "step": 2,
+            "bit": 1,
+            "bit_val": 0,
+            "nodes": 50,
+            "elems": 81,
+            "ddnnf": 44,
+            "models": 481,
+            "forced_vars": 2
+          },
+          {
+            "step": 3,
+            "bit": 2,
+            "bit_val": 0,
+            "nodes": 43,
+            "elems": 69,
+            "ddnnf": 35,
+            "models": 241,
+            "forced_vars": 2
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 0,
+            "nodes": 45,
+            "elems": 74,
+            "ddnnf": 35,
+            "models": 121,
+            "forced_vars": 2
+          },
+          {
+            "step": 5,
+            "bit": 4,
+            "bit_val": 0,
+            "nodes": 52,
+            "elems": 88,
+            "ddnnf": 38,
+            "models": 61,
+            "forced_vars": 2
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 0,
+            "nodes": 58,
+            "elems": 104,
+            "ddnnf": 44,
+            "models": 31,
+            "forced_vars": 2
+          },
+          {
+            "step": 7,
+            "bit": 6,
+            "bit_val": 1,
+            "nodes": 66,
+            "elems": 116,
+            "ddnnf": 46,
+            "models": 10,
+            "forced_vars": 2
+          },
+          {
+            "step": 8,
+            "bit": 7,
+            "bit_val": 0,
+            "nodes": 41,
+            "elems": 66,
+            "ddnnf": 30,
+            "models": 5,
+            "forced_vars": 4
+          },
+          {
+            "step": 9,
+            "bit": 8,
+            "bit_val": 0,
+            "nodes": 36,
+            "elems": 57,
+            "ddnnf": 25,
+            "models": 3,
+            "forced_vars": 6
+          },
+          {
+            "step": 10,
+            "bit": 9,
+            "bit_val": 0,
+            "nodes": 36,
+            "elems": 57,
+            "ddnnf": 25,
+            "models": 3,
+            "forced_vars": 6
+          },
+          {
+            "step": 11,
+            "bit": 10,
+            "bit_val": 1,
+            "nodes": 25,
+            "elems": 36,
+            "ddnnf": 15,
+            "models": 1,
+            "forced_vars": 12
+          },
+          {
+            "step": 12,
+            "bit": 11,
+            "bit_val": 1,
+            "nodes": 0,
+            "elems": 0,
+            "ddnnf": 0,
+            "models": 0,
+            "forced_vars": 0
+          }
+        ]
+      }
+    ]
+  },
+  "part1_diamond": {
+    "sat": [
+      {
+        "n": 8,
+        "k": 5,
+        "mean_sdd_peak": 42.4,
+        "mean_sdd_elems": 76.8,
+        "mean_ddnnf_peak": 33.6,
+        "mean_bdd_spec_peak": 20.8,
+        "mean_bdd_nat_peak": 23.4,
+        "ratio_sdd_bdd": 2.0384615384615383,
+        "ratio_ddnnf_bdd": 1.6153846153846154,
+        "mean_peak_step_pct": 54.54545454545455,
+        "mean_ms": 3.0094454035861418
+      },
+      {
+        "n": 10,
+        "k": 5,
+        "mean_sdd_peak": 61.8,
+        "mean_sdd_elems": 120.2,
+        "mean_ddnnf_peak": 51,
+        "mean_bdd_spec_peak": 30.8,
+        "mean_bdd_nat_peak": 35.4,
+        "ratio_sdd_bdd": 2.0064935064935066,
+        "ratio_ddnnf_bdd": 1.655844155844156,
+        "mean_peak_step_pct": 50.24390243902439,
+        "mean_ms": 5.517453799257055
+      },
+      {
+        "n": 12,
+        "k": 5,
+        "mean_sdd_peak": 112.8,
+        "mean_sdd_elems": 233.2,
+        "mean_ddnnf_peak": 82.2,
+        "mean_bdd_spec_peak": 54.2,
+        "mean_bdd_nat_peak": 64.2,
+        "ratio_sdd_bdd": 2.081180811808118,
+        "ratio_ddnnf_bdd": 1.5166051660516604,
+        "mean_peak_step_pct": 60.15686274509804,
+        "mean_ms": 12.423192002461292
+      },
+      {
+        "n": 14,
+        "k": 5,
+        "mean_sdd_peak": 146.6,
+        "mean_sdd_elems": 309.2,
+        "mean_ddnnf_peak": 105.6,
+        "mean_bdd_spec_peak": 68.8,
+        "mean_bdd_nat_peak": 86.4,
+        "ratio_sdd_bdd": 2.130813953488372,
+        "ratio_ddnnf_bdd": 1.5348837209302326,
+        "mean_peak_step_pct": 61.397561700862326,
+        "mean_ms": 17.90932420117315
+      },
+      {
+        "n": 16,
+        "k": 4,
+        "mean_sdd_peak": 223.75,
+        "mean_sdd_elems": 506.5,
+        "mean_ddnnf_peak": 159.5,
+        "mean_bdd_spec_peak": 116,
+        "mean_bdd_nat_peak": 145.5,
+        "ratio_sdd_bdd": 1.9288793103448276,
+        "ratio_ddnnf_bdd": 1.375,
+        "mean_peak_step_pct": 63.302804161013114,
+        "mean_ms": 32.05589324716129
+      },
+      {
+        "n": 18,
+        "k": 3,
+        "mean_sdd_peak": 276.3333333333333,
+        "mean_sdd_elems": 645.6666666666666,
+        "mean_ddnnf_peak": 204.33333333333334,
+        "mean_bdd_spec_peak": 146.66666666666666,
+        "mean_bdd_nat_peak": 182,
+        "ratio_sdd_bdd": 1.884090909090909,
+        "ratio_ddnnf_bdd": 1.3931818181818183,
+        "mean_peak_step_pct": 60.6966966966967,
+        "mean_ms": 42.352909663653314
+      }
+    ],
+    "unsat": [
+      {
+        "n": 8,
+        "k": 5,
+        "mean_sdd_peak": 41.4,
+        "mean_sdd_elems": 73.8,
+        "mean_ddnnf_peak": 33,
+        "mean_bdd_spec_peak": 19.2,
+        "mean_bdd_nat_peak": 19.4,
+        "ratio_sdd_bdd": 2.15625,
+        "ratio_ddnnf_bdd": 1.71875,
+        "mean_peak_step_pct": 53.99978150325759,
+        "mean_ms": 2.765841005020775
+      },
+      {
+        "n": 10,
+        "k": 5,
+        "mean_sdd_peak": 66.6,
+        "mean_sdd_elems": 130.4,
+        "mean_ddnnf_peak": 53,
+        "mean_bdd_spec_peak": 32,
+        "mean_bdd_nat_peak": 33.4,
+        "ratio_sdd_bdd": 2.08125,
+        "ratio_ddnnf_bdd": 1.65625,
+        "mean_peak_step_pct": 62.885732154024836,
+        "mean_ms": 5.548275192268193
+      },
+      {
+        "n": 12,
+        "k": 5,
+        "mean_sdd_peak": 107.6,
+        "mean_sdd_elems": 221.6,
+        "mean_ddnnf_peak": 77.4,
+        "mean_bdd_spec_peak": 53.4,
+        "mean_bdd_nat_peak": 65.4,
+        "ratio_sdd_bdd": 2.0149812734082397,
+        "ratio_ddnnf_bdd": 1.4494382022471912,
+        "mean_peak_step_pct": 69.54345211233702,
+        "mean_ms": 10.670568398199975
+      },
+      {
+        "n": 14,
+        "k": 5,
+        "mean_sdd_peak": 133.4,
+        "mean_sdd_elems": 269.8,
+        "mean_ddnnf_peak": 95.6,
+        "mean_bdd_spec_peak": 71.8,
+        "mean_bdd_nat_peak": 83.4,
+        "ratio_sdd_bdd": 1.8579387186629528,
+        "ratio_ddnnf_bdd": 1.331476323119777,
+        "mean_peak_step_pct": 63.21256243060754,
+        "mean_ms": 13.848360598785803
+      },
+      {
+        "n": 16,
+        "k": 4,
+        "mean_sdd_peak": 181.25,
+        "mean_sdd_elems": 391.5,
+        "mean_ddnnf_peak": 124.25,
+        "mean_bdd_spec_peak": 106.75,
+        "mean_bdd_nat_peak": 119.75,
+        "ratio_sdd_bdd": 1.6978922716627636,
+        "ratio_ddnnf_bdd": 1.1639344262295082,
+        "mean_peak_step_pct": 60.970130125177256,
+        "mean_ms": 22.77900799890631
+      },
+      {
+        "n": 18,
+        "k": 3,
+        "mean_sdd_peak": 272.6666666666667,
+        "mean_sdd_elems": 645.6666666666666,
+        "mean_ddnnf_peak": 203.66666666666666,
+        "mean_bdd_spec_peak": 156.33333333333334,
+        "mean_bdd_nat_peak": 235.33333333333334,
+        "ratio_sdd_bdd": 1.744136460554371,
+        "ratio_ddnnf_bdd": 1.3027718550106608,
+        "mean_peak_step_pct": 62.322800741918385,
+        "mean_ms": 37.77273933519609
+      }
+    ],
+    "fits": {
+      "unsat_sdd_nodes": {
+        "beta": 0.26057742392609007,
+        "se_beta": 0.015562262969995942,
+        "r2": 0.9859337078589027,
+        "intercept": 3.417658484941702,
+        "prefactor": 10.686062720790538
+      },
+      "unsat_ddnnf_nodes": {
+        "beta": 0.24457973659327428,
+        "se_beta": 0.015772211207748223,
+        "r2": 0.983637884247608,
+        "intercept": 3.195910600776091,
+        "prefactor": 9.163575328621231
+      },
+      "unsat_sdd_elems": {
+        "beta": 0.29553745591837677,
+        "se_beta": 0.01963397929398653,
+        "r2": 0.9826519247667486,
+        "intercept": 3.9992503755465383,
+        "prefactor": 15.991688558277541
+      },
+      "unsat_bdd_spec": {
+        "beta": 0.2966950987257015,
+        "se_beta": 0.013042449200556864,
+        "r2": 0.9923296790664536,
+        "intercept": 2.008678392063278,
+        "prefactor": 4.024134127438449
+      },
+      "unsat_bdd_nat": {
+        "beta": 0.34114227598066216,
+        "se_beta": 0.022696633769550698,
+        "r2": 0.9826023887734724,
+        "intercept": 1.6543835576415056,
+        "prefactor": 3.147886573272203
+      },
+      "sat_sdd_nodes": {
+        "beta": 0.27811588583760893,
+        "se_beta": 0.01872809183481215,
+        "r2": 0.9821848819507892,
+        "intercept": 3.2653104018405736,
+        "prefactor": 9.615156914696996
+      },
+      "sat_ddnnf_nodes": {
+        "beta": 0.2616902646635433,
+        "se_beta": 0.012889616308620734,
+        "r2": 0.990388954658825,
+        "intercept": 3.0677833193510704,
+        "prefactor": 8.3848403771284
+      },
+      "sat_bdd_spec": {
+        "beta": 0.2881844472722455,
+        "se_beta": 0.015723432919806452,
+        "r2": 0.9882328057089168,
+        "intercept": 2.1273198326730727,
+        "prefactor": 4.36905065534164
+      }
+    },
+    "live_trace_unsat": {
+      "n": 14,
+      "seed": 42400,
+      "m": 56,
+      "model_count": 0,
+      "peak_nodes": 115,
+      "peak_elems": 221,
+      "peak_ddnnf": 78,
+      "peak_step": 32,
+      "total_steps": 49,
+      "trace": [
+        {
+          "step": 1,
+          "vid": 7,
+          "single_nodes": 6,
+          "single_elems": 6,
+          "forest_nodes": 6,
+          "forest_elems": 6,
+          "forest_ddnnf": 6,
+          "models_cur": 14336,
+          "is_join": 0
+        },
+        {
+          "step": 2,
+          "vid": 7,
+          "single_nodes": 7,
+          "single_elems": 8,
+          "forest_nodes": 7,
+          "forest_elems": 8,
+          "forest_ddnnf": 7,
+          "models_cur": 13312,
+          "is_join": 0
+        },
+        {
+          "step": 3,
+          "vid": 7,
+          "single_nodes": 6,
+          "single_elems": 9,
+          "forest_nodes": 6,
+          "forest_elems": 9,
+          "forest_ddnnf": 5,
+          "models_cur": 11264,
+          "is_join": 0
+        },
+        {
+          "step": 4,
+          "vid": 7,
+          "single_nodes": 10,
+          "single_elems": 14,
+          "forest_nodes": 10,
+          "forest_elems": 14,
+          "forest_ddnnf": 9,
+          "models_cur": 9216,
+          "is_join": 0
+        },
+        {
+          "step": 5,
+          "vid": 1,
+          "single_nodes": 17,
+          "single_elems": 24,
+          "forest_nodes": 17,
+          "forest_elems": 24,
+          "forest_ddnnf": 15,
+          "models_cur": 7680,
+          "is_join": 0
+        },
+        {
+          "step": 6,
+          "vid": 1,
+          "single_nodes": 22,
+          "single_elems": 36,
+          "forest_nodes": 22,
+          "forest_elems": 36,
+          "forest_ddnnf": 19,
+          "models_cur": 6656,
+          "is_join": 0
+        },
+        {
+          "step": 7,
+          "vid": 1,
+          "single_nodes": 24,
+          "single_elems": 43,
+          "forest_nodes": 24,
+          "forest_elems": 43,
+          "forest_ddnnf": 20,
+          "models_cur": 6016,
+          "is_join": 0
+        },
+        {
+          "step": 8,
+          "vid": 1,
+          "single_nodes": 30,
+          "single_elems": 55,
+          "forest_nodes": 30,
+          "forest_elems": 55,
+          "forest_ddnnf": 26,
+          "models_cur": 4992,
+          "is_join": 0
+        },
+        {
+          "step": 9,
+          "vid": 1,
+          "single_nodes": 30,
+          "single_elems": 50,
+          "forest_nodes": 30,
+          "forest_elems": 50,
+          "forest_ddnnf": 26,
+          "models_cur": 3456,
+          "is_join": 0
+        },
+        {
+          "step": 10,
+          "vid": 15,
+          "single_nodes": 3,
+          "single_elems": 4,
+          "forest_nodes": 33,
+          "forest_elems": 54,
+          "forest_ddnnf": 29,
+          "models_cur": 14336,
+          "is_join": 0
+        },
+        {
+          "step": 11,
+          "vid": 20,
+          "single_nodes": 6,
+          "single_elems": 6,
+          "forest_nodes": 39,
+          "forest_elems": 60,
+          "forest_ddnnf": 35,
+          "models_cur": 14336,
+          "is_join": 0
+        },
+        {
+          "step": 12,
+          "vid": 20,
+          "single_nodes": 6,
+          "single_elems": 7,
+          "forest_nodes": 39,
+          "forest_elems": 61,
+          "forest_ddnnf": 35,
+          "models_cur": 12288,
+          "is_join": 0
+        },
+        {
+          "step": 13,
+          "vid": 20,
+          "single_nodes": 7,
+          "single_elems": 9,
+          "forest_nodes": 40,
+          "forest_elems": 63,
+          "forest_ddnnf": 36,
+          "models_cur": 11264,
+          "is_join": 0
+        },
+        {
+          "step": 14,
+          "vid": 14,
+          "single_nodes": 14,
+          "single_elems": 19,
+          "forest_nodes": 44,
+          "forest_elems": 69,
+          "forest_ddnnf": 37,
+          "models_cur": 9856,
+          "is_join": 1
+        },
+        {
+          "step": 15,
+          "vid": 14,
+          "single_nodes": 15,
+          "single_elems": 23,
+          "forest_nodes": 45,
+          "forest_elems": 73,
+          "forest_ddnnf": 38,
+          "models_cur": 8320,
+          "is_join": 0
+        },
+        {
+          "step": 16,
+          "vid": 14,
+          "single_nodes": 25,
+          "single_elems": 45,
+          "forest_nodes": 55,
+          "forest_elems": 95,
+          "forest_ddnnf": 49,
+          "models_cur": 6784,
+          "is_join": 0
+        },
+        {
+          "step": 17,
+          "vid": 14,
+          "single_nodes": 35,
+          "single_elems": 70,
+          "forest_nodes": 65,
+          "forest_elems": 120,
+          "forest_ddnnf": 60,
+          "models_cur": 5760,
+          "is_join": 0
+        },
+        {
+          "step": 18,
+          "vid": 14,
+          "single_nodes": 34,
+          "single_elems": 66,
+          "forest_nodes": 64,
+          "forest_elems": 116,
+          "forest_ddnnf": 59,
+          "models_cur": 4864,
+          "is_join": 0
+        },
+        {
+          "step": 19,
+          "vid": 14,
+          "single_nodes": 34,
+          "single_elems": 66,
+          "forest_nodes": 64,
+          "forest_elems": 116,
+          "forest_ddnnf": 59,
+          "models_cur": 3584,
+          "is_join": 0
+        },
+        {
+          "step": 20,
+          "vid": 14,
+          "single_nodes": 35,
+          "single_elems": 66,
+          "forest_nodes": 65,
+          "forest_elems": 116,
+          "forest_ddnnf": 59,
+          "models_cur": 3328,
+          "is_join": 0
+        },
+        {
+          "step": 21,
+          "vid": 14,
+          "single_nodes": 38,
+          "single_elems": 75,
+          "forest_nodes": 68,
+          "forest_elems": 125,
+          "forest_ddnnf": 62,
+          "models_cur": 2944,
+          "is_join": 0
+        },
+        {
+          "step": 22,
+          "vid": 14,
+          "single_nodes": 30,
+          "single_elems": 50,
+          "forest_nodes": 60,
+          "forest_elems": 100,
+          "forest_ddnnf": 54,
+          "models_cur": 2176,
+          "is_join": 0
+        },
+        {
+          "step": 23,
+          "vid": 0,
+          "single_nodes": 70,
+          "single_elems": 120,
+          "forest_nodes": 70,
+          "forest_elems": 120,
+          "forest_ddnnf": 55,
+          "models_cur": 459,
+          "is_join": 1
+        },
+        {
+          "step": 24,
+          "vid": 0,
+          "single_nodes": 86,
+          "single_elems": 155,
+          "forest_nodes": 86,
+          "forest_elems": 155,
+          "forest_ddnnf": 65,
+          "models_cur": 360,
+          "is_join": 0
+        },
+        {
+          "step": 25,
+          "vid": 0,
+          "single_nodes": 95,
+          "single_elems": 173,
+          "forest_nodes": 95,
+          "forest_elems": 173,
+          "forest_ddnnf": 67,
+          "models_cur": 296,
+          "is_join": 0
+        },
+        {
+          "step": 26,
+          "vid": 0,
+          "single_nodes": 94,
+          "single_elems": 174,
+          "forest_nodes": 94,
+          "forest_elems": 174,
+          "forest_ddnnf": 66,
+          "models_cur": 262,
+          "is_join": 0
+        },
+        {
+          "step": 27,
+          "vid": 0,
+          "single_nodes": 95,
+          "single_elems": 176,
+          "forest_nodes": 95,
+          "forest_elems": 176,
+          "forest_ddnnf": 68,
+          "models_cur": 257,
+          "is_join": 0
+        },
+        {
+          "step": 28,
+          "vid": 0,
+          "single_nodes": 101,
+          "single_elems": 188,
+          "forest_nodes": 101,
+          "forest_elems": 188,
+          "forest_ddnnf": 70,
+          "models_cur": 243,
+          "is_join": 0
+        },
+        {
+          "step": 29,
+          "vid": 0,
+          "single_nodes": 102,
+          "single_elems": 189,
+          "forest_nodes": 102,
+          "forest_elems": 189,
+          "forest_ddnnf": 70,
+          "models_cur": 234,
+          "is_join": 0
+        },
+        {
+          "step": 30,
+          "vid": 0,
+          "single_nodes": 95,
+          "single_elems": 173,
+          "forest_nodes": 95,
+          "forest_elems": 173,
+          "forest_ddnnf": 63,
+          "models_cur": 176,
+          "is_join": 0
+        },
+        {
+          "step": 31,
+          "vid": 0,
+          "single_nodes": 100,
+          "single_elems": 187,
+          "forest_nodes": 100,
+          "forest_elems": 187,
+          "forest_ddnnf": 67,
+          "models_cur": 162,
+          "is_join": 0
+        },
+        {
+          "step": 32,
+          "vid": 0,
+          "single_nodes": 115,
+          "single_elems": 221,
+          "forest_nodes": 115,
+          "forest_elems": 221,
+          "forest_ddnnf": 78,
+          "models_cur": 135,
+          "is_join": 0
+        },
+        {
+          "step": 33,
+          "vid": 0,
+          "single_nodes": 108,
+          "single_elems": 203,
+          "forest_nodes": 108,
+          "forest_elems": 203,
+          "forest_ddnnf": 70,
+          "models_cur": 74,
+          "is_join": 0
+        },
+        {
+          "step": 34,
+          "vid": 0,
+          "single_nodes": 85,
+          "single_elems": 150,
+          "forest_nodes": 85,
+          "forest_elems": 150,
+          "forest_ddnnf": 59,
+          "models_cur": 57,
+          "is_join": 0
+        },
+        {
+          "step": 35,
+          "vid": 0,
+          "single_nodes": 87,
+          "single_elems": 154,
+          "forest_nodes": 87,
+          "forest_elems": 154,
+          "forest_ddnnf": 60,
+          "models_cur": 53,
+          "is_join": 0
+        },
+        {
+          "step": 36,
+          "vid": 0,
+          "single_nodes": 85,
+          "single_elems": 149,
+          "forest_nodes": 85,
+          "forest_elems": 149,
+          "forest_ddnnf": 60,
+          "models_cur": 49,
+          "is_join": 0
+        },
+        {
+          "step": 37,
+          "vid": 0,
+          "single_nodes": 85,
+          "single_elems": 149,
+          "forest_nodes": 85,
+          "forest_elems": 149,
+          "forest_ddnnf": 60,
+          "models_cur": 49,
+          "is_join": 0
+        },
+        {
+          "step": 38,
+          "vid": 0,
+          "single_nodes": 76,
+          "single_elems": 130,
+          "forest_nodes": 76,
+          "forest_elems": 130,
+          "forest_ddnnf": 54,
+          "models_cur": 28,
+          "is_join": 0
+        },
+        {
+          "step": 39,
+          "vid": 0,
+          "single_nodes": 76,
+          "single_elems": 130,
+          "forest_nodes": 76,
+          "forest_elems": 130,
+          "forest_ddnnf": 54,
+          "models_cur": 28,
+          "is_join": 0
+        },
+        {
+          "step": 40,
+          "vid": 0,
+          "single_nodes": 76,
+          "single_elems": 130,
+          "forest_nodes": 76,
+          "forest_elems": 130,
+          "forest_ddnnf": 54,
+          "models_cur": 28,
+          "is_join": 0
+        },
+        {
+          "step": 41,
+          "vid": 0,
+          "single_nodes": 77,
+          "single_elems": 130,
+          "forest_nodes": 77,
+          "forest_elems": 130,
+          "forest_ddnnf": 54,
+          "models_cur": 17,
+          "is_join": 0
+        },
+        {
+          "step": 42,
+          "vid": 0,
+          "single_nodes": 56,
+          "single_elems": 90,
+          "forest_nodes": 56,
+          "forest_elems": 90,
+          "forest_ddnnf": 35,
+          "models_cur": 6,
+          "is_join": 0
+        },
+        {
+          "step": 43,
+          "vid": 0,
+          "single_nodes": 57,
+          "single_elems": 91,
+          "forest_nodes": 57,
+          "forest_elems": 91,
+          "forest_ddnnf": 35,
+          "models_cur": 5,
+          "is_join": 0
+        },
+        {
+          "step": 44,
+          "vid": 0,
+          "single_nodes": 37,
+          "single_elems": 53,
+          "forest_nodes": 37,
+          "forest_elems": 53,
+          "forest_ddnnf": 22,
+          "models_cur": 3,
+          "is_join": 0
+        },
+        {
+          "step": 45,
+          "vid": 0,
+          "single_nodes": 37,
+          "single_elems": 53,
+          "forest_nodes": 37,
+          "forest_elems": 53,
+          "forest_ddnnf": 22,
+          "models_cur": 3,
+          "is_join": 0
+        },
+        {
+          "step": 46,
+          "vid": 0,
+          "single_nodes": 37,
+          "single_elems": 53,
+          "forest_nodes": 37,
+          "forest_elems": 53,
+          "forest_ddnnf": 22,
+          "models_cur": 3,
+          "is_join": 0
+        },
+        {
+          "step": 47,
+          "vid": 0,
+          "single_nodes": 37,
+          "single_elems": 53,
+          "forest_nodes": 37,
+          "forest_elems": 53,
+          "forest_ddnnf": 22,
+          "models_cur": 3,
+          "is_join": 0
+        },
+        {
+          "step": 48,
+          "vid": 0,
+          "single_nodes": 33,
+          "single_elems": 44,
+          "forest_nodes": 33,
+          "forest_elems": 44,
+          "forest_ddnnf": 19,
+          "models_cur": 1,
+          "is_join": 0
+        },
+        {
+          "step": 49,
+          "vid": 0,
+          "single_nodes": 0,
+          "single_elems": 0,
+          "forest_nodes": 0,
+          "forest_elems": 0,
+          "forest_ddnnf": 0,
+          "models_cur": 0,
+          "is_join": 0
+        }
+      ]
+    },
+    "live_trace_sat": {
+      "n": 14,
+      "seed": 42402,
+      "m": 56,
+      "model_count": 3,
+      "peak_nodes": 172,
+      "peak_elems": 369,
+      "peak_ddnnf": 125,
+      "peak_step": 38,
+      "total_steps": 59,
+      "trace": [
+        {
+          "step": 1,
+          "vid": 2,
+          "single_nodes": 3,
+          "single_elems": 4,
+          "forest_nodes": 3,
+          "forest_elems": 4,
+          "forest_ddnnf": 3,
+          "models_cur": 14336,
+          "is_join": 0
+        },
+        {
+          "step": 2,
+          "vid": 7,
+          "single_nodes": 6,
+          "single_elems": 6,
+          "forest_nodes": 9,
+          "forest_elems": 10,
+          "forest_ddnnf": 9,
+          "models_cur": 14336,
+          "is_join": 0
+        },
+        {
+          "step": 3,
+          "vid": 7,
+          "single_nodes": 6,
+          "single_elems": 9,
+          "forest_nodes": 9,
+          "forest_elems": 13,
+          "forest_ddnnf": 9,
+          "models_cur": 12288,
+          "is_join": 0
+        },
+        {
+          "step": 4,
+          "vid": 7,
+          "single_nodes": 7,
+          "single_elems": 9,
+          "forest_nodes": 10,
+          "forest_elems": 13,
+          "forest_ddnnf": 10,
+          "models_cur": 10240,
+          "is_join": 0
+        },
+        {
+          "step": 5,
+          "vid": 1,
+          "single_nodes": 14,
+          "single_elems": 19,
+          "forest_nodes": 14,
+          "forest_elems": 19,
+          "forest_ddnnf": 11,
+          "models_cur": 8960,
+          "is_join": 1
+        },
+        {
+          "step": 6,
+          "vid": 1,
+          "single_nodes": 15,
+          "single_elems": 25,
+          "forest_nodes": 15,
+          "forest_elems": 25,
+          "forest_ddnnf": 13,
+          "models_cur": 7424,
+          "is_join": 0
+        },
+        {
+          "step": 7,
+          "vid": 1,
+          "single_nodes": 19,
+          "single_elems": 33,
+          "forest_nodes": 19,
+          "forest_elems": 33,
+          "forest_ddnnf": 17,
+          "models_cur": 6912,
+          "is_join": 0
+        },
+        {
+          "step": 8,
+          "vid": 1,
+          "single_nodes": 24,
+          "single_elems": 42,
+          "forest_nodes": 24,
+          "forest_elems": 42,
+          "forest_ddnnf": 22,
+          "models_cur": 5760,
+          "is_join": 0
+        },
+        {
+          "step": 9,
+          "vid": 1,
+          "single_nodes": 27,
+          "single_elems": 48,
+          "forest_nodes": 27,
+          "forest_elems": 48,
+          "forest_ddnnf": 26,
+          "models_cur": 4736,
+          "is_join": 0
+        },
+        {
+          "step": 10,
+          "vid": 15,
+          "single_nodes": 3,
+          "single_elems": 4,
+          "forest_nodes": 30,
+          "forest_elems": 52,
+          "forest_ddnnf": 29,
+          "models_cur": 14336,
+          "is_join": 0
+        },
+        {
+          "step": 11,
+          "vid": 20,
+          "single_nodes": 6,
+          "single_elems": 6,
+          "forest_nodes": 36,
+          "forest_elems": 58,
+          "forest_ddnnf": 35,
+          "models_cur": 14336,
+          "is_join": 0
+        },
+        {
+          "step": 12,
+          "vid": 20,
+          "single_nodes": 6,
+          "single_elems": 7,
+          "forest_nodes": 36,
+          "forest_elems": 59,
+          "forest_ddnnf": 35,
+          "models_cur": 12288,
+          "is_join": 0
+        },
+        {
+          "step": 13,
+          "vid": 14,
+          "single_nodes": 13,
+          "single_elems": 17,
+          "forest_nodes": 40,
+          "forest_elems": 65,
+          "forest_ddnnf": 36,
+          "models_cur": 10752,
+          "is_join": 1
+        },
+        {
+          "step": 14,
+          "vid": 14,
+          "single_nodes": 16,
+          "single_elems": 26,
+          "forest_nodes": 43,
+          "forest_elems": 74,
+          "forest_ddnnf": 39,
+          "models_cur": 8704,
+          "is_join": 0
+        },
+        {
+          "step": 15,
+          "vid": 14,
+          "single_nodes": 17,
+          "single_elems": 28,
+          "forest_nodes": 44,
+          "forest_elems": 76,
+          "forest_ddnnf": 40,
+          "models_cur": 7936,
+          "is_join": 0
+        },
+        {
+          "step": 16,
+          "vid": 14,
+          "single_nodes": 18,
+          "single_elems": 32,
+          "forest_nodes": 45,
+          "forest_elems": 80,
+          "forest_ddnnf": 42,
+          "models_cur": 7680,
+          "is_join": 0
+        },
+        {
+          "step": 17,
+          "vid": 14,
+          "single_nodes": 24,
+          "single_elems": 44,
+          "forest_nodes": 51,
+          "forest_elems": 92,
+          "forest_ddnnf": 48,
+          "models_cur": 6400,
+          "is_join": 0
+        },
+        {
+          "step": 18,
+          "vid": 14,
+          "single_nodes": 36,
+          "single_elems": 71,
+          "forest_nodes": 63,
+          "forest_elems": 119,
+          "forest_ddnnf": 59,
+          "models_cur": 4864,
+          "is_join": 0
+        },
+        {
+          "step": 19,
+          "vid": 14,
+          "single_nodes": 35,
+          "single_elems": 68,
+          "forest_nodes": 62,
+          "forest_elems": 116,
+          "forest_ddnnf": 57,
+          "models_cur": 4096,
+          "is_join": 0
+        },
+        {
+          "step": 20,
+          "vid": 0,
+          "single_nodes": 73,
+          "single_elems": 144,
+          "forest_nodes": 73,
+          "forest_elems": 144,
+          "forest_ddnnf": 58,
+          "models_cur": 1184,
+          "is_join": 1
+        },
+        {
+          "step": 21,
+          "vid": 0,
+          "single_nodes": 84,
+          "single_elems": 174,
+          "forest_nodes": 84,
+          "forest_elems": 174,
+          "forest_ddnnf": 66,
+          "models_cur": 992,
+          "is_join": 0
+        },
+        {
+          "step": 22,
+          "vid": 0,
+          "single_nodes": 89,
+          "single_elems": 189,
+          "forest_nodes": 89,
+          "forest_elems": 189,
+          "forest_ddnnf": 68,
+          "models_cur": 962,
+          "is_join": 0
+        },
+        {
+          "step": 23,
+          "vid": 0,
+          "single_nodes": 101,
+          "single_elems": 216,
+          "forest_nodes": 101,
+          "forest_elems": 216,
+          "forest_ddnnf": 72,
+          "models_cur": 698,
+          "is_join": 0
+        },
+        {
+          "step": 24,
+          "vid": 0,
+          "single_nodes": 102,
+          "single_elems": 219,
+          "forest_nodes": 102,
+          "forest_elems": 219,
+          "forest_ddnnf": 73,
+          "models_cur": 588,
+          "is_join": 0
+        },
+        {
+          "step": 25,
+          "vid": 0,
+          "single_nodes": 107,
+          "single_elems": 234,
+          "forest_nodes": 107,
+          "forest_elems": 234,
+          "forest_ddnnf": 80,
+          "models_cur": 538,
+          "is_join": 0
+        },
+        {
+          "step": 26,
+          "vid": 0,
+          "single_nodes": 107,
+          "single_elems": 236,
+          "forest_nodes": 107,
+          "forest_elems": 236,
+          "forest_ddnnf": 79,
+          "models_cur": 516,
+          "is_join": 0
+        },
+        {
+          "step": 27,
+          "vid": 0,
+          "single_nodes": 126,
+          "single_elems": 284,
+          "forest_nodes": 126,
+          "forest_elems": 284,
+          "forest_ddnnf": 93,
+          "models_cur": 416,
+          "is_join": 0
+        },
+        {
+          "step": 28,
+          "vid": 0,
+          "single_nodes": 134,
+          "single_elems": 308,
+          "forest_nodes": 134,
+          "forest_elems": 308,
+          "forest_ddnnf": 102,
+          "models_cur": 393,
+          "is_join": 0
+        },
+        {
+          "step": 29,
+          "vid": 0,
+          "single_nodes": 137,
+          "single_elems": 304,
+          "forest_nodes": 137,
+          "forest_elems": 304,
+          "forest_ddnnf": 98,
+          "models_cur": 310,
+          "is_join": 0
+        },
+        {
+          "step": 30,
+          "vid": 0,
+          "single_nodes": 141,
+          "single_elems": 312,
+          "forest_nodes": 141,
+          "forest_elems": 312,
+          "forest_ddnnf": 101,
+          "models_cur": 285,
+          "is_join": 0
+        },
+        {
+          "step": 31,
+          "vid": 0,
+          "single_nodes": 148,
+          "single_elems": 330,
+          "forest_nodes": 148,
+          "forest_elems": 330,
+          "forest_ddnnf": 106,
+          "models_cur": 265,
+          "is_join": 0
+        },
+        {
+          "step": 32,
+          "vid": 0,
+          "single_nodes": 147,
+          "single_elems": 328,
+          "forest_nodes": 147,
+          "forest_elems": 328,
+          "forest_ddnnf": 105,
+          "models_cur": 264,
+          "is_join": 0
+        },
+        {
+          "step": 33,
+          "vid": 0,
+          "single_nodes": 152,
+          "single_elems": 337,
+          "forest_nodes": 152,
+          "forest_elems": 337,
+          "forest_ddnnf": 109,
+          "models_cur": 202,
+          "is_join": 0
+        },
+        {
+          "step": 34,
+          "vid": 0,
+          "single_nodes": 155,
+          "single_elems": 342,
+          "forest_nodes": 155,
+          "forest_elems": 342,
+          "forest_ddnnf": 110,
+          "models_cur": 190,
+          "is_join": 0
+        },
+        {
+          "step": 35,
+          "vid": 0,
+          "single_nodes": 160,
+          "single_elems": 340,
+          "forest_nodes": 160,
+          "forest_elems": 340,
+          "forest_ddnnf": 111,
+          "models_cur": 148,
+          "is_join": 0
+        },
+        {
+          "step": 36,
+          "vid": 0,
+          "single_nodes": 157,
+          "single_elems": 332,
+          "forest_nodes": 157,
+          "forest_elems": 332,
+          "forest_ddnnf": 109,
+          "models_cur": 122,
+          "is_join": 0
+        },
+        {
+          "step": 37,
+          "vid": 0,
+          "single_nodes": 160,
+          "single_elems": 338,
+          "forest_nodes": 160,
+          "forest_elems": 338,
+          "forest_ddnnf": 112,
+          "models_cur": 120,
+          "is_join": 0
+        },
+        {
+          "step": 38,
+          "vid": 0,
+          "single_nodes": 172,
+          "single_elems": 369,
+          "forest_nodes": 172,
+          "forest_elems": 369,
+          "forest_ddnnf": 125,
+          "models_cur": 111,
+          "is_join": 0
+        },
+        {
+          "step": 39,
+          "vid": 0,
+          "single_nodes": 161,
+          "single_elems": 341,
+          "forest_nodes": 161,
+          "forest_elems": 341,
+          "forest_ddnnf": 110,
+          "models_cur": 93,
+          "is_join": 0
+        },
+        {
+          "step": 40,
+          "vid": 0,
+          "single_nodes": 158,
+          "single_elems": 334,
+          "forest_nodes": 158,
+          "forest_elems": 334,
+          "forest_ddnnf": 109,
+          "models_cur": 91,
+          "is_join": 0
+        },
+        {
+          "step": 41,
+          "vid": 0,
+          "single_nodes": 128,
+          "single_elems": 255,
+          "forest_nodes": 128,
+          "forest_elems": 255,
+          "forest_ddnnf": 86,
+          "models_cur": 42,
+          "is_join": 0
+        },
+        {
+          "step": 42,
+          "vid": 0,
+          "single_nodes": 125,
+          "single_elems": 247,
+          "forest_nodes": 125,
+          "forest_elems": 247,
+          "forest_ddnnf": 84,
+          "models_cur": 38,
+          "is_join": 0
+        },
+        {
+          "step": 43,
+          "vid": 0,
+          "single_nodes": 125,
+          "single_elems": 242,
+          "forest_nodes": 125,
+          "forest_elems": 242,
+          "forest_ddnnf": 85,
+          "models_cur": 33,
+          "is_join": 0
+        },
+        {
+          "step": 44,
+          "vid": 0,
+          "single_nodes": 121,
+          "single_elems": 224,
+          "forest_nodes": 121,
+          "forest_elems": 224,
+          "forest_ddnnf": 78,
+          "models_cur": 22,
+          "is_join": 0
+        },
+        {
+          "step": 45,
+          "vid": 0,
+          "single_nodes": 121,
+          "single_elems": 224,
+          "forest_nodes": 121,
+          "forest_elems": 224,
+          "forest_ddnnf": 78,
+          "models_cur": 22,
+          "is_join": 0
+        },
+        {
+          "step": 46,
+          "vid": 0,
+          "single_nodes": 107,
+          "single_elems": 194,
+          "forest_nodes": 107,
+          "forest_elems": 194,
+          "forest_ddnnf": 70,
+          "models_cur": 19,
+          "is_join": 0
+        },
+        {
+          "step": 47,
+          "vid": 0,
+          "single_nodes": 91,
+          "single_elems": 160,
+          "forest_nodes": 91,
+          "forest_elems": 160,
+          "forest_ddnnf": 56,
+          "models_cur": 16,
+          "is_join": 0
+        },
+        {
+          "step": 48,
+          "vid": 0,
+          "single_nodes": 91,
+          "single_elems": 160,
+          "forest_nodes": 91,
+          "forest_elems": 160,
+          "forest_ddnnf": 56,
+          "models_cur": 16,
+          "is_join": 0
+        },
+        {
+          "step": 49,
+          "vid": 0,
+          "single_nodes": 73,
+          "single_elems": 124,
+          "forest_nodes": 73,
+          "forest_elems": 124,
+          "forest_ddnnf": 48,
+          "models_cur": 10,
+          "is_join": 0
+        },
+        {
+          "step": 50,
+          "vid": 0,
+          "single_nodes": 76,
+          "single_elems": 130,
+          "forest_nodes": 76,
+          "forest_elems": 130,
+          "forest_ddnnf": 49,
+          "models_cur": 9,
+          "is_join": 0
+        },
+        {
+          "step": 51,
+          "vid": 0,
+          "single_nodes": 56,
+          "single_elems": 88,
+          "forest_nodes": 56,
+          "forest_elems": 88,
+          "forest_ddnnf": 35,
+          "models_cur": 4,
+          "is_join": 0
+        },
+        {
+          "step": 52,
+          "vid": 0,
+          "single_nodes": 56,
+          "single_elems": 88,
+          "forest_nodes": 56,
+          "forest_elems": 88,
+          "forest_ddnnf": 35,
+          "models_cur": 4,
+          "is_join": 0
+        },
+        {
+          "step": 53,
+          "vid": 0,
+          "single_nodes": 56,
+          "single_elems": 88,
+          "forest_nodes": 56,
+          "forest_elems": 88,
+          "forest_ddnnf": 35,
+          "models_cur": 4,
+          "is_join": 0
+        },
+        {
+          "step": 54,
+          "vid": 0,
+          "single_nodes": 56,
+          "single_elems": 88,
+          "forest_nodes": 56,
+          "forest_elems": 88,
+          "forest_ddnnf": 35,
+          "models_cur": 4,
+          "is_join": 0
+        },
+        {
+          "step": 55,
+          "vid": 0,
+          "single_nodes": 56,
+          "single_elems": 88,
+          "forest_nodes": 56,
+          "forest_elems": 88,
+          "forest_ddnnf": 35,
+          "models_cur": 4,
+          "is_join": 0
+        },
+        {
+          "step": 56,
+          "vid": 0,
+          "single_nodes": 56,
+          "single_elems": 88,
+          "forest_nodes": 56,
+          "forest_elems": 88,
+          "forest_ddnnf": 35,
+          "models_cur": 4,
+          "is_join": 0
+        },
+        {
+          "step": 57,
+          "vid": 0,
+          "single_nodes": 37,
+          "single_elems": 50,
+          "forest_nodes": 37,
+          "forest_elems": 50,
+          "forest_ddnnf": 22,
+          "models_cur": 3,
+          "is_join": 0
+        },
+        {
+          "step": 58,
+          "vid": 0,
+          "single_nodes": 37,
+          "single_elems": 50,
+          "forest_nodes": 37,
+          "forest_elems": 50,
+          "forest_ddnnf": 22,
+          "models_cur": 3,
+          "is_join": 0
+        },
+        {
+          "step": 59,
+          "vid": 0,
+          "single_nodes": 37,
+          "single_elems": 50,
+          "forest_nodes": 37,
+          "forest_elems": 50,
+          "forest_ddnnf": 22,
+          "models_cur": 3,
+          "is_join": 0
+        }
+      ]
+    },
+    "unique_sat_trace": {
+      "n": 14,
+      "seed": 45023,
+      "m": 56,
+      "model_count": 1,
+      "peak_nodes": 156,
+      "peak_elems": 324,
+      "peak_ddnnf": 109,
+      "peak_step": 39,
+      "total_steps": 59,
+      "final_nodes": 33,
+      "final_ddnnf": 19,
+      "trace": [
+        {
+          "step": 1,
+          "vid": 2,
+          "single_nodes": 3,
+          "single_elems": 4,
+          "forest_nodes": 3,
+          "forest_elems": 4,
+          "forest_ddnnf": 3,
+          "models_cur": 14336,
+          "is_join": 0
+        },
+        {
+          "step": 2,
+          "vid": 7,
+          "single_nodes": 6,
+          "single_elems": 6,
+          "forest_nodes": 9,
+          "forest_elems": 10,
+          "forest_ddnnf": 9,
+          "models_cur": 14336,
+          "is_join": 0
+        },
+        {
+          "step": 3,
+          "vid": 1,
+          "single_nodes": 13,
+          "single_elems": 16,
+          "forest_nodes": 13,
+          "forest_elems": 16,
+          "forest_ddnnf": 10,
+          "models_cur": 12544,
+          "is_join": 1
+        },
+        {
+          "step": 4,
+          "vid": 1,
+          "single_nodes": 18,
+          "single_elems": 24,
+          "forest_nodes": 18,
+          "forest_elems": 24,
+          "forest_ddnnf": 15,
+          "models_cur": 11392,
+          "is_join": 0
+        },
+        {
+          "step": 5,
+          "vid": 1,
+          "single_nodes": 25,
+          "single_elems": 41,
+          "forest_nodes": 25,
+          "forest_elems": 41,
+          "forest_ddnnf": 24,
+          "models_cur": 9856,
+          "is_join": 0
+        },
+        {
+          "step": 6,
+          "vid": 1,
+          "single_nodes": 27,
+          "single_elems": 45,
+          "forest_nodes": 27,
+          "forest_elems": 45,
+          "forest_ddnnf": 26,
+          "models_cur": 8960,
+          "is_join": 0
+        },
+        {
+          "step": 7,
+          "vid": 1,
+          "single_nodes": 26,
+          "single_elems": 43,
+          "forest_nodes": 26,
+          "forest_elems": 43,
+          "forest_ddnnf": 25,
+          "models_cur": 7936,
+          "is_join": 0
+        },
+        {
+          "step": 8,
+          "vid": 1,
+          "single_nodes": 32,
+          "single_elems": 54,
+          "forest_nodes": 32,
+          "forest_elems": 54,
+          "forest_ddnnf": 30,
+          "models_cur": 7168,
+          "is_join": 0
+        },
+        {
+          "step": 9,
+          "vid": 1,
+          "single_nodes": 32,
+          "single_elems": 54,
+          "forest_nodes": 32,
+          "forest_elems": 54,
+          "forest_ddnnf": 30,
+          "models_cur": 6656,
+          "is_join": 0
+        },
+        {
+          "step": 10,
+          "vid": 1,
+          "single_nodes": 38,
+          "single_elems": 67,
+          "forest_nodes": 38,
+          "forest_elems": 67,
+          "forest_ddnnf": 34,
+          "models_cur": 5248,
+          "is_join": 0
+        },
+        {
+          "step": 11,
+          "vid": 1,
+          "single_nodes": 35,
+          "single_elems": 62,
+          "forest_nodes": 35,
+          "forest_elems": 62,
+          "forest_ddnnf": 30,
+          "models_cur": 4864,
+          "is_join": 0
+        },
+        {
+          "step": 12,
+          "vid": 15,
+          "single_nodes": 3,
+          "single_elems": 4,
+          "forest_nodes": 38,
+          "forest_elems": 66,
+          "forest_ddnnf": 33,
+          "models_cur": 14336,
+          "is_join": 0
+        },
+        {
+          "step": 13,
+          "vid": 15,
+          "single_nodes": 2,
+          "single_elems": 2,
+          "forest_nodes": 37,
+          "forest_elems": 64,
+          "forest_ddnnf": 32,
+          "models_cur": 12288,
+          "is_join": 0
+        },
+        {
+          "step": 14,
+          "vid": 20,
+          "single_nodes": 3,
+          "single_elems": 4,
+          "forest_nodes": 40,
+          "forest_elems": 68,
+          "forest_ddnnf": 35,
+          "models_cur": 14336,
+          "is_join": 0
+        },
+        {
+          "step": 15,
+          "vid": 20,
+          "single_nodes": 6,
+          "single_elems": 9,
+          "forest_nodes": 43,
+          "forest_elems": 73,
+          "forest_ddnnf": 38,
+          "models_cur": 13312,
+          "is_join": 0
+        },
+        {
+          "step": 16,
+          "vid": 14,
+          "single_nodes": 11,
+          "single_elems": 15,
+          "forest_nodes": 46,
+          "forest_elems": 77,
+          "forest_ddnnf": 39,
+          "models_cur": 9984,
+          "is_join": 1
+        },
+        {
+          "step": 17,
+          "vid": 14,
+          "single_nodes": 19,
+          "single_elems": 28,
+          "forest_nodes": 54,
+          "forest_elems": 90,
+          "forest_ddnnf": 48,
+          "models_cur": 9216,
+          "is_join": 0
+        },
+        {
+          "step": 18,
+          "vid": 14,
+          "single_nodes": 21,
+          "single_elems": 34,
+          "forest_nodes": 56,
+          "forest_elems": 96,
+          "forest_ddnnf": 50,
+          "models_cur": 7168,
+          "is_join": 0
+        },
+        {
+          "step": 19,
+          "vid": 14,
+          "single_nodes": 28,
+          "single_elems": 49,
+          "forest_nodes": 63,
+          "forest_elems": 111,
+          "forest_ddnnf": 56,
+          "models_cur": 6400,
+          "is_join": 0
+        },
+        {
+          "step": 20,
+          "vid": 14,
+          "single_nodes": 31,
+          "single_elems": 60,
+          "forest_nodes": 66,
+          "forest_elems": 122,
+          "forest_ddnnf": 58,
+          "models_cur": 5632,
+          "is_join": 0
+        },
+        {
+          "step": 21,
+          "vid": 14,
+          "single_nodes": 29,
+          "single_elems": 54,
+          "forest_nodes": 64,
+          "forest_elems": 116,
+          "forest_ddnnf": 56,
+          "models_cur": 4224,
+          "is_join": 0
+        },
+        {
+          "step": 22,
+          "vid": 14,
+          "single_nodes": 29,
+          "single_elems": 53,
+          "forest_nodes": 64,
+          "forest_elems": 115,
+          "forest_ddnnf": 56,
+          "models_cur": 3968,
+          "is_join": 0
+        },
+        {
+          "step": 23,
+          "vid": 14,
+          "single_nodes": 30,
+          "single_elems": 56,
+          "forest_nodes": 65,
+          "forest_elems": 118,
+          "forest_ddnnf": 57,
+          "models_cur": 3456,
+          "is_join": 0
+        },
+        {
+          "step": 24,
+          "vid": 0,
+          "single_nodes": 75,
+          "single_elems": 144,
+          "forest_nodes": 75,
+          "forest_elems": 144,
+          "forest_ddnnf": 58,
+          "models_cur": 1026,
+          "is_join": 1
+        },
+        {
+          "step": 25,
+          "vid": 0,
+          "single_nodes": 85,
+          "single_elems": 171,
+          "forest_nodes": 85,
+          "forest_elems": 171,
+          "forest_ddnnf": 63,
+          "models_cur": 865,
+          "is_join": 0
+        },
+        {
+          "step": 26,
+          "vid": 0,
+          "single_nodes": 91,
+          "single_elems": 185,
+          "forest_nodes": 91,
+          "forest_elems": 185,
+          "forest_ddnnf": 66,
+          "models_cur": 722,
+          "is_join": 0
+        },
+        {
+          "step": 27,
+          "vid": 0,
+          "single_nodes": 113,
+          "single_elems": 238,
+          "forest_nodes": 113,
+          "forest_elems": 238,
+          "forest_ddnnf": 82,
+          "models_cur": 476,
+          "is_join": 0
+        },
+        {
+          "step": 28,
+          "vid": 0,
+          "single_nodes": 114,
+          "single_elems": 239,
+          "forest_nodes": 114,
+          "forest_elems": 239,
+          "forest_ddnnf": 83,
+          "models_cur": 449,
+          "is_join": 0
+        },
+        {
+          "step": 29,
+          "vid": 0,
+          "single_nodes": 124,
+          "single_elems": 259,
+          "forest_nodes": 124,
+          "forest_elems": 259,
+          "forest_ddnnf": 87,
+          "models_cur": 401,
+          "is_join": 0
+        },
+        {
+          "step": 30,
+          "vid": 0,
+          "single_nodes": 130,
+          "single_elems": 273,
+          "forest_nodes": 130,
+          "forest_elems": 273,
+          "forest_ddnnf": 91,
+          "models_cur": 282,
+          "is_join": 0
+        },
+        {
+          "step": 31,
+          "vid": 0,
+          "single_nodes": 117,
+          "single_elems": 242,
+          "forest_nodes": 117,
+          "forest_elems": 242,
+          "forest_ddnnf": 84,
+          "models_cur": 234,
+          "is_join": 0
+        },
+        {
+          "step": 32,
+          "vid": 0,
+          "single_nodes": 118,
+          "single_elems": 244,
+          "forest_nodes": 118,
+          "forest_elems": 244,
+          "forest_ddnnf": 85,
+          "models_cur": 219,
+          "is_join": 0
+        },
+        {
+          "step": 33,
+          "vid": 0,
+          "single_nodes": 128,
+          "single_elems": 264,
+          "forest_nodes": 128,
+          "forest_elems": 264,
+          "forest_ddnnf": 91,
+          "models_cur": 198,
+          "is_join": 0
+        },
+        {
+          "step": 34,
+          "vid": 0,
+          "single_nodes": 122,
+          "single_elems": 249,
+          "forest_nodes": 122,
+          "forest_elems": 249,
+          "forest_ddnnf": 88,
+          "models_cur": 184,
+          "is_join": 0
+        },
+        {
+          "step": 35,
+          "vid": 0,
+          "single_nodes": 139,
+          "single_elems": 288,
+          "forest_nodes": 139,
+          "forest_elems": 288,
+          "forest_ddnnf": 98,
+          "models_cur": 177,
+          "is_join": 0
+        },
+        {
+          "step": 36,
+          "vid": 0,
+          "single_nodes": 145,
+          "single_elems": 303,
+          "forest_nodes": 145,
+          "forest_elems": 303,
+          "forest_ddnnf": 102,
+          "models_cur": 173,
+          "is_join": 0
+        },
+        {
+          "step": 37,
+          "vid": 0,
+          "single_nodes": 145,
+          "single_elems": 303,
+          "forest_nodes": 145,
+          "forest_elems": 303,
+          "forest_ddnnf": 102,
+          "models_cur": 172,
+          "is_join": 0
+        },
+        {
+          "step": 38,
+          "vid": 0,
+          "single_nodes": 146,
+          "single_elems": 300,
+          "forest_nodes": 146,
+          "forest_elems": 300,
+          "forest_ddnnf": 102,
+          "models_cur": 141,
+          "is_join": 0
+        },
+        {
+          "step": 39,
+          "vid": 0,
+          "single_nodes": 156,
+          "single_elems": 324,
+          "forest_nodes": 156,
+          "forest_elems": 324,
+          "forest_ddnnf": 109,
+          "models_cur": 131,
+          "is_join": 0
+        },
+        {
+          "step": 40,
+          "vid": 0,
+          "single_nodes": 156,
+          "single_elems": 324,
+          "forest_nodes": 156,
+          "forest_elems": 324,
+          "forest_ddnnf": 109,
+          "models_cur": 131,
+          "is_join": 0
+        },
+        {
+          "step": 41,
+          "vid": 0,
+          "single_nodes": 149,
+          "single_elems": 304,
+          "forest_nodes": 149,
+          "forest_elems": 304,
+          "forest_ddnnf": 103,
+          "models_cur": 120,
+          "is_join": 0
+        },
+        {
+          "step": 42,
+          "vid": 0,
+          "single_nodes": 153,
+          "single_elems": 313,
+          "forest_nodes": 153,
+          "forest_elems": 313,
+          "forest_ddnnf": 105,
+          "models_cur": 117,
+          "is_join": 0
+        },
+        {
+          "step": 43,
+          "vid": 0,
+          "single_nodes": 148,
+          "single_elems": 299,
+          "forest_nodes": 148,
+          "forest_elems": 299,
+          "forest_ddnnf": 102,
+          "models_cur": 99,
+          "is_join": 0
+        },
+        {
+          "step": 44,
+          "vid": 0,
+          "single_nodes": 148,
+          "single_elems": 290,
+          "forest_nodes": 148,
+          "forest_elems": 290,
+          "forest_ddnnf": 100,
+          "models_cur": 51,
+          "is_join": 0
+        },
+        {
+          "step": 45,
+          "vid": 0,
+          "single_nodes": 116,
+          "single_elems": 221,
+          "forest_nodes": 116,
+          "forest_elems": 221,
+          "forest_ddnnf": 79,
+          "models_cur": 35,
+          "is_join": 0
+        },
+        {
+          "step": 46,
+          "vid": 0,
+          "single_nodes": 105,
+          "single_elems": 197,
+          "forest_nodes": 105,
+          "forest_elems": 197,
+          "forest_ddnnf": 70,
+          "models_cur": 30,
+          "is_join": 0
+        },
+        {
+          "step": 47,
+          "vid": 0,
+          "single_nodes": 90,
+          "single_elems": 165,
+          "forest_nodes": 90,
+          "forest_elems": 165,
+          "forest_ddnnf": 58,
+          "models_cur": 21,
+          "is_join": 0
+        },
+        {
+          "step": 48,
+          "vid": 0,
+          "single_nodes": 84,
+          "single_elems": 152,
+          "forest_nodes": 84,
+          "forest_elems": 152,
+          "forest_ddnnf": 54,
+          "models_cur": 15,
+          "is_join": 0
+        },
+        {
+          "step": 49,
+          "vid": 0,
+          "single_nodes": 58,
+          "single_elems": 98,
+          "forest_nodes": 58,
+          "forest_elems": 98,
+          "forest_ddnnf": 37,
+          "models_cur": 5,
+          "is_join": 0
+        },
+        {
+          "step": 50,
+          "vid": 0,
+          "single_nodes": 33,
+          "single_elems": 44,
+          "forest_nodes": 33,
+          "forest_elems": 44,
+          "forest_ddnnf": 19,
+          "models_cur": 1,
+          "is_join": 0
+        },
+        {
+          "step": 51,
+          "vid": 0,
+          "single_nodes": 33,
+          "single_elems": 44,
+          "forest_nodes": 33,
+          "forest_elems": 44,
+          "forest_ddnnf": 19,
+          "models_cur": 1,
+          "is_join": 0
+        },
+        {
+          "step": 52,
+          "vid": 0,
+          "single_nodes": 33,
+          "single_elems": 44,
+          "forest_nodes": 33,
+          "forest_elems": 44,
+          "forest_ddnnf": 19,
+          "models_cur": 1,
+          "is_join": 0
+        },
+        {
+          "step": 53,
+          "vid": 0,
+          "single_nodes": 33,
+          "single_elems": 44,
+          "forest_nodes": 33,
+          "forest_elems": 44,
+          "forest_ddnnf": 19,
+          "models_cur": 1,
+          "is_join": 0
+        },
+        {
+          "step": 54,
+          "vid": 0,
+          "single_nodes": 33,
+          "single_elems": 44,
+          "forest_nodes": 33,
+          "forest_elems": 44,
+          "forest_ddnnf": 19,
+          "models_cur": 1,
+          "is_join": 0
+        },
+        {
+          "step": 55,
+          "vid": 0,
+          "single_nodes": 33,
+          "single_elems": 44,
+          "forest_nodes": 33,
+          "forest_elems": 44,
+          "forest_ddnnf": 19,
+          "models_cur": 1,
+          "is_join": 0
+        },
+        {
+          "step": 56,
+          "vid": 0,
+          "single_nodes": 33,
+          "single_elems": 44,
+          "forest_nodes": 33,
+          "forest_elems": 44,
+          "forest_ddnnf": 19,
+          "models_cur": 1,
+          "is_join": 0
+        },
+        {
+          "step": 57,
+          "vid": 0,
+          "single_nodes": 33,
+          "single_elems": 44,
+          "forest_nodes": 33,
+          "forest_elems": 44,
+          "forest_ddnnf": 19,
+          "models_cur": 1,
+          "is_join": 0
+        },
+        {
+          "step": 58,
+          "vid": 0,
+          "single_nodes": 33,
+          "single_elems": 44,
+          "forest_nodes": 33,
+          "forest_elems": 44,
+          "forest_ddnnf": 19,
+          "models_cur": 1,
+          "is_join": 0
+        },
+        {
+          "step": 59,
+          "vid": 0,
+          "single_nodes": 33,
+          "single_elems": 44,
+          "forest_nodes": 33,
+          "forest_elems": 44,
+          "forest_ddnnf": 19,
+          "models_cur": 1,
+          "is_join": 0
+        }
+      ]
+    }
+  },
+  "part2_spectra": {
+    "spn": [
+      {
+        "rounds": 1,
+        "w1": 0.125,
+        "w2": 0.34375,
+        "w3": 0.4375,
+        "w_ge4": 0.09375,
+        "max_d1": 0.25,
+        "max_d2": 0.5,
+        "max_nonconst": 0.5,
+        "mean_max_nonconst": 0.5,
+        "lat_max": 0.5,
+        "h_spec": 2.75,
+        "gl_heavy_015": 8.5,
+        "gl_buckets_bit0": 49
+      },
+      {
+        "rounds": 2,
+        "w1": 0.041015625,
+        "w2": 0.122467041015625,
+        "w3": 0.16387939453125,
+        "w_ge4": 0.672637939453125,
+        "max_d1": 0.25,
+        "max_d2": 0.375,
+        "max_nonconst": 0.375,
+        "mean_max_nonconst": 0.2578125,
+        "lat_max": 0.375,
+        "h_spec": 6.107765136629454,
+        "gl_heavy_015": 9.78125,
+        "gl_buckets_bit0": 145
+      },
+      {
+        "rounds": 3,
+        "w1": 0.02791595458984375,
+        "w2": 0.12516021728515625,
+        "w3": 0.22121429443359375,
+        "w_ge4": 0.6257095336914062,
+        "max_d1": 0.203125,
+        "max_d2": 0.25,
+        "max_nonconst": 0.28125,
+        "mean_max_nonconst": 0.205078125,
+        "lat_max": 0.265625,
+        "h_spec": 6.869030707828419,
+        "gl_heavy_015": 5.5,
+        "gl_buckets_bit0": 159
+      },
+      {
+        "rounds": 4,
+        "w1": 0.03163909912109375,
+        "w2": 0.10675811767578125,
+        "w3": 0.21895599365234375,
+        "w_ge4": 0.6426467895507812,
+        "max_d1": 0.1875,
+        "max_d2": 0.234375,
+        "max_nonconst": 0.234375,
+        "mean_max_nonconst": 0.18603515625,
+        "lat_max": 0.265625,
+        "h_spec": 6.941925115985499,
+        "gl_heavy_015": 4.3125,
+        "gl_buckets_bit0": 141
+      }
+    ],
+    "rand8_ref": {
+      "w1": 0.032772064208984375,
+      "w2": 0.11148452758789062,
+      "w3": 0.21741867065429688,
+      "w_ge4": 0.6383247375488281,
+      "max_d1": 0.112548828125,
+      "max_d2": 0.14794921875,
+      "max_nonconst": 0.185791015625,
+      "h_spec": 6.948809574013391
+    },
+    "mult": {
+      "4x4": [
+        {
+          "bit": 0,
+          "w0": 0.25,
+          "w1": 0.5,
+          "w2": 0.25,
+          "w3": 0.0,
+          "w_ge4": 0.0,
+          "max_d1": 0.5,
+          "max_d2": 0.5,
+          "max_nonconst": 0.5,
+          "h_spec": 2.0,
+          "heavy_015": 3
+        },
+        {
+          "bit": 1,
+          "w0": 0.0625,
+          "w1": 0.25,
+          "w2": 0.375,
+          "w3": 0.25,
+          "w_ge4": 0.0625,
+          "max_d1": 0.25,
+          "max_d2": 0.25,
+          "max_nonconst": 0.25,
+          "h_spec": 4.0,
+          "heavy_015": 15
+        },
+        {
+          "bit": 2,
+          "w0": 0.015625,
+          "w1": 0.09375,
+          "w2": 0.28125,
+          "w3": 0.375,
+          "w_ge4": 0.234375,
+          "max_d1": 0.125,
+          "max_d2": 0.25,
+          "max_nonconst": 0.25,
+          "h_spec": 5.5,
+          "heavy_015": 4
+        },
+        {
+          "bit": 3,
+          "w0": 0.00390625,
+          "w1": 0.03125,
+          "w2": 0.14453125,
+          "w3": 0.28125,
+          "w_ge4": 0.5390625,
+          "max_d1": 0.0625,
+          "max_d2": 0.125,
+          "max_nonconst": 0.125,
+          "h_spec": 7.0,
+          "heavy_015": 0
+        },
+        {
+          "bit": 4,
+          "w0": 0.0478515625,
+          "w1": 0.09765625,
+          "w2": 0.2001953125,
+          "w3": 0.166015625,
+          "w_ge4": 0.48828125,
+          "max_d1": 0.125,
+          "max_d2": 0.15625,
+          "max_nonconst": 0.1875,
+          "h_spec": 6.928213903851081,
+          "heavy_015": 3
+        },
+        {
+          "bit": 5,
+          "w0": 0.09765625,
+          "w1": 0.13330078125,
+          "w2": 0.1572265625,
+          "w3": 0.21435546875,
+          "w_ge4": 0.3974609375,
+          "max_d1": 0.203125,
+          "max_d2": 0.171875,
+          "max_nonconst": 0.203125,
+          "h_spec": 6.437825013040899,
+          "heavy_015": 7
+        },
+        {
+          "bit": 6,
+          "w0": 0.234619140625,
+          "w1": 0.20361328125,
+          "w2": 0.119140625,
+          "w3": 0.25341796875,
+          "w_ge4": 0.189208984375,
+          "max_d1": 0.296875,
+          "max_d2": 0.171875,
+          "max_nonconst": 0.296875,
+          "h_spec": 5.080242890671142,
+          "heavy_015": 5
+        },
+        {
+          "bit": 7,
+          "w0": 0.5625,
+          "w1": 0.166015625,
+          "w2": 0.1484375,
+          "w3": 0.060546875,
+          "w_ge4": 0.0625,
+          "max_d1": 0.25,
+          "max_d2": 0.25,
+          "max_nonconst": 0.25,
+          "h_spec": 3.091917186688699,
+          "heavy_015": 3
+        }
+      ],
+      "5x5": [
+        {
+          "bit": 0,
+          "w0": 0.25,
+          "w1": 0.5,
+          "w2": 0.25,
+          "w3": 0.0,
+          "w_ge4": 0.0,
+          "max_d1": 0.5,
+          "max_d2": 0.5,
+          "max_nonconst": 0.5,
+          "h_spec": 2.0,
+          "heavy_015": 3
+        },
+        {
+          "bit": 1,
+          "w0": 0.0625,
+          "w1": 0.25,
+          "w2": 0.375,
+          "w3": 0.25,
+          "w_ge4": 0.0625,
+          "max_d1": 0.25,
+          "max_d2": 0.25,
+          "max_nonconst": 0.25,
+          "h_spec": 4.0,
+          "heavy_015": 15
+        },
+        {
+          "bit": 2,
+          "w0": 0.015625,
+          "w1": 0.09375,
+          "w2": 0.28125,
+          "w3": 0.375,
+          "w_ge4": 0.234375,
+          "max_d1": 0.125,
+          "max_d2": 0.25,
+          "max_nonconst": 0.25,
+          "h_spec": 5.5,
+          "heavy_015": 4
+        },
+        {
+          "bit": 3,
+          "w0": 0.00390625,
+          "w1": 0.03125,
+          "w2": 0.14453125,
+          "w3": 0.28125,
+          "w_ge4": 0.5390625,
+          "max_d1": 0.0625,
+          "max_d2": 0.125,
+          "max_nonconst": 0.125,
+          "h_spec": 7.0,
+          "heavy_015": 0
+        },
+        {
+          "bit": 4,
+          "w0": 0.0009765625,
+          "w1": 0.009765625,
+          "w2": 0.0732421875,
+          "w3": 0.1796875,
+          "w_ge4": 0.736328125,
+          "max_d1": 0.03125,
+          "max_d2": 0.125,
+          "max_nonconst": 0.125,
+          "h_spec": 8.375,
+          "heavy_015": 0
+        },
+        {
+          "bit": 5,
+          "w0": 0.0087890625,
+          "w1": 0.03955078125,
+          "w2": 0.122802734375,
+          "w3": 0.1240234375,
+          "w_ge4": 0.704833984375,
+          "max_d1": 0.09375,
+          "max_d2": 0.09375,
+          "max_nonconst": 0.109375,
+          "h_spec": 8.79531048961116,
+          "heavy_015": 0
+        },
+        {
+          "bit": 6,
+          "w0": 0.0308990478515625,
+          "w1": 0.068511962890625,
+          "w2": 0.1055450439453125,
+          "w3": 0.1644287109375,
+          "w_ge4": 0.630615234375,
+          "max_d1": 0.12109375,
+          "max_d2": 0.11328125,
+          "max_nonconst": 0.12109375,
+          "h_spec": 8.416274016648964,
+          "heavy_015": 0
+        },
+        {
+          "bit": 7,
+          "w0": 0.08020401000976562,
+          "w1": 0.12717437744140625,
+          "w2": 0.11015701293945312,
+          "w3": 0.255218505859375,
+          "w_ge4": 0.42724609375,
+          "max_d1": 0.189453125,
+          "max_d2": 0.142578125,
+          "max_nonconst": 0.193359375,
+          "h_spec": 7.264218137386994,
+          "heavy_015": 10
+        },
+        {
+          "bit": 8,
+          "w0": 0.21426773071289062,
+          "w1": 0.19651031494140625,
+          "w2": 0.12559890747070312,
+          "w3": 0.260223388671875,
+          "w_ge4": 0.203399658203125,
+          "max_d1": 0.279296875,
+          "max_d2": 0.201171875,
+          "max_nonconst": 0.279296875,
+          "h_spec": 5.539413189586315,
+          "heavy_015": 5
+        },
+        {
+          "bit": 9,
+          "w0": 0.5250587463378906,
+          "w1": 0.19211578369140625,
+          "w2": 0.15959548950195312,
+          "w3": 0.056121826171875,
+          "w_ge4": 0.067108154296875,
+          "max_d1": 0.275390625,
+          "max_d2": 0.275390625,
+          "max_nonconst": 0.275390625,
+          "h_spec": 3.3808338740765316,
+          "heavy_015": 3
+        }
+      ],
+      "6x6": [
+        {
+          "bit": 0,
+          "w0": 0.25,
+          "w1": 0.5,
+          "w2": 0.25,
+          "w3": 0.0,
+          "w_ge4": 0.0,
+          "max_d1": 0.5,
+          "max_d2": 0.5,
+          "max_nonconst": 0.5,
+          "h_spec": 2.0,
+          "heavy_015": 3
+        },
+        {
+          "bit": 1,
+          "w0": 0.0625,
+          "w1": 0.25,
+          "w2": 0.375,
+          "w3": 0.25,
+          "w_ge4": 0.0625,
+          "max_d1": 0.25,
+          "max_d2": 0.25,
+          "max_nonconst": 0.25,
+          "h_spec": 4.0,
+          "heavy_015": 15
+        },
+        {
+          "bit": 2,
+          "w0": 0.015625,
+          "w1": 0.09375,
+          "w2": 0.28125,
+          "w3": 0.375,
+          "w_ge4": 0.234375,
+          "max_d1": 0.125,
+          "max_d2": 0.25,
+          "max_nonconst": 0.25,
+          "h_spec": 5.5,
+          "heavy_015": 4
+        },
+        {
+          "bit": 3,
+          "w0": 0.00390625,
+          "w1": 0.03125,
+          "w2": 0.14453125,
+          "w3": 0.28125,
+          "w_ge4": 0.5390625,
+          "max_d1": 0.0625,
+          "max_d2": 0.125,
+          "max_nonconst": 0.125,
+          "h_spec": 7.0,
+          "heavy_015": 0
+        },
+        {
+          "bit": 4,
+          "w0": 0.0009765625,
+          "w1": 0.009765625,
+          "w2": 0.0732421875,
+          "w3": 0.1796875,
+          "w_ge4": 0.736328125,
+          "max_d1": 0.03125,
+          "max_d2": 0.125,
+          "max_nonconst": 0.125,
+          "h_spec": 8.375,
+          "heavy_015": 0
+        },
+        {
+          "bit": 5,
+          "w0": 0.000244140625,
+          "w1": 0.0029296875,
+          "w2": 0.030517578125,
+          "w3": 0.09326171875,
+          "w_ge4": 0.873046875,
+          "max_d1": 0.015625,
+          "max_d2": 0.0625,
+          "max_nonconst": 0.078125,
+          "h_spec": 9.896757168239848,
+          "heavy_015": 0
+        },
+        {
+          "bit": 6,
+          "w0": 0.0044097900390625,
+          "w1": 0.014923095703125,
+          "w2": 0.0526275634765625,
+          "w3": 0.072265625,
+          "w_ge4": 0.85577392578125,
+          "max_d1": 0.046875,
+          "max_d2": 0.0546875,
+          "max_nonconst": 0.08203125,
+          "h_spec": 10.580934892524528,
+          "heavy_015": 0
+        },
+        {
+          "bit": 7,
+          "w0": 0.009346961975097656,
+          "w1": 0.027156829833984375,
+          "w2": 0.05864143371582031,
+          "w3": 0.10413742065429688,
+          "w_ge4": 0.8007173538208008,
+          "max_d1": 0.0732421875,
+          "max_d2": 0.0595703125,
+          "max_nonconst": 0.0849609375,
+          "h_spec": 10.327357399795225,
+          "heavy_015": 0
+        },
+        {
+          "bit": 8,
+          "w0": 0.02870774269104004,
+          "w1": 0.05700969696044922,
+          "w2": 0.0740056037902832,
+          "w3": 0.1865835189819336,
+          "w_ge4": 0.653693437576294,
+          "max_d1": 0.11376953125,
+          "max_d2": 0.09423828125,
+          "max_nonconst": 0.13720703125,
+          "h_spec": 9.235372670463294,
+          "heavy_015": 0
+        },
+        {
+          "bit": 9,
+          "w0": 0.0753030776977539,
+          "w1": 0.11779975891113281,
+          "w2": 0.10078239440917969,
+          "w3": 0.2658557891845703,
+          "w_ge4": 0.4402589797973633,
+          "max_d1": 0.1806640625,
+          "max_d2": 0.1318359375,
+          "max_nonconst": 0.1923828125,
+          "h_spec": 7.648121848728672,
+          "heavy_015": 8
+        },
+        {
+          "bit": 10,
+          "w0": 0.1991739273071289,
+          "w1": 0.19667625427246094,
+          "w2": 0.1336193084716797,
+          "w3": 0.2660961151123047,
+          "w_ge4": 0.20443439483642578,
+          "max_d1": 0.26953125,
+          "max_d2": 0.2138671875,
+          "max_nonconst": 0.26953125,
+          "h_spec": 5.80021051068489,
+          "heavy_015": 5
+        },
+        {
+          "bit": 11,
+          "w0": 0.5012750625610352,
+          "w1": 0.20975112915039062,
+          "w2": 0.16707801818847656,
+          "w3": 0.054416656494140625,
+          "w_ge4": 0.06747913360595703,
+          "max_d1": 0.2919921875,
+          "max_d2": 0.2919921875,
+          "max_nonconst": 0.2919921875,
+          "h_spec": 3.5025343636328214,
+          "heavy_015": 3
+        }
+      ]
+    },
+    "diamond": [
+      {
+        "n": 8,
+        "tag": "SAT",
+        "seed": 42800,
+        "sol_count": 1,
+        "I_L2": {
+          "n_bits": 8,
+          "w0": 0.00390625,
+          "w1": 0.03125,
+          "w2": 0.109375,
+          "w3": 0.21875,
+          "w_ge4": 0.63671875,
+          "max_d1": 0.0625,
+          "max_d2": 0.0625,
+          "max_d12": 0.0625,
+          "max_nonconst": 0.0625,
+          "max_all": 0.0625,
+          "h_spec": 8.0,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 0,
+          "top_freqs": [
+            [
+              1,
+              -0.0625
+            ],
+            [
+              2,
+              -0.0625
+            ],
+            [
+              3,
+              0.0625
+            ],
+            [
+              4,
+              -0.0625
+            ],
+            [
+              5,
+              0.0625
+            ]
+          ]
+        },
+        "I_pm1": {
+          "n_bits": 8,
+          "w0": 0.98443603515625,
+          "w1": 0.00048828125,
+          "w2": 0.001708984375,
+          "w3": 0.00341796875,
+          "w_ge4": 0.00994873046875,
+          "max_d1": 0.0078125,
+          "max_d2": 0.0078125,
+          "max_d12": 0.0078125,
+          "max_nonconst": 0.0078125,
+          "max_all": 0.9921875,
+          "h_spec": 0.24017391199362023,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 0
+        },
+        "V_energy": {
+          "n_bits": 8,
+          "w0": 1.2037062152420224e-35,
+          "w1": 3.4380858772850265e-34,
+          "w2": 0.7368421052631582,
+          "w3": 0.26315789473684215,
+          "w_ge4": 5.3989985335527336e-33,
+          "max_d1": 1.3877787807814457e-17,
+          "max_d2": 0.37463432463267765,
+          "max_d12": 0.37463432463267765,
+          "max_nonconst": 0.37463432463267765,
+          "max_all": 0.37463432463267765,
+          "h_spec": 4.77922948739349,
+          "heavy_025": 5,
+          "heavy_015": 12,
+          "heavy_010": 12
+        },
+        "Gibbs_b2": {
+          "n_bits": 8,
+          "w0": 0.0,
+          "w1": 0.04336343158914377,
+          "w2": 0.14489421977235462,
+          "w3": 0.23295307903524506,
+          "w_ge4": 0.5787892696032569,
+          "max_d1": 0.08823311963683175,
+          "max_d2": 0.11444098527841626,
+          "max_d12": 0.11444098527841626,
+          "max_nonconst": 0.11444098527841626,
+          "max_all": 0.11444098527841626,
+          "h_spec": 7.7565560634269,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 3
+        }
+      },
+      {
+        "n": 8,
+        "tag": "UNSAT",
+        "seed": 42804,
+        "sol_count": 0,
+        "I_L2": null,
+        "I_pm1": {
+          "n_bits": 8,
+          "w0": 1.0,
+          "w1": 0.0,
+          "w2": 0.0,
+          "w3": 0.0,
+          "w_ge4": 0.0,
+          "max_d1": 0.0,
+          "max_d2": 0.0,
+          "max_d12": 0.0,
+          "max_nonconst": 0.0,
+          "max_all": 1.0,
+          "h_spec": 0.0,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 0
+        },
+        "V_energy": {
+          "n_bits": 8,
+          "w0": 4.81482486096809e-35,
+          "w1": 2.4375050858650954e-34,
+          "w2": 0.7192982456140353,
+          "w3": 0.28070175438596495,
+          "w_ge4": 2.9774801708588214e-33,
+          "max_d1": 6.938893903907228e-18,
+          "max_d2": 0.28097574347450827,
+          "max_d12": 0.28097574347450827,
+          "max_nonconst": 0.28097574347450827,
+          "max_all": 0.28097574347450827,
+          "h_spec": 4.950024882016464,
+          "heavy_025": 5,
+          "heavy_015": 14,
+          "heavy_010": 14
+        },
+        "Gibbs_b2": {
+          "n_bits": 8,
+          "w0": 9.750020343460382e-34,
+          "w1": 0.018841325526123685,
+          "w2": 0.2477694157441296,
+          "w3": 0.25057841866702074,
+          "w_ge4": 0.48281084006272584,
+          "max_d1": 0.099995680456609,
+          "max_d2": 0.20063157051304073,
+          "max_d12": 0.20063157051304073,
+          "max_nonconst": 0.20063157051304073,
+          "max_all": 0.20063157051304073,
+          "h_spec": 6.939238664724052,
+          "heavy_025": 0,
+          "heavy_015": 3,
+          "heavy_010": 25
+        }
+      },
+      {
+        "n": 10,
+        "tag": "SAT",
+        "seed": 43000,
+        "sol_count": 1,
+        "I_L2": {
+          "n_bits": 10,
+          "w0": 0.0009765625,
+          "w1": 0.009765625,
+          "w2": 0.0439453125,
+          "w3": 0.1171875,
+          "w_ge4": 0.828125,
+          "max_d1": 0.03125,
+          "max_d2": 0.03125,
+          "max_d12": 0.03125,
+          "max_nonconst": 0.03125,
+          "max_all": 0.03125,
+          "h_spec": 10.0,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 0,
+          "top_freqs": [
+            [
+              1,
+              -0.03125
+            ],
+            [
+              2,
+              0.03125
+            ],
+            [
+              3,
+              -0.03125
+            ],
+            [
+              4,
+              -0.03125
+            ],
+            [
+              5,
+              0.03125
+            ]
+          ]
+        },
+        "I_pm1": {
+          "n_bits": 10,
+          "w0": 0.9960975646972656,
+          "w1": 3.814697265625e-05,
+          "w2": 0.000171661376953125,
+          "w3": 0.000457763671875,
+          "w_ge4": 0.00323486328125,
+          "max_d1": 0.001953125,
+          "max_d2": 0.001953125,
+          "max_d12": 0.001953125,
+          "max_nonconst": 0.001953125,
+          "max_all": 0.998046875,
+          "h_spec": 0.07586285978765395,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 0
+        },
+        "V_energy": {
+          "n_bits": 10,
+          "w0": 4.81482486096809e-35,
+          "w1": 7.0115887037847805e-34,
+          "w2": 0.7560975609756099,
+          "w3": 0.24390243902439038,
+          "w_ge4": 9.290801720368147e-33,
+          "max_d1": 1.3877787807814457e-17,
+          "max_d2": 0.3123475237772121,
+          "max_d12": 0.3123475237772121,
+          "max_nonconst": 0.3123475237772121,
+          "max_all": 0.3123475237772121,
+          "h_spec": 5.435747430972449,
+          "heavy_025": 1,
+          "heavy_015": 17,
+          "heavy_010": 17
+        },
+        "Gibbs_b2": {
+          "n_bits": 10,
+          "w0": 1.2037062152420224e-35,
+          "w1": 0.011208036189591803,
+          "w2": 0.09358490132752549,
+          "w3": 0.16652504496771423,
+          "w_ge4": 0.7286820175151686,
+          "max_d1": 0.04925366985149485,
+          "max_d2": 0.08047483805916054,
+          "max_d12": 0.08047483805916054,
+          "max_nonconst": 0.08047483805916054,
+          "max_all": 0.08047483805916054,
+          "h_spec": 9.534706980903335,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 0
+        }
+      },
+      {
+        "n": 10,
+        "tag": "UNSAT",
+        "seed": 43001,
+        "sol_count": 0,
+        "I_L2": null,
+        "I_pm1": {
+          "n_bits": 10,
+          "w0": 1.0,
+          "w1": 0.0,
+          "w2": 0.0,
+          "w3": 0.0,
+          "w_ge4": 0.0,
+          "max_d1": 0.0,
+          "max_d2": 0.0,
+          "max_d12": 0.0,
+          "max_nonconst": 0.0,
+          "max_all": 1.0,
+          "h_spec": 0.0,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 0
+        },
+        "V_energy": {
+          "n_bits": 10,
+          "w0": 1.925929944387236e-34,
+          "w1": 1.0111132208032988e-33,
+          "w2": 0.7999999999999996,
+          "w3": 0.19999999999999996,
+          "w_ge4": 7.821998019128682e-33,
+          "max_d1": 1.3877787807814457e-17,
+          "max_d2": 0.3952847075210474,
+          "max_d12": 0.3952847075210474,
+          "max_nonconst": 0.3952847075210474,
+          "max_all": 0.3952847075210474,
+          "h_spec": 5.361400721241673,
+          "heavy_025": 1,
+          "heavy_015": 18,
+          "heavy_010": 18
+        },
+        "Gibbs_b2": {
+          "n_bits": 10,
+          "w0": 1.2037062152420224e-35,
+          "w1": 0.009081844894736233,
+          "w2": 0.1945589478484679,
+          "w3": 0.11372694467926947,
+          "w_ge4": 0.6826322625775247,
+          "max_d1": 0.04412267066585409,
+          "max_d2": 0.12448255405949446,
+          "max_d12": 0.12448255405949446,
+          "max_nonconst": 0.12448255405949446,
+          "max_all": 0.12448255405949446,
+          "h_spec": 8.803644231597053,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 5
+        }
+      },
+      {
+        "n": 12,
+        "tag": "SAT",
+        "seed": 43200,
+        "sol_count": 1,
+        "I_L2": {
+          "n_bits": 12,
+          "w0": 0.000244140625,
+          "w1": 0.0029296875,
+          "w2": 0.01611328125,
+          "w3": 0.0537109375,
+          "w_ge4": 0.927001953125,
+          "max_d1": 0.015625,
+          "max_d2": 0.015625,
+          "max_d12": 0.015625,
+          "max_nonconst": 0.015625,
+          "max_all": 0.015625,
+          "h_spec": 12.0,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 0,
+          "top_freqs": [
+            [
+              1,
+              -0.015625
+            ],
+            [
+              2,
+              -0.015625
+            ],
+            [
+              3,
+              0.015625
+            ],
+            [
+              4,
+              -0.015625
+            ],
+            [
+              5,
+              0.015625
+            ]
+          ]
+        },
+        "I_pm1": {
+          "n_bits": 12,
+          "w0": 0.9990236759185791,
+          "w1": 2.86102294921875e-06,
+          "w2": 1.5735626220703125e-05,
+          "w3": 5.245208740234375e-05,
+          "w_ge4": 0.0009052753448486328,
+          "max_d1": 0.00048828125,
+          "max_d2": 0.00048828125,
+          "max_d12": 0.00048828125,
+          "max_nonconst": 0.00048828125,
+          "max_all": 0.99951171875,
+          "h_spec": 0.02288697988320426,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 0
+        },
+        "V_energy": {
+          "n_bits": 12,
+          "w0": 7.52316384526264e-37,
+          "w1": 1.0246549157247716e-33,
+          "w2": 0.7941176470588236,
+          "w3": 0.20588235294117663,
+          "w_ge4": 1.419467395183087e-32,
+          "max_d1": 2.0816681711721685e-17,
+          "max_d2": 0.2100420126042015,
+          "max_d12": 0.2100420126042015,
+          "max_nonconst": 0.2100420126042015,
+          "max_all": 0.2100420126042015,
+          "h_spec": 5.769314557148721,
+          "heavy_025": 0,
+          "heavy_015": 8,
+          "heavy_010": 28
+        },
+        "Gibbs_b2": {
+          "n_bits": 12,
+          "w0": 0.0,
+          "w1": 0.005193070316617363,
+          "w2": 0.030760857909643082,
+          "w3": 0.07760866320126643,
+          "w_ge4": 0.8864374085724731,
+          "max_d1": 0.031299687526899114,
+          "max_d2": 0.037169374321776666,
+          "max_d12": 0.037169374321776666,
+          "max_nonconst": 0.037169374321776666,
+          "max_all": 0.037169374321776666,
+          "h_spec": 11.751153432684449,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 0
+        }
+      },
+      {
+        "n": 12,
+        "tag": "UNSAT",
+        "seed": 43201,
+        "sol_count": 0,
+        "I_L2": null,
+        "I_pm1": {
+          "n_bits": 12,
+          "w0": 1.0,
+          "w1": 0.0,
+          "w2": 0.0,
+          "w3": 0.0,
+          "w_ge4": 0.0,
+          "max_d1": 0.0,
+          "max_d2": 0.0,
+          "max_d12": 0.0,
+          "max_nonconst": 0.0,
+          "max_all": 1.0,
+          "h_spec": 0.0,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 0
+        },
+        "V_energy": {
+          "n_bits": 12,
+          "w0": 3.009265538105056e-36,
+          "w1": 3.6713039564881683e-34,
+          "w2": 0.7340425531914895,
+          "w3": 0.26595744680851063,
+          "w_ge4": 1.0671854768318728e-32,
+          "max_d1": 1.3877787807814457e-17,
+          "max_d2": 0.21879748724684187,
+          "max_d12": 0.21879748724684187,
+          "max_nonconst": 0.21879748724684187,
+          "max_all": 0.21879748724684187,
+          "h_spec": 5.9816884522581475,
+          "heavy_025": 0,
+          "heavy_015": 7,
+          "heavy_010": 19
+        },
+        "Gibbs_b2": {
+          "n_bits": 12,
+          "w0": 6.093762714662738e-35,
+          "w1": 0.007755941381526544,
+          "w2": 0.08298623811924513,
+          "w3": 0.0948036550535757,
+          "w_ge4": 0.8144541654456532,
+          "max_d1": 0.04745407454765033,
+          "max_d2": 0.08651257986152094,
+          "max_d12": 0.08651257986152094,
+          "max_nonconst": 0.08651257986152094,
+          "max_all": 0.08651257986152094,
+          "h_spec": 10.775973924226394,
+          "heavy_025": 0,
+          "heavy_015": 0,
+          "heavy_010": 0
+        }
+      }
+    ]
+  },
+  "part3_recovery": {
+    "spn": [
+      {
+        "rounds": 1,
+        "gl_stats": {
+          "tau": 0.15,
+          "total_heavy_coeffs": 68,
+          "d1_bits_covered": 6,
+          "d1_bit_acc": 0.5625,
+          "gl_map_bit_acc": 1.0,
+          "gl_map_exact_rate": 1.0,
+          "avg_gl_buckets_per_bit": 64.5
+        },
+        "easy_order": [
+          0,
+          4,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "peak_sdd": 28,
+        "trace": [
+          {
+            "step": 1,
+            "bit": 0,
+            "bit_val": 1,
+            "nodes": 11,
+            "elems": 16,
+            "ddnnf": 11,
+            "models": 128,
+            "forced_vars": 0
+          },
+          {
+            "step": 2,
+            "bit": 4,
+            "bit_val": 1,
+            "nodes": 24,
+            "elems": 38,
+            "ddnnf": 23,
+            "models": 64,
+            "forced_vars": 0
+          },
+          {
+            "step": 3,
+            "bit": 1,
+            "bit_val": 1,
+            "nodes": 28,
+            "elems": 46,
+            "ddnnf": 23,
+            "models": 32,
+            "forced_vars": 0
+          },
+          {
+            "step": 4,
+            "bit": 2,
+            "bit_val": 0,
+            "nodes": 24,
+            "elems": 36,
+            "ddnnf": 21,
+            "models": 16,
+            "forced_vars": 1
+          },
+          {
+            "step": 5,
+            "bit": 3,
+            "bit_val": 1,
+            "nodes": 22,
+            "elems": 30,
+            "ddnnf": 17,
+            "models": 8,
+            "forced_vars": 4
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 1,
+            "nodes": 21,
+            "elems": 27,
+            "ddnnf": 16,
+            "models": 4,
+            "forced_vars": 4
+          },
+          {
+            "step": 7,
+            "bit": 6,
+            "bit_val": 0,
+            "nodes": 20,
+            "elems": 27,
+            "ddnnf": 14,
+            "models": 2,
+            "forced_vars": 5
+          },
+          {
+            "step": 8,
+            "bit": 7,
+            "bit_val": 0,
+            "nodes": 18,
+            "elems": 22,
+            "ddnnf": 11,
+            "models": 1,
+            "forced_vars": 8
+          }
+        ]
+      },
+      {
+        "rounds": 2,
+        "gl_stats": {
+          "tau": 0.15,
+          "total_heavy_coeffs": 77,
+          "d1_bits_covered": 1,
+          "d1_bit_acc": 0.57421875,
+          "gl_map_bit_acc": 0.51171875,
+          "gl_map_exact_rate": 0.125,
+          "avg_gl_buckets_per_bit": 142.0
+        },
+        "easy_order": [
+          4,
+          7,
+          0,
+          3,
+          6,
+          5,
+          1,
+          2
+        ],
+        "peak_sdd": 61,
+        "trace": [
+          {
+            "step": 1,
+            "bit": 4,
+            "bit_val": 0,
+            "nodes": 38,
+            "elems": 75,
+            "ddnnf": 37,
+            "models": 128,
+            "forced_vars": 0
+          },
+          {
+            "step": 2,
+            "bit": 7,
+            "bit_val": 1,
+            "nodes": 35,
+            "elems": 62,
+            "ddnnf": 33,
+            "models": 64,
+            "forced_vars": 0
+          },
+          {
+            "step": 3,
+            "bit": 0,
+            "bit_val": 0,
+            "nodes": 61,
+            "elems": 126,
+            "ddnnf": 51,
+            "models": 32,
+            "forced_vars": 0
+          },
+          {
+            "step": 4,
+            "bit": 3,
+            "bit_val": 0,
+            "nodes": 52,
+            "elems": 98,
+            "ddnnf": 44,
+            "models": 16,
+            "forced_vars": 0
+          },
+          {
+            "step": 5,
+            "bit": 6,
+            "bit_val": 1,
+            "nodes": 46,
+            "elems": 83,
+            "ddnnf": 35,
+            "models": 8,
+            "forced_vars": 0
+          },
+          {
+            "step": 6,
+            "bit": 5,
+            "bit_val": 0,
+            "nodes": 32,
+            "elems": 53,
+            "ddnnf": 24,
+            "models": 4,
+            "forced_vars": 1
+          },
+          {
+            "step": 7,
+            "bit": 1,
+            "bit_val": 1,
+            "nodes": 27,
+            "elems": 42,
+            "ddnnf": 19,
+            "models": 2,
+            "forced_vars": 3
+          },
+          {
+            "step": 8,
+            "bit": 2,
+            "bit_val": 0,
+            "nodes": 18,
+            "elems": 22,
+            "ddnnf": 11,
+            "models": 1,
+            "forced_vars": 8
+          }
+        ]
+      },
+      {
+        "rounds": 3,
+        "gl_stats": {
+          "tau": 0.15,
+          "total_heavy_coeffs": 42,
+          "d1_bits_covered": 0,
+          "d1_bit_acc": 0.56640625,
+          "gl_map_bit_acc": 0.546875,
+          "gl_map_exact_rate": 0.0,
+          "avg_gl_buckets_per_bit": 147.75
+        },
+        "easy_order": [
+          3,
+          0,
+          4,
+          1,
+          7,
+          6,
+          2,
+          5
+        ],
+        "peak_sdd": 70,
+        "trace": [
+          {
+            "step": 1,
+            "bit": 3,
+            "bit_val": 1,
+            "nodes": 70,
+            "elems": 159,
+            "ddnnf": 65,
+            "models": 128,
+            "forced_vars": 0
+          },
+          {
+            "step": 2,
+            "bit": 0,
+            "bit_val": 0,
+            "nodes": 68,
+            "elems": 147,
+            "ddnnf": 61,
+            "models": 64,
+            "forced_vars": 0
+          },
+          {
+            "step": 3,
+            "bit": 4,
+            "bit_val": 0,
+            "nodes": 65,
+            "elems": 130,
+            "ddnnf": 52,
+            "models": 32,
+            "forced_vars": 0
+          },
+          {
+            "step": 4,
+            "bit": 1,
+            "bit_val": 0,
+            "nodes": 56,
+            "elems": 108,
+            "ddnnf": 45,
+            "models": 16,
+            "forced_vars": 0
+          },
+          {
+            "step": 5,
+            "bit": 7,
+            "bit_val": 0,
+            "nodes": 43,
+            "elems": 75,
+            "ddnnf": 32,
+            "models": 8,
+            "forced_vars": 0
+          },
+          {
+            "step": 6,
+            "bit": 6,
+            "bit_val": 1,
+            "nodes": 38,
+            "elems": 64,
+            "ddnnf": 26,
+            "models": 4,
+            "forced_vars": 1
+          },
+          {
+            "step": 7,
+            "bit": 2,
+            "bit_val": 1,
+            "nodes": 28,
+            "elems": 41,
+            "ddnnf": 19,
+            "models": 2,
+            "forced_vars": 3
+          },
+          {
+            "step": 8,
+            "bit": 5,
+            "bit_val": 0,
+            "nodes": 18,
+            "elems": 22,
+            "ddnnf": 11,
+            "models": 1,
+            "forced_vars": 8
+          }
+        ]
+      },
+      {
+        "rounds": 4,
+        "gl_stats": {
+          "tau": 0.15,
+          "total_heavy_coeffs": 31,
+          "d1_bits_covered": 1,
+          "d1_bit_acc": 0.55078125,
+          "gl_map_bit_acc": 0.484375,
+          "gl_map_exact_rate": 0.03125,
+          "avg_gl_buckets_per_bit": 146.5
+        },
+        "easy_order": [
+          4,
+          2,
+          7,
+          0,
+          5,
+          6,
+          1,
+          3
+        ],
+        "peak_sdd": 70,
+        "trace": [
+          {
+            "step": 1,
+            "bit": 4,
+            "bit_val": 1,
+            "nodes": 70,
+            "elems": 162,
+            "ddnnf": 66,
+            "models": 128,
+            "forced_vars": 0
+          },
+          {
+            "step": 2,
+            "bit": 2,
+            "bit_val": 1,
+            "nodes": 69,
+            "elems": 155,
+            "ddnnf": 63,
+            "models": 64,
+            "forced_vars": 0
+          },
+          {
+            "step": 3,
+            "bit": 7,
+            "bit_val": 1,
+            "nodes": 67,
+            "elems": 139,
+            "ddnnf": 59,
+            "models": 32,
+            "forced_vars": 0
+          },
+          {
+            "step": 4,
+            "bit": 0,
+            "bit_val": 0,
+            "nodes": 59,
+            "elems": 114,
+            "ddnnf": 48,
+            "models": 16,
+            "forced_vars": 0
+          },
+          {
+            "step": 5,
+            "bit": 5,
+            "bit_val": 0,
+            "nodes": 53,
+            "elems": 99,
+            "ddnnf": 41,
+            "models": 8,
+            "forced_vars": 0
+          },
+          {
+            "step": 6,
+            "bit": 6,
+            "bit_val": 0,
+            "nodes": 38,
+            "elems": 63,
+            "ddnnf": 27,
+            "models": 4,
+            "forced_vars": 1
+          },
+          {
+            "step": 7,
+            "bit": 1,
+            "bit_val": 0,
+            "nodes": 23,
+            "elems": 29,
+            "ddnnf": 17,
+            "models": 2,
+            "forced_vars": 5
+          },
+          {
+            "step": 8,
+            "bit": 3,
+            "bit_val": 0,
+            "nodes": 18,
+            "elems": 22,
+            "ddnnf": 11,
+            "models": 1,
+            "forced_vars": 8
+          }
+        ]
+      }
+    ],
+    "mult": [
+      {
+        "w": 4,
+        "M": 143,
+        "factors": [
+          11,
+          13
+        ],
+        "gl_stats": {
+          "tau": 0.15,
+          "total_heavy_coeffs": 40,
+          "d1_bits_covered": 8,
+          "d1_bit_acc": 0.6328125,
+          "gl_map_bit_acc": 0.61328125,
+          "gl_map_exact_rate": 0.0,
+          "avg_gl_buckets_per_bit": 99.0
+        },
+        "bit_entropies": {
+          "0": 2.0,
+          "7": 3.091917186688699,
+          "1": 4.0,
+          "6": 5.080242890671142,
+          "2": 5.5,
+          "5": 6.437825013040899,
+          "4": 6.928213903851081,
+          "3": 7.0
+        },
+        "orders": {
+          "Spectral Easy->Hard": {
+            "order": [
+              0,
+              7,
+              1,
+              6,
+              2,
+              5,
+              4,
+              3
+            ],
+            "peak_nodes": 27,
+            "peak_elems": 43,
+            "trace": [
+              {
+                "step": 1,
+                "bit": 0,
+                "bit_val": 1,
+                "nodes": 27,
+                "elems": 43,
+                "ddnnf": 25,
+                "models": 49,
+                "forced_vars": 2
+              },
+              {
+                "step": 2,
+                "bit": 7,
+                "bit_val": 1,
+                "nodes": 21,
+                "elems": 29,
+                "ddnnf": 16,
+                "models": 10,
+                "forced_vars": 4
+              },
+              {
+                "step": 3,
+                "bit": 1,
+                "bit_val": 1,
+                "nodes": 18,
+                "elems": 22,
+                "ddnnf": 12,
+                "models": 6,
+                "forced_vars": 4
+              },
+              {
+                "step": 4,
+                "bit": 6,
+                "bit_val": 0,
+                "nodes": 18,
+                "elems": 22,
+                "ddnnf": 13,
+                "models": 4,
+                "forced_vars": 4
+              },
+              {
+                "step": 5,
+                "bit": 2,
+                "bit_val": 1,
+                "nodes": 18,
+                "elems": 22,
+                "ddnnf": 13,
+                "models": 4,
+                "forced_vars": 4
+              },
+              {
+                "step": 6,
+                "bit": 5,
+                "bit_val": 0,
+                "nodes": 18,
+                "elems": 22,
+                "ddnnf": 13,
+                "models": 4,
+                "forced_vars": 4
+              },
+              {
+                "step": 7,
+                "bit": 4,
+                "bit_val": 0,
+                "nodes": 18,
+                "elems": 22,
+                "ddnnf": 13,
+                "models": 4,
+                "forced_vars": 4
+              },
+              {
+                "step": 8,
+                "bit": 3,
+                "bit_val": 1,
+                "nodes": 23,
+                "elems": 33,
+                "ddnnf": 17,
+                "models": 2,
+                "forced_vars": 4
+              }
+            ]
+          },
+          "LSB->MSB (M0..)": {
+            "order": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "peak_nodes": 27,
+            "peak_elems": 43,
+            "trace": [
+              {
+                "step": 1,
+                "bit": 0,
+                "bit_val": 1,
+                "nodes": 27,
+                "elems": 43,
+                "ddnnf": 25,
+                "models": 49,
+                "forced_vars": 2
+              },
+              {
+                "step": 2,
+                "bit": 1,
+                "bit_val": 1,
+                "nodes": 17,
+                "elems": 23,
+                "ddnnf": 13,
+                "models": 24,
+                "forced_vars": 2
+              },
+              {
+                "step": 3,
+                "bit": 2,
+                "bit_val": 1,
+                "nodes": 22,
+                "elems": 31,
+                "ddnnf": 17,
+                "models": 12,
+                "forced_vars": 2
+              },
+              {
+                "step": 4,
+                "bit": 3,
+                "bit_val": 1,
+                "nodes": 25,
+                "elems": 37,
+                "ddnnf": 20,
+                "models": 6,
+                "forced_vars": 2
+              },
+              {
+                "step": 5,
+                "bit": 4,
+                "bit_val": 0,
+                "nodes": 24,
+                "elems": 33,
+                "ddnnf": 18,
+                "models": 4,
+                "forced_vars": 2
+              },
+              {
+                "step": 6,
+                "bit": 5,
+                "bit_val": 0,
+                "nodes": 24,
+                "elems": 33,
+                "ddnnf": 18,
+                "models": 4,
+                "forced_vars": 2
+              },
+              {
+                "step": 7,
+                "bit": 6,
+                "bit_val": 0,
+                "nodes": 24,
+                "elems": 33,
+                "ddnnf": 18,
+                "models": 4,
+                "forced_vars": 2
+              },
+              {
+                "step": 8,
+                "bit": 7,
+                "bit_val": 1,
+                "nodes": 23,
+                "elems": 33,
+                "ddnnf": 17,
+                "models": 2,
+                "forced_vars": 4
+              }
+            ]
+          },
+          "MSB->LSB (M_top..)": {
+            "order": [
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            "peak_nodes": 37,
+            "peak_elems": 64,
+            "trace": [
+              {
+                "step": 1,
+                "bit": 7,
+                "bit_val": 1,
+                "nodes": 33,
+                "elems": 54,
+                "ddnnf": 29,
+                "models": 32,
+                "forced_vars": 2
+              },
+              {
+                "step": 2,
+                "bit": 6,
+                "bit_val": 0,
+                "nodes": 33,
+                "elems": 54,
+                "ddnnf": 30,
+                "models": 26,
+                "forced_vars": 2
+              },
+              {
+                "step": 3,
+                "bit": 5,
+                "bit_val": 0,
+                "nodes": 37,
+                "elems": 64,
+                "ddnnf": 29,
+                "models": 17,
+                "forced_vars": 2
+              },
+              {
+                "step": 4,
+                "bit": 4,
+                "bit_val": 0,
+                "nodes": 33,
+                "elems": 55,
+                "ddnnf": 25,
+                "models": 10,
+                "forced_vars": 2
+              },
+              {
+                "step": 5,
+                "bit": 3,
+                "bit_val": 1,
+                "nodes": 32,
+                "elems": 53,
+                "ddnnf": 23,
+                "models": 4,
+                "forced_vars": 2
+              },
+              {
+                "step": 6,
+                "bit": 2,
+                "bit_val": 1,
+                "nodes": 32,
+                "elems": 53,
+                "ddnnf": 23,
+                "models": 4,
+                "forced_vars": 2
+              },
+              {
+                "step": 7,
+                "bit": 1,
+                "bit_val": 1,
+                "nodes": 23,
+                "elems": 33,
+                "ddnnf": 17,
+                "models": 2,
+                "forced_vars": 4
+              },
+              {
+                "step": 8,
+                "bit": 0,
+                "bit_val": 1,
+                "nodes": 23,
+                "elems": 33,
+                "ddnnf": 17,
+                "models": 2,
+                "forced_vars": 4
+              }
+            ]
+          },
+          "Hard->Easy (worst)": {
+            "order": [
+              3,
+              4,
+              5,
+              2,
+              6,
+              1,
+              7,
+              0
+            ],
+            "peak_nodes": 69,
+            "peak_elems": 144,
+            "trace": [
+              {
+                "step": 1,
+                "bit": 3,
+                "bit_val": 1,
+                "nodes": 63,
+                "elems": 122,
+                "ddnnf": 58,
+                "models": 104,
+                "forced_vars": 0
+              },
+              {
+                "step": 2,
+                "bit": 4,
+                "bit_val": 0,
+                "nodes": 69,
+                "elems": 144,
+                "ddnnf": 61,
+                "models": 52,
+                "forced_vars": 0
+              },
+              {
+                "step": 3,
+                "bit": 5,
+                "bit_val": 0,
+                "nodes": 54,
+                "elems": 108,
+                "ddnnf": 46,
+                "models": 27,
+                "forced_vars": 0
+              },
+              {
+                "step": 4,
+                "bit": 2,
+                "bit_val": 1,
+                "nodes": 52,
+                "elems": 98,
+                "ddnnf": 40,
+                "models": 16,
+                "forced_vars": 0
+              },
+              {
+                "step": 5,
+                "bit": 6,
+                "bit_val": 0,
+                "nodes": 41,
+                "elems": 72,
+                "ddnnf": 31,
+                "models": 12,
+                "forced_vars": 0
+              },
+              {
+                "step": 6,
+                "bit": 1,
+                "bit_val": 1,
+                "nodes": 37,
+                "elems": 62,
+                "ddnnf": 27,
+                "models": 6,
+                "forced_vars": 0
+              },
+              {
+                "step": 7,
+                "bit": 7,
+                "bit_val": 1,
+                "nodes": 23,
+                "elems": 33,
+                "ddnnf": 17,
+                "models": 2,
+                "forced_vars": 4
+              },
+              {
+                "step": 8,
+                "bit": 0,
+                "bit_val": 1,
+                "nodes": 23,
+                "elems": 33,
+                "ddnnf": 17,
+                "models": 2,
+                "forced_vars": 4
+              }
+            ]
+          }
+        }
+      },
+      {
+        "w": 5,
+        "M": 437,
+        "factors": [
+          19,
+          23
+        ],
+        "gl_stats": {
+          "tau": 0.15,
+          "total_heavy_coeffs": 40,
+          "d1_bits_covered": 8,
+          "d1_bit_acc": 0.60625,
+          "gl_map_bit_acc": 0.59375,
+          "gl_map_exact_rate": 0.03125,
+          "avg_gl_buckets_per_bit": 124.8
+        },
+        "bit_entropies": {
+          "0": 2.0,
+          "9": 3.3808338740765316,
+          "1": 4.0,
+          "2": 5.5,
+          "8": 5.539413189586315,
+          "3": 7.0,
+          "7": 7.264218137386994,
+          "4": 8.375,
+          "6": 8.416274016648964,
+          "5": 8.79531048961116
+        },
+        "orders": {
+          "Spectral Easy->Hard": {
+            "order": [
+              0,
+              9,
+              1,
+              2,
+              8,
+              3,
+              7,
+              4,
+              6,
+              5
+            ],
+            "peak_nodes": 52,
+            "peak_elems": 101,
+            "trace": [
+              {
+                "step": 1,
+                "bit": 0,
+                "bit_val": 1,
+                "nodes": 35,
+                "elems": 55,
+                "ddnnf": 33,
+                "models": 225,
+                "forced_vars": 2
+              },
+              {
+                "step": 2,
+                "bit": 9,
+                "bit_val": 0,
+                "nodes": 52,
+                "elems": 101,
+                "ddnnf": 50,
+                "models": 184,
+                "forced_vars": 2
+              },
+              {
+                "step": 3,
+                "bit": 1,
+                "bit_val": 0,
+                "nodes": 42,
+                "elems": 68,
+                "ddnnf": 36,
+                "models": 92,
+                "forced_vars": 2
+              },
+              {
+                "step": 4,
+                "bit": 2,
+                "bit_val": 1,
+                "nodes": 39,
+                "elems": 62,
+                "ddnnf": 33,
+                "models": 46,
+                "forced_vars": 2
+              },
+              {
+                "step": 5,
+                "bit": 8,
+                "bit_val": 1,
+                "nodes": 44,
+                "elems": 75,
+                "ddnnf": 38,
+                "models": 16,
+                "forced_vars": 2
+              },
+              {
+                "step": 6,
+                "bit": 3,
+                "bit_val": 0,
+                "nodes": 33,
+                "elems": 49,
+                "ddnnf": 27,
+                "models": 12,
+                "forced_vars": 2
+              },
+              {
+                "step": 7,
+                "bit": 7,
+                "bit_val": 1,
+                "nodes": 32,
+                "elems": 49,
+                "ddnnf": 27,
+                "models": 4,
+                "forced_vars": 4
+              },
+              {
+                "step": 8,
+                "bit": 4,
+                "bit_val": 1,
+                "nodes": 32,
+                "elems": 49,
+                "ddnnf": 27,
+                "models": 4,
+                "forced_vars": 4
+              },
+              {
+                "step": 9,
+                "bit": 6,
+                "bit_val": 0,
+                "nodes": 32,
+                "elems": 49,
+                "ddnnf": 27,
+                "models": 4,
+                "forced_vars": 4
+              },
+              {
+                "step": 10,
+                "bit": 5,
+                "bit_val": 1,
+                "nodes": 27,
+                "elems": 39,
+                "ddnnf": 19,
+                "models": 2,
+                "forced_vars": 8
+              }
+            ]
+          },
+          "LSB->MSB (M0..)": {
+            "order": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "peak_nodes": 44,
+            "peak_elems": 75,
+            "trace": [
+              {
+                "step": 1,
+                "bit": 0,
+                "bit_val": 1,
+                "nodes": 35,
+                "elems": 55,
+                "ddnnf": 33,
+                "models": 225,
+                "forced_vars": 2
+              },
+              {
+                "step": 2,
+                "bit": 1,
+                "bit_val": 0,
+                "nodes": 32,
+                "elems": 48,
+                "ddnnf": 27,
+                "models": 113,
+                "forced_vars": 2
+              },
+              {
+                "step": 3,
+                "bit": 2,
+                "bit_val": 1,
+                "nodes": 34,
+                "elems": 48,
+                "ddnnf": 28,
+                "models": 56,
+                "forced_vars": 2
+              },
+              {
+                "step": 4,
+                "bit": 3,
+                "bit_val": 0,
+                "nodes": 39,
+                "elems": 61,
+                "ddnnf": 33,
+                "models": 28,
+                "forced_vars": 2
+              },
+              {
+                "step": 5,
+                "bit": 4,
+                "bit_val": 1,
+                "nodes": 44,
+                "elems": 75,
+                "ddnnf": 38,
+                "models": 14,
+                "forced_vars": 2
+              },
+              {
+                "step": 6,
+                "bit": 5,
+                "bit_val": 1,
+                "nodes": 43,
+                "elems": 69,
+                "ddnnf": 33,
+                "models": 4,
+                "forced_vars": 2
+              },
+              {
+                "step": 7,
+                "bit": 6,
+                "bit_val": 0,
+                "nodes": 27,
+                "elems": 39,
+                "ddnnf": 19,
+                "models": 2,
+                "forced_vars": 8
+              },
+              {
+                "step": 8,
+                "bit": 7,
+                "bit_val": 1,
+                "nodes": 27,
+                "elems": 39,
+                "ddnnf": 19,
+                "models": 2,
+                "forced_vars": 8
+              },
+              {
+                "step": 9,
+                "bit": 8,
+                "bit_val": 1,
+                "nodes": 27,
+                "elems": 39,
+                "ddnnf": 19,
+                "models": 2,
+                "forced_vars": 8
+              },
+              {
+                "step": 10,
+                "bit": 9,
+                "bit_val": 0,
+                "nodes": 27,
+                "elems": 39,
+                "ddnnf": 19,
+                "models": 2,
+                "forced_vars": 8
+              }
+            ]
+          },
+          "MSB->LSB (M_top..)": {
+            "order": [
+              9,
+              8,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            "peak_nodes": 82,
+            "peak_elems": 195,
+            "trace": [
+              {
+                "step": 1,
+                "bit": 9,
+                "bit_val": 0,
+                "nodes": 70,
+                "elems": 149,
+                "ddnnf": 69,
+                "models": 759,
+                "forced_vars": 0
+              },
+              {
+                "step": 2,
+                "bit": 8,
+                "bit_val": 1,
+                "nodes": 82,
+                "elems": 195,
+                "ddnnf": 78,
+                "models": 247,
+                "forced_vars": 0
+              },
+              {
+                "step": 3,
+                "bit": 7,
+                "bit_val": 1,
+                "nodes": 77,
+                "elems": 167,
+                "ddnnf": 72,
+                "models": 103,
+                "forced_vars": 0
+              },
+              {
+                "step": 4,
+                "bit": 6,
+                "bit_val": 0,
+                "nodes": 80,
+                "elems": 167,
+                "ddnnf": 71,
+                "models": 54,
+                "forced_vars": 0
+              },
+              {
+                "step": 5,
+                "bit": 5,
+                "bit_val": 1,
+                "nodes": 75,
+                "elems": 147,
+                "ddnnf": 59,
+                "models": 27,
+                "forced_vars": 0
+              },
+              {
+                "step": 6,
+                "bit": 4,
+                "bit_val": 1,
+                "nodes": 61,
+                "elems": 113,
+                "ddnnf": 48,
+                "models": 15,
+                "forced_vars": 0
+              },
+              {
+                "step": 7,
+                "bit": 3,
+                "bit_val": 0,
+                "nodes": 60,
+                "elems": 115,
+                "ddnnf": 46,
+                "models": 10,
+                "forced_vars": 0
+              },
+              {
+                "step": 8,
+                "bit": 2,
+                "bit_val": 1,
+                "nodes": 27,
+                "elems": 39,
+                "ddnnf": 19,
+                "models": 2,
+                "forced_vars": 8
+              },
+              {
+                "step": 9,
+                "bit": 1,
+                "bit_val": 0,
+                "nodes": 27,
+                "elems": 39,
+                "ddnnf": 19,
+                "models": 2,
+                "forced_vars": 8
+              },
+              {
+                "step": 10,
+                "bit": 0,
+                "bit_val": 1,
+                "nodes": 27,
+                "elems": 39,
+                "ddnnf": 19,
+                "models": 2,
+                "forced_vars": 8
+              }
+            ]
+          },
+          "Hard->Easy (worst)": {
+            "order": [
+              5,
+              6,
+              4,
+              7,
+              3,
+              8,
+              2,
+              1,
+              9,
+              0
+            ],
+            "peak_nodes": 152,
+            "peak_elems": 356,
+            "trace": [
+              {
+                "step": 1,
+                "bit": 5,
+                "bit_val": 1,
+                "nodes": 139,
+                "elems": 301,
+                "ddnnf": 136,
+                "models": 464,
+                "forced_vars": 0
+              },
+              {
+                "step": 2,
+                "bit": 6,
+                "bit_val": 0,
+                "nodes": 152,
+                "elems": 356,
+                "ddnnf": 146,
+                "models": 260,
+                "forced_vars": 0
+              },
+              {
+                "step": 3,
+                "bit": 4,
+                "bit_val": 1,
+                "nodes": 134,
+                "elems": 314,
+                "ddnnf": 128,
+                "models": 132,
+                "forced_vars": 0
+              },
+              {
+                "step": 4,
+                "bit": 7,
+                "bit_val": 1,
+                "nodes": 110,
+                "elems": 240,
+                "ddnnf": 96,
+                "models": 51,
+                "forced_vars": 0
+              },
+              {
+                "step": 5,
+                "bit": 3,
+                "bit_val": 0,
+                "nodes": 94,
+                "elems": 193,
+                "ddnnf": 78,
+                "models": 28,
+                "forced_vars": 0
+              },
+              {
+                "step": 6,
+                "bit": 8,
+                "bit_val": 1,
+                "nodes": 60,
+                "elems": 115,
+                "ddnnf": 46,
+                "models": 10,
+                "forced_vars": 0
+              },
+              {
+                "step": 7,
+                "bit": 2,
+                "bit_val": 1,
+                "nodes": 27,
+                "elems": 39,
+                "ddnnf": 19,
+                "models": 2,
+                "forced_vars": 8
+              },
+              {
+                "step": 8,
+                "bit": 1,
+                "bit_val": 0,
+                "nodes": 27,
+                "elems": 39,
+                "ddnnf": 19,
+                "models": 2,
+                "forced_vars": 8
+              },
+              {
+                "step": 9,
+                "bit": 9,
+                "bit_val": 0,
+                "nodes": 27,
+                "elems": 39,
+                "ddnnf": 19,
+                "models": 2,
+                "forced_vars": 8
+              },
+              {
+                "step": 10,
+                "bit": 0,
+                "bit_val": 1,
+                "nodes": 27,
+                "elems": 39,
+                "ddnnf": 19,
+                "models": 2,
+                "forced_vars": 8
+              }
+            ]
+          }
+        }
+      },
+      {
+        "w": 6,
+        "M": 3127,
+        "factors": [
+          53,
+          59
+        ],
+        "gl_stats": {
+          "tau": 0.15,
+          "total_heavy_coeffs": 38,
+          "d1_bits_covered": 6,
+          "d1_bit_acc": 0.5729166666666666,
+          "gl_map_bit_acc": 0.5859375,
+          "gl_map_exact_rate": 0.0,
+          "avg_gl_buckets_per_bit": 147.33333333333334
+        },
+        "bit_entropies": {
+          "0": 2.0,
+          "11": 3.5025343636328214,
+          "1": 4.0,
+          "2": 5.5,
+          "10": 5.80021051068489,
+          "3": 7.0,
+          "9": 7.648121848728672,
+          "4": 8.375,
+          "8": 9.235372670463294,
+          "5": 9.896757168239848,
+          "7": 10.327357399795225,
+          "6": 10.580934892524528
+        },
+        "orders": {
+          "Spectral Easy->Hard": {
+            "order": [
+              0,
+              11,
+              1,
+              2,
+              10,
+              3,
+              9,
+              4,
+              8,
+              5,
+              7,
+              6
+            ],
+            "peak_nodes": 71,
+            "peak_elems": 141,
+            "trace": [
+              {
+                "step": 1,
+                "bit": 0,
+                "bit_val": 1,
+                "nodes": 51,
+                "elems": 83,
+                "ddnnf": 47,
+                "models": 961,
+                "forced_vars": 2
+              },
+              {
+                "step": 2,
+                "bit": 11,
+                "bit_val": 1,
+                "nodes": 71,
+                "elems": 141,
+                "ddnnf": 63,
+                "models": 157,
+                "forced_vars": 4
+              },
+              {
+                "step": 3,
+                "bit": 1,
+                "bit_val": 1,
+                "nodes": 56,
+                "elems": 101,
+                "ddnnf": 45,
+                "models": 80,
+                "forced_vars": 4
+              },
+              {
+                "step": 4,
+                "bit": 2,
+                "bit_val": 1,
+                "nodes": 31,
+                "elems": 49,
+                "ddnnf": 23,
+                "models": 40,
+                "forced_vars": 4
+              },
+              {
+                "step": 5,
+                "bit": 10,
+                "bit_val": 1,
+                "nodes": 29,
+                "elems": 44,
+                "ddnnf": 20,
+                "models": 12,
+                "forced_vars": 6
+              },
+              {
+                "step": 6,
+                "bit": 3,
+                "bit_val": 0,
+                "nodes": 38,
+                "elems": 64,
+                "ddnnf": 27,
+                "models": 6,
+                "forced_vars": 6
+              },
+              {
+                "step": 7,
+                "bit": 9,
+                "bit_val": 0,
+                "nodes": 33,
+                "elems": 52,
+                "ddnnf": 22,
+                "models": 4,
+                "forced_vars": 6
+              },
+              {
+                "step": 8,
+                "bit": 4,
+                "bit_val": 1,
+                "nodes": 41,
+                "elems": 68,
+                "ddnnf": 25,
+                "models": 2,
+                "forced_vars": 6
+              },
+              {
+                "step": 9,
+                "bit": 8,
+                "bit_val": 0,
+                "nodes": 41,
+                "elems": 68,
+                "ddnnf": 25,
+                "models": 2,
+                "forced_vars": 6
+              },
+              {
+                "step": 10,
+                "bit": 5,
+                "bit_val": 1,
+                "nodes": 41,
+                "elems": 68,
+                "ddnnf": 25,
+                "models": 2,
+                "forced_vars": 6
+              },
+              {
+                "step": 11,
+                "bit": 7,
+                "bit_val": 0,
+                "nodes": 41,
+                "elems": 68,
+                "ddnnf": 25,
+                "models": 2,
+                "forced_vars": 6
+              },
+              {
+                "step": 12,
+                "bit": 6,
+                "bit_val": 0,
+                "nodes": 41,
+                "elems": 68,
+                "ddnnf": 25,
+                "models": 2,
+                "forced_vars": 6
+              }
+            ]
+          },
+          "LSB->MSB (M0..)": {
+            "order": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "peak_nodes": 64,
+            "peak_elems": 118,
+            "trace": [
+              {
+                "step": 1,
+                "bit": 0,
+                "bit_val": 1,
+                "nodes": 51,
+                "elems": 83,
+                "ddnnf": 47,
+                "models": 961,
+                "forced_vars": 2
+              },
+              {
+                "step": 2,
+                "bit": 1,
+                "bit_val": 1,
+                "nodes": 36,
+                "elems": 50,
+                "ddnnf": 27,
+                "models": 480,
+                "forced_vars": 2
+              },
+              {
+                "step": 3,
+                "bit": 2,
+                "bit_val": 1,
+                "nodes": 37,
+                "elems": 60,
+                "ddnnf": 27,
+                "models": 240,
+                "forced_vars": 2
+              },
+              {
+                "step": 4,
+                "bit": 3,
+                "bit_val": 0,
+                "nodes": 44,
+                "elems": 72,
+                "ddnnf": 34,
+                "models": 120,
+                "forced_vars": 2
+              },
+              {
+                "step": 5,
+                "bit": 4,
+                "bit_val": 1,
+                "nodes": 57,
+                "elems": 98,
+                "ddnnf": 43,
+                "models": 60,
+                "forced_vars": 2
+              },
+              {
+                "step": 6,
+                "bit": 5,
+                "bit_val": 1,
+                "nodes": 64,
+                "elems": 118,
+                "ddnnf": 50,
+                "models": 30,
+                "forced_vars": 2
+              },
+              {
+                "step": 7,
+                "bit": 6,
+                "bit_val": 0,
+                "nodes": 63,
+                "elems": 112,
+                "ddnnf": 44,
+                "models": 12,
+                "forced_vars": 2
+              },
+              {
+                "step": 8,
+                "bit": 7,
+                "bit_val": 0,
+                "nodes": 62,
+                "elems": 108,
+                "ddnnf": 44,
+                "models": 10,
+                "forced_vars": 2
+              },
+              {
+                "step": 9,
+                "bit": 8,
+                "bit_val": 0,
+                "nodes": 62,
+                "elems": 108,
+                "ddnnf": 44,
+                "models": 10,
+                "forced_vars": 2
+              },
+              {
+                "step": 10,
+                "bit": 9,
+                "bit_val": 0,
+                "nodes": 48,
+                "elems": 78,
+                "ddnnf": 33,
+                "models": 4,
+                "forced_vars": 2
+              },
+              {
+                "step": 11,
+                "bit": 10,
+                "bit_val": 1,
+                "nodes": 41,
+                "elems": 68,
+                "ddnnf": 25,
+                "models": 2,
+                "forced_vars": 6
+              },
+              {
+                "step": 12,
+                "bit": 11,
+                "bit_val": 1,
+                "nodes": 41,
+                "elems": 68,
+                "ddnnf": 25,
+                "models": 2,
+                "forced_vars": 6
+              }
+            ]
+          },
+          "MSB->LSB (M_top..)": {
+            "order": [
+              11,
+              10,
+              9,
+              8,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            "peak_nodes": 104,
+            "peak_elems": 219,
+            "trace": [
+              {
+                "step": 1,
+                "bit": 11,
+                "bit_val": 1,
+                "nodes": 104,
+                "elems": 219,
+                "ddnnf": 92,
+                "models": 598,
+                "forced_vars": 2
+              },
+              {
+                "step": 2,
+                "bit": 10,
+                "bit_val": 1,
+                "nodes": 63,
+                "elems": 114,
+                "ddnnf": 52,
+                "models": 126,
+                "forced_vars": 4
+              },
+              {
+                "step": 3,
+                "bit": 9,
+                "bit_val": 0,
+                "nodes": 65,
+                "elems": 118,
+                "ddnnf": 53,
+                "models": 98,
+                "forced_vars": 4
+              },
+              {
+                "step": 4,
+                "bit": 8,
+                "bit_val": 0,
+                "nodes": 70,
+                "elems": 134,
+                "ddnnf": 46,
+                "models": 60,
+                "forced_vars": 4
+              },
+              {
+                "step": 5,
+                "bit": 7,
+                "bit_val": 0,
+                "nodes": 76,
+                "elems": 145,
+                "ddnnf": 48,
+                "models": 35,
+                "forced_vars": 4
+              },
+              {
+                "step": 6,
+                "bit": 6,
+                "bit_val": 0,
+                "nodes": 68,
+                "elems": 127,
+                "ddnnf": 42,
+                "models": 20,
+                "forced_vars": 4
+              },
+              {
+                "step": 7,
+                "bit": 5,
+                "bit_val": 1,
+                "nodes": 59,
+                "elems": 107,
+                "ddnnf": 37,
+                "models": 10,
+                "forced_vars": 4
+              },
+              {
+                "step": 8,
+                "bit": 4,
+                "bit_val": 1,
+                "nodes": 54,
+                "elems": 96,
+                "ddnnf": 35,
+                "models": 8,
+                "forced_vars": 4
+              },
+              {
+                "step": 9,
+                "bit": 3,
+                "bit_val": 0,
+                "nodes": 53,
+                "elems": 94,
+                "ddnnf": 32,
+                "models": 4,
+                "forced_vars": 4
+              },
+              {
+                "step": 10,
+                "bit": 2,
+                "bit_val": 1,
+                "nodes": 41,
+                "elems": 68,
+                "ddnnf": 25,
+                "models": 2,
+                "forced_vars": 6
+              },
+              {
+                "step": 11,
+                "bit": 1,
+                "bit_val": 1,
+                "nodes": 41,
+                "elems": 68,
+                "ddnnf": 25,
+                "models": 2,
+                "forced_vars": 6
+              },
+              {
+                "step": 12,
+                "bit": 0,
+                "bit_val": 1,
+                "nodes": 41,
+                "elems": 68,
+                "ddnnf": 25,
+                "models": 2,
+                "forced_vars": 6
+              }
+            ]
+          },
+          "Hard->Easy (worst)": {
+            "order": [
+              6,
+              7,
+              5,
+              8,
+              4,
+              9,
+              3,
+              10,
+              2,
+              1,
+              11,
+              0
+            ],
+            "peak_nodes": 313,
+            "peak_elems": 879,
+            "trace": [
+              {
+                "step": 1,
+                "bit": 6,
+                "bit_val": 0,
+                "nodes": 308,
+                "elems": 780,
+                "ddnnf": 294,
+                "models": 1932,
+                "forced_vars": 0
+              },
+              {
+                "step": 2,
+                "bit": 7,
+                "bit_val": 0,
+                "nodes": 313,
+                "elems": 879,
+                "ddnnf": 296,
+                "models": 984,
+                "forced_vars": 0
+              },
+              {
+                "step": 3,
+                "bit": 5,
+                "bit_val": 1,
+                "nodes": 281,
+                "elems": 778,
+                "ddnnf": 245,
+                "models": 518,
+                "forced_vars": 0
+              },
+              {
+                "step": 4,
+                "bit": 8,
+                "bit_val": 0,
+                "nodes": 279,
+                "elems": 722,
+                "ddnnf": 217,
+                "models": 285,
+                "forced_vars": 0
+              },
+              {
+                "step": 5,
+                "bit": 4,
+                "bit_val": 1,
+                "nodes": 249,
+                "elems": 592,
+                "ddnnf": 181,
+                "models": 157,
+                "forced_vars": 0
+              },
+              {
+                "step": 6,
+                "bit": 9,
+                "bit_val": 0,
+                "nodes": 208,
+                "elems": 477,
+                "ddnnf": 148,
+                "models": 95,
+                "forced_vars": 0
+              },
+              {
+                "step": 7,
+                "bit": 3,
+                "bit_val": 0,
+                "nodes": 148,
+                "elems": 315,
+                "ddnnf": 99,
+                "models": 41,
+                "forced_vars": 0
+              },
+              {
+                "step": 8,
+                "bit": 10,
+                "bit_val": 1,
+                "nodes": 92,
+                "elems": 178,
+                "ddnnf": 61,
+                "models": 10,
+                "forced_vars": 0
+              },
+              {
+                "step": 9,
+                "bit": 2,
+                "bit_val": 1,
+                "nodes": 62,
+                "elems": 114,
+                "ddnnf": 40,
+                "models": 4,
+                "forced_vars": 2
+              },
+              {
+                "step": 10,
+                "bit": 1,
+                "bit_val": 1,
+                "nodes": 62,
+                "elems": 114,
+                "ddnnf": 40,
+                "models": 4,
+                "forced_vars": 2
+              },
+              {
+                "step": 11,
+                "bit": 11,
+                "bit_val": 1,
+                "nodes": 41,
+                "elems": 68,
+                "ddnnf": 25,
+                "models": 2,
+                "forced_vars": 6
+              },
+              {
+                "step": 12,
+                "bit": 0,
+                "bit_val": 1,
+                "nodes": 41,
+                "elems": 68,
+                "ddnnf": 25,
+                "models": 2,
+                "forced_vars": 6
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

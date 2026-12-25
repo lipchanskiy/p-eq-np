@@ -1,0 +1,1069 @@
+{
+  "total_wall_s": 122.66,
+  "workers": 10,
+  "deep_mode": false,
+  "sat_false_positives": 0,
+  "sat_model_audits_passed": 8,
+  "part1_ceiling_sweep": [
+    {
+      "instance": "Diamond(10)-U1(s=5)",
+      "n": 10,
+      "seed": 5,
+      "expected": "UNSAT",
+      "N": 55,
+      "status": "LP-UNSAT",
+      "L_ex": 0.0,
+      "U_ex": 0.0,
+      "w_ex": 0.0,
+      "gap_1_minus_w": 1.0,
+      "cols": 708,
+      "detail": "Farkas(m=-79.73, nnz=56)"
+    },
+    {
+      "instance": "Diamond(10)-U2(s=6)",
+      "n": 10,
+      "seed": 6,
+      "expected": "UNSAT",
+      "N": 55,
+      "status": "LP-UNSAT",
+      "L_ex": 0.0,
+      "U_ex": 0.0,
+      "w_ex": 0.0,
+      "gap_1_minus_w": 1.0,
+      "cols": 691,
+      "detail": "Farkas(m=-3.49, nnz=56)"
+    },
+    {
+      "instance": "Diamond(10)-S1(s=1)",
+      "n": 10,
+      "seed": 1,
+      "expected": "SAT",
+      "N": 55,
+      "status": "FEASIBLE",
+      "L_ex": 0.0,
+      "U_ex": 1e-05,
+      "w_ex": 1e-05,
+      "gap_1_minus_w": 0.99999,
+      "cols": 715,
+      "detail": "0% FP (Model audit: 0/715 viol)"
+    },
+    {
+      "instance": "Diamond(12)-U1(s=2)",
+      "n": 12,
+      "seed": 2,
+      "expected": "UNSAT",
+      "N": 78,
+      "status": "LP-UNSAT",
+      "L_ex": 0.0,
+      "U_ex": 0.0,
+      "w_ex": 0.0,
+      "gap_1_minus_w": 1.0,
+      "cols": 904,
+      "detail": "Farkas(m=-22.02, nnz=79)"
+    },
+    {
+      "instance": "Diamond(12)-U2(s=4)",
+      "n": 12,
+      "seed": 4,
+      "expected": "UNSAT",
+      "N": 78,
+      "status": "LP-UNSAT",
+      "L_ex": 0.0,
+      "U_ex": 0.0,
+      "w_ex": 0.0,
+      "gap_1_minus_w": 1.0,
+      "cols": 904,
+      "detail": "Farkas(m=-61.71, nnz=79)"
+    },
+    {
+      "instance": "Diamond(12)-S1(s=1)",
+      "n": 12,
+      "seed": 1,
+      "expected": "SAT",
+      "N": 78,
+      "status": "FEASIBLE",
+      "L_ex": 0.0,
+      "U_ex": 1.0,
+      "w_ex": 1.0,
+      "gap_1_minus_w": 0.0,
+      "cols": 899,
+      "detail": "0% FP (Model audit: 0/899 viol)"
+    },
+    {
+      "instance": "Diamond(14)-U1(s=1)",
+      "n": 14,
+      "seed": 1,
+      "expected": "UNSAT",
+      "N": 105,
+      "status": "LP-UNSAT",
+      "L_ex": 0.0,
+      "U_ex": 0.0,
+      "w_ex": 0.0,
+      "gap_1_minus_w": 1.0,
+      "cols": 1295,
+      "detail": "Farkas(m=-43.65, nnz=106)"
+    },
+    {
+      "instance": "Diamond(14)-U2(s=3)",
+      "n": 14,
+      "seed": 3,
+      "expected": "UNSAT",
+      "N": 105,
+      "status": "LP-UNSAT",
+      "L_ex": 0.0,
+      "U_ex": 0.0,
+      "w_ex": 0.0,
+      "gap_1_minus_w": 1.0,
+      "cols": 1268,
+      "detail": "Farkas(m=-0.47, nnz=106)"
+    },
+    {
+      "instance": "Diamond(14)-S1(s=2)",
+      "n": 14,
+      "seed": 2,
+      "expected": "SAT",
+      "N": 105,
+      "status": "FEASIBLE",
+      "L_ex": 0.0,
+      "U_ex": 2e-05,
+      "w_ex": 2e-05,
+      "gap_1_minus_w": 0.99998,
+      "cols": 1254,
+      "detail": "0% FP (Model audit: 0/1111 viol)"
+    },
+    {
+      "instance": "Diamond(16)-U1(s=1)",
+      "n": 16,
+      "seed": 1,
+      "expected": "UNSAT",
+      "N": 136,
+      "status": "LP-UNSAT",
+      "L_ex": 0.0,
+      "U_ex": 0.0,
+      "w_ex": 0.0,
+      "gap_1_minus_w": 1.0,
+      "cols": 1313,
+      "detail": "Farkas(m=-3.78, nnz=136)"
+    },
+    {
+      "instance": "Diamond(16)-U2(s=2)",
+      "n": 16,
+      "seed": 2,
+      "expected": "UNSAT",
+      "N": 136,
+      "status": "SLAB-UNSAT",
+      "L_ex": 0.36937,
+      "U_ex": 0.71536,
+      "w_ex": 0.34599,
+      "gap_1_minus_w": 0.65401,
+      "cols": 1629,
+      "detail": "Exact Slab x1 (flt [0.3694,0.7153])"
+    },
+    {
+      "instance": "Diamond(16)-S1(s=3)",
+      "n": 16,
+      "seed": 3,
+      "expected": "SAT",
+      "N": 136,
+      "status": "FEASIBLE",
+      "L_ex": 0.99995,
+      "U_ex": 1.0,
+      "w_ex": 5e-05,
+      "gap_1_minus_w": 0.99995,
+      "cols": 1546,
+      "detail": "0% FP (Model audit: 0/1546 viol)"
+    },
+    {
+      "instance": "Diamond(18)-U1(s=2)",
+      "n": 18,
+      "seed": 2,
+      "expected": "UNSAT",
+      "N": 171,
+      "status": "SLAB-UNSAT",
+      "L_ex": 0.21301,
+      "U_ex": 0.76813,
+      "w_ex": 0.55512,
+      "gap_1_minus_w": 0.44488,
+      "cols": 1965,
+      "detail": "Exact Slab x1 (flt [0.2130,0.7681])"
+    },
+    {
+      "instance": "Diamond(18)-U2(s=3)",
+      "n": 18,
+      "seed": 3,
+      "expected": "UNSAT",
+      "N": 171,
+      "status": "SLAB-UNSAT",
+      "L_ex": 0.29146,
+      "U_ex": 0.4897,
+      "w_ex": 0.19824,
+      "gap_1_minus_w": 0.80176,
+      "cols": 1932,
+      "detail": "Exact Slab x1 (flt [0.2915,0.4897])"
+    },
+    {
+      "instance": "Diamond(18)-S1(s=1)",
+      "n": 18,
+      "seed": 1,
+      "expected": "SAT",
+      "N": 171,
+      "status": "FEASIBLE",
+      "L_ex": 0.0,
+      "U_ex": 0.66342,
+      "w_ex": 0.66342,
+      "gap_1_minus_w": 0.33658,
+      "cols": 1905,
+      "detail": "0% FP (Model audit: 0/1525 viol)"
+    },
+    {
+      "instance": "Diamond(20)-U1(s=1)",
+      "n": 20,
+      "seed": 1,
+      "expected": "UNSAT",
+      "N": 210,
+      "status": "SLAB-UNSAT",
+      "L_ex": 0.1326,
+      "U_ex": 0.85566,
+      "w_ex": 0.72306,
+      "gap_1_minus_w": 0.27694,
+      "cols": 2287,
+      "detail": "Exact Slab x1 (flt [0.1327,0.8556])"
+    },
+    {
+      "instance": "Diamond(20)-U2(s=5)",
+      "n": 20,
+      "seed": 5,
+      "expected": "UNSAT",
+      "N": 210,
+      "status": "SLAB-UNSAT",
+      "L_ex": 0.14581,
+      "U_ex": 0.82113,
+      "w_ex": 0.67532,
+      "gap_1_minus_w": 0.32468,
+      "cols": 2314,
+      "detail": "Exact Slab x1 (flt [0.1459,0.8211])"
+    },
+    {
+      "instance": "Diamond(20)-S1(s=2)",
+      "n": 20,
+      "seed": 2,
+      "expected": "SAT",
+      "N": 210,
+      "status": "FEASIBLE",
+      "L_ex": 0.23542,
+      "U_ex": 1.0,
+      "w_ex": 0.76458,
+      "gap_1_minus_w": 0.23542,
+      "cols": 2224,
+      "detail": "0% FP (Model audit: 0/2224 viol)"
+    },
+    {
+      "instance": "Diamond(22)-U1(s=1)",
+      "n": 22,
+      "seed": 1,
+      "expected": "UNSAT",
+      "N": 253,
+      "status": "SLAB-UNSAT",
+      "L_ex": 0.07449,
+      "U_ex": 0.92663,
+      "w_ex": 0.85214,
+      "gap_1_minus_w": 0.14786,
+      "cols": 2731,
+      "detail": "Exact Slab x1 (flt [0.0746,0.9266])"
+    },
+    {
+      "instance": "Diamond(22)-U2(s=2)",
+      "n": 22,
+      "seed": 2,
+      "expected": "UNSAT",
+      "N": 253,
+      "status": "SLAB-UNSAT",
+      "L_ex": 0.08029,
+      "U_ex": 0.9149,
+      "w_ex": 0.83461,
+      "gap_1_minus_w": 0.16539,
+      "cols": 2738,
+      "detail": "Exact Slab x1 (flt [0.0803,0.9148])"
+    },
+    {
+      "instance": "Diamond(22)-S1(s=3)",
+      "n": 22,
+      "seed": 3,
+      "expected": "SAT",
+      "N": 253,
+      "status": "FEASIBLE",
+      "L_ex": 0.13007,
+      "U_ex": 1.00004,
+      "w_ex": 0.86998,
+      "gap_1_minus_w": 0.13002,
+      "cols": 2678,
+      "detail": "0% FP (Model audit: 0/2678 viol)"
+    },
+    {
+      "instance": "Diamond(24)-U1(s=1)",
+      "n": 24,
+      "seed": 1,
+      "expected": "UNSAT",
+      "N": 300,
+      "status": "SLAB-UNSAT",
+      "L_ex": 0.09403,
+      "U_ex": 0.96422,
+      "w_ex": 0.87019,
+      "gap_1_minus_w": 0.12981,
+      "cols": 3120,
+      "detail": "Exact Slab x1 (flt [0.0941,0.9641])"
+    },
+    {
+      "instance": "Diamond(24)-U2(s=2)",
+      "n": 24,
+      "seed": 2,
+      "expected": "UNSAT",
+      "N": 300,
+      "status": "SLAB-UNSAT",
+      "L_ex": 0.10187,
+      "U_ex": 0.92934,
+      "w_ex": 0.82747,
+      "gap_1_minus_w": 0.17253,
+      "cols": 2998,
+      "detail": "Exact Slab x1 (flt [0.1019,0.9293])"
+    },
+    {
+      "instance": "Diamond(24)-S1(s=4)",
+      "n": 24,
+      "seed": 4,
+      "expected": "SAT",
+      "N": 300,
+      "status": "FEASIBLE",
+      "L_ex": 0.04113,
+      "U_ex": 1.0,
+      "w_ex": 0.95887,
+      "gap_1_minus_w": 0.04113,
+      "cols": 3084,
+      "detail": "0% FP (Model audit: 0/3084 viol)"
+    },
+    {
+      "instance": "Diamond(26)-U1(s=1)",
+      "n": 26,
+      "seed": 1,
+      "expected": "UNSAT",
+      "N": 351,
+      "status": "SLAB-UNSAT",
+      "L_ex": 0.0061,
+      "U_ex": 0.96897,
+      "w_ex": 0.96287,
+      "gap_1_minus_w": 0.03713,
+      "cols": 3509,
+      "detail": "Exact Slab x1 (flt [0.0062,0.9689])"
+    }
+  ],
+  "part2_mechanism": {
+    "kind": "ablation",
+    "geom_scaling": [
+      {
+        "n": 8,
+        "m": 32,
+        "pairs": 496,
+        "q2": 36.4,
+        "q2_per_n": 4.55,
+        "q1": 148.4,
+        "q1_per_n": 18.55,
+        "disj": 100.6,
+        "ov2": 125.8
+      },
+      {
+        "n": 10,
+        "m": 40,
+        "pairs": 780,
+        "q2": 33.6,
+        "q2_per_n": 3.36,
+        "q1": 227.8,
+        "q1_per_n": 22.78,
+        "disj": 244.4,
+        "ov2": 120.2
+      },
+      {
+        "n": 12,
+        "m": 48,
+        "pairs": 1128,
+        "q2": 34.0,
+        "q2_per_n": 2.833,
+        "q1": 301.2,
+        "q1_per_n": 25.1,
+        "disj": 462.0,
+        "ov2": 122.0
+      },
+      {
+        "n": 14,
+        "m": 56,
+        "pairs": 1540,
+        "q2": 34.6,
+        "q2_per_n": 2.471,
+        "q1": 370.8,
+        "q1_per_n": 26.49,
+        "disj": 740.2,
+        "ov2": 121.0
+      },
+      {
+        "n": 16,
+        "m": 64,
+        "pairs": 2016,
+        "q2": 31.0,
+        "q2_per_n": 1.938,
+        "q1": 447.4,
+        "q1_per_n": 27.96,
+        "disj": 1083.2,
+        "ov2": 119.6
+      },
+      {
+        "n": 18,
+        "m": 72,
+        "pairs": 2556,
+        "q2": 33.6,
+        "q2_per_n": 1.867,
+        "q1": 517.6,
+        "q1_per_n": 28.76,
+        "disj": 1491.4,
+        "ov2": 121.8
+      },
+      {
+        "n": 20,
+        "m": 80,
+        "pairs": 3160,
+        "q2": 37.4,
+        "q2_per_n": 1.87,
+        "q1": 576.4,
+        "q1_per_n": 28.82,
+        "disj": 1975.2,
+        "ov2": 132.6
+      },
+      {
+        "n": 22,
+        "m": 88,
+        "pairs": 3828,
+        "q2": 40.2,
+        "q2_per_n": 1.827,
+        "q1": 652.0,
+        "q1_per_n": 29.64,
+        "disj": 2504.6,
+        "ov2": 127.8
+      },
+      {
+        "n": 24,
+        "m": 96,
+        "pairs": 4560,
+        "q2": 32.8,
+        "q2_per_n": 1.367,
+        "q1": 740.4,
+        "q1_per_n": 30.85,
+        "disj": 3095.2,
+        "ov2": 118.0
+      },
+      {
+        "n": 26,
+        "m": 104,
+        "pairs": 5356,
+        "q2": 32.6,
+        "q2_per_n": 1.254,
+        "q1": 810.4,
+        "q1_per_n": 31.17,
+        "disj": 3756.4,
+        "ov2": 115.4
+      },
+      {
+        "n": 28,
+        "m": 112,
+        "pairs": 6216,
+        "q2": 38.4,
+        "q2_per_n": 1.371,
+        "q1": 870.4,
+        "q1_per_n": 31.09,
+        "disj": 4494.4,
+        "ov2": 125.4
+      },
+      {
+        "n": 30,
+        "m": 120,
+        "pairs": 7140,
+        "q2": 38.0,
+        "q2_per_n": 1.267,
+        "q1": 938.6,
+        "q1_per_n": 31.29,
+        "disj": 5289.6,
+        "ov2": 127.8
+      }
+    ],
+    "ablation": {
+      "Diamond(12)-U1(s=2)": {
+        "rows": [
+          {
+            "mode": "V2 + Tri (Track 36)",
+            "status": "FEASIBLE",
+            "w": 1.0,
+            "lo": 0.0,
+            "hi": 1.0,
+            "cols": 722,
+            "ms": 106.8
+          },
+          {
+            "mode": "V2 + Tri + self s(s-1)",
+            "status": "FEASIBLE",
+            "w": 1.0,
+            "lo": 0.0,
+            "hi": 1.0,
+            "cols": 769,
+            "ms": 83.4
+          },
+          {
+            "mode": "V2 + Tri + y_a*y_b ONLY",
+            "status": "FEASIBLE",
+            "w": 1.0,
+            "lo": 0.0,
+            "hi": 1.0,
+            "cols": 1850,
+            "ms": 1007.6
+          },
+          {
+            "mode": "V2 + Tri + s_a*y_b ONLY",
+            "status": "FEASIBLE",
+            "w": 1.0,
+            "lo": 0.0,
+            "hi": 1.0,
+            "cols": 2978,
+            "ms": 1956.0
+          },
+          {
+            "mode": "V2 + Tri + s_a*s_b (q-p>=2)",
+            "status": "FEASIBLE",
+            "w": 1.0,
+            "lo": 0.0,
+            "hi": 1.0,
+            "cols": 753,
+            "ms": 153.6
+          },
+          {
+            "mode": "V2 + Tri + s_a*s_b (q-p=1)",
+            "status": "SLAB-UNSAT",
+            "w": 0.2928,
+            "lo": 0.3053,
+            "hi": 0.5982,
+            "cols": 1024,
+            "ms": 1335.4
+          },
+          {
+            "mode": "V2 + Tri + s_a*s_b (q-p>=1)",
+            "status": "LP-UNSAT",
+            "w": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "cols": 1055,
+            "ms": 454.7
+          },
+          {
+            "mode": "V2 + Tri + s_a*s_b (overlap)",
+            "status": "LP-UNSAT",
+            "w": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "cols": 1388,
+            "ms": 538.9
+          },
+          {
+            "mode": "V2 + Tri + s_a*s_b (ALL)",
+            "status": "LP-UNSAT",
+            "w": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "cols": 1850,
+            "ms": 702.1
+          },
+          {
+            "mode": "V2 + Tri + ALL(ss+sy+yy+self)",
+            "status": "LP-UNSAT",
+            "w": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "cols": 5329,
+            "ms": 1409.7
+          }
+        ],
+        "farkas_xray": {
+          "ss_q1": {
+            "pct": 51.0,
+            "count": 38
+          },
+          "ss_q2": {
+            "pct": 24.0,
+            "count": 14
+          },
+          "ss_disj": {
+            "pct": 19.7,
+            "count": 17
+          },
+          "quad_impl": {
+            "pct": 2.0,
+            "count": 1
+          },
+          "ss_same": {
+            "pct": 1.4,
+            "count": 3
+          },
+          "tri": {
+            "pct": 1.2,
+            "count": 4
+          },
+          "box_lo": {
+            "pct": 0.3,
+            "count": 1
+          },
+          "mcc": {
+            "pct": 0.3,
+            "count": 1
+          }
+        }
+      },
+      "Diamond(14)-U1(s=1)": {
+        "rows": [
+          {
+            "mode": "V2 + Tri (Track 36)",
+            "status": "FEASIBLE",
+            "w": 1.0,
+            "lo": 0.0,
+            "hi": 1.0,
+            "cols": 919,
+            "ms": 145.6
+          },
+          {
+            "mode": "V2 + Tri + self s(s-1)",
+            "status": "FEASIBLE",
+            "w": 1.0,
+            "lo": 0.0,
+            "hi": 1.0,
+            "cols": 974,
+            "ms": 185.7
+          },
+          {
+            "mode": "V2 + Tri + y_a*y_b ONLY",
+            "status": "FEASIBLE",
+            "w": 1.0,
+            "lo": 0.0,
+            "hi": 1.0,
+            "cols": 2459,
+            "ms": 1752.8
+          },
+          {
+            "mode": "V2 + Tri + s_a*y_b ONLY",
+            "status": "FEASIBLE",
+            "w": 1.0,
+            "lo": 0.0,
+            "hi": 1.0,
+            "cols": 3999,
+            "ms": 4273.7
+          },
+          {
+            "mode": "V2 + Tri + s_a*s_b (q-p>=2)",
+            "status": "FEASIBLE",
+            "w": 1.0,
+            "lo": 0.0,
+            "hi": 1.0,
+            "cols": 955,
+            "ms": 277.8
+          },
+          {
+            "mode": "V2 + Tri + s_a*s_b (q-p=1)",
+            "status": "SLAB-UNSAT",
+            "w": 0.8583,
+            "lo": 0.0813,
+            "hi": 0.9396,
+            "cols": 1299,
+            "ms": 2026.2
+          },
+          {
+            "mode": "V2 + Tri + s_a*s_b (q-p>=1)",
+            "status": "SLAB-UNSAT",
+            "w": 0.6237,
+            "lo": 0.2033,
+            "hi": 0.8269,
+            "cols": 1335,
+            "ms": 2570.2
+          },
+          {
+            "mode": "V2 + Tri + s_a*s_b (overlap)",
+            "status": "LP-UNSAT",
+            "w": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "cols": 1731,
+            "ms": 1689.7
+          },
+          {
+            "mode": "V2 + Tri + s_a*s_b (ALL)",
+            "status": "LP-UNSAT",
+            "w": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "cols": 2459,
+            "ms": 1612.6
+          },
+          {
+            "mode": "V2 + Tri + ALL(ss+sy+yy+self)",
+            "status": "LP-UNSAT",
+            "w": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "cols": 7190,
+            "ms": 3591.6
+          }
+        ],
+        "farkas_xray": {
+          "ss_q1": {
+            "pct": 47.9,
+            "count": 51
+          },
+          "ss_q2": {
+            "pct": 26.7,
+            "count": 16
+          },
+          "ss_disj": {
+            "pct": 19.1,
+            "count": 25
+          },
+          "ss_same": {
+            "pct": 4.2,
+            "count": 8
+          },
+          "tri": {
+            "pct": 1.6,
+            "count": 3
+          },
+          "quad_impl": {
+            "pct": 0.4,
+            "count": 1
+          },
+          "box_lo": {
+            "pct": 0.1,
+            "count": 2
+          }
+        }
+      }
+    }
+  },
+  "part3a_psd_sos2": [
+    {
+      "kind": "psd",
+      "label": "Diamond(16)-U2(s=2)",
+      "n": 16,
+      "seed": 2,
+      "exp": "UNSAT",
+      "before_flt": 0.3694,
+      "before_ex": 0.3694,
+      "lmin_before": -0.0469,
+      "n_neg_before": 2,
+      "status_after": "OPT",
+      "after_flt": 0.3768,
+      "after_ex": 0.3768,
+      "delta": 0.0074,
+      "lmin_after": -0.0001,
+      "psd_cuts": 27,
+      "dt": 4.69
+    },
+    {
+      "kind": "psd",
+      "label": "Diamond(18)-U1(s=2)",
+      "n": 18,
+      "seed": 2,
+      "exp": "UNSAT",
+      "before_flt": 0.213,
+      "before_ex": 0.213,
+      "lmin_before": -0.0468,
+      "n_neg_before": 2,
+      "status_after": "OPT",
+      "after_flt": 0.2232,
+      "after_ex": 0.2231,
+      "delta": 0.0101,
+      "lmin_after": -0.001,
+      "psd_cuts": 49,
+      "dt": 10.13
+    },
+    {
+      "kind": "psd",
+      "label": "Diamond(18)-S1(s=1)",
+      "n": 18,
+      "seed": 1,
+      "exp": "SAT",
+      "before_flt": 0.0,
+      "before_ex": 0.0,
+      "lmin_before": -0.0,
+      "n_neg_before": 0,
+      "status_after": "OPT",
+      "after_flt": 0.0,
+      "after_ex": 0.0,
+      "delta": 0.0,
+      "lmin_after": -0.0,
+      "psd_cuts": 0,
+      "dt": 2.57
+    },
+    {
+      "kind": "psd",
+      "label": "Diamond(20)-U1(s=1)",
+      "n": 20,
+      "seed": 1,
+      "exp": "UNSAT",
+      "before_flt": 0.1327,
+      "before_ex": 0.1326,
+      "lmin_before": -0.0767,
+      "n_neg_before": 4,
+      "status_after": "OPT",
+      "after_flt": 0.1391,
+      "after_ex": 0.1384,
+      "delta": 0.0064,
+      "lmin_after": -0.0029,
+      "psd_cuts": 57,
+      "dt": 23.53
+    }
+  ],
+  "part3b_cubic_hyp_e3": [
+    {
+      "kind": "cubic",
+      "label": "Diamond(16)-U2(s=2)",
+      "mode": "ClauseCubic ONLY",
+      "n": 16,
+      "seed": 2,
+      "exp": "UNSAT",
+      "N": 198,
+      "z_vars": 62,
+      "e3_cuts": 0,
+      "cols": 2235,
+      "status": "LP-UNSAT",
+      "min_x1_flt": 0.0,
+      "min_x1_ex": 0.0,
+      "margin": -3.426,
+      "dt": 4.04
+    },
+    {
+      "kind": "cubic",
+      "label": "Diamond(16)-U2(s=2)",
+      "mode": "ClauseCubic+Hyp(e3)",
+      "n": 16,
+      "seed": 2,
+      "exp": "UNSAT",
+      "N": 257,
+      "z_vars": 121,
+      "e3_cuts": 22,
+      "cols": 2792,
+      "status": "LP-UNSAT",
+      "min_x1_flt": 0.0,
+      "min_x1_ex": 0.0,
+      "margin": -6.412,
+      "dt": 6.23
+    },
+    {
+      "kind": "cubic",
+      "label": "Diamond(18)-U1(s=2)",
+      "mode": "ClauseCubic ONLY",
+      "n": 18,
+      "seed": 2,
+      "exp": "UNSAT",
+      "N": 242,
+      "z_vars": 71,
+      "e3_cuts": 0,
+      "cols": 2651,
+      "status": "OPT",
+      "min_x1_flt": 0.3627,
+      "min_x1_ex": 0.3626,
+      "margin": null,
+      "dt": 8.94
+    },
+    {
+      "kind": "cubic",
+      "label": "Diamond(18)-U1(s=2)",
+      "mode": "ClauseCubic+Hyp(e3)",
+      "n": 18,
+      "seed": 2,
+      "exp": "UNSAT",
+      "N": 302,
+      "z_vars": 131,
+      "e3_cuts": 25,
+      "cols": 3285,
+      "status": "OPT",
+      "min_x1_flt": 0.3648,
+      "min_x1_ex": 0.3647,
+      "margin": null,
+      "dt": 13.65
+    },
+    {
+      "kind": "cubic",
+      "label": "Diamond(20)-U1(s=1)",
+      "mode": "ClauseCubic ONLY",
+      "n": 20,
+      "seed": 1,
+      "exp": "UNSAT",
+      "N": 288,
+      "z_vars": 78,
+      "e3_cuts": 0,
+      "cols": 3064,
+      "status": "OPT",
+      "min_x1_flt": 0.3155,
+      "min_x1_ex": 0.3154,
+      "margin": null,
+      "dt": 23.39
+    },
+    {
+      "kind": "cubic",
+      "label": "Diamond(20)-U1(s=1)",
+      "mode": "ClauseCubic+Hyp(e3)",
+      "n": 20,
+      "seed": 1,
+      "exp": "UNSAT",
+      "N": 348,
+      "z_vars": 138,
+      "e3_cuts": 12,
+      "cols": 3639,
+      "status": "OPT",
+      "min_x1_flt": 0.3169,
+      "min_x1_ex": 0.3168,
+      "margin": null,
+      "dt": 30.84
+    },
+    {
+      "kind": "cubic",
+      "label": "Diamond(20)-S1(s=2)",
+      "mode": "ClauseCubic+Hyp(e3)",
+      "n": 20,
+      "seed": 2,
+      "exp": "SAT",
+      "N": 347,
+      "z_vars": 137,
+      "e3_cuts": 19,
+      "cols": 3503,
+      "status": "OPT",
+      "min_x1_flt": 1.0,
+      "min_x1_ex": 0.9999,
+      "margin": null,
+      "dt": 24.14
+    }
+  ],
+  "part4_branch_and_cut": {
+    "kind": "bac_suite",
+    "rows": [
+      {
+        "n": 20,
+        "k_unsat": 4,
+        "cdcl_conf": 16.8,
+        "dpll_nodes": 16.5,
+        "bac_nodes": 7.0,
+        "bac_prunes": 13,
+        "bac_lp_calls": 13,
+        "stab_nodes": 13.5,
+        "stab_prunes": 12,
+        "stab_lp_calls": 12,
+        "ratio_dpll_bac": 2.36,
+        "sat_verified": true
+      },
+      {
+        "n": 22,
+        "k_unsat": 4,
+        "cdcl_conf": 18.5,
+        "dpll_nodes": 19.5,
+        "bac_nodes": 10.0,
+        "bac_prunes": 13,
+        "bac_lp_calls": 13,
+        "stab_nodes": 19.5,
+        "stab_prunes": 14,
+        "stab_lp_calls": 14,
+        "ratio_dpll_bac": 1.95,
+        "sat_verified": true
+      },
+      {
+        "n": 24,
+        "k_unsat": 4,
+        "cdcl_conf": 21.0,
+        "dpll_nodes": 25.5,
+        "bac_nodes": 17.0,
+        "bac_prunes": 15,
+        "bac_lp_calls": 15,
+        "stab_nodes": 25.0,
+        "stab_prunes": 13,
+        "stab_lp_calls": 13,
+        "ratio_dpll_bac": 1.5,
+        "sat_verified": true
+      },
+      {
+        "n": 26,
+        "k_unsat": 4,
+        "cdcl_conf": 27.0,
+        "dpll_nodes": 27.5,
+        "bac_nodes": 23.5,
+        "bac_prunes": 6,
+        "bac_lp_calls": 6,
+        "stab_nodes": 32.5,
+        "stab_prunes": 6,
+        "stab_lp_calls": 6,
+        "ratio_dpll_bac": 1.17,
+        "sat_verified": true
+      },
+      {
+        "n": 28,
+        "k_unsat": 4,
+        "cdcl_conf": 25.5,
+        "dpll_nodes": 28.5,
+        "bac_nodes": 26.0,
+        "bac_prunes": 5,
+        "bac_lp_calls": 5,
+        "stab_nodes": 37.5,
+        "stab_prunes": 5,
+        "stab_lp_calls": 5,
+        "ratio_dpll_bac": 1.1,
+        "sat_verified": true
+      },
+      {
+        "n": 30,
+        "k_unsat": 4,
+        "cdcl_conf": 39.0,
+        "dpll_nodes": 35.0,
+        "bac_nodes": 31.0,
+        "bac_prunes": 7,
+        "bac_lp_calls": 7,
+        "stab_nodes": 45.5,
+        "stab_prunes": 2,
+        "stab_lp_calls": 2,
+        "ratio_dpll_bac": 1.13,
+        "sat_verified": false
+      },
+      {
+        "n": 32,
+        "k_unsat": 4,
+        "cdcl_conf": 38.5,
+        "dpll_nodes": 39.0,
+        "bac_nodes": 37.0,
+        "bac_prunes": 4,
+        "bac_lp_calls": 4,
+        "stab_nodes": 48.0,
+        "stab_prunes": 1,
+        "stab_lp_calls": 1,
+        "ratio_dpll_bac": 1.05,
+        "sat_verified": false
+      },
+      {
+        "n": 34,
+        "k_unsat": 4,
+        "cdcl_conf": 46.0,
+        "dpll_nodes": 40.5,
+        "bac_nodes": 40.5,
+        "bac_prunes": 0,
+        "bac_lp_calls": 0,
+        "stab_nodes": 55.5,
+        "stab_prunes": 1,
+        "stab_lp_calls": 1,
+        "ratio_dpll_bac": 1.0,
+        "sat_verified": true
+      }
+    ],
+    "sat_checked": 6,
+    "exponents": {
+      "cdcl_conflicts": 0.1077,
+      "dpll_nodes": 0.0922,
+      "hyp_bac_t18": 0.178,
+      "hyp_stab_t18": 0.1403
+    }
+  }
+}

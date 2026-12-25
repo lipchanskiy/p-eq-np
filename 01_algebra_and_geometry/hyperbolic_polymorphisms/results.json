@@ -1,0 +1,2580 @@
+{
+  "track": "Track 38 \u2014 Hyperbolic Cones (Saunderson 2019) + Veronese-3 + Bulatov-Zhuk Polymorphism Thermometer",
+  "total_time_s": 723.49,
+  "part1a_hyperbolic": {
+    "slack_nm_analysis": [
+      {
+        "label": "PC3-MUS(10,19) [ghost 1/2]",
+        "s_stats": {
+          "m": 19,
+          "e1": 9.5,
+          "e2": 42.75,
+          "e3": 121.125,
+          "R1_NM": 1.0,
+          "R2_NM": 1.0,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        },
+        "y_stats": {
+          "m": 19,
+          "e1": 28.5,
+          "e2": 384.75,
+          "e3": 3270.375,
+          "R1_NM": 1.0,
+          "R2_NM": 1.0,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        }
+      },
+      {
+        "label": "Diamond(10)-U(s=5) [ghost]",
+        "s_stats": {
+          "m": 40,
+          "e1": 20.0,
+          "e2": 195.0,
+          "e3": 1235.0,
+          "R1_NM": 1.0,
+          "R2_NM": 1.0,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        },
+        "y_stats": {
+          "m": 40,
+          "e1": 60.0,
+          "e2": 1755.0,
+          "e3": 33345.0,
+          "R1_NM": 1.0,
+          "R2_NM": 1.0,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        }
+      },
+      {
+        "label": "Diamond(10)-S(s=1) [ghost]",
+        "s_stats": {
+          "m": 40,
+          "e1": 20.0,
+          "e2": 195.0,
+          "e3": 1235.0,
+          "R1_NM": 1.0,
+          "R2_NM": 1.0,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        },
+        "y_stats": {
+          "m": 40,
+          "e1": 60.0,
+          "e2": 1755.0,
+          "e3": 33345.0,
+          "R1_NM": 1.0,
+          "R2_NM": 1.0,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        }
+      },
+      {
+        "label": "Diamond(10)-S(s=1) [BOOL]",
+        "s_stats": {
+          "m": 40,
+          "e1": 20.0,
+          "e2": 185.0,
+          "e3": 1050.0,
+          "R1_NM": 1.054054,
+          "R2_NM": 1.058649,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        },
+        "y_stats": {
+          "m": 40,
+          "e1": 60.0,
+          "e2": 1745.0,
+          "e3": 32770.0,
+          "R1_NM": 1.005731,
+          "R2_NM": 1.005984,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        }
+      },
+      {
+        "label": "Diamond(12)-U(s=2) [ghost]",
+        "s_stats": {
+          "m": 48,
+          "e1": 24.0,
+          "e2": 282.0,
+          "e3": 2162.0,
+          "R1_NM": 1.0,
+          "R2_NM": 1.0,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        },
+        "y_stats": {
+          "m": 48,
+          "e1": 72.0,
+          "e2": 2538.0,
+          "e3": 58374.0,
+          "R1_NM": 1.0,
+          "R2_NM": 1.0,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        }
+      },
+      {
+        "label": "Diamond(12)-S(s=1) [BOOL]",
+        "s_stats": {
+          "m": 48,
+          "e1": 24.0,
+          "e2": 274.0,
+          "e3": 1980.0,
+          "R1_NM": 1.029197,
+          "R2_NM": 1.030845,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        },
+        "y_stats": {
+          "m": 48,
+          "e1": 72.0,
+          "e2": 2530.0,
+          "e3": 57820.0,
+          "R1_NM": 1.003162,
+          "R2_NM": 1.003227,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        }
+      },
+      {
+        "label": "Grotzsch M4 [ghost 1/3]",
+        "s_stats": {
+          "m": 104,
+          "e1": 31.0,
+          "e2": 475.3333,
+          "e3": 4806.1481,
+          "R1_NM": 1.00115,
+          "R2_NM": 1.001173,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        },
+        "y_stats": {
+          "m": 104,
+          "e1": 84.0,
+          "e2": 3485.3333,
+          "e3": 95238.5185,
+          "R1_NM": 1.002509,
+          "R2_NM": 1.002463,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        }
+      },
+      {
+        "label": "Grotzsch M4-e [BOOL]",
+        "s_stats": {
+          "m": 101,
+          "e1": 30.0,
+          "e2": 435.0,
+          "e3": 4060.0,
+          "R1_NM": 1.02424,
+          "R2_NM": 1.025357,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        },
+        "y_stats": {
+          "m": 101,
+          "e1": 82.0,
+          "e2": 3310.0,
+          "e3": 87680.0,
+          "R1_NM": 1.005653,
+          "R2_NM": 1.00574,
+          "in_Lambda_e2": true,
+          "in_Lambda_e3": true
+        }
+      }
+    ],
+    "grotzsch_gram_hyperbolic": {
+      "e1": 11.0,
+      "e2": 40.317163,
+      "e3": 49.237795,
+      "in_psd_and_all_renegar_cones": true
+    },
+    "v2_vs_v2_hyperbolic": [
+      {
+        "name": "PC3-MUS(10,19)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 283,
+        "status": "FEASIBLE",
+        "x_min_w": 1.0,
+        "interval": "[0.0000,1.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 494.7,
+        "mode": "Veronese-2+Tri"
+      },
+      {
+        "name": "PC3-MUS(10,19)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 665,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.9484,
+        "interval": "[0.0491,0.9975]",
+        "cert": "Slab x1 in [0.0491 (exact), 0.9975 (exact)]",
+        "time_ms": 532.6,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(8)-S1(s=1)",
+        "expected": "SAT",
+        "n": 8,
+        "N": 36,
+        "m_ineq": 304,
+        "status": "FEASIBLE",
+        "x_min_w": 0.8889,
+        "interval": "[0.1111,1.0000] (x5)",
+        "cert": "NONE",
+        "time_ms": 149.6,
+        "mode": "Veronese-2+Tri"
+      },
+      {
+        "name": "Diamond(8)-S1(s=1)",
+        "expected": "SAT",
+        "n": 8,
+        "N": 36,
+        "m_ineq": 1362,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[1.0000,1.0000] (x2)",
+        "cert": "NONE",
+        "time_ms": 1319.7,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(8)-U1(s=4)",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 36,
+        "m_ineq": 328,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.8045,
+        "interval": "[0.0526,0.8571]",
+        "cert": "Slab x1 in [1/19, 6/7]",
+        "time_ms": 47.3,
+        "mode": "Veronese-2+Tri"
+      },
+      {
+        "name": "Diamond(8)-U1(s=4)",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 36,
+        "m_ineq": 1386,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-218.2713 (exact), nnz=37)",
+        "time_ms": 169.8,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(8)-U2(s=5)",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 36,
+        "m_ineq": 324,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.7571,
+        "interval": "[0.1429,0.9000]",
+        "cert": "Slab x4 in [1/7, 9/10]",
+        "time_ms": 167.9,
+        "mode": "Veronese-2+Tri"
+      },
+      {
+        "name": "Diamond(8)-U2(s=5)",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 36,
+        "m_ineq": 1382,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-4.0933 (exact), nnz=37)",
+        "time_ms": 153.7,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(8)-U3(s=6)",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 36,
+        "m_ineq": 320,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.75,
+        "interval": "[0.1250,0.8750]",
+        "cert": "Slab x8 in [1/8, 7/8]",
+        "time_ms": 300.2,
+        "mode": "Veronese-2+Tri"
+      },
+      {
+        "name": "Diamond(8)-U3(s=6)",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 36,
+        "m_ineq": 1378,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-43.4248 (exact), nnz=37)",
+        "time_ms": 150.6,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(10)-U1(s=5)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 435,
+        "status": "FEASIBLE",
+        "x_min_w": 0.8,
+        "interval": "[0.2000,1.0000] (x9)",
+        "cert": "NONE",
+        "time_ms": 1056.4,
+        "mode": "Veronese-2+Tri"
+      },
+      {
+        "name": "Diamond(10)-U1(s=5)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 1717,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-22.2673 (exact), nnz=56)",
+        "time_ms": 409.0,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(10)-S1(s=1)",
+        "expected": "SAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 435,
+        "status": "FEASIBLE",
+        "x_min_w": 1.0,
+        "interval": "[0.0000,1.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 921.5,
+        "mode": "Veronese-2+Tri"
+      },
+      {
+        "name": "Diamond(10)-S1(s=1)",
+        "expected": "SAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 1717,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[1.0000,1.0000] (x2)",
+        "cert": "NONE",
+        "time_ms": 7246.1,
+        "mode": "Veronese-2+Hyp(e2)"
+      }
+    ],
+    "v2_hyp_scaling": [
+      {
+        "name": "Diamond(10)-U1(s=5)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 2077,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-50.8948 (exact), nnz=56)",
+        "time_ms": 605.3,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(10)-U2(s=6)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 2069,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-49.6889 (exact), nnz=56)",
+        "time_ms": 596.7,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(10)-U3(s=8)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 2089,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-29.7493 (exact), nnz=56)",
+        "time_ms": 494.9,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(10)-U4(s=10)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 2065,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-69.0111 (exact), nnz=56)",
+        "time_ms": 534.5,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(10)-U5(s=11)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 2089,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-350.3491 (exact), nnz=56)",
+        "time_ms": 599.8,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(10)-S1(s=1)",
+        "expected": "SAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 2077,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[1.0000,1.0000] (x2)",
+        "cert": "NONE",
+        "time_ms": 9401.5,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(10)-S2(s=2)",
+        "expected": "SAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 2085,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[0.0000,-0.0000] (x3)",
+        "cert": "NONE",
+        "time_ms": 9960.4,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(12)-U1(s=2)",
+        "expected": "UNSAT",
+        "n": 12,
+        "N": 78,
+        "m_ineq": 2464,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-64.8234 (exact), nnz=79)",
+        "time_ms": 1491.4,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(12)-U2(s=4)",
+        "expected": "UNSAT",
+        "n": 12,
+        "N": 78,
+        "m_ineq": 2472,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-248.1129 (exact), nnz=79)",
+        "time_ms": 1264.0,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(12)-U3(s=7)",
+        "expected": "UNSAT",
+        "n": 12,
+        "N": 78,
+        "m_ineq": 2460,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-58.2123 (exact), nnz=79)",
+        "time_ms": 1384.4,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(12)-S1(s=1)",
+        "expected": "SAT",
+        "n": 12,
+        "N": 78,
+        "m_ineq": 2460,
+        "status": "FEASIBLE",
+        "x_min_w": 1.0,
+        "interval": "[0.0000,1.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 6979.9,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(14)-U1(s=1)",
+        "expected": "UNSAT",
+        "n": 14,
+        "N": 105,
+        "m_ineq": 2623,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-4.1655 (exact), nnz=106)",
+        "time_ms": 3630.1,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(14)-U2(s=3)",
+        "expected": "UNSAT",
+        "n": 14,
+        "N": 105,
+        "m_ineq": 2619,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.836,
+        "interval": "[0.0003,0.8363]",
+        "cert": "Slab x1 in [0.0003 (exact), 0.8363 (exact)]",
+        "time_ms": 8332.4,
+        "mode": "Veronese-2+Hyp(e2)"
+      },
+      {
+        "name": "Diamond(14)-S1(s=2)",
+        "expected": "SAT",
+        "n": 14,
+        "N": 105,
+        "m_ineq": 2627,
+        "status": "FEASIBLE",
+        "x_min_w": 0.5802,
+        "interval": "[0.0000,0.5802] (x2)",
+        "cert": "NONE",
+        "time_ms": 25226.2,
+        "mode": "Veronese-2+Hyp(e2)"
+      }
+    ],
+    "v2_hyp_audit_and_16_18": {
+      "sat_model_audit": "PASS on Diamond(8,10,12,14) SAT models: 100% of generated V2+Hyp(e2) inequalities satisfied",
+      "Diamond(16)-U1(s=1)": {
+        "N": 136,
+        "m_ineq": 3390,
+        "status": "LP-UNSAT",
+        "cert": "Farkas(margin=-43.9006 (exact), nnz=137)",
+        "time_ms": 8225.3
+      },
+      "Diamond(18)-U1(s=2)": {
+        "N": 171,
+        "m_ineq": 3577,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.8475,
+        "cert": "Slab x1 in [0.0857 (exact), 0.9333 (exact)]",
+        "time_ms": 47410.7
+      }
+    }
+  },
+  "part1b_veronese3": {
+    "veronese3_results": [
+      {
+        "name": "PC3-MUS(10,19)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 73,
+        "m_ineq": 298,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.7807,
+        "interval": "[0.1667,0.9474]",
+        "cert": "Slab x10 in [1/6, 18/19]",
+        "time_ms": 926.4,
+        "mode": "V3-ClauseSparse"
+      },
+      {
+        "name": "PC3-MUS(10,19)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 175,
+        "m_ineq": 979,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.6528,
+        "interval": "[0.1250,0.7778]",
+        "cert": "Slab x2 in [1/8, 7/9]",
+        "time_ms": 6802.2,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "PC3-MUS(10,19)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 175,
+        "m_ineq": 1500,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-106.6473 (exact), nnz=169)",
+        "time_ms": 13690.1,
+        "mode": "V3-Full+Hyp(e2,e3)"
+      },
+      {
+        "name": "Diamond(8)-U1(s=4)",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 92,
+        "m_ineq": 480,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-2, nnz=63)",
+        "time_ms": 237.5,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(8)-U2(s=5)",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 92,
+        "m_ineq": 480,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-1, nnz=58)",
+        "time_ms": 195.0,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(8)-U3(s=6)",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 92,
+        "m_ineq": 480,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-1, nnz=30)",
+        "time_ms": 267.1,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(8)-U4(s=7)",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 92,
+        "m_ineq": 480,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-4/3, nnz=51)",
+        "time_ms": 272.4,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(8)-U5(s=8)",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 92,
+        "m_ineq": 480,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-9, nnz=56)",
+        "time_ms": 189.8,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(8)-S1(s=1)",
+        "expected": "SAT",
+        "n": 8,
+        "N": 92,
+        "m_ineq": 480,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[1.0000,1.0000] (x2)",
+        "cert": "NONE",
+        "time_ms": 1893.7,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(8)-S2(s=2)",
+        "expected": "SAT",
+        "n": 8,
+        "N": 92,
+        "m_ineq": 480,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[0.0000,-0.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 2965.8,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(8)-S3(s=3)",
+        "expected": "SAT",
+        "n": 8,
+        "N": 92,
+        "m_ineq": 480,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[0.0000,-0.0000] (x3)",
+        "cert": "NONE",
+        "time_ms": 2778.7,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(8)-S4(s=9)",
+        "expected": "SAT",
+        "n": 8,
+        "N": 92,
+        "m_ineq": 480,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[0.0000,-0.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 3599.1,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(8)-S5(s=10)",
+        "expected": "SAT",
+        "n": 8,
+        "N": 92,
+        "m_ineq": 480,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[1.0000,1.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 3228.9,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(10)-U1(s=5)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 90,
+        "m_ineq": 455,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-3, nnz=71)",
+        "time_ms": 220.1,
+        "mode": "V3-ClauseSparse"
+      },
+      {
+        "name": "Diamond(10)-U1(s=5)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 175,
+        "m_ineq": 1000,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-7/2, nnz=90)",
+        "time_ms": 2309.8,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(10)-U2(s=6)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 175,
+        "m_ineq": 1000,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-11/5, nnz=90)",
+        "time_ms": 2221.3,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(10)-U3(s=8)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 175,
+        "m_ineq": 1000,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "[0.4000,0.4000]",
+        "cert": "Slab x1 in [2/5, 2/5]",
+        "time_ms": 4533.6,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(10)-U4(s=10)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 175,
+        "m_ineq": 1000,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-79/18, nnz=101)",
+        "time_ms": 1817.8,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(10)-U5(s=11)",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 175,
+        "m_ineq": 1000,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "[0.5000,0.5000]",
+        "cert": "Slab x1 in [1/2, 1/2]",
+        "time_ms": 4266.7,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(10)-S1(s=1)",
+        "expected": "SAT",
+        "n": 10,
+        "N": 175,
+        "m_ineq": 1000,
+        "status": "FEASIBLE",
+        "x_min_w": 0.5854,
+        "interval": "[0.0000,0.5854] (x4)",
+        "cert": "NONE",
+        "time_ms": 14983.0,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(10)-S2(s=2)",
+        "expected": "SAT",
+        "n": 10,
+        "N": 175,
+        "m_ineq": 1000,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[1.0000,1.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 14835.2,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(12)-U1(s=2)",
+        "expected": "UNSAT",
+        "n": 12,
+        "N": 122,
+        "m_ineq": 598,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.6333,
+        "interval": "[0.1667,0.8000]",
+        "cert": "Slab x1 in [1/6, 4/5]",
+        "time_ms": 603.3,
+        "mode": "V3-ClauseSparse"
+      },
+      {
+        "name": "Diamond(12)-U1(s=2)",
+        "expected": "UNSAT",
+        "n": 12,
+        "N": 298,
+        "m_ineq": 1808,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-3/4, nnz=103)",
+        "time_ms": 13267.7,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(12)-U2(s=4)",
+        "expected": "UNSAT",
+        "n": 12,
+        "N": 298,
+        "m_ineq": 1808,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.45,
+        "interval": "[0.3000,0.7500]",
+        "cert": "Slab x1 in [3/10, 3/4]",
+        "time_ms": 30595.5,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(12)-U3(s=7)",
+        "expected": "UNSAT",
+        "n": 12,
+        "N": 298,
+        "m_ineq": 1808,
+        "status": "LP-UNSAT",
+        "x_min_w": 0.0,
+        "interval": "EMPTY",
+        "cert": "Farkas(margin=-22/9, nnz=110)",
+        "time_ms": 13198.5,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(12)-S1(s=1)",
+        "expected": "SAT",
+        "n": 12,
+        "N": 298,
+        "m_ineq": 1808,
+        "status": "FEASIBLE",
+        "x_min_w": 1.0,
+        "interval": "[0.0000,1.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 34880.4,
+        "mode": "V3-Full (SA-3)"
+      },
+      {
+        "name": "Diamond(14)-U1(s=1)",
+        "expected": "UNSAT",
+        "n": 14,
+        "N": 158,
+        "m_ineq": 753,
+        "status": "FEASIBLE",
+        "x_min_w": 0.9286,
+        "interval": "[0.0714,1.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 4684.9,
+        "mode": "V3-ClauseSparse"
+      },
+      {
+        "name": "Diamond(16)-U1(s=1)",
+        "expected": "UNSAT",
+        "n": 16,
+        "N": 197,
+        "m_ineq": 912,
+        "status": "SLAB-UNSAT",
+        "x_min_w": 0.8859,
+        "interval": "[0.1000,0.9859]",
+        "cert": "Slab x2 in [1/10, 70/71]",
+        "time_ms": 4787.3,
+        "mode": "V3-ClauseSparse"
+      },
+      {
+        "name": "Grotzsch M4",
+        "expected": "UNSAT",
+        "n": 33,
+        "N": 138,
+        "m_ineq": 2470,
+        "status": "FEASIBLE",
+        "x_min_w": 1.0,
+        "interval": "[0.0000,1.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 69670.6,
+        "mode": "3COL-V2+C5"
+      },
+      {
+        "name": "Grotzsch M4 (sym-e)",
+        "expected": "UNSAT",
+        "n": 33,
+        "N": 138,
+        "m_ineq": 2472,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[1.0000,1.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 55992.2,
+        "mode": "3COL-V2+C5+Sym"
+      },
+      {
+        "name": "Grotzsch M4 (sym-e)",
+        "expected": "UNSAT",
+        "n": 33,
+        "N": 258,
+        "m_ineq": 3312,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[1.0000,1.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 256019.6,
+        "mode": "3COL-V3+C5+Sym"
+      },
+      {
+        "name": "Grotzsch M4-e (sym-e)",
+        "expected": "SAT",
+        "n": 33,
+        "N": 270,
+        "m_ineq": 3357,
+        "status": "FEASIBLE",
+        "x_min_w": 0.0,
+        "interval": "[1.0000,1.0000] (x1)",
+        "cert": "NONE",
+        "time_ms": 107288.7,
+        "mode": "3COL-V3+C5+Sym"
+      }
+    ]
+  },
+  "part2_polymorphisms": {
+    "wnu_relations": [
+      {
+        "name": "2-COL / 2DM (NEQ_2)",
+        "domain": 2,
+        "WNU2": {
+          "total_ops": 2,
+          "valid_ops": 0,
+          "has_wnu": false,
+          "min_viol_rate": 0.5,
+          "best_op": "AND"
+        },
+        "WNU3": {
+          "total_ops": 4,
+          "valid_ops": 2,
+          "has_wnu": true,
+          "min_viol_rate": 0.0,
+          "best_op": "MAJ3"
+        },
+        "WNU4": {
+          "total_ops": 256,
+          "valid_ops": 16,
+          "has_wnu": true,
+          "min_viol_rate": 0.0,
+          "best_op": "WNU4(0,1,...)"
+        }
+      },
+      {
+        "name": "3-COL (NEQ_3: Grotzsch/K4)",
+        "domain": 3,
+        "WNU2": {
+          "total_ops": 27,
+          "valid_ops": 0,
+          "has_wnu": false,
+          "min_viol_rate": 0.166667
+        },
+        "WNU3": {
+          "total_ops": 531441,
+          "valid_ops": 0,
+          "has_wnu": false,
+          "min_viol_rate": 0.111111,
+          "exact_min_viols": "24/216"
+        },
+        "WNU4": {
+          "has_wnu": false,
+          "quotient_nodes": 63,
+          "quotient_edges": 534,
+          "cdcl_status": "UNSAT"
+        }
+      },
+      {
+        "name": "3DM / 1-in-3 SAT (R_1/3)",
+        "domain": 2,
+        "WNU2": {
+          "total_ops": 2,
+          "valid_ops": 0,
+          "has_wnu": false,
+          "min_viol_rate": 0.666667,
+          "best_op": "AND"
+        },
+        "WNU3": {
+          "total_ops": 4,
+          "valid_ops": 0,
+          "has_wnu": false,
+          "min_viol_rate": 0.222222,
+          "best_op": "MAJ3"
+        },
+        "WNU4": {
+          "total_ops": 256,
+          "valid_ops": 0,
+          "has_wnu": false,
+          "min_viol_rate": 0.222222,
+          "best_op": "WNU4(0,1,...)"
+        }
+      },
+      {
+        "name": "3-XOR (Tseitin)",
+        "domain": 2,
+        "WNU2": {
+          "total_ops": 2,
+          "valid_ops": 0,
+          "has_wnu": false,
+          "min_viol_rate": 0.375,
+          "best_op": "AND"
+        },
+        "WNU3": {
+          "total_ops": 4,
+          "valid_ops": 1,
+          "has_wnu": true,
+          "min_viol_rate": 0.0,
+          "best_op": "XOR3"
+        },
+        "WNU4": {
+          "total_ops": 256,
+          "valid_ops": 0,
+          "has_wnu": false,
+          "min_viol_rate": 0.164062,
+          "best_op": "WNU4(0,0,...)"
+        }
+      },
+      {
+        "name": "3-Horn (!x v !y v z)",
+        "domain": 2,
+        "WNU2": {
+          "total_ops": 2,
+          "valid_ops": 1,
+          "has_wnu": true,
+          "min_viol_rate": 0.0,
+          "best_op": "AND"
+        },
+        "WNU3": {
+          "total_ops": 4,
+          "valid_ops": 1,
+          "has_wnu": true,
+          "min_viol_rate": 0.0,
+          "best_op": "AND3"
+        },
+        "WNU4": {
+          "total_ops": 256,
+          "valid_ops": 1,
+          "has_wnu": true,
+          "min_viol_rate": 0.0,
+          "best_op": "WNU4(0,0,...)"
+        }
+      },
+      {
+        "name": "3-SAT (all 8 polarities)",
+        "domain": 2,
+        "WNU2": {
+          "total_ops": 2,
+          "valid_ops": 0,
+          "has_wnu": false,
+          "min_viol_rate": 0.045918,
+          "best_op": "AND"
+        },
+        "WNU3": {
+          "total_ops": 4,
+          "valid_ops": 0,
+          "has_wnu": false,
+          "min_viol_rate": 0.017493,
+          "best_op": "MAJ3"
+        },
+        "WNU4": {
+          "total_ops": 256,
+          "valid_ops": 0,
+          "has_wnu": false,
+          "min_viol_rate": 0.014994,
+          "best_op": "WNU4(0,1,...)"
+        }
+      }
+    ],
+    "benchmarks": [
+      {
+        "name": "Tseitin(K4) UNSAT",
+        "n": 6,
+        "m": 16,
+        "dist_cl": {
+          "0-val": 0.0625,
+          "1-val": 0.1875,
+          "Horn": 0.625,
+          "DHorn": 0.375,
+          "RenHorn": 0.375,
+          "2-SAT": 1.0,
+          "Affine": 0.0
+        },
+        "rh_tag": "EXACT(2^n)",
+        "viol_rates": {
+          "c0": 0.25,
+          "c1": 0.75,
+          "AND": 0.375,
+          "OR": 0.375,
+          "MAJ3": 0.375,
+          "XOR3": 0.0
+        },
+        "backdoor_frac": {
+          "Horn": 0.6667,
+          "RenHorn": 0.6667,
+          "2-SAT": 0.3333,
+          "Affine": 0.0
+        },
+        "backdoor_abs": {
+          "Horn": "4/6(EXACT)",
+          "RenHorn": "4/6(EXACT(z*))",
+          "2-SAT": "2/6(EXACT)",
+          "Affine": "0/6(EXACT(0))"
+        },
+        "nearest_cl": "Affine(0.000)",
+        "nearest_bd": "Affine(0.000)",
+        "nearest_bd_val": 0.0,
+        "pol_sym": 0.625,
+        "equidist_bd": 0.0
+      },
+      {
+        "name": "Tseitin(10) UNSAT",
+        "n": 15,
+        "m": 40,
+        "dist_cl": {
+          "0-val": 0.175,
+          "1-val": 0.075,
+          "Horn": 0.4,
+          "DHorn": 0.6,
+          "RenHorn": 0.3,
+          "2-SAT": 1.0,
+          "Affine": 0.0
+        },
+        "rh_tag": "EXACT(2^n)",
+        "viol_rates": {
+          "c0": 0.7,
+          "c1": 0.3,
+          "AND": 0.375,
+          "OR": 0.375,
+          "MAJ3": 0.375,
+          "XOR3": 0.0
+        },
+        "backdoor_frac": {
+          "Horn": 0.6667,
+          "RenHorn": 0.6667,
+          "2-SAT": 0.3333,
+          "Affine": 0.0
+        },
+        "backdoor_abs": {
+          "Horn": "10/15(EXACT)",
+          "RenHorn": "10/15(EXACT(z*))",
+          "2-SAT": "5/15(EXACT)",
+          "Affine": "0/15(EXACT(0))"
+        },
+        "nearest_cl": "Affine(0.000)",
+        "nearest_bd": "Affine(0.000)",
+        "nearest_bd_val": 0.0,
+        "pol_sym": 0.7,
+        "equidist_bd": 0.0
+      },
+      {
+        "name": "Tseitin(20) UNSAT",
+        "n": 30,
+        "m": 80,
+        "dist_cl": {
+          "0-val": 0.1625,
+          "1-val": 0.0875,
+          "Horn": 0.425,
+          "DHorn": 0.575,
+          "RenHorn": 0.275,
+          "2-SAT": 1.0,
+          "Affine": 0.0
+        },
+        "rh_tag": "UB(Tabu24)",
+        "viol_rates": {
+          "c0": 0.65,
+          "c1": 0.35,
+          "AND": 0.375,
+          "OR": 0.375,
+          "MAJ3": 0.375,
+          "XOR3": 0.0
+        },
+        "backdoor_frac": {
+          "Horn": 0.7,
+          "RenHorn": 0.7,
+          "2-SAT": 0.4,
+          "Affine": 0.0
+        },
+        "backdoor_abs": {
+          "Horn": "21/30(UB(Greedy))",
+          "RenHorn": "21/30(UB(Greedy)(z*))",
+          "2-SAT": "12/30(UB(Greedy))",
+          "Affine": "0/30(EXACT(0))"
+        },
+        "nearest_cl": "Affine(0.000)",
+        "nearest_bd": "Affine(0.000)",
+        "nearest_bd_val": 0.0,
+        "pol_sym": 0.775,
+        "equidist_bd": 0.0
+      },
+      {
+        "name": "PHP_4 (5->4)",
+        "n": 20,
+        "m": 45,
+        "dist_cl": {
+          "0-val": 0.1111,
+          "1-val": 0.8889,
+          "Horn": 0.1111,
+          "DHorn": 0.8889,
+          "RenHorn": 0.0889,
+          "2-SAT": 0.1111,
+          "Affine": 1.0
+        },
+        "rh_tag": "UB(Tabu24)",
+        "viol_rates": {
+          "c0": 0.11111,
+          "c1": 0.88889,
+          "AND": 0.02469,
+          "OR": 0.19753,
+          "MAJ3": 0.00198,
+          "XOR3": 0.20444
+        },
+        "backdoor_frac": {
+          "Horn": 0.75,
+          "RenHorn": 0.55,
+          "2-SAT": 0.5,
+          "Affine": 0.8
+        },
+        "backdoor_abs": {
+          "Horn": "15/20(UB(Greedy))",
+          "RenHorn": "11/20(UB(Greedy)(z*))",
+          "2-SAT": "10/20(UB(Greedy))",
+          "Affine": "16/20(UB(Greedy))"
+        },
+        "nearest_cl": "RenHorn(0.089)",
+        "nearest_bd": "2-SAT(0.500)",
+        "nearest_bd_val": 0.5,
+        "pol_sym": 0.0,
+        "equidist_bd": 0.625
+      },
+      {
+        "name": "PHP_5 (6->5)",
+        "n": 30,
+        "m": 81,
+        "dist_cl": {
+          "0-val": 0.0741,
+          "1-val": 0.9259,
+          "Horn": 0.0741,
+          "DHorn": 0.9259,
+          "RenHorn": 0.0617,
+          "2-SAT": 0.0741,
+          "Affine": 1.0
+        },
+        "rh_tag": "UB(Tabu24)",
+        "viol_rates": {
+          "c0": 0.07407,
+          "c1": 0.92593,
+          "AND": 0.01387,
+          "OR": 0.20576,
+          "MAJ3": 0.00097,
+          "XOR3": 0.20807
+        },
+        "backdoor_frac": {
+          "Horn": 0.8,
+          "RenHorn": 0.6667,
+          "2-SAT": 0.6,
+          "Affine": 0.8333
+        },
+        "backdoor_abs": {
+          "Horn": "24/30(UB(Greedy))",
+          "RenHorn": "20/30(UB(Greedy)(z*))",
+          "2-SAT": "18/30(UB(Greedy))",
+          "Affine": "25/30(UB(Greedy))"
+        },
+        "nearest_cl": "RenHorn(0.062)",
+        "nearest_bd": "2-SAT(0.600)",
+        "nearest_bd_val": 0.6,
+        "pol_sym": 0.0,
+        "equidist_bd": 0.72
+      },
+      {
+        "name": "T(8) o_4 AND_3",
+        "n": 20,
+        "m": 64,
+        "dist_cl": {
+          "0-val": 0.2344,
+          "1-val": 0.0469,
+          "Horn": 0.5625,
+          "DHorn": 0.4844,
+          "RenHorn": 0.2969,
+          "2-SAT": 1.0,
+          "Affine": 1.0
+        },
+        "rh_tag": "UB(Tabu24)",
+        "viol_rates": {
+          "c0": 0.46875,
+          "c1": 0.09375,
+          "AND": 0.16167,
+          "OR": 0.06194,
+          "MAJ3": 0.04822,
+          "XOR3": 0.18222
+        },
+        "backdoor_frac": {
+          "Horn": 0.4,
+          "RenHorn": 0.4,
+          "2-SAT": 0.6,
+          "Affine": 0.8
+        },
+        "backdoor_abs": {
+          "Horn": "8/20(UB(Greedy))",
+          "RenHorn": "8/20(UB(LewisDel))",
+          "2-SAT": "12/20(UB(Greedy))",
+          "Affine": "16/20(UB(Greedy))"
+        },
+        "nearest_cl": "RenHorn(0.297)",
+        "nearest_bd": "RenHorn(0.400)",
+        "nearest_bd_val": 0.4,
+        "pol_sym": 0.7344,
+        "equidist_bd": 0.5
+      },
+      {
+        "name": "T(12) o_6 AND_3",
+        "n": 30,
+        "m": 96,
+        "dist_cl": {
+          "0-val": 0.2812,
+          "1-val": 0.0312,
+          "Horn": 0.5,
+          "DHorn": 0.5312,
+          "RenHorn": 0.2812,
+          "2-SAT": 1.0,
+          "Affine": 1.0
+        },
+        "rh_tag": "UB(Tabu24)",
+        "viol_rates": {
+          "c0": 0.5625,
+          "c1": 0.0625,
+          "AND": 0.17722,
+          "OR": 0.06444,
+          "MAJ3": 0.04822,
+          "XOR3": 0.18222
+        },
+        "backdoor_frac": {
+          "Horn": 0.4,
+          "RenHorn": 0.4,
+          "2-SAT": 0.6,
+          "Affine": 0.8
+        },
+        "backdoor_abs": {
+          "Horn": "12/30(UB(Greedy))",
+          "RenHorn": "12/30(UB(LewisDel))",
+          "2-SAT": "18/30(UB(Greedy))",
+          "Affine": "24/30(UB(Greedy))"
+        },
+        "nearest_cl": "RenHorn(0.281)",
+        "nearest_bd": "RenHorn(0.400)",
+        "nearest_bd_val": 0.4,
+        "pol_sym": 0.7188,
+        "equidist_bd": 0.5
+      },
+      {
+        "name": "T(20) o_30 AND_3",
+        "n": 90,
+        "m": 664,
+        "dist_cl": {
+          "0-val": 0.5286,
+          "1-val": 0.0105,
+          "Horn": 0.8133,
+          "DHorn": 0.4714,
+          "RenHorn": 0.2816,
+          "2-SAT": 1.0,
+          "Affine": 1.0
+        },
+        "rh_tag": "UB(Tabu24)",
+        "viol_rates": {
+          "c0": 0.52861,
+          "c1": 0.01054,
+          "AND": 0.13005,
+          "OR": 0.01088,
+          "MAJ3": 0.01387,
+          "XOR3": 0.07501
+        },
+        "backdoor_frac": {
+          "Horn": 0.7,
+          "RenHorn": 0.7444,
+          "2-SAT": 0.7889,
+          "Affine": 0.9
+        },
+        "backdoor_abs": {
+          "Horn": "63/90(UB(Greedy))",
+          "RenHorn": "67/90(UB(Greedy)(z*))",
+          "2-SAT": "71/90(UB(Greedy))",
+          "Affine": "81/90(UB(Greedy))"
+        },
+        "nearest_cl": "RenHorn(0.282)",
+        "nearest_bd": "RenHorn(0.744)",
+        "nearest_bd_val": 0.7444,
+        "pol_sym": 0.1401,
+        "equidist_bd": 0.8272
+      },
+      {
+        "name": "K4 3-COL UNSAT",
+        "n": 12,
+        "m": 34,
+        "dist_cl": {
+          "0-val": 0.1176,
+          "1-val": 0.8824,
+          "Horn": 0.1176,
+          "DHorn": 0.8824,
+          "RenHorn": 0.1176,
+          "2-SAT": 0.1176,
+          "Affine": 1.0
+        },
+        "rh_tag": "EXACT(2^n)",
+        "viol_rates": {
+          "c0": 0.11765,
+          "c1": 0.88235,
+          "AND": 0.02881,
+          "OR": 0.19608,
+          "MAJ3": 0.00206,
+          "XOR3": 0.21048
+        },
+        "backdoor_frac": {
+          "Horn": 0.6667,
+          "RenHorn": 0.4167,
+          "2-SAT": 0.3333,
+          "Affine": 0.75
+        },
+        "backdoor_abs": {
+          "Horn": "8/12(EXACT)",
+          "RenHorn": "5/12(UB(LewisDel))",
+          "2-SAT": "4/12(EXACT)",
+          "Affine": "9/12(EXACT)"
+        },
+        "nearest_cl": "RenHorn(0.118)",
+        "nearest_bd": "2-SAT(0.333)",
+        "nearest_bd_val": 0.3333,
+        "pol_sym": 0.0,
+        "equidist_bd": 0.4444
+      },
+      {
+        "name": "Grotzsch M4 UNSAT",
+        "n": 33,
+        "m": 104,
+        "dist_cl": {
+          "0-val": 0.1058,
+          "1-val": 0.8942,
+          "Horn": 0.1058,
+          "DHorn": 0.8942,
+          "RenHorn": 0.1058,
+          "2-SAT": 0.1058,
+          "Affine": 1.0
+        },
+        "rh_tag": "UB(Tabu24)",
+        "viol_rates": {
+          "c0": 0.10577,
+          "c1": 0.89423,
+          "AND": 0.0259,
+          "OR": 0.19872,
+          "MAJ3": 0.00185,
+          "XOR3": 0.21167
+        },
+        "backdoor_frac": {
+          "Horn": 0.6667,
+          "RenHorn": 0.3636,
+          "2-SAT": 0.3333,
+          "Affine": 0.697
+        },
+        "backdoor_abs": {
+          "Horn": "22/33(UB(Greedy))",
+          "RenHorn": "12/33(UB(LewisDel))",
+          "2-SAT": "11/33(UB(Greedy))",
+          "Affine": "23/33(UB(Greedy))"
+        },
+        "nearest_cl": "RenHorn(0.106)",
+        "nearest_bd": "2-SAT(0.333)",
+        "nearest_bd_val": 0.3333,
+        "pol_sym": 0.0,
+        "equidist_bd": 0.4783
+      },
+      {
+        "name": "PC3-MUS (10,19)",
+        "n": 10,
+        "m": 19,
+        "dist_cl": {
+          "0-val": 0.2105,
+          "1-val": 0.2105,
+          "Horn": 0.5263,
+          "DHorn": 0.4737,
+          "RenHorn": 0.2632,
+          "2-SAT": 1.0,
+          "Affine": 1.0
+        },
+        "rh_tag": "EXACT(2^n)",
+        "viol_rates": {
+          "c0": 0.21053,
+          "c1": 0.26316,
+          "AND": 0.06815,
+          "OR": 0.07865,
+          "MAJ3": 0.0215,
+          "XOR3": 0.13295
+        },
+        "backdoor_frac": {
+          "Horn": 0.6,
+          "RenHorn": 0.4,
+          "2-SAT": 0.4,
+          "Affine": 0.7
+        },
+        "backdoor_abs": {
+          "Horn": "6/10(EXACT)",
+          "RenHorn": "4/10(UB(LewisDel))",
+          "2-SAT": "4/10(EXACT)",
+          "Affine": "7/10(EXACT)"
+        },
+        "nearest_cl": "RenHorn(0.263)",
+        "nearest_bd": "RenHorn(0.400)",
+        "nearest_bd_val": 0.4,
+        "pol_sym": 0.9474,
+        "equidist_bd": 0.5714
+      },
+      {
+        "name": "Mini-SPN 8b 2R KeyRec",
+        "n": 104,
+        "m": 448,
+        "dist_cl": {
+          "0-val": 0.1741,
+          "1-val": 0.1295,
+          "Horn": 0.6429,
+          "DHorn": 0.5357,
+          "RenHorn": 0.346,
+          "2-SAT": 0.9286,
+          "Affine": 0.5
+        },
+        "rh_tag": "UB(Tabu24)",
+        "viol_rates": {
+          "c0": 0.33482,
+          "c1": 0.29018,
+          "AND": 0.18843,
+          "OR": 0.17448,
+          "MAJ3": 0.17182,
+          "XOR3": 0.03916
+        },
+        "backdoor_frac": {
+          "Horn": 0.6154,
+          "RenHorn": 0.5577,
+          "2-SAT": 0.4519,
+          "Affine": 0.5385
+        },
+        "backdoor_abs": {
+          "Horn": "64/104(UB(Greedy))",
+          "RenHorn": "58/104(UB(Greedy)(z*))",
+          "2-SAT": "47/104(UB(Greedy))",
+          "Affine": "56/104(UB(Greedy))"
+        },
+        "nearest_cl": "RenHorn(0.346)",
+        "nearest_bd": "2-SAT(0.452)",
+        "nearest_bd_val": 0.4519,
+        "pol_sym": 0.8482,
+        "equidist_bd": 0.8103
+      },
+      {
+        "name": "Mini-SPN 8b 2R ImpDiff",
+        "n": 104,
+        "m": 448,
+        "dist_cl": {
+          "0-val": 0.1473,
+          "1-val": 0.0938,
+          "Horn": 0.6473,
+          "DHorn": 0.5402,
+          "RenHorn": 0.3438,
+          "2-SAT": 0.9286,
+          "Affine": 0.5
+        },
+        "rh_tag": "UB(Tabu24)",
+        "viol_rates": {
+          "c0": 0.3125,
+          "c1": 0.25893,
+          "AND": 0.19289,
+          "OR": 0.17895,
+          "MAJ3": 0.17182,
+          "XOR3": 0.03916
+        },
+        "backdoor_frac": {
+          "Horn": 0.6346,
+          "RenHorn": 0.5769,
+          "2-SAT": 0.4519,
+          "Affine": 0.5385
+        },
+        "backdoor_abs": {
+          "Horn": "66/104(UB(Greedy))",
+          "RenHorn": "60/104(UB(Greedy)(z*))",
+          "2-SAT": "47/104(UB(Greedy))",
+          "Affine": "56/104(UB(Greedy))"
+        },
+        "nearest_cl": "RenHorn(0.344)",
+        "nearest_bd": "2-SAT(0.452)",
+        "nearest_bd_val": 0.4519,
+        "pol_sym": 0.8393,
+        "equidist_bd": 0.7833
+      },
+      {
+        "name": "Mini-SPN 12b 4R KeyRec",
+        "n": 252,
+        "m": 1200,
+        "dist_cl": {
+          "0-val": 0.1625,
+          "1-val": 0.1175,
+          "Horn": 0.7033,
+          "DHorn": 0.5367,
+          "RenHorn": 0.3817,
+          "2-SAT": 0.96,
+          "Affine": 0.56
+        },
+        "rh_tag": "UB(Tabu24)",
+        "viol_rates": {
+          "c0": 0.2775,
+          "c1": 0.3025,
+          "AND": 0.18104,
+          "OR": 0.16542,
+          "MAJ3": 0.16244,
+          "XOR3": 0.04386
+        },
+        "backdoor_frac": {
+          "Horn": 0.7143,
+          "RenHorn": 0.6111,
+          "2-SAT": 0.5159,
+          "Affine": 0.6667
+        },
+        "backdoor_abs": {
+          "Horn": "180/252(UB(Greedy))",
+          "RenHorn": "154/252(UB(Greedy)(z*))",
+          "2-SAT": "130/252(UB(Greedy))",
+          "Affine": "168/252(UB(Greedy))"
+        },
+        "nearest_cl": "RenHorn(0.382)",
+        "nearest_bd": "2-SAT(0.516)",
+        "nearest_bd_val": 0.5159,
+        "pol_sym": 0.7883,
+        "equidist_bd": 0.7738
+      },
+      {
+        "name": "Wallace 16b (64507)",
+        "n": 353,
+        "m": 1799,
+        "dist_cl": {
+          "0-val": 0.0089,
+          "1-val": 0.0094,
+          "Horn": 0.3919,
+          "DHorn": 0.453,
+          "RenHorn": 0.3847,
+          "2-SAT": 0.8449,
+          "Affine": 0.5381
+        },
+        "rh_tag": "UB(Tabu24)",
+        "viol_rates": {
+          "c0": 0.00889,
+          "c1": 0.02279,
+          "AND": 0.18648,
+          "OR": 0.1893,
+          "MAJ3": 0.18765,
+          "XOR3": 0.11223
+        },
+        "backdoor_frac": {
+          "Horn": 0.7139,
+          "RenHorn": 0.7224,
+          "2-SAT": 0.5212,
+          "Affine": 0.6742
+        },
+        "backdoor_abs": {
+          "Horn": "252/353(UB(Greedy))",
+          "RenHorn": "255/353(UB(Greedy)(z*))",
+          "2-SAT": "184/353(UB(Greedy))",
+          "Affine": "238/353(UB(Greedy))"
+        },
+        "nearest_cl": "RenHorn(0.385)",
+        "nearest_bd": "2-SAT(0.521)",
+        "nearest_bd_val": 0.5212,
+        "pol_sym": 0.9383,
+        "equidist_bd": 0.7216
+      },
+      {
+        "name": "Wallace 16b (65521)",
+        "n": 353,
+        "m": 1799,
+        "dist_cl": {
+          "0-val": 0.0083,
+          "1-val": 0.01,
+          "Horn": 0.3919,
+          "DHorn": 0.453,
+          "RenHorn": 0.3847,
+          "2-SAT": 0.8449,
+          "Affine": 0.5381
+        },
+        "rh_tag": "UB(Tabu24)",
+        "viol_rates": {
+          "c0": 0.00834,
+          "c1": 0.02335,
+          "AND": 0.18648,
+          "OR": 0.1893,
+          "MAJ3": 0.18765,
+          "XOR3": 0.11223
+        },
+        "backdoor_frac": {
+          "Horn": 0.7139,
+          "RenHorn": 0.7224,
+          "2-SAT": 0.5212,
+          "Affine": 0.6742
+        },
+        "backdoor_abs": {
+          "Horn": "252/353(UB(Greedy))",
+          "RenHorn": "255/353(UB(Greedy)(z*))",
+          "2-SAT": "184/353(UB(Greedy))",
+          "Affine": "238/353(UB(Greedy))"
+        },
+        "nearest_cl": "RenHorn(0.385)",
+        "nearest_bd": "2-SAT(0.521)",
+        "nearest_bd_val": 0.5212,
+        "pol_sym": 0.9372,
+        "equidist_bd": 0.7216
+      }
+    ],
+    "diamond_scaling": [
+      {
+        "name": "Diamond-3SAT (n=12, k=4)",
+        "n": 12,
+        "m": 48,
+        "dist_cl": {
+          "0-val": 0.1198,
+          "1-val": 0.1198,
+          "Horn": 0.5,
+          "DHorn": 0.5,
+          "RenHorn": 0.3698,
+          "2-SAT": 0.9896,
+          "Affine": 1.0
+        },
+        "backdoor_frac": {
+          "Horn": 0.6459,
+          "RenHorn": 0.6459,
+          "2-SAT": 0.5416,
+          "Affine": 0.8333
+        },
+        "viol_rates": {
+          "c0": 0.13021,
+          "c1": 0.13542,
+          "AND": 0.0516,
+          "OR": 0.05169,
+          "MAJ3": 0.02088,
+          "XOR3": 0.13284
+        },
+        "nearest_cl": "RenHorn(0.370)",
+        "nearest_bd": "2-SAT(0.542)",
+        "nearest_bd_val": 0.5416,
+        "pol_sym": 0.9062,
+        "equidist_bd": 0.65,
+        "instances": [
+          {
+            "name": "Diamond(12)-S1",
+            "n": 12,
+            "m": 48,
+            "dist_cl": {
+              "0-val": 0.125,
+              "1-val": 0.0625,
+              "Horn": 0.4375,
+              "DHorn": 0.5625,
+              "RenHorn": 0.3542,
+              "2-SAT": 1.0,
+              "Affine": 1.0
+            },
+            "rh_tag": "EXACT(2^n)",
+            "viol_rates": {
+              "c0": 0.14583,
+              "c1": 0.0625,
+              "AND": 0.04984,
+              "OR": 0.03718,
+              "MAJ3": 0.01908,
+              "XOR3": 0.12661
+            },
+            "backdoor_frac": {
+              "Horn": 0.6667,
+              "RenHorn": 0.5833,
+              "2-SAT": 0.5833,
+              "Affine": 0.8333
+            },
+            "backdoor_abs": {
+              "Horn": "8/12(EXACT)",
+              "RenHorn": "7/12(EXACT(z*))",
+              "2-SAT": "7/12(EXACT)",
+              "Affine": "10/12(EXACT)"
+            },
+            "nearest_cl": "RenHorn(0.354)",
+            "nearest_bd": "RenHorn(0.583)",
+            "nearest_bd_val": 0.5833,
+            "pol_sym": 0.8125,
+            "equidist_bd": 0.7
+          },
+          {
+            "name": "Diamond(12)-U1",
+            "n": 12,
+            "m": 48,
+            "dist_cl": {
+              "0-val": 0.1042,
+              "1-val": 0.1042,
+              "Horn": 0.5,
+              "DHorn": 0.5,
+              "RenHorn": 0.375,
+              "2-SAT": 0.9583,
+              "Affine": 1.0
+            },
+            "rh_tag": "EXACT(2^n)",
+            "viol_rates": {
+              "c0": 0.10417,
+              "c1": 0.125,
+              "AND": 0.04606,
+              "OR": 0.04937,
+              "MAJ3": 0.02152,
+              "XOR3": 0.13908
+            },
+            "backdoor_frac": {
+              "Horn": 0.5833,
+              "RenHorn": 0.6667,
+              "2-SAT": 0.5,
+              "Affine": 0.8333
+            },
+            "backdoor_abs": {
+              "Horn": "7/12(EXACT)",
+              "RenHorn": "8/12(EXACT(z*))",
+              "2-SAT": "6/12(EXACT)",
+              "Affine": "10/12(EXACT)"
+            },
+            "nearest_cl": "RenHorn(0.375)",
+            "nearest_bd": "2-SAT(0.500)",
+            "nearest_bd_val": 0.5,
+            "pol_sym": 1.0,
+            "equidist_bd": 0.6
+          },
+          {
+            "name": "Diamond(12)-U2",
+            "n": 12,
+            "m": 48,
+            "dist_cl": {
+              "0-val": 0.1458,
+              "1-val": 0.1458,
+              "Horn": 0.5,
+              "DHorn": 0.5,
+              "RenHorn": 0.375,
+              "2-SAT": 1.0,
+              "Affine": 1.0
+            },
+            "rh_tag": "EXACT(2^n)",
+            "viol_rates": {
+              "c0": 0.16667,
+              "c1": 0.1875,
+              "AND": 0.06628,
+              "OR": 0.06836,
+              "MAJ3": 0.02542,
+              "XOR3": 0.14324
+            },
+            "backdoor_frac": {
+              "Horn": 0.6667,
+              "RenHorn": 0.6667,
+              "2-SAT": 0.5,
+              "Affine": 0.8333
+            },
+            "backdoor_abs": {
+              "Horn": "8/12(EXACT)",
+              "RenHorn": "8/12(EXACT(z*))",
+              "2-SAT": "6/12(EXACT)",
+              "Affine": "10/12(EXACT)"
+            },
+            "nearest_cl": "RenHorn(0.375)",
+            "nearest_bd": "2-SAT(0.500)",
+            "nearest_bd_val": 0.5,
+            "pol_sym": 1.0,
+            "equidist_bd": 0.6
+          },
+          {
+            "name": "Diamond(12)-U3",
+            "n": 12,
+            "m": 48,
+            "dist_cl": {
+              "0-val": 0.1042,
+              "1-val": 0.1667,
+              "Horn": 0.5625,
+              "DHorn": 0.4375,
+              "RenHorn": 0.375,
+              "2-SAT": 1.0,
+              "Affine": 1.0
+            },
+            "rh_tag": "EXACT(2^n)",
+            "viol_rates": {
+              "c0": 0.10417,
+              "c1": 0.16667,
+              "AND": 0.04422,
+              "OR": 0.05187,
+              "MAJ3": 0.01749,
+              "XOR3": 0.12245
+            },
+            "backdoor_frac": {
+              "Horn": 0.6667,
+              "RenHorn": 0.6667,
+              "2-SAT": 0.5833,
+              "Affine": 0.8333
+            },
+            "backdoor_abs": {
+              "Horn": "8/12(EXACT)",
+              "RenHorn": "8/12(EXACT(z*))",
+              "2-SAT": "7/12(EXACT)",
+              "Affine": "10/12(EXACT)"
+            },
+            "nearest_cl": "RenHorn(0.375)",
+            "nearest_bd": "2-SAT(0.583)",
+            "nearest_bd_val": 0.5833,
+            "pol_sym": 0.8125,
+            "equidist_bd": 0.7
+          }
+        ]
+      },
+      {
+        "name": "Diamond-3SAT (n=20, k=4)",
+        "n": 20,
+        "m": 80,
+        "dist_cl": {
+          "0-val": 0.1156,
+          "1-val": 0.1125,
+          "Horn": 0.4969,
+          "DHorn": 0.5031,
+          "RenHorn": 0.3688,
+          "2-SAT": 0.9875,
+          "Affine": 1.0
+        },
+        "backdoor_frac": {
+          "Horn": 0.6625,
+          "RenHorn": 0.6375,
+          "2-SAT": 0.5625,
+          "Affine": 0.8375
+        },
+        "viol_rates": {
+          "c0": 0.11875,
+          "c1": 0.12188,
+          "AND": 0.04553,
+          "OR": 0.04646,
+          "MAJ3": 0.01851,
+          "XOR3": 0.12774
+        },
+        "nearest_cl": "RenHorn(0.369)",
+        "nearest_bd": "2-SAT(0.562)",
+        "nearest_bd_val": 0.5625,
+        "pol_sym": 0.8969,
+        "equidist_bd": 0.671,
+        "instances": [
+          {
+            "name": "Diamond(20)-U1",
+            "n": 20,
+            "m": 80,
+            "dist_cl": {
+              "0-val": 0.1125,
+              "1-val": 0.0875,
+              "Horn": 0.475,
+              "DHorn": 0.525,
+              "RenHorn": 0.3625,
+              "2-SAT": 1.0,
+              "Affine": 1.0
+            },
+            "rh_tag": "UB(Tabu24)",
+            "viol_rates": {
+              "c0": 0.1125,
+              "c1": 0.1,
+              "AND": 0.04323,
+              "OR": 0.04317,
+              "MAJ3": 0.01844,
+              "XOR3": 0.12494
+            },
+            "backdoor_frac": {
+              "Horn": 0.65,
+              "RenHorn": 0.7,
+              "2-SAT": 0.6,
+              "Affine": 0.85
+            },
+            "backdoor_abs": {
+              "Horn": "13/20(UB(Greedy))",
+              "RenHorn": "14/20(UB(Greedy)(z*))",
+              "2-SAT": "12/20(UB(Greedy))",
+              "Affine": "17/20(UB(Greedy))"
+            },
+            "nearest_cl": "RenHorn(0.362)",
+            "nearest_bd": "2-SAT(0.600)",
+            "nearest_bd_val": 0.6,
+            "pol_sym": 0.925,
+            "equidist_bd": 0.7059
+          },
+          {
+            "name": "Diamond(20)-U2",
+            "n": 20,
+            "m": 80,
+            "dist_cl": {
+              "0-val": 0.075,
+              "1-val": 0.1375,
+              "Horn": 0.5625,
+              "DHorn": 0.4375,
+              "RenHorn": 0.3625,
+              "2-SAT": 0.975,
+              "Affine": 1.0
+            },
+            "rh_tag": "UB(Tabu24)",
+            "viol_rates": {
+              "c0": 0.0875,
+              "c1": 0.1375,
+              "AND": 0.04223,
+              "OR": 0.04541,
+              "MAJ3": 0.0182,
+              "XOR3": 0.13115
+            },
+            "backdoor_frac": {
+              "Horn": 0.65,
+              "RenHorn": 0.55,
+              "2-SAT": 0.5,
+              "Affine": 0.8
+            },
+            "backdoor_abs": {
+              "Horn": "13/20(UB(Greedy))",
+              "RenHorn": "11/20(UB(Greedy)(z*))",
+              "2-SAT": "10/20(UB(Greedy))",
+              "Affine": "16/20(UB(Greedy))"
+            },
+            "nearest_cl": "RenHorn(0.362)",
+            "nearest_bd": "2-SAT(0.500)",
+            "nearest_bd_val": 0.5,
+            "pol_sym": 0.8125,
+            "equidist_bd": 0.625
+          },
+          {
+            "name": "Diamond(20)-S1",
+            "n": 20,
+            "m": 80,
+            "dist_cl": {
+              "0-val": 0.1375,
+              "1-val": 0.125,
+              "Horn": 0.4875,
+              "DHorn": 0.5125,
+              "RenHorn": 0.375,
+              "2-SAT": 0.975,
+              "Affine": 1.0
+            },
+            "rh_tag": "UB(Tabu24)",
+            "viol_rates": {
+              "c0": 0.1375,
+              "c1": 0.15,
+              "AND": 0.04884,
+              "OR": 0.0523,
+              "MAJ3": 0.01801,
+              "XOR3": 0.12744
+            },
+            "backdoor_frac": {
+              "Horn": 0.7,
+              "RenHorn": 0.65,
+              "2-SAT": 0.55,
+              "Affine": 0.85
+            },
+            "backdoor_abs": {
+              "Horn": "14/20(UB(Greedy))",
+              "RenHorn": "13/20(UB(Greedy)(z*))",
+              "2-SAT": "11/20(UB(Greedy))",
+              "Affine": "17/20(UB(Greedy))"
+            },
+            "nearest_cl": "RenHorn(0.375)",
+            "nearest_bd": "2-SAT(0.550)",
+            "nearest_bd_val": 0.55,
+            "pol_sym": 0.9625,
+            "equidist_bd": 0.6471
+          },
+          {
+            "name": "Diamond(20)-U3",
+            "n": 20,
+            "m": 80,
+            "dist_cl": {
+              "0-val": 0.1375,
+              "1-val": 0.1,
+              "Horn": 0.4625,
+              "DHorn": 0.5375,
+              "RenHorn": 0.375,
+              "2-SAT": 1.0,
+              "Affine": 1.0
+            },
+            "rh_tag": "UB(Tabu24)",
+            "viol_rates": {
+              "c0": 0.1375,
+              "c1": 0.1,
+              "AND": 0.04782,
+              "OR": 0.04498,
+              "MAJ3": 0.0194,
+              "XOR3": 0.12744
+            },
+            "backdoor_frac": {
+              "Horn": 0.65,
+              "RenHorn": 0.65,
+              "2-SAT": 0.6,
+              "Affine": 0.85
+            },
+            "backdoor_abs": {
+              "Horn": "13/20(UB(Greedy))",
+              "RenHorn": "13/20(UB(Greedy)(z*))",
+              "2-SAT": "12/20(UB(Greedy))",
+              "Affine": "17/20(UB(Greedy))"
+            },
+            "nearest_cl": "RenHorn(0.375)",
+            "nearest_bd": "2-SAT(0.600)",
+            "nearest_bd_val": 0.6,
+            "pol_sym": 0.8875,
+            "equidist_bd": 0.7059
+          }
+        ]
+      },
+      {
+        "name": "Diamond-3SAT (n=30, k=4)",
+        "n": 30,
+        "m": 120,
+        "dist_cl": {
+          "0-val": 0.0958,
+          "1-val": 0.1208,
+          "Horn": 0.525,
+          "DHorn": 0.475,
+          "RenHorn": 0.3709,
+          "2-SAT": 0.9958,
+          "Affine": 1.0
+        },
+        "backdoor_frac": {
+          "Horn": 0.6583,
+          "RenHorn": 0.6583,
+          "2-SAT": 0.5584,
+          "Affine": 0.8667
+        },
+        "viol_rates": {
+          "c0": 0.09792,
+          "c1": 0.125,
+          "AND": 0.04231,
+          "OR": 0.04599,
+          "MAJ3": 0.01821,
+          "XOR3": 0.12494
+        },
+        "nearest_cl": "RenHorn(0.371)",
+        "nearest_bd": "2-SAT(0.558)",
+        "nearest_bd_val": 0.5584,
+        "pol_sym": 0.9,
+        "equidist_bd": 0.6447,
+        "instances": [
+          {
+            "name": "Diamond(30)-U1",
+            "n": 30,
+            "m": 120,
+            "dist_cl": {
+              "0-val": 0.0833,
+              "1-val": 0.1167,
+              "Horn": 0.5333,
+              "DHorn": 0.4667,
+              "RenHorn": 0.375,
+              "2-SAT": 1.0,
+              "Affine": 1.0
+            },
+            "rh_tag": "UB(Tabu24)",
+            "viol_rates": {
+              "c0": 0.08333,
+              "c1": 0.11667,
+              "AND": 0.03995,
+              "OR": 0.04403,
+              "MAJ3": 0.01876,
+              "XOR3": 0.12577
+            },
+            "backdoor_frac": {
+              "Horn": 0.6333,
+              "RenHorn": 0.6667,
+              "2-SAT": 0.5333,
+              "Affine": 0.8667
+            },
+            "backdoor_abs": {
+              "Horn": "19/30(UB(Greedy))",
+              "RenHorn": "20/30(UB(LewisDel))",
+              "2-SAT": "16/30(UB(Greedy))",
+              "Affine": "26/30(UB(Greedy))"
+            },
+            "nearest_cl": "RenHorn(0.375)",
+            "nearest_bd": "2-SAT(0.533)",
+            "nearest_bd_val": 0.5333,
+            "pol_sym": 0.9,
+            "equidist_bd": 0.6154
+          },
+          {
+            "name": "Diamond(30)-U2",
+            "n": 30,
+            "m": 120,
+            "dist_cl": {
+              "0-val": 0.075,
+              "1-val": 0.1583,
+              "Horn": 0.5833,
+              "DHorn": 0.4167,
+              "RenHorn": 0.3667,
+              "2-SAT": 0.9833,
+              "Affine": 1.0
+            },
+            "rh_tag": "UB(Tabu24)",
+            "viol_rates": {
+              "c0": 0.075,
+              "c1": 0.16667,
+              "AND": 0.03912,
+              "OR": 0.05064,
+              "MAJ3": 0.0172,
+              "XOR3": 0.12411
+            },
+            "backdoor_frac": {
+              "Horn": 0.6667,
+              "RenHorn": 0.6667,
+              "2-SAT": 0.5667,
+              "Affine": 0.8333
+            },
+            "backdoor_abs": {
+              "Horn": "20/30(UB(Greedy))",
+              "RenHorn": "20/30(UB(Greedy)(z*))",
+              "2-SAT": "17/30(UB(Greedy))",
+              "Affine": "25/30(UB(Greedy))"
+            },
+            "nearest_cl": "RenHorn(0.367)",
+            "nearest_bd": "2-SAT(0.567)",
+            "nearest_bd_val": 0.5667,
+            "pol_sym": 0.75,
+            "equidist_bd": 0.68
+          },
+          {
+            "name": "Diamond(30)-U3",
+            "n": 30,
+            "m": 120,
+            "dist_cl": {
+              "0-val": 0.1,
+              "1-val": 0.0917,
+              "Horn": 0.4917,
+              "DHorn": 0.5083,
+              "RenHorn": 0.375,
+              "2-SAT": 1.0,
+              "Affine": 1.0
+            },
+            "rh_tag": "UB(Tabu24)",
+            "viol_rates": {
+              "c0": 0.1,
+              "c1": 0.09167,
+              "AND": 0.04048,
+              "OR": 0.04063,
+              "MAJ3": 0.01813,
+              "XOR3": 0.12411
+            },
+            "backdoor_frac": {
+              "Horn": 0.6667,
+              "RenHorn": 0.6333,
+              "2-SAT": 0.5667,
+              "Affine": 0.8667
+            },
+            "backdoor_abs": {
+              "Horn": "20/30(UB(Greedy))",
+              "RenHorn": "19/30(UB(Greedy)(z*))",
+              "2-SAT": "17/30(UB(Greedy))",
+              "Affine": "26/30(UB(Greedy))"
+            },
+            "nearest_cl": "RenHorn(0.375)",
+            "nearest_bd": "2-SAT(0.567)",
+            "nearest_bd_val": 0.5667,
+            "pol_sym": 0.975,
+            "equidist_bd": 0.6538
+          },
+          {
+            "name": "Diamond(30)-S1",
+            "n": 30,
+            "m": 120,
+            "dist_cl": {
+              "0-val": 0.125,
+              "1-val": 0.1167,
+              "Horn": 0.4917,
+              "DHorn": 0.5083,
+              "RenHorn": 0.3667,
+              "2-SAT": 1.0,
+              "Affine": 1.0
+            },
+            "rh_tag": "UB(Tabu24)",
+            "viol_rates": {
+              "c0": 0.13333,
+              "c1": 0.125,
+              "AND": 0.04968,
+              "OR": 0.04866,
+              "MAJ3": 0.01876,
+              "XOR3": 0.12577
+            },
+            "backdoor_frac": {
+              "Horn": 0.6667,
+              "RenHorn": 0.6667,
+              "2-SAT": 0.5667,
+              "Affine": 0.9
+            },
+            "backdoor_abs": {
+              "Horn": "20/30(UB(Greedy))",
+              "RenHorn": "20/30(UB(Greedy)(z*))",
+              "2-SAT": "17/30(UB(Greedy))",
+              "Affine": "27/30(UB(Greedy))"
+            },
+            "nearest_cl": "RenHorn(0.367)",
+            "nearest_bd": "2-SAT(0.567)",
+            "nearest_bd_val": 0.5667,
+            "pol_sym": 0.975,
+            "equidist_bd": 0.6296
+          }
+        ]
+      },
+      {
+        "name": "Diamond-3SAT (n=40, k=4)",
+        "n": 40,
+        "m": 160,
+        "dist_cl": {
+          "0-val": 0.1172,
+          "1-val": 0.1203,
+          "Horn": 0.5032,
+          "DHorn": 0.4969,
+          "RenHorn": 0.3672,
+          "2-SAT": 0.9938,
+          "Affine": 1.0
+        },
+        "backdoor_frac": {
+          "Horn": 0.6625,
+          "RenHorn": 0.6687,
+          "2-SAT": 0.5438,
+          "Affine": 0.8688
+        },
+        "viol_rates": {
+          "c0": 0.11875,
+          "c1": 0.12031,
+          "AND": 0.04496,
+          "OR": 0.04488,
+          "MAJ3": 0.01762,
+          "XOR3": 0.1237
+        },
+        "nearest_cl": "RenHorn(0.367)",
+        "nearest_bd": "2-SAT(0.544)",
+        "nearest_bd_val": 0.5438,
+        "pol_sym": 0.9531,
+        "equidist_bd": 0.6261,
+        "instances": [
+          {
+            "name": "Diamond(40)-#1",
+            "n": 40,
+            "m": 160,
+            "dist_cl": {
+              "0-val": 0.1,
+              "1-val": 0.1187,
+              "Horn": 0.5188,
+              "DHorn": 0.4813,
+              "RenHorn": 0.3688,
+              "2-SAT": 0.9875,
+              "Affine": 1.0
+            },
+            "rh_tag": "UB(Tabu24)",
+            "viol_rates": {
+              "c0": 0.1,
+              "c1": 0.11875,
+              "AND": 0.04133,
+              "OR": 0.04362,
+              "MAJ3": 0.01727,
+              "XOR3": 0.1237
+            },
+            "backdoor_frac": {
+              "Horn": 0.65,
+              "RenHorn": 0.7,
+              "2-SAT": 0.55,
+              "Affine": 0.85
+            },
+            "backdoor_abs": {
+              "Horn": "26/40(UB(Greedy))",
+              "RenHorn": "28/40(UB(Greedy)(z*))",
+              "2-SAT": "22/40(UB(Greedy))",
+              "Affine": "34/40(UB(Greedy))"
+            },
+            "nearest_cl": "RenHorn(0.369)",
+            "nearest_bd": "2-SAT(0.550)",
+            "nearest_bd_val": 0.55,
+            "pol_sym": 0.9437,
+            "equidist_bd": 0.6471
+          },
+          {
+            "name": "Diamond(40)-#2",
+            "n": 40,
+            "m": 160,
+            "dist_cl": {
+              "0-val": 0.1313,
+              "1-val": 0.1125,
+              "Horn": 0.4813,
+              "DHorn": 0.5188,
+              "RenHorn": 0.3625,
+              "2-SAT": 1.0,
+              "Affine": 1.0
+            },
+            "rh_tag": "UB(Tabu24)",
+            "viol_rates": {
+              "c0": 0.13125,
+              "c1": 0.1125,
+              "AND": 0.04643,
+              "OR": 0.04413,
+              "MAJ3": 0.01749,
+              "XOR3": 0.12245
+            },
+            "backdoor_frac": {
+              "Horn": 0.7,
+              "RenHorn": 0.65,
+              "2-SAT": 0.55,
+              "Affine": 0.875
+            },
+            "backdoor_abs": {
+              "Horn": "28/40(UB(Greedy))",
+              "RenHorn": "26/40(UB(Greedy)(z*))",
+              "2-SAT": "22/40(UB(Greedy))",
+              "Affine": "35/40(UB(Greedy))"
+            },
+            "nearest_cl": "RenHorn(0.362)",
+            "nearest_bd": "2-SAT(0.550)",
+            "nearest_bd_val": 0.55,
+            "pol_sym": 0.9437,
+            "equidist_bd": 0.6286
+          },
+          {
+            "name": "Diamond(40)-#3",
+            "n": 40,
+            "m": 160,
+            "dist_cl": {
+              "0-val": 0.1125,
+              "1-val": 0.1062,
+              "Horn": 0.4938,
+              "DHorn": 0.5062,
+              "RenHorn": 0.3688,
+              "2-SAT": 0.9875,
+              "Affine": 1.0
+            },
+            "rh_tag": "UB(Tabu24)",
+            "viol_rates": {
+              "c0": 0.11875,
+              "c1": 0.10625,
+              "AND": 0.04542,
+              "OR": 0.04279,
+              "MAJ3": 0.01823,
+              "XOR3": 0.12619
+            },
+            "backdoor_frac": {
+              "Horn": 0.65,
+              "RenHorn": 0.625,
+              "2-SAT": 0.55,
+              "Affine": 0.875
+            },
+            "backdoor_abs": {
+              "Horn": "26/40(UB(Greedy))",
+              "RenHorn": "25/40(UB(Greedy)(z*))",
+              "2-SAT": "22/40(UB(Greedy))",
+              "Affine": "35/40(UB(Greedy))"
+            },
+            "nearest_cl": "RenHorn(0.369)",
+            "nearest_bd": "2-SAT(0.550)",
+            "nearest_bd_val": 0.55,
+            "pol_sym": 0.9813,
+            "equidist_bd": 0.6286
+          },
+          {
+            "name": "Diamond(40)-#4",
+            "n": 40,
+            "m": 160,
+            "dist_cl": {
+              "0-val": 0.125,
+              "1-val": 0.1437,
+              "Horn": 0.5188,
+              "DHorn": 0.4813,
+              "RenHorn": 0.3688,
+              "2-SAT": 1.0,
+              "Affine": 1.0
+            },
+            "rh_tag": "UB(Tabu24)",
+            "viol_rates": {
+              "c0": 0.125,
+              "c1": 0.14375,
+              "AND": 0.04668,
+              "OR": 0.04898,
+              "MAJ3": 0.01749,
+              "XOR3": 0.12245
+            },
+            "backdoor_frac": {
+              "Horn": 0.65,
+              "RenHorn": 0.7,
+              "2-SAT": 0.525,
+              "Affine": 0.875
+            },
+            "backdoor_abs": {
+              "Horn": "26/40(UB(Greedy))",
+              "RenHorn": "28/40(UB(Greedy)(z*))",
+              "2-SAT": "21/40(UB(Greedy))",
+              "Affine": "35/40(UB(Greedy))"
+            },
+            "nearest_cl": "RenHorn(0.369)",
+            "nearest_bd": "2-SAT(0.525)",
+            "nearest_bd_val": 0.525,
+            "pol_sym": 0.9437,
+            "equidist_bd": 0.6
+          }
+        ]
+      }
+    ]
+  }
+}

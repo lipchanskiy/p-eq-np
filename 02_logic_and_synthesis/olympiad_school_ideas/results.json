@@ -1,0 +1,3870 @@
+{
+  "O1": {
+    "random_3sat": [
+      {
+        "n": 20,
+        "alpha": 3.0,
+        "m": 60,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 6,
+        "1A_dyn": 15,
+        "1B_soft": 13,
+        "1B_dirichlet_cert": 10,
+        "1C_weighted": 20,
+        "1C_avg_rounds": 2.15
+      },
+      {
+        "n": 20,
+        "alpha": 3.5,
+        "m": 70,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 6,
+        "1A_dyn": 14,
+        "1B_soft": 12,
+        "1B_dirichlet_cert": 11,
+        "1C_weighted": 19,
+        "1C_avg_rounds": 2.95
+      },
+      {
+        "n": 20,
+        "alpha": 4.0,
+        "m": 80,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 1,
+        "1A_dyn": 10,
+        "1B_soft": 8,
+        "1B_dirichlet_cert": 5,
+        "1C_weighted": 20,
+        "1C_avg_rounds": 5.2
+      },
+      {
+        "n": 20,
+        "alpha": 4.2,
+        "m": 84,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 2,
+        "1A_dyn": 11,
+        "1B_soft": 7,
+        "1B_dirichlet_cert": 7,
+        "1C_weighted": 20,
+        "1C_avg_rounds": 4.75
+      },
+      {
+        "n": 20,
+        "alpha": 4.26,
+        "m": 85,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 1,
+        "1A_dyn": 8,
+        "1B_soft": 5,
+        "1B_dirichlet_cert": 5,
+        "1C_weighted": 18,
+        "1C_avg_rounds": 7.89
+      },
+      {
+        "n": 30,
+        "alpha": 3.0,
+        "m": 90,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 5,
+        "1A_dyn": 13,
+        "1B_soft": 16,
+        "1B_dirichlet_cert": 14,
+        "1C_weighted": 20,
+        "1C_avg_rounds": 1.3
+      },
+      {
+        "n": 30,
+        "alpha": 3.5,
+        "m": 105,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 2,
+        "1A_dyn": 13,
+        "1B_soft": 10,
+        "1B_dirichlet_cert": 7,
+        "1C_weighted": 20,
+        "1C_avg_rounds": 6.25
+      },
+      {
+        "n": 30,
+        "alpha": 4.0,
+        "m": 120,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 2,
+        "1A_dyn": 13,
+        "1B_soft": 8,
+        "1B_dirichlet_cert": 6,
+        "1C_weighted": 19,
+        "1C_avg_rounds": 4.89
+      },
+      {
+        "n": 30,
+        "alpha": 4.2,
+        "m": 126,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 1,
+        "1A_dyn": 11,
+        "1B_soft": 8,
+        "1B_dirichlet_cert": 6,
+        "1C_weighted": 19,
+        "1C_avg_rounds": 4.63
+      },
+      {
+        "n": 30,
+        "alpha": 4.26,
+        "m": 128,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 1,
+        "1A_dyn": 9,
+        "1B_soft": 6,
+        "1B_dirichlet_cert": 6,
+        "1C_weighted": 17,
+        "1C_avg_rounds": 5.82
+      },
+      {
+        "n": 40,
+        "alpha": 3.0,
+        "m": 120,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 1,
+        "1A_dyn": 16,
+        "1B_soft": 12,
+        "1B_dirichlet_cert": 10,
+        "1C_weighted": 20,
+        "1C_avg_rounds": 2.1
+      },
+      {
+        "n": 40,
+        "alpha": 3.5,
+        "m": 140,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 0,
+        "1A_dyn": 12,
+        "1B_soft": 8,
+        "1B_dirichlet_cert": 5,
+        "1C_weighted": 17,
+        "1C_avg_rounds": 5.94
+      },
+      {
+        "n": 40,
+        "alpha": 4.0,
+        "m": 160,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 0,
+        "1A_dyn": 7,
+        "1B_soft": 4,
+        "1B_dirichlet_cert": 3,
+        "1C_weighted": 18,
+        "1C_avg_rounds": 13.83
+      },
+      {
+        "n": 40,
+        "alpha": 4.2,
+        "m": 168,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 0,
+        "1A_dyn": 5,
+        "1B_soft": 2,
+        "1B_dirichlet_cert": 2,
+        "1C_weighted": 16,
+        "1C_avg_rounds": 7.56
+      },
+      {
+        "n": 40,
+        "alpha": 4.26,
+        "m": 170,
+        "planted": false,
+        "trials": 20,
+        "1A_fix": 0,
+        "1A_dyn": 5,
+        "1B_soft": 3,
+        "1B_dirichlet_cert": 2,
+        "1C_weighted": 16,
+        "1C_avg_rounds": 12.69
+      },
+      {
+        "n": 60,
+        "alpha": 3.0,
+        "m": 180,
+        "planted": true,
+        "trials": 20,
+        "1A_fix": 2,
+        "1A_dyn": 18,
+        "1B_soft": 19,
+        "1B_dirichlet_cert": 19,
+        "1C_weighted": 20,
+        "1C_avg_rounds": 1.1
+      },
+      {
+        "n": 60,
+        "alpha": 3.5,
+        "m": 210,
+        "planted": true,
+        "trials": 20,
+        "1A_fix": 0,
+        "1A_dyn": 16,
+        "1B_soft": 10,
+        "1B_dirichlet_cert": 7,
+        "1C_weighted": 20,
+        "1C_avg_rounds": 3.65
+      },
+      {
+        "n": 60,
+        "alpha": 4.0,
+        "m": 240,
+        "planted": true,
+        "trials": 20,
+        "1A_fix": 1,
+        "1A_dyn": 14,
+        "1B_soft": 9,
+        "1B_dirichlet_cert": 9,
+        "1C_weighted": 20,
+        "1C_avg_rounds": 3.45
+      },
+      {
+        "n": 60,
+        "alpha": 4.2,
+        "m": 252,
+        "planted": true,
+        "trials": 20,
+        "1A_fix": 0,
+        "1A_dyn": 11,
+        "1B_soft": 4,
+        "1B_dirichlet_cert": 3,
+        "1C_weighted": 19,
+        "1C_avg_rounds": 5.47
+      },
+      {
+        "n": 60,
+        "alpha": 4.26,
+        "m": 256,
+        "planted": true,
+        "trials": 20,
+        "1A_fix": 1,
+        "1A_dyn": 12,
+        "1B_soft": 13,
+        "1B_dirichlet_cert": 11,
+        "1C_weighted": 20,
+        "1C_avg_rounds": 3.1
+      }
+    ],
+    "boss_sat_twins": [
+      {
+        "name": "PC3-MUS - 1 clause",
+        "n": 10,
+        "m": 18,
+        "1A_dyn_unsat": 0,
+        "1B_soft_unsat": 0,
+        "1B_cert": true,
+        "1C_wgt_unsat": 0,
+        "1C_rounds": 1
+      },
+      {
+        "name": "Grötzsch - e (3-COL)",
+        "n": 33,
+        "m": 101,
+        "1A_dyn_unsat": 0,
+        "1B_soft_unsat": 1,
+        "1B_cert": false,
+        "1C_wgt_unsat": 0,
+        "1C_rounds": 2
+      },
+      {
+        "name": "Tseitin K3,3 (SAT)",
+        "n": 9,
+        "m": 24,
+        "1A_dyn_unsat": 0,
+        "1B_soft_unsat": 0,
+        "1B_cert": false,
+        "1C_wgt_unsat": 0,
+        "1C_rounds": 1
+      },
+      {
+        "name": "Tseitin Petersen (SAT)",
+        "n": 15,
+        "m": 40,
+        "1A_dyn_unsat": 0,
+        "1B_soft_unsat": 0,
+        "1B_cert": false,
+        "1C_wgt_unsat": 0,
+        "1C_rounds": 1
+      },
+      {
+        "name": "PHP 4->4 (SAT)",
+        "n": 16,
+        "m": 28,
+        "1A_dyn_unsat": 0,
+        "1B_soft_unsat": 0,
+        "1B_cert": false,
+        "1C_wgt_unsat": 0,
+        "1C_rounds": 1
+      }
+    ],
+    "minimal_counterexample": {
+      "n": 4,
+      "m": 10,
+      "clauses": [
+        [
+          [
+            0,
+            true
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ]
+        ],
+        [
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ]
+        ],
+        [
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            true
+          ],
+          [
+            3,
+            true
+          ]
+        ],
+        [
+          [
+            1,
+            true
+          ],
+          [
+            2,
+            true
+          ],
+          [
+            3,
+            true
+          ]
+        ],
+        [
+          [
+            0,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            0,
+            true
+          ],
+          [
+            2,
+            true
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            true
+          ]
+        ],
+        [
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            false
+          ]
+        ],
+        [
+          [
+            0,
+            true
+          ],
+          [
+            2,
+            false
+          ],
+          [
+            3,
+            true
+          ]
+        ]
+      ],
+      "solution": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "E_half": 1.25,
+      "1A_fix_unsat": 1,
+      "1A_dyn_unsat": 1,
+      "1B_soft_unsat": 1,
+      "1C_wgt_unsat": 0,
+      "1C_rounds": 2
+    }
+  },
+  "O2": {
+    "bonferroni": [
+      {
+        "name": "Random 3-SAT a=1.0",
+        "n": 15,
+        "m": 15,
+        "S1": 1.875,
+        "S2": 1.8125,
+        "S3": 1.140625,
+        "low2": 0.0625,
+        "up3": 1.203125,
+        "verdict": "USELESS (oscillates)"
+      },
+      {
+        "name": "Random 3-SAT a=2.0",
+        "n": 15,
+        "m": 30,
+        "S1": 3.75,
+        "S2": 6.46875,
+        "S3": 6.89453125,
+        "low2": -2.71875,
+        "up3": 4.17578125,
+        "verdict": "USELESS (oscillates)"
+      },
+      {
+        "name": "PC3-MUS (UNSAT)",
+        "n": 10,
+        "m": 19,
+        "S1": 2.375,
+        "S2": 2.15625,
+        "S3": 1.01171875,
+        "low2": 0.21875,
+        "up3": 1.23046875,
+        "verdict": "USELESS (oscillates)"
+      },
+      {
+        "name": "PC3-MUS - 1 (SAT)",
+        "n": 10,
+        "m": 18,
+        "S1": 2.25,
+        "S2": 1.96875,
+        "S3": 0.900390625,
+        "low2": 0.28125,
+        "up3": 1.181640625,
+        "verdict": "USELESS (oscillates)"
+      },
+      {
+        "name": "Tseitin K3,3 (UNSAT)",
+        "n": 9,
+        "m": 24,
+        "S1": 3.0,
+        "S2": 3.75,
+        "S3": 2.5,
+        "low2": -0.75,
+        "up3": 1.75,
+        "verdict": "USELESS (oscillates)"
+      },
+      {
+        "name": "Tseitin Petersen (UNSAT)",
+        "n": 15,
+        "m": 40,
+        "S1": 5.0,
+        "S2": 11.25,
+        "S3": 15.0,
+        "low2": -6.25,
+        "up3": 8.75,
+        "verdict": "USELESS (oscillates)"
+      },
+      {
+        "name": "PHP_3 (4->3, UNSAT)",
+        "n": 12,
+        "m": 22,
+        "S1": 5.0,
+        "S2": 13.03125,
+        "S3": 24.546875,
+        "low2": -8.03125,
+        "up3": 16.515625,
+        "verdict": "USELESS (oscillates)"
+      },
+      {
+        "name": "PHP_4 (5->4, UNSAT)",
+        "n": 20,
+        "m": 45,
+        "S1": 10.3125,
+        "S2": 58.1640625,
+        "S3": 238.32275390625,
+        "low2": -47.8515625,
+        "up3": 190.47119140625,
+        "verdict": "USELESS (oscillates)"
+      },
+      {
+        "name": "Grötzsch M4 (3-COL)",
+        "n": 33,
+        "m": 104,
+        "S1": 24.625,
+        "S2": 322.796875,
+        "S3": 2992.576171875,
+        "low2": -298.171875,
+        "up3": 2694.404296875,
+        "verdict": "USELESS (oscillates)"
+      },
+      {
+        "name": "Random 3-SAT n=15 a=4.26",
+        "n": 15,
+        "m": 64,
+        "S1": 8.0,
+        "S2": 31.1875,
+        "S3": 78.5625,
+        "low2": -23.1875,
+        "up3": 55.375,
+        "verdict": "USELESS (oscillates)"
+      },
+      {
+        "name": "Random 3-SAT n=20 a=4.26",
+        "n": 20,
+        "m": 85,
+        "S1": 10.625,
+        "S2": 55.96875,
+        "S3": 194.720703125,
+        "low2": -45.34375,
+        "up3": 149.376953125,
+        "verdict": "USELESS (oscillates)"
+      },
+      {
+        "name": "Random 3-SAT n=25 a=4.26",
+        "n": 25,
+        "m": 106,
+        "S1": 13.25,
+        "S2": 86.34375,
+        "S3": 368.98046875,
+        "low2": -73.09375,
+        "up3": 295.88671875,
+        "verdict": "USELESS (oscillates)"
+      }
+    ],
+    "dsop": [
+      {
+        "name": "PC3-MUS (UNSAT)",
+        "n": 10,
+        "m": 19,
+        "order": "Orig",
+        "status": "PROVED_UNSAT",
+        "steps_used": 19,
+        "final_cubes": 94,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            3,
+            5,
+            0.359375
+          ],
+          [
+            5,
+            17,
+            0.55078125
+          ],
+          [
+            7,
+            32,
+            0.703125
+          ],
+          [
+            9,
+            37,
+            0.828125
+          ],
+          [
+            11,
+            50,
+            0.880859375
+          ],
+          [
+            13,
+            66,
+            0.94140625
+          ],
+          [
+            15,
+            75,
+            0.962890625
+          ],
+          [
+            17,
+            84,
+            0.9755859375
+          ],
+          [
+            19,
+            94,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "PC3-MUS (UNSAT)",
+        "n": 10,
+        "m": 19,
+        "order": "Grdy",
+        "status": "PROVED_UNSAT",
+        "steps_used": 19,
+        "final_cubes": 63,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            3,
+            3,
+            0.375
+          ],
+          [
+            5,
+            7,
+            0.546875
+          ],
+          [
+            7,
+            19,
+            0.72265625
+          ],
+          [
+            9,
+            25,
+            0.828125
+          ],
+          [
+            11,
+            34,
+            0.91015625
+          ],
+          [
+            13,
+            42,
+            0.9375
+          ],
+          [
+            15,
+            52,
+            0.982421875
+          ],
+          [
+            17,
+            57,
+            0.9912109375
+          ],
+          [
+            19,
+            63,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "PC3-MUS - 1 (SAT)",
+        "n": 10,
+        "m": 18,
+        "order": "Orig",
+        "status": "PROVED_SAT",
+        "steps_used": 18,
+        "final_cubes": 89,
+        "coverage": 0.98339844,
+        "exact_sat_count": 17,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            3,
+            5,
+            0.359375
+          ],
+          [
+            5,
+            17,
+            0.55078125
+          ],
+          [
+            7,
+            32,
+            0.703125
+          ],
+          [
+            9,
+            37,
+            0.828125
+          ],
+          [
+            11,
+            50,
+            0.880859375
+          ],
+          [
+            13,
+            66,
+            0.94140625
+          ],
+          [
+            15,
+            75,
+            0.962890625
+          ],
+          [
+            17,
+            84,
+            0.9755859375
+          ]
+        ]
+      },
+      {
+        "name": "PC3-MUS - 1 (SAT)",
+        "n": 10,
+        "m": 18,
+        "order": "Grdy",
+        "status": "PROVED_SAT",
+        "steps_used": 18,
+        "final_cubes": 61,
+        "coverage": 0.98339844,
+        "exact_sat_count": 17,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            3,
+            3,
+            0.375
+          ],
+          [
+            5,
+            7,
+            0.546875
+          ],
+          [
+            7,
+            19,
+            0.72265625
+          ],
+          [
+            9,
+            25,
+            0.828125
+          ],
+          [
+            11,
+            34,
+            0.91015625
+          ],
+          [
+            13,
+            42,
+            0.9375
+          ],
+          [
+            15,
+            53,
+            0.97265625
+          ],
+          [
+            17,
+            58,
+            0.978515625
+          ]
+        ]
+      },
+      {
+        "name": "Tseitin K3,3 (UNSAT)",
+        "n": 9,
+        "m": 24,
+        "order": "Orig",
+        "status": "PROVED_UNSAT",
+        "steps_used": 24,
+        "final_cubes": 148,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            4,
+            4,
+            0.5
+          ],
+          [
+            7,
+            16,
+            0.6875
+          ],
+          [
+            10,
+            52,
+            0.8125
+          ],
+          [
+            13,
+            92,
+            0.890625
+          ],
+          [
+            16,
+            116,
+            0.9375
+          ],
+          [
+            19,
+            128,
+            0.9609375
+          ],
+          [
+            22,
+            140,
+            0.984375
+          ]
+        ]
+      },
+      {
+        "name": "Tseitin K3,3 (UNSAT)",
+        "n": 9,
+        "m": 24,
+        "order": "Grdy",
+        "status": "PROVED_UNSAT",
+        "steps_used": 24,
+        "final_cubes": 76,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            4,
+            4,
+            0.5
+          ],
+          [
+            7,
+            10,
+            0.6875
+          ],
+          [
+            10,
+            20,
+            0.8125
+          ],
+          [
+            13,
+            32,
+            0.890625
+          ],
+          [
+            16,
+            44,
+            0.9375
+          ],
+          [
+            19,
+            56,
+            0.9609375
+          ],
+          [
+            22,
+            68,
+            0.984375
+          ]
+        ]
+      },
+      {
+        "name": "Tseitin Petersen (UNSAT)",
+        "n": 15,
+        "m": 40,
+        "order": "Orig",
+        "status": "PROVED_UNSAT",
+        "steps_used": 40,
+        "final_cubes": 540,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            6,
+            8,
+            0.625
+          ],
+          [
+            11,
+            24,
+            0.84375
+          ],
+          [
+            16,
+            60,
+            0.9375
+          ],
+          [
+            21,
+            108,
+            0.97265625
+          ],
+          [
+            26,
+            220,
+            0.98828125
+          ],
+          [
+            31,
+            380,
+            0.9951171875
+          ],
+          [
+            36,
+            476,
+            0.998046875
+          ]
+        ]
+      },
+      {
+        "name": "Tseitin Petersen (UNSAT)",
+        "n": 15,
+        "m": 40,
+        "order": "Grdy",
+        "status": "PROVED_UNSAT",
+        "steps_used": 40,
+        "final_cubes": 412,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            6,
+            8,
+            0.625
+          ],
+          [
+            11,
+            24,
+            0.84375
+          ],
+          [
+            16,
+            60,
+            0.9375
+          ],
+          [
+            21,
+            108,
+            0.97265625
+          ],
+          [
+            26,
+            188,
+            0.98828125
+          ],
+          [
+            31,
+            268,
+            0.9951171875
+          ],
+          [
+            36,
+            348,
+            0.998046875
+          ]
+        ]
+      },
+      {
+        "name": "Tseitin Heawood (UNSAT)",
+        "n": 21,
+        "m": 56,
+        "order": "Orig",
+        "status": "PROVED_UNSAT",
+        "steps_used": 56,
+        "final_cubes": 1980,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            8,
+            12,
+            0.75
+          ],
+          [
+            15,
+            52,
+            0.921875
+          ],
+          [
+            22,
+            156,
+            0.9765625
+          ],
+          [
+            29,
+            348,
+            0.9931640625
+          ],
+          [
+            36,
+            700,
+            0.998046875
+          ],
+          [
+            43,
+            1148,
+            0.9993896484375
+          ],
+          [
+            50,
+            1596,
+            0.99981689453125
+          ]
+        ]
+      },
+      {
+        "name": "Tseitin Heawood (UNSAT)",
+        "n": 21,
+        "m": 56,
+        "order": "Grdy",
+        "status": "PROVED_UNSAT",
+        "steps_used": 56,
+        "final_cubes": 1980,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            8,
+            12,
+            0.75
+          ],
+          [
+            15,
+            52,
+            0.921875
+          ],
+          [
+            22,
+            156,
+            0.9765625
+          ],
+          [
+            29,
+            348,
+            0.9931640625
+          ],
+          [
+            36,
+            700,
+            0.998046875
+          ],
+          [
+            43,
+            1148,
+            0.9993896484375
+          ],
+          [
+            50,
+            1596,
+            0.99981689453125
+          ]
+        ]
+      },
+      {
+        "name": "PHP_3 (4->3, UNSAT)",
+        "n": 12,
+        "m": 22,
+        "order": "Orig",
+        "status": "PROVED_UNSAT",
+        "steps_used": 22,
+        "final_cubes": 162,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            3,
+            13,
+            0.330078125
+          ],
+          [
+            5,
+            49,
+            0.605224609375
+          ],
+          [
+            7,
+            59,
+            0.722412109375
+          ],
+          [
+            9,
+            69,
+            0.839599609375
+          ],
+          [
+            11,
+            89,
+            0.924560546875
+          ],
+          [
+            13,
+            102,
+            0.949951171875
+          ],
+          [
+            15,
+            115,
+            0.975341796875
+          ],
+          [
+            17,
+            140,
+            0.9931640625
+          ],
+          [
+            19,
+            150,
+            0.996337890625
+          ],
+          [
+            21,
+            160,
+            0.99951171875
+          ]
+        ]
+      },
+      {
+        "name": "PHP_3 (4->3, UNSAT)",
+        "n": 12,
+        "m": 22,
+        "order": "Grdy",
+        "status": "PROVED_UNSAT",
+        "steps_used": 22,
+        "final_cubes": 75,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.25
+          ],
+          [
+            3,
+            3,
+            0.5
+          ],
+          [
+            5,
+            5,
+            0.625
+          ],
+          [
+            7,
+            9,
+            0.75
+          ],
+          [
+            9,
+            18,
+            0.87890625
+          ],
+          [
+            11,
+            31,
+            0.951171875
+          ],
+          [
+            13,
+            45,
+            0.978515625
+          ],
+          [
+            15,
+            57,
+            0.994140625
+          ],
+          [
+            17,
+            61,
+            0.99609375
+          ],
+          [
+            19,
+            69,
+            0.99853515625
+          ],
+          [
+            21,
+            73,
+            0.99951171875
+          ]
+        ]
+      },
+      {
+        "name": "PHP_4 (5->4, UNSAT)",
+        "n": 20,
+        "m": 45,
+        "order": "Orig",
+        "status": "PROVED_UNSAT",
+        "steps_used": 45,
+        "final_cubes": 2217,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.0625
+          ],
+          [
+            6,
+            405,
+            0.4817972183227539
+          ],
+          [
+            11,
+            600,
+            0.7847146987915039
+          ],
+          [
+            16,
+            825,
+            0.9260263442993164
+          ],
+          [
+            21,
+            1107,
+            0.9716958999633789
+          ],
+          [
+            26,
+            1383,
+            0.9918031692504883
+          ],
+          [
+            31,
+            1684,
+            0.9974145889282227
+          ],
+          [
+            36,
+            1971,
+            0.9995746612548828
+          ],
+          [
+            41,
+            2173,
+            0.9999485015869141
+          ]
+        ]
+      },
+      {
+        "name": "PHP_4 (5->4, UNSAT)",
+        "n": 20,
+        "m": 45,
+        "order": "Grdy",
+        "status": "PROVED_UNSAT",
+        "steps_used": 45,
+        "final_cubes": 542,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.25
+          ],
+          [
+            6,
+            6,
+            0.6875
+          ],
+          [
+            11,
+            14,
+            0.83203125
+          ],
+          [
+            16,
+            79,
+            0.96630859375
+          ],
+          [
+            21,
+            205,
+            0.99249267578125
+          ],
+          [
+            26,
+            332,
+            0.9981231689453125
+          ],
+          [
+            31,
+            426,
+            0.9996185302734375
+          ],
+          [
+            36,
+            470,
+            0.999908447265625
+          ],
+          [
+            41,
+            518,
+            0.9999771118164062
+          ]
+        ]
+      },
+      {
+        "name": "PHP_5 (6->5, UNSAT)",
+        "n": 30,
+        "m": 81,
+        "order": "Orig",
+        "status": "EXPLODED",
+        "steps_used": 40,
+        "final_cubes": 25000,
+        "coverage": 0.99668781,
+        "exact_sat_count": null,
+        "exploded_at": 40,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.03125
+          ],
+          [
+            6,
+            3906,
+            0.17344778683036566
+          ],
+          [
+            11,
+            6007,
+            0.5887398114427924
+          ],
+          [
+            16,
+            7883,
+            0.8353993287310004
+          ],
+          [
+            21,
+            9291,
+            0.9214982381090522
+          ],
+          [
+            26,
+            12428,
+            0.9620226612314582
+          ],
+          [
+            31,
+            15141,
+            0.9854953875765204
+          ],
+          [
+            36,
+            16869,
+            0.9933431139215827
+          ]
+        ]
+      },
+      {
+        "name": "PHP_5 (6->5, UNSAT)",
+        "n": 30,
+        "m": 81,
+        "order": "Grdy",
+        "status": "PROVED_UNSAT",
+        "steps_used": 81,
+        "final_cubes": 4875,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.25
+          ],
+          [
+            11,
+            11,
+            0.828125
+          ],
+          [
+            21,
+            127,
+            0.976806640625
+          ],
+          [
+            31,
+            1029,
+            0.998138427734375
+          ],
+          [
+            41,
+            2363,
+            0.9997873306274414
+          ],
+          [
+            51,
+            3501,
+            0.9999724626541138
+          ],
+          [
+            61,
+            4299,
+            0.9999983906745911
+          ],
+          [
+            71,
+            4635,
+            0.9999996647238731
+          ],
+          [
+            81,
+            4875,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "Grötzsch M4 (3-COL)",
+        "n": 33,
+        "m": 104,
+        "order": "Orig",
+        "status": "EXPLODED",
+        "steps_used": 34,
+        "final_cubes": 25000,
+        "coverage": 0.99965782,
+        "exact_sat_count": null,
+        "exploded_at": 34,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            5,
+            7,
+            0.671875
+          ],
+          [
+            9,
+            25,
+            0.876953125
+          ],
+          [
+            13,
+            79,
+            0.953857421875
+          ],
+          [
+            17,
+            241,
+            0.982696533203125
+          ],
+          [
+            21,
+            727,
+            0.9935111999511719
+          ],
+          [
+            25,
+            2185,
+            0.9975666999816895
+          ],
+          [
+            29,
+            6559,
+            0.9990875124931335
+          ],
+          [
+            33,
+            19681,
+            0.9996578171849251
+          ]
+        ]
+      },
+      {
+        "name": "Grötzsch M4 (3-COL)",
+        "n": 33,
+        "m": 104,
+        "order": "Grdy",
+        "status": "PROVED_UNSAT",
+        "steps_used": 104,
+        "final_cubes": 2824,
+        "coverage": 1.0,
+        "exact_sat_count": null,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.25
+          ],
+          [
+            14,
+            24,
+            0.9453125
+          ],
+          [
+            27,
+            112,
+            0.99609375
+          ],
+          [
+            40,
+            352,
+            0.9996337890625
+          ],
+          [
+            53,
+            700,
+            0.9999570846557617
+          ],
+          [
+            66,
+            1448,
+            0.9999951124191284
+          ],
+          [
+            79,
+            2088,
+            0.9999996274709702
+          ],
+          [
+            92,
+            2504,
+            0.9999999534338713
+          ]
+        ]
+      },
+      {
+        "name": "Random 3-SAT n=12",
+        "n": 12,
+        "m": 51,
+        "order": "Orig",
+        "status": "PROVED_SAT",
+        "steps_used": 51,
+        "final_cubes": 253,
+        "coverage": 0.99804688,
+        "exact_sat_count": 8,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            7,
+            19,
+            0.513671875
+          ],
+          [
+            13,
+            67,
+            0.7548828125
+          ],
+          [
+            19,
+            161,
+            0.9228515625
+          ],
+          [
+            25,
+            212,
+            0.982421875
+          ],
+          [
+            31,
+            223,
+            0.986328125
+          ],
+          [
+            37,
+            230,
+            0.988525390625
+          ],
+          [
+            43,
+            241,
+            0.993896484375
+          ],
+          [
+            49,
+            251,
+            0.99755859375
+          ]
+        ]
+      },
+      {
+        "name": "Random 3-SAT n=12",
+        "n": 12,
+        "m": 51,
+        "order": "Grdy",
+        "status": "PROVED_SAT",
+        "steps_used": 51,
+        "final_cubes": 48,
+        "coverage": 0.99804688,
+        "exact_sat_count": 8,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            7,
+            8,
+            0.65625
+          ],
+          [
+            13,
+            18,
+            0.890625
+          ],
+          [
+            19,
+            28,
+            0.9609375
+          ],
+          [
+            25,
+            33,
+            0.978515625
+          ],
+          [
+            31,
+            39,
+            0.9921875
+          ],
+          [
+            37,
+            40,
+            0.9931640625
+          ],
+          [
+            43,
+            42,
+            0.99462890625
+          ],
+          [
+            49,
+            46,
+            0.997314453125
+          ]
+        ]
+      },
+      {
+        "name": "Random 3-SAT n=15",
+        "n": 15,
+        "m": 64,
+        "order": "Orig",
+        "status": "PROVED_SAT",
+        "steps_used": 64,
+        "final_cubes": 1313,
+        "coverage": 0.99975586,
+        "exact_sat_count": 8,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            9,
+            144,
+            0.711181640625
+          ],
+          [
+            17,
+            524,
+            0.8731689453125
+          ],
+          [
+            25,
+            879,
+            0.966064453125
+          ],
+          [
+            33,
+            1059,
+            0.98486328125
+          ],
+          [
+            41,
+            1224,
+            0.99530029296875
+          ],
+          [
+            49,
+            1269,
+            0.9976806640625
+          ],
+          [
+            57,
+            1303,
+            0.99932861328125
+          ]
+        ]
+      },
+      {
+        "name": "Random 3-SAT n=15",
+        "n": 15,
+        "m": 64,
+        "order": "Grdy",
+        "status": "PROVED_SAT",
+        "steps_used": 64,
+        "final_cubes": 120,
+        "coverage": 0.99975586,
+        "exact_sat_count": 8,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            9,
+            18,
+            0.7578125
+          ],
+          [
+            17,
+            49,
+            0.9619140625
+          ],
+          [
+            25,
+            77,
+            0.990966796875
+          ],
+          [
+            33,
+            94,
+            0.99560546875
+          ],
+          [
+            41,
+            104,
+            0.997802734375
+          ],
+          [
+            49,
+            112,
+            0.998779296875
+          ],
+          [
+            57,
+            117,
+            0.99957275390625
+          ]
+        ]
+      },
+      {
+        "name": "Random 3-SAT n=18",
+        "n": 18,
+        "m": 77,
+        "order": "Orig",
+        "status": "PROVED_SAT",
+        "steps_used": 77,
+        "final_cubes": 4681,
+        "coverage": 0.99999619,
+        "exact_sat_count": 1,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            10,
+            132,
+            0.7122802734375
+          ],
+          [
+            19,
+            1336,
+            0.915191650390625
+          ],
+          [
+            28,
+            2901,
+            0.9760551452636719
+          ],
+          [
+            37,
+            4216,
+            0.9957389831542969
+          ],
+          [
+            46,
+            4503,
+            0.9987220764160156
+          ],
+          [
+            55,
+            4637,
+            0.9997024536132812
+          ],
+          [
+            64,
+            4677,
+            0.9999732971191406
+          ],
+          [
+            73,
+            4679,
+            0.9999885559082031
+          ]
+        ]
+      },
+      {
+        "name": "Random 3-SAT n=18",
+        "n": 18,
+        "m": 77,
+        "order": "Grdy",
+        "status": "PROVED_SAT",
+        "steps_used": 77,
+        "final_cubes": 367,
+        "coverage": 0.99999619,
+        "exact_sat_count": 1,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            10,
+            34,
+            0.71875
+          ],
+          [
+            19,
+            119,
+            0.93212890625
+          ],
+          [
+            28,
+            195,
+            0.97998046875
+          ],
+          [
+            37,
+            280,
+            0.99560546875
+          ],
+          [
+            46,
+            322,
+            0.99908447265625
+          ],
+          [
+            55,
+            344,
+            0.99981689453125
+          ],
+          [
+            64,
+            352,
+            0.999908447265625
+          ],
+          [
+            73,
+            367,
+            0.9999961853027344
+          ]
+        ]
+      },
+      {
+        "name": "Random 3-SAT n=20",
+        "n": 20,
+        "m": 85,
+        "order": "Orig",
+        "status": "PROVED_SAT",
+        "steps_used": 85,
+        "final_cubes": 4752,
+        "coverage": 0.99998188,
+        "exact_sat_count": 19,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            11,
+            176,
+            0.760009765625
+          ],
+          [
+            21,
+            1094,
+            0.9490814208984375
+          ],
+          [
+            31,
+            2228,
+            0.9789695739746094
+          ],
+          [
+            41,
+            3404,
+            0.9906196594238281
+          ],
+          [
+            51,
+            4153,
+            0.9971961975097656
+          ],
+          [
+            61,
+            4506,
+            0.9994707107543945
+          ],
+          [
+            71,
+            4636,
+            0.9997415542602539
+          ],
+          [
+            81,
+            4744,
+            0.9999599456787109
+          ]
+        ]
+      },
+      {
+        "name": "Random 3-SAT n=20",
+        "n": 20,
+        "m": 85,
+        "order": "Grdy",
+        "status": "PROVED_SAT",
+        "steps_used": 85,
+        "final_cubes": 958,
+        "coverage": 0.99998188,
+        "exact_sat_count": 19,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            11,
+            50,
+            0.78125
+          ],
+          [
+            21,
+            203,
+            0.9248046875
+          ],
+          [
+            31,
+            386,
+            0.97039794921875
+          ],
+          [
+            41,
+            668,
+            0.9906158447265625
+          ],
+          [
+            51,
+            865,
+            0.9993209838867188
+          ],
+          [
+            61,
+            905,
+            0.999725341796875
+          ],
+          [
+            71,
+            928,
+            0.9999122619628906
+          ],
+          [
+            81,
+            945,
+            0.9999608993530273
+          ]
+        ]
+      },
+      {
+        "name": "Random 3-SAT n=24",
+        "n": 24,
+        "m": 102,
+        "order": "Orig",
+        "status": "EXPLODED",
+        "steps_used": 40,
+        "final_cubes": 25000,
+        "coverage": 0.99343753,
+        "exact_sat_count": null,
+        "exploded_at": 40,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            6,
+            127,
+            0.5343017578125
+          ],
+          [
+            11,
+            892,
+            0.7397613525390625
+          ],
+          [
+            16,
+            3718,
+            0.8880853652954102
+          ],
+          [
+            21,
+            5870,
+            0.9412202835083008
+          ],
+          [
+            26,
+            10726,
+            0.9665932655334473
+          ],
+          [
+            31,
+            16144,
+            0.9822442531585693
+          ],
+          [
+            36,
+            22494,
+            0.9918532371520996
+          ]
+        ]
+      },
+      {
+        "name": "Random 3-SAT n=24",
+        "n": 24,
+        "m": 102,
+        "order": "Grdy",
+        "status": "PROVED_SAT",
+        "steps_used": 102,
+        "final_cubes": 3371,
+        "coverage": 0.9999947,
+        "exact_sat_count": 89,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            13,
+            51,
+            0.7265625
+          ],
+          [
+            25,
+            342,
+            0.93780517578125
+          ],
+          [
+            37,
+            987,
+            0.9867324829101562
+          ],
+          [
+            49,
+            1575,
+            0.9961967468261719
+          ],
+          [
+            61,
+            2173,
+            0.9987115859985352
+          ],
+          [
+            73,
+            2676,
+            0.9996175765991211
+          ],
+          [
+            85,
+            3154,
+            0.9998769760131836
+          ],
+          [
+            97,
+            3346,
+            0.9999901056289673
+          ]
+        ]
+      },
+      {
+        "name": "Random 3-SAT n=28",
+        "n": 28,
+        "m": 119,
+        "order": "Orig",
+        "status": "EXPLODED",
+        "steps_used": 20,
+        "final_cubes": 25000,
+        "coverage": 0.92161655,
+        "exact_sat_count": null,
+        "exploded_at": 20,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            3,
+            9,
+            0.31640625
+          ],
+          [
+            5,
+            45,
+            0.49755859375
+          ],
+          [
+            7,
+            108,
+            0.6231689453125
+          ],
+          [
+            9,
+            728,
+            0.7165985107421875
+          ],
+          [
+            11,
+            2042,
+            0.7767105102539062
+          ],
+          [
+            13,
+            4636,
+            0.8314056396484375
+          ],
+          [
+            15,
+            7202,
+            0.8630886077880859
+          ],
+          [
+            17,
+            13912,
+            0.8983399868011475
+          ],
+          [
+            19,
+            24702,
+            0.9216165542602539
+          ]
+        ]
+      },
+      {
+        "name": "Random 3-SAT n=28",
+        "n": 28,
+        "m": 119,
+        "order": "Grdy",
+        "status": "PROVED_SAT",
+        "steps_used": 119,
+        "final_cubes": 2280,
+        "coverage": 0.99999997,
+        "exact_sat_count": 9,
+        "exploded_at": null,
+        "trace_sample": [
+          [
+            1,
+            1,
+            0.125
+          ],
+          [
+            15,
+            86,
+            0.87060546875
+          ],
+          [
+            29,
+            428,
+            0.977783203125
+          ],
+          [
+            43,
+            1051,
+            0.9986076354980469
+          ],
+          [
+            57,
+            1450,
+            0.9997901916503906
+          ],
+          [
+            71,
+            1786,
+            0.9999467134475708
+          ],
+          [
+            85,
+            2128,
+            0.9999936819076538
+          ],
+          [
+            99,
+            2248,
+            0.9999994784593582
+          ],
+          [
+            113,
+            2279,
+            0.999999962747097
+          ]
+        ]
+      }
+    ]
+  },
+  "O3": {
+    "kempe_graphs": [
+      {
+        "name": "K4 (chi=4, UNSAT)",
+        "n_v": 4,
+        "n_e": 6,
+        "peeled": 0,
+        "core_size": 4,
+        "kempe_1step_swaps": 0,
+        "stuck_1step": 1,
+        "conf_1step": 1,
+        "solved_1step": false,
+        "solved_walk": false,
+        "walk_steps": 4000,
+        "min_conf_walk": 1
+      },
+      {
+        "name": "Petersen (chi=3, SAT)",
+        "n_v": 10,
+        "n_e": 15,
+        "peeled": 0,
+        "core_size": 10,
+        "kempe_1step_swaps": 0,
+        "stuck_1step": 0,
+        "conf_1step": 0,
+        "solved_1step": true,
+        "solved_walk": true,
+        "walk_steps": 0,
+        "min_conf_walk": 0
+      },
+      {
+        "name": "Grötzsch M4 (chi=4, UNSAT)",
+        "n_v": 11,
+        "n_e": 20,
+        "peeled": 0,
+        "core_size": 11,
+        "kempe_1step_swaps": 0,
+        "stuck_1step": 1,
+        "conf_1step": 1,
+        "solved_1step": false,
+        "solved_walk": false,
+        "walk_steps": 4000,
+        "min_conf_walk": 1
+      },
+      {
+        "name": "Grötzsch - e (chi=3, SAT)",
+        "n_v": 11,
+        "n_e": 19,
+        "peeled": 1,
+        "core_size": 10,
+        "kempe_1step_swaps": 0,
+        "stuck_1step": 0,
+        "conf_1step": 0,
+        "solved_1step": true,
+        "solved_walk": true,
+        "walk_steps": 0,
+        "min_conf_walk": 0
+      },
+      {
+        "name": "Mycielski M5 (chi=5, UNSAT)",
+        "n_v": 23,
+        "n_e": 71,
+        "peeled": 0,
+        "core_size": 23,
+        "kempe_1step_swaps": 0,
+        "stuck_1step": 6,
+        "conf_1step": 7,
+        "solved_1step": false,
+        "solved_walk": false,
+        "walk_steps": 4000,
+        "min_conf_walk": 4
+      }
+    ],
+    "kempe_random": [
+      {
+        "n_v": 30,
+        "avg_deg": 3.5,
+        "avg_core": 12.2,
+        "solved_1step": 20,
+        "solved_walk": 20,
+        "trap_example": null
+      },
+      {
+        "n_v": 30,
+        "avg_deg": 4.5,
+        "avg_core": 25.35,
+        "solved_1step": 19,
+        "solved_walk": 20,
+        "trap_example": {
+          "idx": 5,
+          "n_v": 30,
+          "n_e": 68,
+          "conf_1step": 1,
+          "solved_walk": true
+        }
+      },
+      {
+        "n_v": 30,
+        "avg_deg": 5.5,
+        "avg_core": 27.3,
+        "solved_1step": 19,
+        "solved_walk": 20,
+        "trap_example": {
+          "idx": 9,
+          "n_v": 30,
+          "n_e": 82,
+          "conf_1step": 7,
+          "solved_walk": true
+        }
+      }
+    ],
+    "sat_simplify": [
+      {
+        "name": "PC3-MUS (UNSAT)",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 10,
+          "init_m": 19,
+          "final_n": 10,
+          "final_m": 19,
+          "stats": {}
+        },
+        "with_bve": {
+          "status": "UNSAT",
+          "init_n": 10,
+          "init_m": 19,
+          "final_n": 0,
+          "final_m": 1,
+          "stats": {
+            "BVE": 4,
+            "BCE": 2,
+            "Subsumption": 5,
+            "SelfSub": 12,
+            "PLE": 1,
+            "UP": 5
+          }
+        }
+      },
+      {
+        "name": "PC3-MUS - 1 (SAT)",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 10,
+          "init_m": 18,
+          "final_n": 10,
+          "final_m": 17,
+          "stats": {
+            "BCE": 1
+          }
+        },
+        "with_bve": {
+          "status": "SAT",
+          "init_n": 10,
+          "init_m": 18,
+          "final_n": 0,
+          "final_m": 0,
+          "stats": {
+            "BCE": 5,
+            "BVE": 5,
+            "Subsumption": 3,
+            "SelfSub": 11,
+            "PLE": 5
+          }
+        }
+      },
+      {
+        "name": "PC3-MUS + 30 decoys",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 20,
+          "init_m": 49,
+          "final_n": 18,
+          "final_m": 37,
+          "stats": {
+            "PLE": 2,
+            "BCE": 3
+          }
+        },
+        "with_bve": {
+          "status": "UNSAT",
+          "init_n": 20,
+          "init_m": 49,
+          "final_n": 0,
+          "final_m": 1,
+          "stats": {
+            "PLE": 2,
+            "BCE": 6,
+            "BVE": 6,
+            "SelfSub": 15,
+            "Subsumption": 6,
+            "UP": 4
+          }
+        }
+      },
+      {
+        "name": "Tseitin K3,3 (UNSAT)",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 9,
+          "init_m": 24,
+          "final_n": 9,
+          "final_m": 24,
+          "stats": {}
+        },
+        "with_bve": {
+          "status": "STUCK",
+          "init_n": 9,
+          "init_m": 24,
+          "final_n": 6,
+          "final_m": 24,
+          "stats": {
+            "BVE": 3
+          }
+        }
+      },
+      {
+        "name": "Tseitin Petersen",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 15,
+          "init_m": 40,
+          "final_n": 15,
+          "final_m": 40,
+          "stats": {}
+        },
+        "with_bve": {
+          "status": "STUCK",
+          "init_n": 15,
+          "init_m": 40,
+          "final_n": 10,
+          "final_m": 40,
+          "stats": {
+            "BVE": 5
+          }
+        }
+      },
+      {
+        "name": "Tseitin Heawood",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 21,
+          "init_m": 56,
+          "final_n": 21,
+          "final_m": 56,
+          "stats": {}
+        },
+        "with_bve": {
+          "status": "STUCK",
+          "init_n": 21,
+          "init_m": 56,
+          "final_n": 14,
+          "final_m": 56,
+          "stats": {
+            "BVE": 7
+          }
+        }
+      },
+      {
+        "name": "Grötzsch M4 (3-COL)",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 33,
+          "init_m": 104,
+          "final_n": 33,
+          "final_m": 71,
+          "stats": {
+            "BCE": 33
+          }
+        },
+        "with_bve": {
+          "status": "STUCK",
+          "init_n": 33,
+          "init_m": 104,
+          "final_n": 17,
+          "final_m": 60,
+          "stats": {
+            "BCE": 33,
+            "BVE": 16
+          }
+        }
+      },
+      {
+        "name": "Grötzsch - e (3-COL)",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 33,
+          "init_m": 101,
+          "final_n": 33,
+          "final_m": 68,
+          "stats": {
+            "BCE": 33
+          }
+        },
+        "with_bve": {
+          "status": "STUCK",
+          "init_n": 33,
+          "init_m": 101,
+          "final_n": 16,
+          "final_m": 51,
+          "stats": {
+            "BCE": 35,
+            "BVE": 17
+          }
+        }
+      },
+      {
+        "name": "PHP_3 (4->3, UNSAT)",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 12,
+          "init_m": 22,
+          "final_n": 12,
+          "final_m": 22,
+          "stats": {}
+        },
+        "with_bve": {
+          "status": "UNSAT",
+          "init_n": 12,
+          "init_m": 22,
+          "final_n": 0,
+          "final_m": 1,
+          "stats": {
+            "BVE": 8,
+            "SelfSub": 17,
+            "Subsumption": 3,
+            "BCE": 1,
+            "PLE": 1,
+            "UP": 3
+          }
+        }
+      },
+      {
+        "name": "PHP_4 (5->4, UNSAT)",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 20,
+          "init_m": 45,
+          "final_n": 20,
+          "final_m": 45,
+          "stats": {}
+        },
+        "with_bve": {
+          "status": "STUCK",
+          "init_n": 20,
+          "init_m": 45,
+          "final_n": 15,
+          "final_m": 40,
+          "stats": {
+            "BVE": 5
+          }
+        }
+      },
+      {
+        "name": "PHP_5 (6->5, UNSAT)",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 30,
+          "init_m": 81,
+          "final_n": 30,
+          "final_m": 81,
+          "stats": {}
+        },
+        "with_bve": {
+          "status": "STUCK",
+          "init_n": 30,
+          "init_m": 81,
+          "final_n": 24,
+          "final_m": 75,
+          "stats": {
+            "BVE": 6
+          }
+        }
+      },
+      {
+        "name": "Random n=30 a=2.5",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 30,
+          "init_m": 75,
+          "final_n": 28,
+          "final_m": 64,
+          "stats": {
+            "PLE": 2
+          }
+        },
+        "with_bve": {
+          "status": "STUCK",
+          "init_n": 30,
+          "init_m": 75,
+          "final_n": 22,
+          "final_m": 59,
+          "stats": {
+            "PLE": 2,
+            "BVE": 6
+          }
+        }
+      },
+      {
+        "name": "Random n=30 a=3.5",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 30,
+          "init_m": 105,
+          "final_n": 30,
+          "final_m": 104,
+          "stats": {
+            "BCE": 1
+          }
+        },
+        "with_bve": {
+          "status": "STUCK",
+          "init_n": 30,
+          "init_m": 105,
+          "final_n": 26,
+          "final_m": 100,
+          "stats": {
+            "BCE": 1,
+            "BVE": 4,
+            "SelfSub": 1,
+            "Subsumption": 1
+          }
+        }
+      },
+      {
+        "name": "Random n=30 a=4.26",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 30,
+          "init_m": 128,
+          "final_n": 30,
+          "final_m": 128,
+          "stats": {}
+        },
+        "with_bve": {
+          "status": "STUCK",
+          "init_n": 30,
+          "init_m": 128,
+          "final_n": 30,
+          "final_m": 128,
+          "stats": {}
+        }
+      },
+      {
+        "name": "Random n=40 a=4.26",
+        "pure": {
+          "status": "STUCK",
+          "init_n": 40,
+          "init_m": 170,
+          "final_n": 40,
+          "final_m": 167,
+          "stats": {
+            "SelfSub": 1,
+            "Subsumption": 1,
+            "BCE": 2
+          }
+        },
+        "with_bve": {
+          "status": "STUCK",
+          "init_n": 40,
+          "init_m": 170,
+          "final_n": 38,
+          "final_m": 163,
+          "stats": {
+            "SelfSub": 1,
+            "Subsumption": 3,
+            "BCE": 2,
+            "BVE": 2
+          }
+        }
+      }
+    ],
+    "min_kempe_trap": {
+      "n_v": 11,
+      "n_e": 23,
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "true_colors": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "peeled": 0,
+      "core_size": 11,
+      "kempe_1step_swaps": 0,
+      "stuck_1step": 1,
+      "conf_1step": 1,
+      "solved_1step": false,
+      "solved_walk": true,
+      "walk_steps": 8,
+      "min_conf_walk": 0
+    }
+  },
+  "O4": {
+    "fermat_and_crt": [
+      {
+        "name": "PC3-MUS (UNSAT)",
+        "n": 10,
+        "m": 19,
+        "exact_sat": 0,
+        "exact_mod": {
+          "2": 0,
+          "3": 0,
+          "5": 0,
+          "7": 0,
+          "11": 0,
+          "13": 0,
+          "19": 0,
+          "23": 0
+        },
+        "fermat_mod": {
+          "2": 0,
+          "3": 2,
+          "5": 1,
+          "7": 0,
+          "11": 0,
+          "13": 0,
+          "19": 0,
+          "23": 0
+        },
+        "false_positives_mod_p": {
+          "2": 488,
+          "3": 302,
+          "5": 21,
+          "7": 0,
+          "11": 0,
+          "13": 0,
+          "19": 0,
+          "23": 0
+        }
+      },
+      {
+        "name": "PC3-MUS - 1 (SAT)",
+        "n": 10,
+        "m": 18,
+        "exact_sat": 17,
+        "exact_mod": {
+          "2": 1,
+          "3": 2,
+          "5": 2,
+          "7": 3,
+          "11": 6,
+          "13": 4,
+          "19": 17,
+          "23": 17
+        },
+        "fermat_mod": {
+          "2": 0,
+          "3": 1,
+          "5": 3,
+          "7": 3,
+          "11": 6,
+          "13": 4,
+          "19": 17,
+          "23": 17
+        },
+        "false_positives_mod_p": {
+          "2": 455,
+          "3": 278,
+          "5": 21,
+          "7": 0,
+          "11": 0,
+          "13": 0,
+          "19": 0,
+          "23": 0
+        }
+      },
+      {
+        "name": "Tseitin K3,3 UNSAT",
+        "n": 9,
+        "m": 24,
+        "exact_sat": 0,
+        "exact_mod": {
+          "2": 0,
+          "3": 0,
+          "5": 0,
+          "7": 0,
+          "11": 0,
+          "13": 0,
+          "19": 0,
+          "23": 0
+        },
+        "fermat_mod": {
+          "2": 0,
+          "3": 2,
+          "5": 1,
+          "7": 0,
+          "11": 0,
+          "13": 0,
+          "19": 0,
+          "23": 0
+        },
+        "false_positives_mod_p": {
+          "2": 0,
+          "3": 320,
+          "5": 96,
+          "7": 0,
+          "11": 0,
+          "13": 0,
+          "19": 0,
+          "23": 0
+        }
+      },
+      {
+        "name": "Tseitin K3,3 SAT",
+        "n": 9,
+        "m": 24,
+        "exact_sat": 16,
+        "exact_mod": {
+          "2": 0,
+          "3": 1,
+          "5": 1,
+          "7": 2,
+          "11": 5,
+          "13": 3,
+          "19": 16,
+          "23": 16
+        },
+        "fermat_mod": {
+          "2": 0,
+          "3": 2,
+          "5": 1,
+          "7": 2,
+          "11": 5,
+          "13": 3,
+          "19": 16,
+          "23": 16
+        },
+        "false_positives_mod_p": {
+          "2": 496,
+          "3": 16,
+          "5": 0,
+          "7": 0,
+          "11": 0,
+          "13": 0,
+          "19": 0,
+          "23": 0
+        }
+      },
+      {
+        "name": "Tseitin Pet SAT",
+        "n": 15,
+        "m": 40,
+        "exact_sat": 64,
+        "exact_mod": {
+          "2": 0,
+          "3": 1,
+          "5": 4,
+          "7": 1,
+          "11": 9,
+          "13": 12,
+          "19": 7,
+          "23": 18
+        },
+        "fermat_mod": {
+          "2": 0,
+          "3": 1,
+          "5": 3,
+          "7": 1,
+          "11": 9,
+          "13": 12,
+          "19": 7,
+          "23": 18
+        },
+        "false_positives_mod_p": {
+          "2": 32704,
+          "3": 13440,
+          "5": 64,
+          "7": 0,
+          "11": 0,
+          "13": 0,
+          "19": 0,
+          "23": 0
+        }
+      },
+      {
+        "name": "PHP_3 (4->3 UNSAT)",
+        "n": 12,
+        "m": 22,
+        "exact_sat": 0,
+        "exact_mod": {
+          "2": 0,
+          "3": 0,
+          "5": 0,
+          "7": 0,
+          "11": 0,
+          "13": 0,
+          "19": 0,
+          "23": 0
+        },
+        "fermat_mod": {
+          "2": 0,
+          "3": 2,
+          "5": 3,
+          "7": 4,
+          "11": 0,
+          "13": 5,
+          "19": 0,
+          "23": 0
+        },
+        "false_positives_mod_p": {
+          "2": 1992,
+          "3": 1367,
+          "5": 778,
+          "7": 480,
+          "11": 0,
+          "13": 18,
+          "19": 0,
+          "23": 0
+        }
+      },
+      {
+        "name": "PHP 3->3 (SAT)",
+        "n": 9,
+        "m": 12,
+        "exact_sat": 6,
+        "exact_mod": {
+          "2": 0,
+          "3": 0,
+          "5": 1,
+          "7": 6,
+          "11": 6,
+          "13": 6,
+          "19": 6,
+          "23": 6
+        },
+        "fermat_mod": {
+          "2": 0,
+          "3": 2,
+          "5": 3,
+          "7": 1,
+          "11": 6,
+          "13": 6,
+          "19": 6,
+          "23": 6
+        },
+        "false_positives_mod_p": {
+          "2": 270,
+          "3": 113,
+          "5": 27,
+          "7": 9,
+          "11": 0,
+          "13": 0,
+          "19": 0,
+          "23": 0
+        }
+      },
+      {
+        "name": "Rand n=12 SAT",
+        "n": 12,
+        "m": 51,
+        "exact_sat": 5,
+        "exact_mod": {
+          "2": 1,
+          "3": 2,
+          "5": 0,
+          "7": 5,
+          "11": 5,
+          "13": 5,
+          "19": 5,
+          "23": 5
+        },
+        "fermat_mod": {
+          "2": 0,
+          "3": 1,
+          "5": 4,
+          "7": 4,
+          "11": 7,
+          "13": 6,
+          "19": 5,
+          "23": 5
+        },
+        "false_positives_mod_p": {
+          "2": 1995,
+          "3": 1331,
+          "5": 874,
+          "7": 650,
+          "11": 112,
+          "13": 27,
+          "19": 0,
+          "23": 0
+        }
+      },
+      {
+        "name": "Rand n=12 UNSAT",
+        "n": 12,
+        "m": 51,
+        "exact_sat": 0,
+        "exact_mod": {
+          "2": 0,
+          "3": 0,
+          "5": 0,
+          "7": 0,
+          "11": 0,
+          "13": 0,
+          "19": 0,
+          "23": 0
+        },
+        "fermat_mod": {
+          "2": 0,
+          "3": 1,
+          "5": 2,
+          "7": 2,
+          "11": 1,
+          "13": 5,
+          "19": 0,
+          "23": 0
+        },
+        "false_positives_mod_p": {
+          "2": 2080,
+          "3": 1357,
+          "5": 892,
+          "7": 604,
+          "11": 100,
+          "13": 18,
+          "19": 0,
+          "23": 0
+        }
+      }
+    ],
+    "poly_explosion": [
+      {
+        "name": "PC3-MUS",
+        "n": 10,
+        "m": 19,
+        "p": 2,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 154,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "PC3-MUS",
+        "n": 10,
+        "m": 19,
+        "p": 3,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 170,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "PC3-MUS",
+        "n": 10,
+        "m": 19,
+        "p": 5,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 171,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "PC3-MUS - 1",
+        "n": 10,
+        "m": 18,
+        "p": 2,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 154,
+        "final_terms": 88,
+        "sat_mod_p": 1
+      },
+      {
+        "name": "PC3-MUS - 1",
+        "n": 10,
+        "m": 18,
+        "p": 3,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 170,
+        "final_terms": 96,
+        "sat_mod_p": 2
+      },
+      {
+        "name": "PC3-MUS - 1",
+        "n": 10,
+        "m": 18,
+        "p": 5,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 171,
+        "final_terms": 96,
+        "sat_mod_p": 2
+      },
+      {
+        "name": "Tseitin K3,3 UNSAT",
+        "n": 9,
+        "m": 24,
+        "p": 2,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 222,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "Tseitin K3,3 UNSAT",
+        "n": 9,
+        "m": 24,
+        "p": 3,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 448,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "Tseitin K3,3 UNSAT",
+        "n": 9,
+        "m": 24,
+        "p": 5,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 448,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "PHP_3 (4->3 UNSAT)",
+        "n": 12,
+        "m": 22,
+        "p": 2,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 2401,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "PHP_3 (4->3 UNSAT)",
+        "n": 12,
+        "m": 22,
+        "p": 3,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 2401,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "PHP_3 (4->3 UNSAT)",
+        "n": 12,
+        "m": 22,
+        "p": 5,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 2401,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "PHP_4 (5->4 UNSAT)",
+        "n": 20,
+        "m": 45,
+        "p": 2,
+        "status": "EXPLODED",
+        "exploded_at": 5,
+        "peak_terms": 60015,
+        "final_terms": 60000,
+        "sat_mod_p": null
+      },
+      {
+        "name": "Rand n=12 UNSAT",
+        "n": 12,
+        "m": 51,
+        "p": 2,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 976,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "Rand n=12 UNSAT",
+        "n": 12,
+        "m": 51,
+        "p": 3,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 1094,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "Rand n=12 UNSAT",
+        "n": 12,
+        "m": 51,
+        "p": 5,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 1107,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "Rand n=14 a=4.26",
+        "n": 14,
+        "m": 60,
+        "p": 2,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 2108,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "Rand n=14 a=4.26",
+        "n": 14,
+        "m": 60,
+        "p": 3,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 2371,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "Rand n=14 a=4.26",
+        "n": 14,
+        "m": 60,
+        "p": 5,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 2393,
+        "final_terms": 0,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "Rand n=16 a=4.26",
+        "n": 16,
+        "m": 68,
+        "p": 2,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 9782,
+        "final_terms": 512,
+        "sat_mod_p": 0
+      },
+      {
+        "name": "Rand n=18 a=4.26",
+        "n": 18,
+        "m": 77,
+        "p": 2,
+        "status": "DONE",
+        "exploded_at": null,
+        "peak_terms": 24060,
+        "final_terms": 816,
+        "sat_mod_p": 1
+      },
+      {
+        "name": "Rand n=20 a=4.26",
+        "n": 20,
+        "m": 85,
+        "p": 2,
+        "status": "EXPLODED",
+        "exploded_at": 24,
+        "peak_terms": 60002,
+        "final_terms": 60000,
+        "sat_mod_p": null
+      }
+    ],
+    "fermat_poly_explosion": [
+      {
+        "name": "PC3-MUS (n=10, m=19)",
+        "p": 7,
+        "sizes": [
+          46,
+          46,
+          375,
+          739,
+          719,
+          710,
+          1
+        ]
+      },
+      {
+        "name": "Rand 3-SAT (n=16, m=68)",
+        "p": 5,
+        "sizes": [
+          132,
+          132,
+          4036,
+          28610,
+          ">60000"
+        ]
+      }
+    ]
+  },
+  "O5": {
+    "bosses": [
+      {
+        "name": "K4 3-COL (UNSAT)",
+        "n": 12,
+        "m": 34,
+        "FL1": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "rounds": 1
+        },
+        "FL2": {
+          "status": "PROVED_UNSAT",
+          "forced_vars": 3,
+          "learned_pairs": 35,
+          "rounds": 1
+        },
+        "time_s": 0.001
+      },
+      {
+        "name": "PC3-MUS (UNSAT)",
+        "n": 10,
+        "m": 19,
+        "FL1": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "rounds": 1
+        },
+        "FL2": {
+          "status": "PROVED_UNSAT",
+          "forced_vars": 3,
+          "learned_pairs": 43,
+          "rounds": 1
+        },
+        "time_s": 0.0
+      },
+      {
+        "name": "PC3-MUS + 30 decoys",
+        "n": 20,
+        "m": 49,
+        "FL1": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "rounds": 1
+        },
+        "FL2": {
+          "status": "PROVED_UNSAT",
+          "forced_vars": 3,
+          "learned_pairs": 43,
+          "rounds": 1
+        },
+        "time_s": 0.001
+      },
+      {
+        "name": "Grötzsch M4 3-COL",
+        "n": 33,
+        "m": 104,
+        "FL1": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "rounds": 1
+        },
+        "FL2": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "learned_pairs": 0,
+          "rounds": 1
+        },
+        "time_s": 0.009
+      },
+      {
+        "name": "Mycielski M5 3-COL",
+        "n": 69,
+        "m": 305,
+        "FL1": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "rounds": 1
+        },
+        "FL2": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "learned_pairs": 0,
+          "rounds": 1
+        },
+        "time_s": 0.061
+      },
+      {
+        "name": "Tseitin K3,3 (UNSAT)",
+        "n": 9,
+        "m": 24,
+        "FL1": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "rounds": 1
+        },
+        "FL2": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "learned_pairs": 0,
+          "rounds": 1
+        },
+        "time_s": 0.001
+      },
+      {
+        "name": "Tseitin Petersen (UNSAT)",
+        "n": 15,
+        "m": 40,
+        "FL1": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "rounds": 1
+        },
+        "FL2": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "learned_pairs": 0,
+          "rounds": 1
+        },
+        "time_s": 0.001
+      },
+      {
+        "name": "Tseitin Heawood (UNSAT)",
+        "n": 21,
+        "m": 56,
+        "FL1": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "rounds": 1
+        },
+        "FL2": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "learned_pairs": 0,
+          "rounds": 1
+        },
+        "time_s": 0.003
+      },
+      {
+        "name": "PHP_3 (4->3, UNSAT)",
+        "n": 12,
+        "m": 22,
+        "FL1": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "rounds": 1
+        },
+        "FL2": {
+          "status": "PROVED_UNSAT",
+          "forced_vars": 3,
+          "learned_pairs": 37,
+          "rounds": 1
+        },
+        "time_s": 0.0
+      },
+      {
+        "name": "PHP_4 (5->4, UNSAT)",
+        "n": 20,
+        "m": 45,
+        "FL1": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "rounds": 1
+        },
+        "FL2": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "learned_pairs": 0,
+          "rounds": 1
+        },
+        "time_s": 0.002
+      },
+      {
+        "name": "PHP_5 (6->5, UNSAT)",
+        "n": 30,
+        "m": 81,
+        "FL1": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "rounds": 1
+        },
+        "FL2": {
+          "status": "OPEN",
+          "forced_vars": 0,
+          "learned_pairs": 0,
+          "rounds": 1
+        },
+        "time_s": 0.006
+      }
+    ],
+    "random_unsat": [
+      {
+        "n": 15,
+        "m": 64,
+        "trials": 15,
+        "FL1_proved": 0,
+        "FL2_proved": 15,
+        "avg_pairs": 38.5
+      },
+      {
+        "n": 20,
+        "m": 85,
+        "trials": 15,
+        "FL1_proved": 0,
+        "FL2_proved": 15,
+        "avg_pairs": 54.9
+      },
+      {
+        "n": 25,
+        "m": 106,
+        "trials": 15,
+        "FL1_proved": 0,
+        "FL2_proved": 15,
+        "avg_pairs": 84.9
+      },
+      {
+        "n": 30,
+        "m": 128,
+        "trials": 15,
+        "FL1_proved": 0,
+        "FL2_proved": 15,
+        "avg_pairs": 84.5
+      },
+      {
+        "n": 40,
+        "m": 170,
+        "trials": 10,
+        "FL1_proved": 0,
+        "FL2_proved": 10,
+        "avg_pairs": 85.6
+      },
+      {
+        "n": 50,
+        "m": 213,
+        "trials": 10,
+        "FL1_proved": 0,
+        "FL2_proved": 10,
+        "avg_pairs": 141.7
+      },
+      {
+        "n": 60,
+        "m": 256,
+        "trials": 8,
+        "FL1_proved": 0,
+        "FL2_proved": 6,
+        "avg_pairs": 159.0
+      },
+      {
+        "n": 70,
+        "m": 298,
+        "trials": 8,
+        "FL1_proved": 0,
+        "FL2_proved": 0,
+        "avg_pairs": 2.5
+      }
+    ],
+    "random_sat_bf": [
+      {
+        "n": 15,
+        "m": 64,
+        "trials": 15,
+        "FL2_false_positives": 0,
+        "FL1_bf_solved": 10
+      },
+      {
+        "n": 20,
+        "m": 85,
+        "trials": 15,
+        "FL2_false_positives": 0,
+        "FL1_bf_solved": 9
+      },
+      {
+        "n": 25,
+        "m": 106,
+        "trials": 15,
+        "FL2_false_positives": 0,
+        "FL1_bf_solved": 10
+      },
+      {
+        "n": 30,
+        "m": 128,
+        "trials": 15,
+        "FL2_false_positives": 0,
+        "FL1_bf_solved": 8
+      },
+      {
+        "n": 40,
+        "m": 170,
+        "trials": 8,
+        "FL2_false_positives": 0,
+        "FL1_bf_solved": 3
+      },
+      {
+        "n": 50,
+        "m": 213,
+        "trials": 8,
+        "FL2_false_positives": 0,
+        "FL1_bf_solved": 1
+      },
+      {
+        "n": 60,
+        "m": 256,
+        "trials": 5,
+        "FL2_false_positives": 0,
+        "FL1_bf_solved": 1
+      },
+      {
+        "n": 70,
+        "m": 298,
+        "trials": 5,
+        "FL2_false_positives": 0,
+        "FL1_bf_solved": 0
+      }
+    ]
+  },
+  "total_time_s": 191.7
+}

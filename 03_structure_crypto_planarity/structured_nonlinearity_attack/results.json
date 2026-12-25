@@ -1,0 +1,1528 @@
+{
+  "attack_a_spn": [
+    {
+      "name": "SPN-8b 1R KeyRec",
+      "num_vars": 72,
+      "num_clauses": 272,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 7,
+        "conflicts": 6,
+        "elapsed_ms": 1.16
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M0:FL2",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 19.15
+      },
+      "blind_xsl_pure": {
+        "status": "SAT",
+        "method": "Blind-XSL(Deg-2)",
+        "elapsed_ms": 11.06,
+        "metrics": {
+          "n_blocks": 4,
+          "block_sizes": [
+            8
+          ],
+          "eqs_per_block": [
+            21
+          ],
+          "init_xors": 32,
+          "init_free": 8,
+          "deg2_final_free": 0,
+          "deg2_derived_lin": 18,
+          "deg2_derived_2cl": 10,
+          "deg2_iters": 2,
+          "deg2_trace": [
+            {
+              "iter": 0,
+              "free": 8,
+              "eqs": 84,
+              "monos": 36,
+              "rank": 34,
+              "new_lin": 18
+            },
+            {
+              "iter": 1,
+              "free": 0,
+              "event": "FULL_SOLVED"
+            }
+          ],
+          "xl_d3": null
+        },
+        "notes": "0-branch Deg-2 exact solve (2 iters)"
+      },
+      "blind_xsl_export_cdcl": {
+        "status": "SAT",
+        "method": "Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 9.95
+      },
+      "blind_xsl_hybrid": {
+        "status": "SAT",
+        "method": "Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 9.97,
+        "notes": "0-branch Deg-2 exact solve (2 iters)"
+      },
+      "verify": "Recovered key=0x8f (exact), verified 2 (P,C) pairs"
+    },
+    {
+      "name": "SPN-8b 2R KeyRec",
+      "num_vars": 104,
+      "num_clauses": 448,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 13,
+        "conflicts": 11,
+        "elapsed_ms": 2.3
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 44,
+        "conflicts": 7,
+        "elapsed_ms": 462.22
+      },
+      "blind_xsl_pure": {
+        "status": "SAT",
+        "method": "Blind-XSL(Deg-2)",
+        "elapsed_ms": 28.37,
+        "metrics": {
+          "n_blocks": 8,
+          "block_sizes": [
+            8
+          ],
+          "eqs_per_block": [
+            21
+          ],
+          "init_xors": 48,
+          "init_free": 24,
+          "deg2_final_free": 0,
+          "deg2_derived_lin": 36,
+          "deg2_derived_2cl": 45,
+          "deg2_iters": 3,
+          "deg2_trace": [
+            {
+              "iter": 0,
+              "free": 24,
+              "eqs": 168,
+              "monos": 197,
+              "rank": 168,
+              "new_lin": 13
+            },
+            {
+              "iter": 1,
+              "free": 11,
+              "eqs": 168,
+              "monos": 65,
+              "rank": 63,
+              "new_lin": 23
+            },
+            {
+              "iter": 2,
+              "free": 0,
+              "event": "FULL_SOLVED"
+            }
+          ],
+          "xl_d3": null
+        },
+        "notes": "0-branch Deg-2 exact solve (3 iters)"
+      },
+      "blind_xsl_export_cdcl": {
+        "status": "SAT",
+        "method": "Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 28.53
+      },
+      "blind_xsl_hybrid": {
+        "status": "SAT",
+        "method": "Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 28.42,
+        "notes": "0-branch Deg-2 exact solve (3 iters)"
+      },
+      "verify": "Recovered key=0x1f (exact), verified 2 (P,C) pairs"
+    },
+    {
+      "name": "SPN-8b 3R KeyRec",
+      "num_vars": 136,
+      "num_clauses": 624,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 45,
+        "conflicts": 39,
+        "elapsed_ms": 6.12
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 46,
+        "conflicts": 8,
+        "elapsed_ms": 123.13
+      },
+      "blind_xsl_pure": {
+        "status": "SAT",
+        "method": "Blind-XSL(XL-D3)",
+        "elapsed_ms": 494.27,
+        "metrics": {
+          "n_blocks": 12,
+          "block_sizes": [
+            8
+          ],
+          "eqs_per_block": [
+            21
+          ],
+          "init_xors": 64,
+          "init_free": 40,
+          "deg2_final_free": 0,
+          "deg2_derived_lin": 40,
+          "deg2_derived_2cl": 0,
+          "deg2_iters": 3,
+          "deg2_trace": [
+            {
+              "iter": 0,
+              "free": 40,
+              "eqs": 252,
+              "monos": 402,
+              "rank": 252,
+              "new_lin": 8
+            },
+            {
+              "iter": 1,
+              "free": 32,
+              "eqs": 252,
+              "monos": 398,
+              "rank": 220,
+              "new_lin": 2
+            },
+            {
+              "iter": 2,
+              "free": 30,
+              "eqs": 252,
+              "monos": 397,
+              "rank": 213,
+              "new_lin": 0
+            }
+          ],
+          "xl_d3": {
+            "free": 30,
+            "eqs": 6603,
+            "monos": 4507,
+            "rank": 4429,
+            "rank_def_vs_monos": 78,
+            "redundant_eqs": 2174,
+            "new_lin": 30,
+            "unsat": false,
+            "timeout": false,
+            "ms": 424.0
+          }
+        },
+        "notes": "0-branch XL D=3 exact solve (6603x4507, rk=4429, +30lin)"
+      },
+      "blind_xsl_export_cdcl": {
+        "status": "SAT",
+        "method": "Blind-XSL(Export)+CDCL",
+        "decisions": 6,
+        "conflicts": 1,
+        "elapsed_ms": 75.55
+      },
+      "blind_xsl_hybrid": {
+        "status": "SAT",
+        "method": "Blind-XSL↔CDCL",
+        "decisions": 4,
+        "conflicts": 0,
+        "elapsed_ms": 100.03,
+        "notes": "d2_calls=5,d2_p=26,d2_c=0"
+      },
+      "verify": "Recovered key=0x1c (exact), verified 2 (P,C) pairs"
+    },
+    {
+      "name": "SPN-8b 4R KeyRec",
+      "num_vars": 168,
+      "num_clauses": 800,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 154,
+        "conflicts": 137,
+        "elapsed_ms": 27.78
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 325,
+        "conflicts": 260,
+        "elapsed_ms": 231.28
+      },
+      "blind_xsl_pure": {
+        "status": "OPEN",
+        "method": "Blind-XSL(OPEN)",
+        "elapsed_ms": 1411.48,
+        "metrics": {
+          "n_blocks": 16,
+          "block_sizes": [
+            8
+          ],
+          "eqs_per_block": [
+            21
+          ],
+          "init_xors": 80,
+          "init_free": 56,
+          "deg2_final_free": 42,
+          "deg2_derived_lin": 14,
+          "deg2_derived_2cl": 0,
+          "deg2_iters": 4,
+          "deg2_trace": [
+            {
+              "iter": 0,
+              "free": 56,
+              "eqs": 336,
+              "monos": 609,
+              "rank": 336,
+              "new_lin": 8
+            },
+            {
+              "iter": 1,
+              "free": 48,
+              "eqs": 336,
+              "monos": 609,
+              "rank": 304,
+              "new_lin": 5
+            },
+            {
+              "iter": 2,
+              "free": 43,
+              "eqs": 336,
+              "monos": 639,
+              "rank": 287,
+              "new_lin": 1
+            },
+            {
+              "iter": 3,
+              "free": 42,
+              "eqs": 336,
+              "monos": 638,
+              "rank": 285,
+              "new_lin": 0
+            }
+          ],
+          "xl_d3": {
+            "free": 42,
+            "eqs": 12252,
+            "monos": 11883,
+            "rank": 10390,
+            "rank_def_vs_monos": 1493,
+            "redundant_eqs": 1862,
+            "new_lin": 0,
+            "unsat": false,
+            "timeout": false,
+            "ms": 1281.1
+          }
+        },
+        "notes": "Cid-Leurent barrier: free=42, basis_q=285"
+      },
+      "blind_xsl_export_cdcl": {
+        "status": "SAT",
+        "method": "Blind-XSL(Export)+CDCL",
+        "decisions": 264,
+        "conflicts": 243,
+        "elapsed_ms": 253.42
+      },
+      "blind_xsl_hybrid": {
+        "status": "SAT",
+        "method": "Blind-XSL↔CDCL",
+        "decisions": 25,
+        "conflicts": 23,
+        "elapsed_ms": 745.17,
+        "notes": "d2_calls=59,d2_p=112,d2_c=20"
+      },
+      "verify": "Recovered key=0x4a (exact), verified 2 (P,C) pairs"
+    },
+    {
+      "name": "SPN-12b 2R KeyRec",
+      "num_vars": 156,
+      "num_clauses": 672,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 58,
+        "conflicts": 48,
+        "elapsed_ms": 6.17
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 122,
+        "conflicts": 58,
+        "elapsed_ms": 132.99
+      },
+      "blind_xsl_pure": {
+        "status": "SAT",
+        "method": "Blind-XSL(Deg-2)",
+        "elapsed_ms": 54.92,
+        "metrics": {
+          "n_blocks": 12,
+          "block_sizes": [
+            8
+          ],
+          "eqs_per_block": [
+            21
+          ],
+          "init_xors": 72,
+          "init_free": 36,
+          "deg2_final_free": 0,
+          "deg2_derived_lin": 38,
+          "deg2_derived_2cl": 6,
+          "deg2_iters": 4,
+          "deg2_trace": [
+            {
+              "iter": 0,
+              "free": 36,
+              "eqs": 252,
+              "monos": 362,
+              "rank": 252,
+              "new_lin": 13
+            },
+            {
+              "iter": 1,
+              "free": 23,
+              "eqs": 252,
+              "monos": 239,
+              "rank": 202,
+              "new_lin": 20
+            },
+            {
+              "iter": 2,
+              "free": 3,
+              "eqs": 173,
+              "monos": 7,
+              "rank": 6,
+              "new_lin": 5
+            },
+            {
+              "iter": 3,
+              "free": 0,
+              "event": "FULL_SOLVED"
+            }
+          ],
+          "xl_d3": null
+        },
+        "notes": "0-branch Deg-2 exact solve (4 iters)"
+      },
+      "blind_xsl_export_cdcl": {
+        "status": "SAT",
+        "method": "Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 61.88
+      },
+      "blind_xsl_hybrid": {
+        "status": "SAT",
+        "method": "Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 55.33,
+        "notes": "0-branch Deg-2 exact solve (4 iters)"
+      },
+      "verify": "Recovered key=0xaa1 (exact), verified 2 (P,C) pairs"
+    },
+    {
+      "name": "SPN-12b 3R KeyRec",
+      "num_vars": 204,
+      "num_clauses": 936,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 321,
+        "conflicts": 279,
+        "elapsed_ms": 53.76
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 308,
+        "conflicts": 210,
+        "elapsed_ms": 236.77
+      },
+      "blind_xsl_pure": {
+        "status": "OPEN",
+        "method": "Blind-XSL(OPEN)",
+        "elapsed_ms": 1510.58,
+        "metrics": {
+          "n_blocks": 18,
+          "block_sizes": [
+            8
+          ],
+          "eqs_per_block": [
+            21
+          ],
+          "init_xors": 96,
+          "init_free": 60,
+          "deg2_final_free": 43,
+          "deg2_derived_lin": 17,
+          "deg2_derived_2cl": 0,
+          "deg2_iters": 3,
+          "deg2_trace": [
+            {
+              "iter": 0,
+              "free": 60,
+              "eqs": 378,
+              "monos": 689,
+              "rank": 378,
+              "new_lin": 12
+            },
+            {
+              "iter": 1,
+              "free": 48,
+              "eqs": 378,
+              "monos": 741,
+              "rank": 330,
+              "new_lin": 5
+            },
+            {
+              "iter": 2,
+              "free": 43,
+              "eqs": 378,
+              "monos": 792,
+              "rank": 314,
+              "new_lin": 0
+            }
+          ],
+          "xl_d3": {
+            "free": 43,
+            "eqs": 13814,
+            "monos": 13168,
+            "rank": 11735,
+            "rank_def_vs_monos": 1433,
+            "redundant_eqs": 2079,
+            "new_lin": 0,
+            "unsat": false,
+            "timeout": false,
+            "ms": 1387.0
+          }
+        },
+        "notes": "Cid-Leurent barrier: free=43, basis_q=314"
+      },
+      "blind_xsl_export_cdcl": {
+        "status": "SAT",
+        "method": "Blind-XSL(Export)+CDCL",
+        "decisions": 168,
+        "conflicts": 147,
+        "elapsed_ms": 210.29
+      },
+      "blind_xsl_hybrid": {
+        "status": "SAT",
+        "method": "Blind-XSL↔CDCL",
+        "decisions": 24,
+        "conflicts": 19,
+        "elapsed_ms": 672.2,
+        "notes": "d2_calls=48,d2_p=100,d2_c=15"
+      },
+      "verify": "Recovered key=0x5af (exact), verified 2 (P,C) pairs"
+    },
+    {
+      "name": "SPN-12b 4R KeyRec",
+      "num_vars": 252,
+      "num_clauses": 1200,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 914,
+        "conflicts": 793,
+        "elapsed_ms": 179.51
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 900,
+        "conflicts": 743,
+        "elapsed_ms": 480.18
+      },
+      "blind_xsl_pure": {
+        "status": "OPEN",
+        "method": "Blind-XSL(OPEN)",
+        "elapsed_ms": 224.01,
+        "metrics": {
+          "n_blocks": 24,
+          "block_sizes": [
+            8
+          ],
+          "eqs_per_block": [
+            21
+          ],
+          "init_xors": 120,
+          "init_free": 84,
+          "deg2_final_free": 63,
+          "deg2_derived_lin": 21,
+          "deg2_derived_2cl": 0,
+          "deg2_iters": 4,
+          "deg2_trace": [
+            {
+              "iter": 0,
+              "free": 84,
+              "eqs": 504,
+              "monos": 1018,
+              "rank": 504,
+              "new_lin": 12
+            },
+            {
+              "iter": 1,
+              "free": 72,
+              "eqs": 504,
+              "monos": 1040,
+              "rank": 456,
+              "new_lin": 7
+            },
+            {
+              "iter": 2,
+              "free": 65,
+              "eqs": 504,
+              "monos": 1004,
+              "rank": 421,
+              "new_lin": 2
+            },
+            {
+              "iter": 3,
+              "free": 63,
+              "eqs": 504,
+              "monos": 1035,
+              "rank": 418,
+              "new_lin": 0
+            }
+          ],
+          "xl_d3": null
+        },
+        "notes": "Cid-Leurent barrier: free=63, basis_q=418"
+      },
+      "blind_xsl_export_cdcl": {
+        "status": "SAT",
+        "method": "Blind-XSL(Export)+CDCL",
+        "decisions": 1549,
+        "conflicts": 1386,
+        "elapsed_ms": 1062.37
+      },
+      "blind_xsl_hybrid": {
+        "status": "SAT",
+        "method": "Blind-XSL↔CDCL",
+        "decisions": 27,
+        "conflicts": 23,
+        "elapsed_ms": 1426.81,
+        "notes": "d2_calls=63,d2_p=149,d2_c=17"
+      },
+      "verify": "Recovered key=0xb86 (exact), verified 2 (P,C) pairs"
+    },
+    {
+      "name": "SPN-8b 2R NoColl",
+      "num_vars": 112,
+      "num_clauses": 473,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 796,
+        "conflicts": 652,
+        "elapsed_ms": 93.91
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 706,
+        "conflicts": 589,
+        "elapsed_ms": 574.58
+      },
+      "blind_xsl_pure": {
+        "status": "UNSAT",
+        "method": "Blind-XSL(Deg-2)",
+        "elapsed_ms": 37.9,
+        "metrics": {
+          "n_blocks": 8,
+          "block_sizes": [
+            8
+          ],
+          "eqs_per_block": [
+            21
+          ],
+          "init_xors": 64,
+          "init_free": 40,
+          "deg2_final_free": 24,
+          "deg2_derived_lin": 16,
+          "deg2_derived_2cl": 0,
+          "deg2_iters": 5,
+          "deg2_trace": [
+            {
+              "iter": 0,
+              "free": 40,
+              "eqs": 168,
+              "monos": 245,
+              "rank": 168,
+              "new_lin": 5
+            },
+            {
+              "iter": 1,
+              "free": 35,
+              "eqs": 168,
+              "monos": 276,
+              "rank": 151,
+              "new_lin": 4
+            },
+            {
+              "iter": 2,
+              "free": 31,
+              "eqs": 168,
+              "monos": 180,
+              "rank": 123,
+              "new_lin": 4
+            },
+            {
+              "iter": 3,
+              "free": 27,
+              "eqs": 168,
+              "monos": 159,
+              "rank": 105,
+              "new_lin": 3
+            },
+            {
+              "iter": 4,
+              "free": 24,
+              "event": "EXTRA_CLAUSE_UNSAT"
+            }
+          ],
+          "xl_d3": null
+        },
+        "notes": "0-branch Deg-2 refutation (EXTRA_CLAUSE_UNSAT)"
+      },
+      "blind_xsl_export_cdcl": {
+        "status": "UNSAT",
+        "method": "Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 37.32
+      },
+      "blind_xsl_hybrid": {
+        "status": "UNSAT",
+        "method": "Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 37.35,
+        "notes": "0-branch Deg-2 refutation (EXTRA_CLAUSE_UNSAT)"
+      },
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "name": "SPN-8b 2R ImpDiff",
+      "num_vars": 104,
+      "num_clauses": 448,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 578,
+        "conflicts": 438,
+        "elapsed_ms": 32.95
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 444,
+        "conflicts": 308,
+        "elapsed_ms": 353.06
+      },
+      "blind_xsl_pure": {
+        "status": "UNSAT",
+        "method": "Blind-XSL(Deg-2)",
+        "elapsed_ms": 30.34,
+        "metrics": {
+          "n_blocks": 8,
+          "block_sizes": [
+            8
+          ],
+          "eqs_per_block": [
+            21
+          ],
+          "init_xors": 64,
+          "init_free": 40,
+          "deg2_final_free": 33,
+          "deg2_derived_lin": 7,
+          "deg2_derived_2cl": 0,
+          "deg2_iters": 2,
+          "deg2_trace": [
+            {
+              "iter": 0,
+              "free": 40,
+              "eqs": 168,
+              "monos": 433,
+              "rank": 167,
+              "new_lin": 7
+            },
+            {
+              "iter": 1,
+              "free": 33,
+              "eqs": 168,
+              "monos": 327,
+              "rank": 128,
+              "event": "DEG2_UNSAT"
+            }
+          ],
+          "xl_d3": null
+        },
+        "notes": "0-branch Deg-2 refutation (DEG2_UNSAT)"
+      },
+      "blind_xsl_export_cdcl": {
+        "status": "UNSAT",
+        "method": "Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 29.98
+      },
+      "blind_xsl_hybrid": {
+        "status": "UNSAT",
+        "method": "Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 29.62,
+        "notes": "0-branch Deg-2 refutation (DEG2_UNSAT)"
+      },
+      "verify": "UNSAT-SOUND"
+    }
+  ],
+  "attack_b_multiplier": [
+    {
+      "name": "Factor M=143",
+      "num_vars": 81,
+      "num_clauses": 363,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 46,
+        "conflicts": 21,
+        "elapsed_ms": 2.14
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M2:MWU-HotCore",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 71.32
+      },
+      "adderfold_hensel": {
+        "status": "SAT",
+        "decisions": 4,
+        "conflicts": 3,
+        "elapsed_ms": 1.46,
+        "metrics": {
+          "target_M": 143,
+          "w_p": 4,
+          "w_q": 7,
+          "n_FA": 17,
+          "n_HA": 4,
+          "n_PP": 28,
+          "folded_wires": 70,
+          "fold_ms": 1.24,
+          "hensel_leaves": 3,
+          "max_hensel_leaves": 8
+        },
+        "notes": "folded 17FA+4HA+28PP -> P*Q=143 (1.2ms), leaves=3"
+      },
+      "adderfold_cdcl": {
+        "status": "SAT",
+        "decisions": 3,
+        "conflicts": 1,
+        "elapsed_ms": 1.88,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "13 * 11 = 143 (target 143)"
+    },
+    {
+      "name": "Factor M=221",
+      "num_vars": 81,
+      "num_clauses": 363,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 33,
+        "conflicts": 18,
+        "elapsed_ms": 2.2
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M0:FL2",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 82.15
+      },
+      "adderfold_hensel": {
+        "status": "SAT",
+        "decisions": 4,
+        "conflicts": 3,
+        "elapsed_ms": 1.36,
+        "metrics": {
+          "target_M": 221,
+          "w_p": 4,
+          "w_q": 7,
+          "n_FA": 17,
+          "n_HA": 4,
+          "n_PP": 28,
+          "folded_wires": 70,
+          "fold_ms": 1.17,
+          "hensel_leaves": 3,
+          "max_hensel_leaves": 8
+        },
+        "notes": "folded 17FA+4HA+28PP -> P*Q=221 (1.2ms), leaves=3"
+      },
+      "adderfold_cdcl": {
+        "status": "SAT",
+        "decisions": 3,
+        "conflicts": 1,
+        "elapsed_ms": 1.83,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "13 * 17 = 221 (target 221)"
+    },
+    {
+      "name": "Factor M=899",
+      "num_vars": 131,
+      "num_clauses": 620,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 29,
+        "conflicts": 9,
+        "elapsed_ms": 2.35
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M2:MWU-HotCore",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 257.04
+      },
+      "adderfold_hensel": {
+        "status": "SAT",
+        "decisions": 8,
+        "conflicts": 7,
+        "elapsed_ms": 2.29,
+        "metrics": {
+          "target_M": 899,
+          "w_p": 5,
+          "w_q": 9,
+          "n_FA": 31,
+          "n_HA": 5,
+          "n_PP": 45,
+          "folded_wires": 117,
+          "fold_ms": 2.0,
+          "hensel_leaves": 7,
+          "max_hensel_leaves": 16
+        },
+        "notes": "folded 31FA+5HA+45PP -> P*Q=899 (2.0ms), leaves=7"
+      },
+      "adderfold_cdcl": {
+        "status": "SAT",
+        "decisions": 6,
+        "conflicts": 4,
+        "elapsed_ms": 3.93,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "29 * 31 = 899 (target 899)"
+    },
+    {
+      "name": "Factor M=64507",
+      "num_vars": 353,
+      "num_clauses": 1799,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 186,
+        "conflicts": 109,
+        "elapsed_ms": 53.12
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 119,
+        "conflicts": 79,
+        "elapsed_ms": 233.21
+      },
+      "adderfold_hensel": {
+        "status": "SAT",
+        "decisions": 96,
+        "conflicts": 95,
+        "elapsed_ms": 7.19,
+        "metrics": {
+          "target_M": 64507,
+          "w_p": 8,
+          "w_q": 15,
+          "n_FA": 97,
+          "n_HA": 8,
+          "n_PP": 120,
+          "folded_wires": 330,
+          "fold_ms": 6.24,
+          "hensel_leaves": 95,
+          "max_hensel_leaves": 128
+        },
+        "notes": "folded 97FA+8HA+120PP -> P*Q=64507 (6.2ms), leaves=95"
+      },
+      "adderfold_cdcl": {
+        "status": "SAT",
+        "decisions": 230,
+        "conflicts": 148,
+        "elapsed_ms": 90.75,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "251 * 257 = 64507 (target 64507)"
+    },
+    {
+      "name": "Factor M=256027",
+      "num_vars": 451,
+      "num_clauses": 2328,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 238,
+        "conflicts": 140,
+        "elapsed_ms": 90.66
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 347,
+        "conflicts": 185,
+        "elapsed_ms": 347.99
+      },
+      "adderfold_hensel": {
+        "status": "SAT",
+        "decisions": 128,
+        "conflicts": 127,
+        "elapsed_ms": 12.98,
+        "metrics": {
+          "target_M": 256027,
+          "w_p": 9,
+          "w_q": 17,
+          "n_FA": 127,
+          "n_HA": 9,
+          "n_PP": 153,
+          "folded_wires": 425,
+          "fold_ms": 11.69,
+          "hensel_leaves": 127,
+          "max_hensel_leaves": 256
+        },
+        "notes": "folded 127FA+9HA+153PP -> P*Q=256027 (11.7ms), leaves=127"
+      },
+      "adderfold_cdcl": {
+        "status": "SAT",
+        "decisions": 103,
+        "conflicts": 81,
+        "elapsed_ms": 74.02,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "509 * 503 = 256027 (target 256027)"
+    },
+    {
+      "name": "Factor M=1038361",
+      "num_vars": 561,
+      "num_clauses": 2925,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 1512,
+        "conflicts": 1006,
+        "elapsed_ms": 589.89
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 1208,
+        "conflicts": 675,
+        "elapsed_ms": 705.55
+      },
+      "adderfold_hensel": {
+        "status": "SAT",
+        "decisions": 384,
+        "conflicts": 383,
+        "elapsed_ms": 12.4,
+        "metrics": {
+          "target_M": 1038361,
+          "w_p": 10,
+          "w_q": 19,
+          "n_FA": 161,
+          "n_HA": 10,
+          "n_PP": 190,
+          "folded_wires": 532,
+          "fold_ms": 10.28,
+          "hensel_leaves": 383,
+          "max_hensel_leaves": 512
+        },
+        "notes": "folded 161FA+10HA+190PP -> P*Q=1038361 (10.3ms), leaves=383"
+      },
+      "adderfold_cdcl": {
+        "status": "SAT",
+        "decisions": 257,
+        "conflicts": 132,
+        "elapsed_ms": 109.87,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "1019 * 1019 = 1038361 (target 1038361)"
+    },
+    {
+      "name": "Factor M=1040399",
+      "num_vars": 561,
+      "num_clauses": 2925,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 575,
+        "conflicts": 422,
+        "elapsed_ms": 254.0
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 408,
+        "conflicts": 222,
+        "elapsed_ms": 444.62
+      },
+      "adderfold_hensel": {
+        "status": "SAT",
+        "decisions": 256,
+        "conflicts": 255,
+        "elapsed_ms": 12.19,
+        "metrics": {
+          "target_M": 1040399,
+          "w_p": 10,
+          "w_q": 19,
+          "n_FA": 161,
+          "n_HA": 10,
+          "n_PP": 190,
+          "folded_wires": 532,
+          "fold_ms": 10.32,
+          "hensel_leaves": 255,
+          "max_hensel_leaves": 512
+        },
+        "notes": "folded 161FA+10HA+190PP -> P*Q=1040399 (10.3ms), leaves=255"
+      },
+      "adderfold_cdcl": {
+        "status": "SAT",
+        "decisions": 611,
+        "conflicts": 442,
+        "elapsed_ms": 310.64,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "1021 * 1019 = 1040399 (target 1040399)"
+    },
+    {
+      "name": "Factor M=16777207",
+      "num_vars": 817,
+      "num_clauses": 4323,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 4256,
+        "conflicts": 2701,
+        "elapsed_ms": 2624.84
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 7893,
+        "conflicts": 5346,
+        "elapsed_ms": 6175.0
+      },
+      "adderfold_hensel": {
+        "status": "SAT",
+        "decisions": 1024,
+        "conflicts": 1023,
+        "elapsed_ms": 19.19,
+        "metrics": {
+          "target_M": 16777207,
+          "w_p": 12,
+          "w_q": 23,
+          "n_FA": 241,
+          "n_HA": 12,
+          "n_PP": 276,
+          "folded_wires": 782,
+          "fold_ms": 15.02,
+          "hensel_leaves": 1023,
+          "max_hensel_leaves": 2048
+        },
+        "notes": "folded 241FA+12HA+276PP -> P*Q=16777207 (15.0ms), leaves=1023"
+      },
+      "adderfold_cdcl": {
+        "status": "SAT",
+        "decisions": 7034,
+        "conflicts": 4580,
+        "elapsed_ms": 4614.15,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "4093 * 4099 = 16777207 (target 16777207)"
+    },
+    {
+      "name": "Primality M=101",
+      "num_vars": 70,
+      "num_clauses": 308,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 54,
+        "conflicts": 36,
+        "elapsed_ms": 2.81
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M0:FL2",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 56.39
+      },
+      "adderfold_hensel": {
+        "status": "UNSAT",
+        "decisions": 7,
+        "conflicts": 8,
+        "elapsed_ms": 1.12,
+        "metrics": {
+          "target_M": 101,
+          "w_p": 4,
+          "w_q": 6,
+          "n_FA": 14,
+          "n_HA": 4,
+          "n_PP": 24,
+          "folded_wires": 60,
+          "fold_ms": 1.04,
+          "hensel_leaves": 3,
+          "max_hensel_leaves": 8
+        },
+        "notes": "folded 14FA+4HA+24PP -> P*Q=101 (1.0ms), proved UNSAT in 3 leaves"
+      },
+      "adderfold_cdcl": {
+        "status": "UNSAT",
+        "decisions": 6,
+        "conflicts": 7,
+        "elapsed_ms": 2.15,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "name": "Primality M=257",
+      "num_vars": 117,
+      "num_clauses": 548,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 70,
+        "conflicts": 56,
+        "elapsed_ms": 9.69
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M0:FL2",
+        "decisions": 0,
+        "conflicts": 0,
+        "elapsed_ms": 175.57
+      },
+      "adderfold_hensel": {
+        "status": "UNSAT",
+        "decisions": 15,
+        "conflicts": 16,
+        "elapsed_ms": 1.9,
+        "metrics": {
+          "target_M": 257,
+          "w_p": 5,
+          "w_q": 8,
+          "n_FA": 27,
+          "n_HA": 5,
+          "n_PP": 40,
+          "folded_wires": 104,
+          "fold_ms": 1.78,
+          "hensel_leaves": 9,
+          "max_hensel_leaves": 16
+        },
+        "notes": "folded 27FA+5HA+40PP -> P*Q=257 (1.8ms), proved UNSAT in 9 leaves"
+      },
+      "adderfold_cdcl": {
+        "status": "UNSAT",
+        "decisions": 14,
+        "conflicts": 15,
+        "elapsed_ms": 5.51,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "name": "Primality M=65521",
+      "num_vars": 353,
+      "num_clauses": 1799,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 418,
+        "conflicts": 324,
+        "elapsed_ms": 132.39
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 376,
+        "conflicts": 264,
+        "elapsed_ms": 327.37
+      },
+      "adderfold_hensel": {
+        "status": "UNSAT",
+        "decisions": 127,
+        "conflicts": 128,
+        "elapsed_ms": 6.64,
+        "metrics": {
+          "target_M": 65521,
+          "w_p": 8,
+          "w_q": 15,
+          "n_FA": 97,
+          "n_HA": 8,
+          "n_PP": 120,
+          "folded_wires": 330,
+          "fold_ms": 6.15,
+          "hensel_leaves": 127,
+          "max_hensel_leaves": 128
+        },
+        "notes": "folded 97FA+8HA+120PP -> P*Q=65521 (6.1ms), proved UNSAT in 127 leaves"
+      },
+      "adderfold_cdcl": {
+        "status": "UNSAT",
+        "decisions": 245,
+        "conflicts": 183,
+        "elapsed_ms": 104.9,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "name": "Primality M=1046527",
+      "num_vars": 561,
+      "num_clauses": 2925,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 1645,
+        "conflicts": 1129,
+        "elapsed_ms": 839.19
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 2013,
+        "conflicts": 1451,
+        "elapsed_ms": 1245.14
+      },
+      "adderfold_hensel": {
+        "status": "UNSAT",
+        "decisions": 511,
+        "conflicts": 512,
+        "elapsed_ms": 11.83,
+        "metrics": {
+          "target_M": 1046527,
+          "w_p": 10,
+          "w_q": 19,
+          "n_FA": 161,
+          "n_HA": 10,
+          "n_PP": 190,
+          "folded_wires": 532,
+          "fold_ms": 10.2,
+          "hensel_leaves": 511,
+          "max_hensel_leaves": 512
+        },
+        "notes": "folded 161FA+10HA+190PP -> P*Q=1046527 (10.2ms), proved UNSAT in 511 leaves"
+      },
+      "adderfold_cdcl": {
+        "status": "UNSAT",
+        "decisions": 1628,
+        "conflicts": 1163,
+        "elapsed_ms": 859.07,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "name": "Primality M=1048573",
+      "num_vars": 561,
+      "num_clauses": 2925,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 2232,
+        "conflicts": 1554,
+        "elapsed_ms": 1018.39
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 1994,
+        "conflicts": 1361,
+        "elapsed_ms": 1199.43
+      },
+      "adderfold_hensel": {
+        "status": "UNSAT",
+        "decisions": 511,
+        "conflicts": 512,
+        "elapsed_ms": 11.71,
+        "metrics": {
+          "target_M": 1048573,
+          "w_p": 10,
+          "w_q": 19,
+          "n_FA": 161,
+          "n_HA": 10,
+          "n_PP": 190,
+          "folded_wires": 532,
+          "fold_ms": 10.14,
+          "hensel_leaves": 511,
+          "max_hensel_leaves": 512
+        },
+        "notes": "folded 161FA+10HA+190PP -> P*Q=1048573 (10.1ms), proved UNSAT in 511 leaves"
+      },
+      "adderfold_cdcl": {
+        "status": "UNSAT",
+        "decisions": 1624,
+        "conflicts": 1142,
+        "elapsed_ms": 840.58,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "name": "Primality M=16777213",
+      "num_vars": 817,
+      "num_clauses": 4323,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 8477,
+        "conflicts": 5617,
+        "elapsed_ms": 6138.93
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 7862,
+        "conflicts": 5604,
+        "elapsed_ms": 6101.6
+      },
+      "adderfold_hensel": {
+        "status": "UNSAT",
+        "decisions": 2047,
+        "conflicts": 2048,
+        "elapsed_ms": 20.34,
+        "metrics": {
+          "target_M": 16777213,
+          "w_p": 12,
+          "w_q": 23,
+          "n_FA": 241,
+          "n_HA": 12,
+          "n_PP": 276,
+          "folded_wires": 782,
+          "fold_ms": 15.09,
+          "hensel_leaves": 2047,
+          "max_hensel_leaves": 2048
+        },
+        "notes": "folded 241FA+12HA+276PP -> P*Q=16777213 (15.1ms), proved UNSAT in 2047 leaves"
+      },
+      "adderfold_cdcl": {
+        "status": "UNSAT",
+        "decisions": 7725,
+        "conflicts": 5422,
+        "elapsed_ms": 5764.24,
+        "notes": "h_p=0,h_c=0"
+      },
+      "verify": "UNSAT-SOUND"
+    }
+  ],
+  "rsa_hensel_scaling": [
+    {
+      "bits": 12,
+      "prime": 4093,
+      "num_vars": 193,
+      "num_clauses": 945,
+      "w_p": 6,
+      "n_FA": 49,
+      "n_HA": 6,
+      "n_PP": 66,
+      "fold_ms": 3.15,
+      "hensel_leaves": 31,
+      "expected_2_wp_minus_1": 32,
+      "total_ms": 3.35
+    },
+    {
+      "bits": 16,
+      "prime": 65521,
+      "num_vars": 353,
+      "num_clauses": 1799,
+      "w_p": 8,
+      "n_FA": 97,
+      "n_HA": 8,
+      "n_PP": 120,
+      "fold_ms": 6.1,
+      "hensel_leaves": 127,
+      "expected_2_wp_minus_1": 128,
+      "total_ms": 6.6
+    },
+    {
+      "bits": 20,
+      "prime": 1048573,
+      "num_vars": 561,
+      "num_clauses": 2925,
+      "w_p": 10,
+      "n_FA": 161,
+      "n_HA": 10,
+      "n_PP": 190,
+      "fold_ms": 10.32,
+      "hensel_leaves": 511,
+      "expected_2_wp_minus_1": 512,
+      "total_ms": 11.88
+    },
+    {
+      "bits": 24,
+      "prime": 16777213,
+      "num_vars": 817,
+      "num_clauses": 4323,
+      "w_p": 12,
+      "n_FA": 241,
+      "n_HA": 12,
+      "n_PP": 276,
+      "fold_ms": 15.36,
+      "hensel_leaves": 2047,
+      "expected_2_wp_minus_1": 2048,
+      "total_ms": 21.0
+    },
+    {
+      "bits": 28,
+      "prime": 268435399,
+      "num_vars": 1121,
+      "num_clauses": 5993,
+      "w_p": 14,
+      "n_FA": 337,
+      "n_HA": 14,
+      "n_PP": 378,
+      "fold_ms": 20.63,
+      "hensel_leaves": 8191,
+      "expected_2_wp_minus_1": 8192,
+      "total_ms": 39.37
+    },
+    {
+      "bits": 32,
+      "prime": 4294967291,
+      "num_vars": 1473,
+      "num_clauses": 7935,
+      "w_p": 16,
+      "n_FA": 449,
+      "n_HA": 16,
+      "n_PP": 496,
+      "fold_ms": 28.13,
+      "hensel_leaves": 32767,
+      "expected_2_wp_minus_1": 32768,
+      "total_ms": 109.0
+    }
+  ]
+}

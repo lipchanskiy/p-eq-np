@@ -1,0 +1,2103 @@
+{
+  "graphs": {
+    "Holton-McKay-38": {
+      "class": "NonHam-3conn",
+      "V": 38,
+      "E": 57,
+      "F": 21,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 9,
+      "fdist": {
+        "4": 5,
+        "5": 11,
+        "7": 2,
+        "8": 2,
+        "9": 1
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 47575,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 413,
+        "time_ms": 3.241,
+        "verified_bounded_faces": 20,
+        "two_factors": {
+          "total_pm": 413,
+          "cycle_hist": {
+            "2": 100,
+            "3": 209,
+            "4": 104
+          },
+          "N1_hc": 0,
+          "N2": 100,
+          "even_2factors": 151
+        },
+        "spectrum_summary": {
+          "lam_min": 0.35452952593691145,
+          "lam_max": 2.585440054838123,
+          "prod_err": 4.1290619027221315e-15,
+          "entropy": 2.8307132711526313
+        }
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": false,
+          "branches": 36,
+          "propagations": 145,
+          "prunes_cycle": 37,
+          "prunes_conn": 0,
+          "time_ms": 6.0198010032763705
+        },
+        "primal": {
+          "sat": false,
+          "timeout": false,
+          "branches": 162,
+          "propagations": 1955,
+          "time_ms": 8.932700991863385
+        },
+        "cnf_sat": {
+          "sat": false,
+          "timeout": false,
+          "decisions": 144,
+          "learned_subtours": 66,
+          "static_clauses": 152,
+          "vars": 57,
+          "time_ms": 35.15416198933963
+        },
+        "betti_sa": {
+          "min_energy": 1,
+          "hits_zero": 0,
+          "restarts": 10
+        }
+      }
+    },
+    "TuttePair-40": {
+      "class": "NonHam-3conn",
+      "V": 40,
+      "E": 60,
+      "F": 22,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 10,
+      "fdist": {
+        "4": 5,
+        "5": 12,
+        "6": 1,
+        "7": 2,
+        "8": 1,
+        "12": 1
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 88051,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 525,
+        "time_ms": 3.808,
+        "verified_bounded_faces": 21,
+        "two_factors": {
+          "total_pm": 525,
+          "cycle_hist": {
+            "2": 116,
+            "3": 257,
+            "4": 144,
+            "5": 8
+          },
+          "N1_hc": 0,
+          "N2": 116,
+          "even_2factors": 152
+        },
+        "spectrum_summary": null
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": false,
+          "branches": 36,
+          "propagations": 149,
+          "prunes_cycle": 37,
+          "prunes_conn": 0,
+          "time_ms": 6.621546999667771
+        },
+        "primal": {
+          "sat": false,
+          "timeout": false,
+          "branches": 205,
+          "propagations": 2442,
+          "time_ms": 11.367026992957108
+        },
+        "cnf_sat": {
+          "sat": false,
+          "timeout": false,
+          "decisions": 188,
+          "learned_subtours": 79,
+          "static_clauses": 160,
+          "vars": 60,
+          "time_ms": 45.97308598749805
+        },
+        "betti_sa": {
+          "min_energy": 1,
+          "hits_zero": 0,
+          "restarts": 10
+        }
+      }
+    },
+    "Tutte-46": {
+      "class": "NonHam-3conn",
+      "V": 46,
+      "E": 69,
+      "F": 25,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 8,
+      "fdist": {
+        "4": 6,
+        "5": 15,
+        "9": 1,
+        "10": 3
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 637935,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 960,
+        "time_ms": 5.478,
+        "verified_bounded_faces": 24,
+        "two_factors": {
+          "total_pm": 960,
+          "cycle_hist": {
+            "2": 168,
+            "3": 444,
+            "4": 312,
+            "5": 36
+          },
+          "N1_hc": 0,
+          "N2": 168,
+          "even_2factors": 180
+        },
+        "spectrum_summary": {
+          "lam_min": 0.24396017223555092,
+          "lam_max": 2.6170094854611055,
+          "prod_err": 1.1842378929335003e-16,
+          "entropy": 3.015424491758527
+        }
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": false,
+          "branches": 49,
+          "propagations": 216,
+          "prunes_cycle": 50,
+          "prunes_conn": 0,
+          "time_ms": 10.16113998775836
+        },
+        "primal": {
+          "sat": false,
+          "timeout": false,
+          "branches": 207,
+          "propagations": 2399,
+          "time_ms": 13.085080005112104
+        },
+        "cnf_sat": {
+          "sat": false,
+          "timeout": false,
+          "decisions": 198,
+          "learned_subtours": 87,
+          "static_clauses": 184,
+          "vars": 69,
+          "time_ms": 56.48327400558628
+        },
+        "betti_sa": {
+          "min_energy": 1,
+          "hits_zero": 0,
+          "restarts": 10
+        }
+      }
+    },
+    "Grinberg-46": {
+      "class": "NonHam-3conn",
+      "V": 46,
+      "E": 69,
+      "F": 25,
+      "kappa": 3,
+      "girth": 5,
+      "diam": 8,
+      "fdist": {
+        "5": 21,
+        "8": 3,
+        "9": 1
+      },
+      "grinberg": {
+        "mod3_refuted": true,
+        "mod_refuted_list": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "exact_solutions": 0,
+        "grinberg_refutes": true
+      },
+      "fkt": {
+        "pm": 1140,
+        "time_ms": 5.69,
+        "verified_bounded_faces": 24,
+        "two_factors": {
+          "total_pm": 1140,
+          "cycle_hist": {
+            "2": 870,
+            "3": 60,
+            "4": 204,
+            "5": 6
+          },
+          "N1_hc": 0,
+          "N2": 870,
+          "even_2factors": 510
+        },
+        "spectrum_summary": {
+          "lam_min": 0.4772930767189738,
+          "lam_max": 2.6233344080682035,
+          "prod_err": 2.991758887410948e-15,
+          "entropy": 3.0133413155166355
+        }
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": false,
+          "branches": 343,
+          "propagations": 1628,
+          "prunes_cycle": 344,
+          "prunes_conn": 0,
+          "time_ms": 68.68401500105392
+        },
+        "primal": {
+          "sat": false,
+          "timeout": false,
+          "branches": 921,
+          "propagations": 15383,
+          "time_ms": 68.68531700456515
+        },
+        "cnf_sat": {
+          "sat": false,
+          "timeout": false,
+          "decisions": 705,
+          "learned_subtours": 564,
+          "static_clauses": 184,
+          "vars": 69,
+          "time_ms": 448.6309030035045
+        },
+        "betti_sa": {
+          "min_energy": 1,
+          "hits_zero": 0,
+          "restarts": 10
+        }
+      }
+    },
+    "K23-NonHam-14": {
+      "class": "NonHam-2conn",
+      "V": 14,
+      "E": 21,
+      "F": 9,
+      "kappa": 2,
+      "girth": 3,
+      "diam": 4,
+      "fdist": {
+        "3": 6,
+        "8": 3
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 3,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 12,
+        "time_ms": 0.294,
+        "verified_bounded_faces": 8,
+        "two_factors": {
+          "total_pm": 12,
+          "cycle_hist": {
+            "2": 12
+          },
+          "N1_hc": 0,
+          "N2": 12,
+          "even_2factors": 12
+        },
+        "spectrum_summary": null
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": false,
+          "branches": 0,
+          "propagations": 1,
+          "prunes_cycle": 1,
+          "prunes_conn": 0,
+          "time_ms": 0.09812098869588226
+        },
+        "primal": {
+          "sat": false,
+          "timeout": false,
+          "branches": 13,
+          "propagations": 82,
+          "time_ms": 0.32436200126539916
+        },
+        "cnf_sat": {
+          "sat": false,
+          "timeout": false,
+          "decisions": 18,
+          "learned_subtours": 3,
+          "static_clauses": 56,
+          "vars": 21,
+          "time_ms": 0.7676240056753159
+        },
+        "betti_sa": {
+          "min_energy": 2,
+          "hits_zero": 0,
+          "restarts": 10
+        }
+      }
+    },
+    "K23-NonHam-16": {
+      "class": "NonHam-2conn",
+      "V": 16,
+      "E": 24,
+      "F": 10,
+      "kappa": 2,
+      "girth": 3,
+      "diam": 4,
+      "fdist": {
+        "3": 6,
+        "4": 1,
+        "8": 1,
+        "9": 2
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 13,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 16,
+        "time_ms": 0.328,
+        "verified_bounded_faces": 9,
+        "two_factors": {
+          "total_pm": 16,
+          "cycle_hist": {
+            "2": 12,
+            "3": 4
+          },
+          "N1_hc": 0,
+          "N2": 12,
+          "even_2factors": 12
+        },
+        "spectrum_summary": null
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": false,
+          "branches": 0,
+          "propagations": 1,
+          "prunes_cycle": 1,
+          "prunes_conn": 0,
+          "time_ms": 0.0835899991216138
+        },
+        "primal": {
+          "sat": false,
+          "timeout": false,
+          "branches": 15,
+          "propagations": 96,
+          "time_ms": 0.38498399953823537
+        },
+        "cnf_sat": {
+          "sat": false,
+          "timeout": false,
+          "decisions": 21,
+          "learned_subtours": 6,
+          "static_clauses": 64,
+          "vars": 24,
+          "time_ms": 1.070892991265282
+        },
+        "betti_sa": {
+          "min_energy": 2,
+          "hits_zero": 0,
+          "restarts": 10
+        }
+      }
+    },
+    "K23-NonHam-20": {
+      "class": "NonHam-2conn",
+      "V": 20,
+      "E": 30,
+      "F": 12,
+      "kappa": 2,
+      "girth": 3,
+      "diam": 5,
+      "fdist": {
+        "3": 6,
+        "4": 3,
+        "10": 3
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 54,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 24,
+        "time_ms": 0.572,
+        "verified_bounded_faces": 11,
+        "two_factors": {
+          "total_pm": 24,
+          "cycle_hist": {
+            "2": 12,
+            "3": 12
+          },
+          "N1_hc": 0,
+          "N2": 12,
+          "even_2factors": 12
+        },
+        "spectrum_summary": {
+          "lam_min": 0.539188872810889,
+          "lam_max": 2.625108974144189,
+          "prod_err": 5.921189464667501e-16,
+          "entropy": 2.1881425537635035
+        }
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": false,
+          "branches": 0,
+          "propagations": 1,
+          "prunes_cycle": 1,
+          "prunes_conn": 0,
+          "time_ms": 0.7749679934931919
+        },
+        "primal": {
+          "sat": false,
+          "timeout": false,
+          "branches": 18,
+          "propagations": 164,
+          "time_ms": 0.5751839926233515
+        },
+        "cnf_sat": {
+          "sat": false,
+          "timeout": false,
+          "decisions": 24,
+          "learned_subtours": 8,
+          "static_clauses": 80,
+          "vars": 30,
+          "time_ms": 1.8851299973903224
+        },
+        "betti_sa": {
+          "min_energy": 2,
+          "hits_zero": 0,
+          "restarts": 10
+        }
+      }
+    },
+    "K23-NonHam-26": {
+      "class": "NonHam-2conn",
+      "V": 26,
+      "E": 39,
+      "F": 15,
+      "kappa": 2,
+      "girth": 3,
+      "diam": 6,
+      "fdist": {
+        "3": 6,
+        "4": 6,
+        "12": 3
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 360,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 36,
+        "time_ms": 1.11,
+        "verified_bounded_faces": 14,
+        "two_factors": {
+          "total_pm": 36,
+          "cycle_hist": {
+            "2": 12,
+            "3": 24
+          },
+          "N1_hc": 0,
+          "N2": 12,
+          "even_2factors": 12
+        },
+        "spectrum_summary": null
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": false,
+          "branches": 0,
+          "propagations": 1,
+          "prunes_cycle": 1,
+          "prunes_conn": 0,
+          "time_ms": 0.12171300477348268
+        },
+        "primal": {
+          "sat": false,
+          "timeout": false,
+          "branches": 21,
+          "propagations": 235,
+          "time_ms": 0.8344439993379638
+        },
+        "cnf_sat": {
+          "sat": false,
+          "timeout": false,
+          "decisions": 26,
+          "learned_subtours": 10,
+          "static_clauses": 104,
+          "vars": 39,
+          "time_ms": 2.9169100016588345
+        },
+        "betti_sa": {
+          "min_energy": 2,
+          "hits_zero": 0,
+          "restarts": 10
+        }
+      }
+    },
+    "K23-NonHam-34": {
+      "class": "NonHam-2conn",
+      "V": 34,
+      "E": 51,
+      "F": 19,
+      "kappa": 2,
+      "girth": 3,
+      "diam": 7,
+      "fdist": {
+        "3": 6,
+        "4": 10,
+        "14": 1,
+        "15": 2
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 4306,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 72,
+        "time_ms": 2.316,
+        "verified_bounded_faces": 18,
+        "two_factors": {
+          "total_pm": 72,
+          "cycle_hist": {
+            "2": 12,
+            "3": 40,
+            "4": 20
+          },
+          "N1_hc": 0,
+          "N2": 12,
+          "even_2factors": 12
+        },
+        "spectrum_summary": null
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": false,
+          "branches": 0,
+          "propagations": 1,
+          "prunes_cycle": 1,
+          "prunes_conn": 0,
+          "time_ms": 0.1450460113119334
+        },
+        "primal": {
+          "sat": false,
+          "timeout": false,
+          "branches": 24,
+          "propagations": 304,
+          "time_ms": 1.1383899982320145
+        },
+        "cnf_sat": {
+          "sat": false,
+          "timeout": false,
+          "decisions": 28,
+          "learned_subtours": 12,
+          "static_clauses": 136,
+          "vars": 51,
+          "time_ms": 4.511375009315088
+        },
+        "betti_sa": {
+          "min_energy": 2,
+          "hits_zero": 0,
+          "restarts": 10
+        }
+      }
+    },
+    "Prism-12": {
+      "class": "Ham-3conn",
+      "V": 12,
+      "E": 18,
+      "F": 8,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 4,
+      "fdist": {
+        "4": 6,
+        "6": 2
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 26,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 20,
+        "time_ms": 0.172,
+        "verified_bounded_faces": 7,
+        "two_factors": {
+          "total_pm": 20,
+          "cycle_hist": {
+            "1": 8,
+            "2": 10,
+            "3": 2
+          },
+          "N1_hc": 8,
+          "N2": 10,
+          "even_2factors": 20
+        },
+        "spectrum_summary": null
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 2,
+          "propagations": 5,
+          "prunes_cycle": 0,
+          "prunes_conn": 0,
+          "time_ms": 0.2746760001173243
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 5,
+          "propagations": 18,
+          "time_ms": 0.11155800893902779
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 5,
+          "learned_subtours": 1,
+          "static_clauses": 48,
+          "vars": 18,
+          "time_ms": 0.2084279985865578
+        },
+        "betti_sa": {
+          "min_energy": 0,
+          "hits_zero": 10,
+          "restarts": 10
+        }
+      }
+    },
+    "Prism-16": {
+      "class": "Ham-3conn",
+      "V": 16,
+      "E": 24,
+      "F": 10,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 5,
+      "fdist": {
+        "4": 8,
+        "8": 2
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 78,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 49,
+        "time_ms": 0.314,
+        "verified_bounded_faces": 9,
+        "two_factors": {
+          "total_pm": 49,
+          "cycle_hist": {
+            "1": 10,
+            "2": 21,
+            "3": 16,
+            "4": 2
+          },
+          "N1_hc": 10,
+          "N2": 21,
+          "even_2factors": 49
+        },
+        "spectrum_summary": null
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 2,
+          "propagations": 7,
+          "prunes_cycle": 0,
+          "prunes_conn": 0,
+          "time_ms": 0.24483400920871645
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 6,
+          "propagations": 25,
+          "time_ms": 0.13660900003742427
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 6,
+          "learned_subtours": 1,
+          "static_clauses": 64,
+          "vars": 24,
+          "time_ms": 0.2684780047275126
+        },
+        "betti_sa": {
+          "min_energy": 0,
+          "hits_zero": 10,
+          "restarts": 10
+        }
+      }
+    },
+    "RandPlanar-16": {
+      "class": "Ham-3conn",
+      "V": 16,
+      "E": 24,
+      "F": 10,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 4,
+      "fdist": {
+        "4": 2,
+        "5": 8
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 70,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 17,
+        "time_ms": 0.315,
+        "verified_bounded_faces": 9,
+        "two_factors": {
+          "total_pm": 17,
+          "cycle_hist": {
+            "1": 12,
+            "2": 4,
+            "3": 1
+          },
+          "N1_hc": 12,
+          "N2": 4,
+          "even_2factors": 17
+        },
+        "spectrum_summary": null
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 2,
+          "propagations": 7,
+          "prunes_cycle": 0,
+          "prunes_conn": 0,
+          "time_ms": 0.26644699391908944
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 3,
+          "propagations": 21,
+          "time_ms": 0.08187101047951728
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 3,
+          "learned_subtours": 0,
+          "static_clauses": 64,
+          "vars": 24,
+          "time_ms": 0.22384399198926985
+        },
+        "betti_sa": {
+          "min_energy": 0,
+          "hits_zero": 10,
+          "restarts": 10
+        }
+      }
+    },
+    "Dodecahedron-20": {
+      "class": "Ham-3conn",
+      "V": 20,
+      "E": 30,
+      "F": 12,
+      "kappa": 3,
+      "girth": 5,
+      "diam": 5,
+      "fdist": {
+        "5": 12
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 462,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 36,
+        "time_ms": 0.572,
+        "verified_bounded_faces": 11,
+        "two_factors": {
+          "total_pm": 36,
+          "cycle_hist": {
+            "1": 30,
+            "3": 6
+          },
+          "N1_hc": 30,
+          "N2": 0,
+          "even_2factors": 30
+        },
+        "spectrum_summary": {
+          "lam_min": 0.9999999999999999,
+          "lam_max": 2.4494897427831788,
+          "prod_err": 3.9474596431116675e-16,
+          "entropy": 2.204252465545663
+        }
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 3,
+          "propagations": 8,
+          "prunes_cycle": 0,
+          "prunes_conn": 0,
+          "time_ms": 0.37560900091193616
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 7,
+          "propagations": 23,
+          "time_ms": 0.1624939905013889
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 7,
+          "learned_subtours": 0,
+          "static_clauses": 80,
+          "vars": 30,
+          "time_ms": 0.35061000380665064
+        },
+        "betti_sa": {
+          "min_energy": 0,
+          "hits_zero": 10,
+          "restarts": 10
+        }
+      }
+    },
+    "RandPlanar-20": {
+      "class": "Ham-3conn",
+      "V": 20,
+      "E": 30,
+      "F": 12,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 5,
+      "fdist": {
+        "4": 4,
+        "5": 4,
+        "6": 4
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 152,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 40,
+        "time_ms": 0.565,
+        "verified_bounded_faces": 11,
+        "two_factors": {
+          "total_pm": 40,
+          "cycle_hist": {
+            "1": 13,
+            "2": 22,
+            "3": 4,
+            "4": 1
+          },
+          "N1_hc": 13,
+          "N2": 22,
+          "even_2factors": 23
+        },
+        "spectrum_summary": null
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 3,
+          "propagations": 8,
+          "prunes_cycle": 0,
+          "prunes_conn": 0,
+          "time_ms": 0.7512189913541079
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 7,
+          "propagations": 23,
+          "time_ms": 0.16447300731670111
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 7,
+          "learned_subtours": 2,
+          "static_clauses": 80,
+          "vars": 30,
+          "time_ms": 0.47477199404966086
+        },
+        "betti_sa": {
+          "min_energy": 0,
+          "hits_zero": 10,
+          "restarts": 10
+        }
+      }
+    },
+    "RandPlanar-26": {
+      "class": "Ham-3conn",
+      "V": 26,
+      "E": 39,
+      "F": 15,
+      "kappa": 3,
+      "girth": 3,
+      "diam": 6,
+      "fdist": {
+        "3": 2,
+        "4": 3,
+        "5": 4,
+        "6": 4,
+        "7": 1,
+        "9": 1
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 921,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 82,
+        "time_ms": 1.099,
+        "verified_bounded_faces": 14,
+        "two_factors": {
+          "total_pm": 82,
+          "cycle_hist": {
+            "1": 20,
+            "2": 37,
+            "3": 19,
+            "4": 6
+          },
+          "N1_hc": 20,
+          "N2": 37,
+          "even_2factors": 51
+        },
+        "spectrum_summary": null
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 3,
+          "propagations": 11,
+          "prunes_cycle": 0,
+          "prunes_conn": 0,
+          "time_ms": 0.4463880031835288
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 8,
+          "propagations": 39,
+          "time_ms": 0.25696899683680385
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 9,
+          "learned_subtours": 1,
+          "static_clauses": 104,
+          "vars": 39,
+          "time_ms": 0.6551289989147335
+        },
+        "betti_sa": {
+          "min_energy": 0,
+          "hits_zero": 9,
+          "restarts": 10
+        }
+      }
+    },
+    "RandPlanar-34": {
+      "class": "Ham-3conn",
+      "V": 34,
+      "E": 51,
+      "F": 19,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 8,
+      "fdist": {
+        "4": 6,
+        "5": 7,
+        "6": 3,
+        "7": 1,
+        "8": 1,
+        "10": 1
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 12569,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 378,
+        "time_ms": 2.371,
+        "verified_bounded_faces": 18,
+        "two_factors": {
+          "total_pm": 378,
+          "cycle_hist": {
+            "1": 39,
+            "2": 123,
+            "3": 126,
+            "4": 66,
+            "5": 21,
+            "6": 3
+          },
+          "N1_hc": 39,
+          "N2": 123,
+          "even_2factors": 169
+        },
+        "spectrum_summary": null
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 4,
+          "propagations": 14,
+          "prunes_cycle": 0,
+          "prunes_conn": 0,
+          "time_ms": 0.7048140105325729
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 12,
+          "propagations": 39,
+          "time_ms": 0.38821299676783383
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 9,
+          "learned_subtours": 0,
+          "static_clauses": 136,
+          "vars": 51,
+          "time_ms": 0.8252779953181744
+        },
+        "betti_sa": {
+          "min_energy": 0,
+          "hits_zero": 8,
+          "restarts": 10
+        }
+      }
+    },
+    "HM-Twisted-38": {
+      "class": "Ham-3conn",
+      "V": 38,
+      "E": 57,
+      "F": 21,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 9,
+      "fdist": {
+        "4": 5,
+        "5": 11,
+        "6": 1,
+        "7": 2,
+        "8": 1,
+        "11": 1
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 47080,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 395,
+        "time_ms": 3.266,
+        "verified_bounded_faces": 20,
+        "two_factors": {
+          "total_pm": 395,
+          "cycle_hist": {
+            "1": 12,
+            "2": 82,
+            "3": 199,
+            "4": 102
+          },
+          "N1_hc": 12,
+          "N2": 82,
+          "even_2factors": 154
+        },
+        "spectrum_summary": {
+          "lam_min": 0.3048625719706749,
+          "lam_max": 2.640919927749513,
+          "prod_err": 5.036758633236153e-15,
+          "entropy": 2.8303058122771207
+        }
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 6,
+          "propagations": 18,
+          "prunes_cycle": 1,
+          "prunes_conn": 0,
+          "time_ms": 0.9838129917625338
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 71,
+          "propagations": 760,
+          "time_ms": 3.5256350092822686
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 46,
+          "learned_subtours": 14,
+          "static_clauses": 152,
+          "vars": 57,
+          "time_ms": 8.159295990481041
+        },
+        "betti_sa": {
+          "min_energy": 0,
+          "hits_zero": 4,
+          "restarts": 10
+        }
+      }
+    },
+    "RandPlanar-38": {
+      "class": "Ham-3conn",
+      "V": 38,
+      "E": 57,
+      "F": 21,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 9,
+      "fdist": {
+        "4": 6,
+        "5": 7,
+        "6": 4,
+        "7": 2,
+        "8": 1,
+        "9": 1
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 48389,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 592,
+        "time_ms": 3.342,
+        "verified_bounded_faces": 20,
+        "two_factors": {
+          "total_pm": 592,
+          "cycle_hist": {
+            "1": 77,
+            "2": 180,
+            "3": 199,
+            "4": 112,
+            "5": 21,
+            "6": 3
+          },
+          "N1_hc": 77,
+          "N2": 180,
+          "even_2factors": 179
+        },
+        "spectrum_summary": {
+          "lam_min": 0.30664788641282853,
+          "lam_max": 2.6846767883455787,
+          "prod_err": 3.264655812951812e-15,
+          "entropy": 2.8408166959456826
+        }
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 4,
+          "propagations": 18,
+          "prunes_cycle": 1,
+          "prunes_conn": 0,
+          "time_ms": 1.3401000032899901
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 12,
+          "propagations": 48,
+          "time_ms": 0.4470650019356981
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 13,
+          "learned_subtours": 2,
+          "static_clauses": 152,
+          "vars": 57,
+          "time_ms": 1.3936400064267218
+        },
+        "betti_sa": {
+          "min_energy": 0,
+          "hits_zero": 6,
+          "restarts": 10
+        }
+      }
+    },
+    "Prism-46": {
+      "class": "Ham-3conn",
+      "V": 46,
+      "E": 69,
+      "F": 25,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 12,
+      "fdist": {
+        "4": 23,
+        "23": 2
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 23,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 64079,
+        "time_ms": 5.637,
+        "verified_bounded_faces": 24,
+        "two_factors": null,
+        "spectrum_summary": {
+          "lam_min": 1.0,
+          "lam_max": 2.2318987190445414,
+          "prod_err": 4.541867141611715e-16,
+          "entropy": 3.1013026974831432
+        }
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 2,
+          "propagations": 22,
+          "prunes_cycle": 0,
+          "prunes_conn": 0,
+          "time_ms": 0.5561750003835186
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 31,
+          "propagations": 330,
+          "time_ms": 1.9070039998041466
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 31,
+          "learned_subtours": 20,
+          "static_clauses": 184,
+          "vars": 69,
+          "time_ms": 6.577956010005437
+        },
+        "betti_sa": {
+          "min_energy": 0,
+          "hits_zero": 2,
+          "restarts": 10
+        }
+      }
+    },
+    "Tutte-Twisted-46": {
+      "class": "Ham-3conn",
+      "V": 46,
+      "E": 69,
+      "F": 25,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 8,
+      "fdist": {
+        "4": 6,
+        "5": 15,
+        "8": 1,
+        "10": 2,
+        "11": 1
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 671826,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 960,
+        "time_ms": 5.578,
+        "verified_bounded_faces": 24,
+        "two_factors": {
+          "total_pm": 960,
+          "cycle_hist": {
+            "1": 32,
+            "2": 156,
+            "3": 404,
+            "4": 327,
+            "5": 41
+          },
+          "N1_hc": 32,
+          "N2": 156,
+          "even_2factors": 193
+        },
+        "spectrum_summary": {
+          "lam_min": 0.2294526727604065,
+          "lam_max": 2.6316777347552573,
+          "prod_err": 5.684341886080802e-15,
+          "entropy": 3.0156545554204706
+        }
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 23,
+          "propagations": 90,
+          "prunes_cycle": 18,
+          "prunes_conn": 0,
+          "time_ms": 5.223376996582374
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 16,
+          "propagations": 88,
+          "time_ms": 0.7485109963454306
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 24,
+          "learned_subtours": 3,
+          "static_clauses": 184,
+          "vars": 69,
+          "time_ms": 3.4933440038003027
+        },
+        "betti_sa": {
+          "min_energy": 1,
+          "hits_zero": 0,
+          "restarts": 10
+        }
+      }
+    },
+    "RandPlanar-46a": {
+      "class": "Ham-3conn",
+      "V": 46,
+      "E": 69,
+      "F": 25,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 8,
+      "fdist": {
+        "4": 11,
+        "5": 5,
+        "6": 3,
+        "7": 1,
+        "8": 3,
+        "10": 2
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 655316,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 2893,
+        "time_ms": 5.717,
+        "verified_bounded_faces": 24,
+        "two_factors": {
+          "total_pm": 2893,
+          "cycle_hist": {
+            "1": 215,
+            "2": 712,
+            "3": 964,
+            "4": 678,
+            "5": 263,
+            "6": 56,
+            "7": 5
+          },
+          "N1_hc": 215,
+          "N2": 712,
+          "even_2factors": 1337
+        },
+        "spectrum_summary": {
+          "lam_min": 0.3072362533311305,
+          "lam_max": 2.5512219225160884,
+          "prod_err": 4.715665581263022e-16,
+          "entropy": 3.0383971037810666
+        }
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 5,
+          "propagations": 19,
+          "prunes_cycle": 0,
+          "prunes_conn": 0,
+          "time_ms": 1.1077660019509494
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 15,
+          "propagations": 150,
+          "time_ms": 0.7952269952511415
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 24,
+          "learned_subtours": 2,
+          "static_clauses": 184,
+          "vars": 69,
+          "time_ms": 4.60902698978316
+        },
+        "betti_sa": {
+          "min_energy": 0,
+          "hits_zero": 5,
+          "restarts": 10
+        }
+      }
+    },
+    "RandPlanar-46b": {
+      "class": "Ham-3conn",
+      "V": 46,
+      "E": 69,
+      "F": 25,
+      "kappa": 3,
+      "girth": 4,
+      "diam": 8,
+      "fdist": {
+        "4": 7,
+        "5": 7,
+        "6": 4,
+        "7": 5,
+        "8": 2
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 702843,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 1834,
+        "time_ms": 5.667,
+        "verified_bounded_faces": 24,
+        "two_factors": {
+          "total_pm": 1834,
+          "cycle_hist": {
+            "1": 193,
+            "2": 553,
+            "3": 628,
+            "4": 359,
+            "5": 93,
+            "6": 8
+          },
+          "N1_hc": 193,
+          "N2": 553,
+          "even_2factors": 843
+        },
+        "spectrum_summary": {
+          "lam_min": 0.35544953935766244,
+          "lam_max": 2.6627909992243497,
+          "prod_err": 2.231584600860511e-15,
+          "entropy": 3.0267338466208544
+        }
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 7,
+          "propagations": 17,
+          "prunes_cycle": 0,
+          "prunes_conn": 0,
+          "time_ms": 1.435305006452836
+        },
+        "primal": {
+          "sat": true,
+          "timeout": false,
+          "branches": 39,
+          "propagations": 362,
+          "time_ms": 2.3517770023318008
+        },
+        "cnf_sat": {
+          "sat": true,
+          "timeout": false,
+          "decisions": 21,
+          "learned_subtours": 4,
+          "static_clauses": 184,
+          "vars": 69,
+          "time_ms": 3.0939340067561716
+        },
+        "betti_sa": {
+          "min_energy": 0,
+          "hits_zero": 4,
+          "restarts": 10
+        }
+      }
+    },
+    "Fullerene-C60": {
+      "class": "Ham-3conn",
+      "V": 60,
+      "E": 90,
+      "F": 32,
+      "kappa": 3,
+      "girth": 5,
+      "diam": 9,
+      "fdist": {
+        "5": 12,
+        "6": 20
+      },
+      "grinberg": {
+        "mod3_refuted": false,
+        "mod_refuted_list": [],
+        "exact_solutions": 90473592,
+        "grinberg_refutes": false
+      },
+      "fkt": {
+        "pm": 12500,
+        "time_ms": 12.316,
+        "verified_bounded_faces": 31,
+        "two_factors": {
+          "total_pm": 12500,
+          "cycle_hist": {
+            "1": 1090,
+            "2": 3160,
+            "3": 2926,
+            "4": 3422,
+            "5": 646,
+            "6": 1025,
+            "7": 30,
+            "8": 180,
+            "10": 20,
+            "12": 1
+          },
+          "N1_hc": 1090,
+          "N2": 3160,
+          "even_2factors": 3475
+        },
+        "spectrum_summary": null
+      },
+      "p3": {
+        "dual_2tree": {
+          "sat": true,
+          "branches": 12,
+          "propagations": 37,
+          "prunes_cycle": 3,
+          "prunes_conn": 0,
+          "time_ms": 3.161430999170989
+        }
+      }
+    }
+  },
+  "p4_scaling": [
+    {
+      "name": "Dodecahedron-20",
+      "family": "Planar-3conn",
+      "V": 20,
+      "vsep": 5,
+      "ecut": 6,
+      "vsep_over_V": 0.25,
+      "vsep_over_sqrtV": 1.118033988749895,
+      "ecut_over_V": 0.3,
+      "ecut_over_sqrtV": 1.3416407864998738
+    },
+    {
+      "name": "RandPlanar-26",
+      "family": "Planar-3conn",
+      "V": 26,
+      "vsep": 4,
+      "ecut": 5,
+      "vsep_over_V": 0.15384615384615385,
+      "vsep_over_sqrtV": 0.7844645405527362,
+      "ecut_over_V": 0.19230769230769232,
+      "ecut_over_sqrtV": 0.9805806756909202
+    },
+    {
+      "name": "Holton-McKay-38",
+      "family": "Planar-NonHam",
+      "V": 38,
+      "vsep": 3,
+      "ecut": 3,
+      "vsep_over_V": 0.07894736842105263,
+      "vsep_over_sqrtV": 0.48666426339228763,
+      "ecut_over_V": 0.07894736842105263,
+      "ecut_over_sqrtV": 0.48666426339228763
+    },
+    {
+      "name": "Tutte-46",
+      "family": "Planar-NonHam",
+      "V": 46,
+      "vsep": 3,
+      "ecut": 4,
+      "vsep_over_V": 0.06521739130434782,
+      "vsep_over_sqrtV": 0.4423258684646914,
+      "ecut_over_V": 0.08695652173913043,
+      "ecut_over_sqrtV": 0.5897678246195885
+    },
+    {
+      "name": "Grinberg-46",
+      "family": "Planar-NonHam",
+      "V": 46,
+      "vsep": 6,
+      "ecut": 6,
+      "vsep_over_V": 0.13043478260869565,
+      "vsep_over_sqrtV": 0.8846517369293828,
+      "ecut_over_V": 0.13043478260869565,
+      "ecut_over_sqrtV": 0.8846517369293828
+    },
+    {
+      "name": "Fullerene-C60",
+      "family": "Planar-3conn",
+      "V": 60,
+      "vsep": 8,
+      "ecut": 10,
+      "vsep_over_V": 0.13333333333333333,
+      "vsep_over_sqrtV": 1.0327955589886444,
+      "ecut_over_V": 0.16666666666666666,
+      "ecut_over_sqrtV": 1.2909944487358056
+    },
+    {
+      "name": "RandPlanar-80",
+      "family": "Planar-3conn",
+      "V": 80,
+      "vsep": 7,
+      "ecut": 8,
+      "vsep_over_V": 0.0875,
+      "vsep_over_sqrtV": 0.7826237921249264,
+      "ecut_over_V": 0.1,
+      "ecut_over_sqrtV": 0.8944271909999159
+    },
+    {
+      "name": "RandPlanar-100",
+      "family": "Planar-3conn",
+      "V": 100,
+      "vsep": 9,
+      "ecut": 10,
+      "vsep_over_V": 0.09,
+      "vsep_over_sqrtV": 0.9,
+      "ecut_over_V": 0.1,
+      "ecut_over_sqrtV": 1.0
+    },
+    {
+      "name": "HexGrid-16 (4x4)",
+      "family": "Planar-2DGrid",
+      "V": 16,
+      "vsep": 2,
+      "ecut": 2,
+      "vsep_over_V": 0.125,
+      "vsep_over_sqrtV": 0.5,
+      "ecut_over_V": 0.125,
+      "ecut_over_sqrtV": 0.5
+    },
+    {
+      "name": "HexGrid-48 (6x8)",
+      "family": "Planar-2DGrid",
+      "V": 48,
+      "vsep": 4,
+      "ecut": 4,
+      "vsep_over_V": 0.08333333333333333,
+      "vsep_over_sqrtV": 0.5773502691896258,
+      "ecut_over_V": 0.08333333333333333,
+      "ecut_over_sqrtV": 0.5773502691896258
+    },
+    {
+      "name": "HexGrid-64 (8x8)",
+      "family": "Planar-2DGrid",
+      "V": 64,
+      "vsep": 4,
+      "ecut": 4,
+      "vsep_over_V": 0.0625,
+      "vsep_over_sqrtV": 0.5,
+      "ecut_over_V": 0.0625,
+      "ecut_over_sqrtV": 0.5
+    },
+    {
+      "name": "HexGrid-144 (12x12)",
+      "family": "Planar-2DGrid",
+      "V": 144,
+      "vsep": 6,
+      "ecut": 6,
+      "vsep_over_V": 0.041666666666666664,
+      "vsep_over_sqrtV": 0.5,
+      "ecut_over_V": 0.041666666666666664,
+      "ecut_over_sqrtV": 0.5
+    },
+    {
+      "name": "HexGrid-256 (16x16)",
+      "family": "Planar-2DGrid",
+      "V": 256,
+      "vsep": 8,
+      "ecut": 8,
+      "vsep_over_V": 0.03125,
+      "vsep_over_sqrtV": 0.5,
+      "ecut_over_V": 0.03125,
+      "ecut_over_sqrtV": 0.5
+    },
+    {
+      "name": "Expander-20",
+      "family": "Expander-3reg",
+      "V": 20,
+      "vsep": 4,
+      "ecut": 5,
+      "vsep_over_V": 0.2,
+      "vsep_over_sqrtV": 0.8944271909999159,
+      "ecut_over_V": 0.25,
+      "ecut_over_sqrtV": 1.118033988749895
+    },
+    {
+      "name": "Expander-38",
+      "family": "Expander-3reg",
+      "V": 38,
+      "vsep": 6,
+      "ecut": 8,
+      "vsep_over_V": 0.15789473684210525,
+      "vsep_over_sqrtV": 0.9733285267845753,
+      "ecut_over_V": 0.21052631578947367,
+      "ecut_over_sqrtV": 1.2977713690461004
+    },
+    {
+      "name": "Expander-46",
+      "family": "Expander-3reg",
+      "V": 46,
+      "vsep": 6,
+      "ecut": 8,
+      "vsep_over_V": 0.13043478260869565,
+      "vsep_over_sqrtV": 0.8846517369293828,
+      "ecut_over_V": 0.17391304347826086,
+      "ecut_over_sqrtV": 1.179535649239177
+    },
+    {
+      "name": "Expander-60",
+      "family": "Expander-3reg",
+      "V": 60,
+      "vsep": 8,
+      "ecut": 10,
+      "vsep_over_V": 0.13333333333333333,
+      "vsep_over_sqrtV": 1.0327955589886444,
+      "ecut_over_V": 0.16666666666666666,
+      "ecut_over_sqrtV": 1.2909944487358056
+    },
+    {
+      "name": "Expander-100",
+      "family": "Expander-3reg",
+      "V": 100,
+      "vsep": 14,
+      "ecut": 20,
+      "vsep_over_V": 0.14,
+      "vsep_over_sqrtV": 1.4,
+      "ecut_over_V": 0.2,
+      "ecut_over_sqrtV": 2.0
+    },
+    {
+      "name": "Expander-144",
+      "family": "Expander-3reg",
+      "V": 144,
+      "vsep": 18,
+      "ecut": 30,
+      "vsep_over_V": 0.125,
+      "vsep_over_sqrtV": 1.5,
+      "ecut_over_V": 0.20833333333333334,
+      "ecut_over_sqrtV": 2.5
+    },
+    {
+      "name": "Expander-256",
+      "family": "Expander-3reg",
+      "V": 256,
+      "vsep": 30,
+      "ecut": 44,
+      "vsep_over_V": 0.1171875,
+      "vsep_over_sqrtV": 1.875,
+      "ecut_over_V": 0.171875,
+      "ecut_over_sqrtV": 2.75
+    }
+  ],
+  "meander_ranks": [
+    {
+      "m": 1,
+      "cut_edges": 2,
+      "catalan": 1,
+      "rank_F2": 1,
+      "rank_Q": 1,
+      "rank_PM": 1
+    },
+    {
+      "m": 2,
+      "cut_edges": 4,
+      "catalan": 2,
+      "rank_F2": 2,
+      "rank_Q": 2,
+      "rank_PM": 1
+    },
+    {
+      "m": 3,
+      "cut_edges": 6,
+      "catalan": 5,
+      "rank_F2": 4,
+      "rank_Q": 5,
+      "rank_PM": 1
+    },
+    {
+      "m": 4,
+      "cut_edges": 8,
+      "catalan": 14,
+      "rank_F2": 8,
+      "rank_Q": 14,
+      "rank_PM": 1
+    },
+    {
+      "m": 5,
+      "cut_edges": 10,
+      "catalan": 42,
+      "rank_F2": 16,
+      "rank_Q": 42,
+      "rank_PM": 1
+    },
+    {
+      "m": 6,
+      "cut_edges": 12,
+      "catalan": 132,
+      "rank_F2": 32,
+      "rank_Q": 132,
+      "rank_PM": 1
+    }
+  ],
+  "p4_dp": [
+    {
+      "name": "Prism-16",
+      "family": "Prism (TW=3)",
+      "V": 16,
+      "hc_count": 10,
+      "max_w": 5,
+      "peak_states": 10,
+      "aborted": false,
+      "time_ms": 0.5016979994252324
+    },
+    {
+      "name": "Prism-46",
+      "family": "Prism (TW=3)",
+      "V": 46,
+      "hc_count": 23,
+      "max_w": 5,
+      "peak_states": 10,
+      "aborted": false,
+      "time_ms": 4.053164011565968
+    },
+    {
+      "name": "Dodecahedron-20",
+      "family": "Planar-3conn",
+      "V": 20,
+      "hc_count": 30,
+      "max_w": 7,
+      "peak_states": 36,
+      "aborted": false,
+      "time_ms": 1.0268319892929867
+    },
+    {
+      "name": "Holton-McKay-38",
+      "family": "Planar-NonHam",
+      "V": 38,
+      "hc_count": 0,
+      "max_w": 9,
+      "peak_states": 192,
+      "aborted": false,
+      "time_ms": 5.309311003657058
+    },
+    {
+      "name": "HM-Twisted-38",
+      "family": "Planar-Ham",
+      "V": 38,
+      "hc_count": 12,
+      "max_w": 9,
+      "peak_states": 192,
+      "aborted": false,
+      "time_ms": 5.252854010905139
+    },
+    {
+      "name": "Tutte-46",
+      "family": "Planar-NonHam",
+      "V": 46,
+      "hc_count": 0,
+      "max_w": 9,
+      "peak_states": 83,
+      "aborted": false,
+      "time_ms": 5.310560998623259
+    },
+    {
+      "name": "Tutte-Twisted-46",
+      "family": "Planar-Ham",
+      "V": 46,
+      "hc_count": 32,
+      "max_w": 9,
+      "peak_states": 75,
+      "aborted": false,
+      "time_ms": 5.3793069964740425
+    },
+    {
+      "name": "Grinberg-46",
+      "family": "Planar-NonHam",
+      "V": 46,
+      "hc_count": 0,
+      "max_w": 11,
+      "peak_states": 795,
+      "aborted": false,
+      "time_ms": 23.019927000859752
+    },
+    {
+      "name": "RandPlanar-46a",
+      "family": "Planar-Ham",
+      "V": 46,
+      "hc_count": 215,
+      "max_w": 11,
+      "peak_states": 344,
+      "aborted": false,
+      "time_ms": 11.392807005904615
+    },
+    {
+      "name": "Fullerene-C60",
+      "family": "Planar-3conn",
+      "V": 60,
+      "hc_count": 1090,
+      "max_w": 12,
+      "peak_states": 3365,
+      "aborted": false,
+      "time_ms": 102.63479000423104
+    },
+    {
+      "name": "HexGrid-16 (4x4)",
+      "family": "Planar-2DGrid",
+      "V": 16,
+      "hc_count": 16,
+      "max_w": 4,
+      "peak_states": 5,
+      "aborted": false,
+      "time_ms": 0.332120995153673
+    },
+    {
+      "name": "HexGrid-36 (3x12)",
+      "family": "Planar-2DGrid",
+      "V": 36,
+      "hc_count": 34,
+      "max_w": 8,
+      "peak_states": 89,
+      "aborted": false,
+      "time_ms": 3.834788003587164
+    },
+    {
+      "name": "HexGrid-48 (6x8)",
+      "family": "Planar-2DGrid",
+      "V": 48,
+      "hc_count": 96,
+      "max_w": 6,
+      "peak_states": 20,
+      "aborted": false,
+      "time_ms": 4.871047000051476
+    },
+    {
+      "name": "HexGrid-64 (8x8)",
+      "family": "Planar-2DGrid",
+      "V": 64,
+      "hc_count": 384,
+      "max_w": 6,
+      "peak_states": 20,
+      "aborted": false,
+      "time_ms": 9.770374992513098
+    },
+    {
+      "name": "Expander-20",
+      "family": "Expander-3reg",
+      "V": 20,
+      "hc_count": 16,
+      "max_w": 8,
+      "peak_states": 51,
+      "aborted": false,
+      "time_ms": 1.1901060061063617
+    },
+    {
+      "name": "Expander-30",
+      "family": "Expander-3reg",
+      "V": 30,
+      "hc_count": 85,
+      "max_w": 12,
+      "peak_states": 494,
+      "aborted": false,
+      "time_ms": 10.241135998512618
+    },
+    {
+      "name": "Expander-38",
+      "family": "Expander-3reg",
+      "V": 38,
+      "hc_count": 139,
+      "max_w": 10,
+      "peak_states": 367,
+      "aborted": false,
+      "time_ms": 11.723991003236733
+    },
+    {
+      "name": "Expander-46",
+      "family": "Expander-3reg",
+      "V": 46,
+      "hc_count": 183,
+      "max_w": 13,
+      "peak_states": 2162,
+      "aborted": false,
+      "time_ms": 51.43140099244192
+    },
+    {
+      "name": "Expander-60",
+      "family": "Expander-3reg",
+      "V": 60,
+      "hc_count": 3392,
+      "max_w": 15,
+      "peak_states": 11807,
+      "aborted": false,
+      "time_ms": 338.40778899320867
+    }
+  ]
+}

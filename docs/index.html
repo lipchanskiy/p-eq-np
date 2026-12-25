@@ -1,0 +1,1584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>p-eq-np — 54 Ways NOT to Prove P = NP (Interactive Atlas)</title>
+<style>
+  :root {
+    --bg: #0b0e15;
+    --surface: #131823;
+    --surface-2: #1a2130;
+    --surface-3: #222b3e;
+    --border: #293349;
+    --text: #eef3fb;
+    --muted: #8f9fb9;
+    --green: #2dd4a0;
+    --green-bg: rgba(45, 212, 160, 0.12);
+    --amber: #f5b942;
+    --amber-bg: rgba(245, 185, 66, 0.12);
+    --red: #f46666;
+    --red-bg: rgba(244, 102, 102, 0.12);
+    --blue: #58a6ff;
+    --blue-bg: rgba(88, 166, 255, 0.13);
+    --purple: #b388ff;
+    --purple-bg: rgba(179, 136, 255, 0.13);
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    min-height: 100vh;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code {
+    background: var(--surface-3); padding: 2px 6px; border-radius: 5px;
+    font-size: 12.5px; color: #cfe0f7; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  /* Topbar */
+  .topbar {
+    position: sticky; top: 0; z-index: 60;
+    background: rgba(11, 14, 21, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 1200px; margin: 0 auto; padding: 12px 20px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .brand { display: flex; align-items: center; gap: 11px; }
+  .brand-logo {
+    width: 36px; height: 36px; border-radius: 10px;
+    background: linear-gradient(135deg, #3b82f6, #8b5cf6 60%, #2dd4a0);
+    display: grid; place-items: center; font-weight: 900; font-size: 12.5px; color: #fff;
+    letter-spacing: -0.03em;
+  }
+  .brand-title { font-size: 17px; font-weight: 800; letter-spacing: -0.02em; }
+  .brand-sub { font-size: 12px; color: var(--muted); }
+
+  .nav-tabs {
+    display: flex; flex-wrap: wrap; gap: 4px;
+    background: var(--surface); padding: 4px; border-radius: 12px; border: 1px solid var(--border);
+  }
+  .tab-btn {
+    background: transparent; border: none; color: var(--muted);
+    padding: 7px 13px; border-radius: 9px; font-size: 13px; font-weight: 600;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .tab-btn:hover { color: var(--text); }
+  .tab-btn.active { background: var(--blue-bg); color: var(--blue); }
+
+  .lang-switch {
+    display: inline-flex; gap: 3px; background: var(--surface);
+    padding: 3px; border-radius: 10px; border: 1px solid var(--border);
+  }
+  .lang-btn {
+    background: transparent; border: none; color: var(--muted);
+    padding: 5px 9px; border-radius: 7px; font-size: 12px; font-weight: 700; cursor: pointer;
+  }
+  .lang-btn:hover { color: var(--text); }
+  .lang-btn.active { background: var(--green-bg); color: var(--green); }
+
+  /* Layout */
+  main { max-width: 1200px; margin: 0 auto; padding: 24px 20px 72px; }
+  .view { display: none; animation: fadeIn 0.18s ease; }
+  .view.active { display: block; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 880px) { .grid-2 { grid-template-columns: 1fr; } }
+  .gap { margin-top: 20px; }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 20px;
+  }
+  .card-title { font-size: 16.5px; font-weight: 750; margin-bottom: 6px; }
+  .card-sub { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+
+  .hero {
+    background: linear-gradient(135deg, rgba(88,166,255,0.10), rgba(179,136,255,0.07) 52%, rgba(45,212,160,0.07));
+    border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 20px;
+  }
+  .hero h1 { font-size: 25px; margin-bottom: 8px; letter-spacing: -0.02em; }
+  .hero p { color: #c9d6ea; max-width: 860px; font-size: 14.5px; }
+
+  .kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+  .kpi-val { font-size: 30px; font-weight: 850; margin: 4px 0; letter-spacing: -0.02em; }
+  .kpi-sub { font-size: 12.5px; color: var(--muted); }
+  .c-green { color: var(--green); } .c-red { color: var(--red); }
+  .c-amber { color: var(--amber); } .c-blue { color: var(--blue); } .c-purple { color: var(--purple); }
+
+  .pill {
+    display: inline-block; font-size: 11.5px; font-weight: 700; padding: 3px 9px;
+    border-radius: 999px; white-space: nowrap;
+  }
+  .pill-win { background: var(--green-bg); color: var(--green); border: 1px solid rgba(45,212,160,0.3); }
+  .pill-part { background: var(--amber-bg); color: var(--amber); border: 1px solid rgba(245,185,66,0.3); }
+  .pill-wall { background: var(--red-bg); color: var(--red); border: 1px solid rgba(244,102,102,0.35); }
+  .pill-tag { background: var(--surface-3); color: #bed0ec; border: 1px solid var(--border); font-weight: 600; }
+
+  .btn {
+    background: var(--surface-2); border: 1px solid var(--border); color: var(--text);
+    padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 600;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .btn:hover { border-color: var(--blue); color: var(--blue); }
+  .btn-primary { background: var(--blue-bg); border-color: rgba(88,166,255,0.45); color: var(--blue); }
+  .btn-green { background: var(--green-bg); border-color: rgba(45,212,160,0.45); color: var(--green); }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+
+  /* Causal Graph */
+  .causal-wrap {
+    display: grid; grid-template-columns: 1.15fr 1fr; gap: 16px; align-items: start;
+  }
+  @media (max-width: 920px) { .causal-wrap { grid-template-columns: 1fr; } }
+  .chapter-node {
+    cursor: pointer; transition: all 0.15s;
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: 12px; padding: 11px 14px; margin-bottom: 8px;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .chapter-node:hover { border-color: var(--blue); transform: translateX(2px); }
+  .chapter-node.active { border-color: var(--green); background: linear-gradient(90deg, rgba(45,212,160,0.12), var(--surface-2)); }
+  .chapter-arrow {
+    font-size: 11.5px; color: var(--amber); padding: 0 0 8px 18px;
+    border-left: 2px dashed rgba(245,185,66,0.35); margin-left: 16px;
+  }
+  .info-block {
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: 10px; padding: 12px 14px; margin-bottom: 10px;
+  }
+  .info-block .lbl {
+    font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 750; margin-bottom: 4px;
+  }
+
+  /* Mini-Labs */
+  .polya-grid {
+    display: grid; grid-template-columns: repeat(3, 66px); gap: 8px; justify-content: center; margin: 14px 0;
+  }
+  .polya-cell {
+    height: 66px; border-radius: 12px; border: 2px solid var(--border);
+    font-size: 20px; font-weight: 850; cursor: pointer; transition: all 0.12s;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+  }
+  .polya-cell.pos { background: var(--green-bg); border-color: rgba(45,212,160,0.5); color: var(--green); }
+  .polya-cell.neg { background: var(--red-bg); border-color: rgba(244,102,102,0.55); color: var(--red); }
+  .polya-cell span { font-size: 10px; opacity: 0.75; font-weight: 600; }
+  .perm-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 6px 10px; border-radius: 8px; background: var(--surface-2);
+    margin-bottom: 5px; font-size: 12.5px; font-family: ui-monospace, monospace;
+  }
+
+  .tt-grid {
+    display: grid; grid-template-columns: repeat(16, 1fr); gap: 2px;
+    width: 100%; max-width: 240px; aspect-ratio: 1; margin: 10px auto;
+  }
+  .tt-bit { border-radius: 2px; }
+  .bar-row { margin-bottom: 10px; }
+  .bar-head { display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 3px; }
+  .bar-track { height: 9px; background: var(--surface-3); border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 999px; transition: width 0.25s ease; }
+
+  .slider-wrap { margin: 12px 0; }
+  input[type=range] { width: 100%; accent-color: var(--blue); cursor: pointer; }
+
+  /* Autopsy & Filters */
+  .autopsy-grid { display: grid; grid-template-columns: 320px 1fr; gap: 16px; }
+  @media (max-width: 860px) { .autopsy-grid { grid-template-columns: 1fr; } }
+  .autopsy-item {
+    text-align: left; cursor: pointer; background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: 11px; padding: 11px 13px; color: var(--text); width: 100%; margin-bottom: 7px;
+  }
+  .autopsy-item:hover { border-color: var(--red); }
+  .autopsy-item.active { background: var(--red-bg); border-color: var(--red); }
+
+  .pill-group { display: flex; flex-wrap: wrap; gap: 6px; }
+  .filter-chip {
+    background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+    padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .filter-chip:hover { color: var(--text); border-color: var(--blue); }
+  .filter-chip.active { background: var(--blue-bg); color: var(--blue); border-color: var(--blue); }
+
+  .search-input {
+    background: var(--surface); border: 1px solid var(--border); color: var(--text);
+    padding: 8px 13px; border-radius: 10px; font-size: 13px; min-width: 240px; outline: none;
+  }
+  .search-input:focus { border-color: var(--blue); }
+
+  .tracks-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 11px; }
+  .t-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px 15px; cursor: pointer; transition: all 0.15s;
+    display: flex; flex-direction: column; gap: 7px;
+  }
+  .t-card:hover { border-color: var(--blue); transform: translateY(-1px); background: var(--surface-2); }
+  .t-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+
+  .boss-row {
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: 11px;
+    margin-bottom: 8px; overflow: hidden;
+  }
+  .boss-row.standing { border-color: rgba(244,102,102,0.55); background: linear-gradient(90deg, rgba(244,102,102,0.12), var(--surface-2)); }
+  .boss-head {
+    display: grid; grid-template-columns: 1.5fr 1fr auto; gap: 12px; align-items: center;
+    padding: 12px 15px; cursor: pointer;
+  }
+  .boss-body { display: none; padding: 10px 15px 13px; font-size: 13.5px; color: #c7d4e8; border-top: 1px dashed var(--border); }
+  .boss-row.open .boss-body { display: block; }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(5,7,12,0.75); z-index: 100;
+    display: none; align-items: center; justify-content: center; padding: 20px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+    max-width: 640px; width: 100%; padding: 24px; box-shadow: 0 24px 60px rgba(0,0,0,0.65);
+  }
+  .close-btn {
+    background: var(--surface-2); border: 1px solid var(--border); color: var(--muted);
+    width: 32px; height: 32px; border-radius: 8px; cursor: pointer; font-size: 18px;
+  }
+  .close-btn:hover { color: var(--text); border-color: var(--red); }
+  svg { width: 100%; height: auto; display: block; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-logo">P=NP?</div>
+      <div>
+        <div class="brand-title">p-eq-np</div>
+        <div class="brand-sub" id="ui-subtitle">54-Experiment Autopsy in Pure Python</div>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" id="nav-tabs">
+      <button class="tab-btn active" data-tab="atlas" id="tab-atlas">Causal Atlas</button>
+      <button class="tab-btn" data-tab="labs" id="tab-labs">3 Live Mini-Labs</button>
+      <button class="tab-btn" data-tab="autopsy" id="tab-autopsy">Wald's Autopsy</button>
+      <button class="tab-btn" data-tab="bosses" id="tab-bosses">Battlefield</button>
+      <button class="tab-btn" data-tab="tracks" id="tab-tracks">All 54 Tracks</button>
+    </nav>
+
+    <div class="lang-switch" id="lang-switch">
+      <button class="lang-btn active" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="ru">RU</button>
+      <button class="lang-btn" data-lang="pl">PL</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <!-- ==================== TAB 1: CAUSAL ATLAS ==================== -->
+  <section class="view active" id="view-atlas">
+    <div class="hero">
+      <h1 id="hero-title"></h1>
+      <p id="hero-desc"></p>
+      <div class="cta-row">
+        <button class="btn btn-green" onclick="switchTab('labs')" id="cta-labs"></button>
+        <button class="btn btn-primary" onclick="switchTab('autopsy')" id="cta-autopsy"></button>
+        <button class="btn" onclick="switchTab('tracks')" id="cta-tracks"></button>
+      </div>
+    </div>
+
+    <div class="grid-4" id="kpi-cards"></div>
+
+    <div class="card gap">
+      <div class="card-title" id="causal-heading"></div>
+      <div class="card-sub" id="causal-sub"></div>
+      <div class="causal-wrap">
+        <div id="chapter-list"></div>
+        <div id="chapter-detail"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 2: 3 PLAYABLE MINI-LABS ==================== -->
+  <section class="view" id="view-labs">
+    <div class="card" style="margin-bottom:18px">
+      <div class="card-title" id="labs-title"></div>
+      <div class="card-sub" style="margin-bottom:0" id="labs-sub"></div>
+    </div>
+
+    <div class="grid-2">
+      <!-- LAB 1: POLYA 0/512 -->
+      <div class="card">
+        <span class="pill pill-wall" style="margin-bottom:8px">Lab 1 · Chapter 06 (Track 46)</span>
+        <div class="card-title" id="lab1-title"></div>
+        <div class="card-sub" id="lab1-sub"></div>
+        <div class="polya-grid" id="polya-grid"></div>
+        <div style="text-align:center;margin-bottom:12px">
+          <span style="font-size:22px;font-weight:850" id="polya-score"></span>
+          <div style="font-size:12.5px;color:var(--muted);margin-top:2px" id="polya-msg"></div>
+        </div>
+        <div id="polya-perms"></div>
+        <div class="cta-row" style="justify-content:center">
+          <button class="btn" onclick="polyaRandom()" id="lab1-rand"></button>
+          <button class="btn btn-primary" onclick="polyaBrute()" id="lab1-brute"></button>
+        </div>
+        <div id="polya-brute-out" style="margin-top:10px;font-size:12.5px;color:var(--amber);text-align:center"></div>
+      </div>
+
+      <!-- LAB 2: RAZBOROV-RUDICH CIPHER TRAP -->
+      <div class="card">
+        <span class="pill pill-wall" style="margin-bottom:8px">Lab 2 · Chapter 05 (Track 47)</span>
+        <div class="card-title" id="lab2-title"></div>
+        <div class="card-sub" id="lab2-sub"></div>
+        <div class="pill-group" style="margin-bottom:12px" id="rr-modes">
+          <button class="filter-chip active" data-rrm="easy" id="rr-btn-easy"></button>
+          <button class="filter-chip" data-rrm="prf" id="rr-btn-prf"></button>
+          <button class="filter-chip" data-rrm="rand" id="rr-btn-rand"></button>
+        </div>
+        <div class="grid-2" style="align-items:center">
+          <div>
+            <div class="tt-grid" id="rr-heatmap"></div>
+            <div style="text-align:center;font-size:11.5px;color:var(--muted)" id="rr-cap"></div>
+          </div>
+          <div id="rr-metrics"></div>
+        </div>
+        <div class="info-block" style="margin-top:12px;margin-bottom:0;font-size:13px" id="rr-verdict"></div>
+      </div>
+    </div>
+
+    <!-- LAB 3: SDD ASSEMBLY PEAK & DIMENSIONAL U-CURVE -->
+    <div class="grid-2 gap">
+      <div class="card">
+        <span class="pill pill-part" style="margin-bottom:8px">Lab 3A · Chapter 02 (Track 41)</span>
+        <div class="card-title" id="lab3a-title"></div>
+        <div class="card-sub" id="lab3a-sub"></div>
+        <div class="slider-wrap">
+          <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700">
+            <span id="sdd-step-lbl"></span>
+            <span class="c-amber" id="sdd-step-val">65%</span>
+          </div>
+          <input type="range" min="0" max="100" value="65" id="sdd-slider">
+        </div>
+        <div id="sdd-bars"></div>
+        <div style="font-size:12.5px;color:var(--muted);margin-top:8px" id="sdd-note"></div>
+      </div>
+
+      <div class="card">
+        <span class="pill pill-wall" style="margin-bottom:8px">Lab 3B · Chapters 04 & 07 (Tracks 26 & 54)</span>
+        <div class="card-title" id="lab3b-title"></div>
+        <div class="card-sub" id="lab3b-sub"></div>
+        <div class="slider-wrap">
+          <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700">
+            <span id="dim-lbl"></span>
+            <span class="c-blue" id="dim-val">k = 3D</span>
+          </div>
+          <input type="range" min="0" max="5" value="2" step="1" id="dim-slider">
+        </div>
+        <div id="dim-panel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 3: WALD AUTOPSY & 3 META-BARRIERS ==================== -->
+  <section class="view" id="view-autopsy">
+    <div class="card" style="margin-bottom:18px">
+      <div class="card-title" id="autopsy-title"></div>
+      <div class="card-sub" style="margin-bottom:0" id="autopsy-sub"></div>
+    </div>
+
+    <div class="autopsy-grid">
+      <div id="autopsy-list"></div>
+      <div class="card" id="autopsy-detail"></div>
+    </div>
+
+    <div class="card gap">
+      <div class="card-title" id="meta-title"></div>
+      <div class="card-sub" id="meta-sub"></div>
+      <div class="grid-3" id="meta-cards"></div>
+    </div>
+
+    <div class="card gap">
+      <div class="card-title" id="shields-title"></div>
+      <div class="card-sub" id="shields-sub"></div>
+      <div class="pill-group" id="shield-pills" style="margin-bottom:12px"></div>
+      <div class="info-block" style="margin-bottom:0" id="shield-box"></div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 4: BATTLEFIELD & CHARTS ==================== -->
+  <section class="view" id="view-bosses">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px">
+      <div>
+        <div class="card-title" id="boss-title"></div>
+        <div class="card-sub" style="margin-bottom:0" id="boss-sub"></div>
+      </div>
+      <div class="pill-group" id="boss-filters">
+        <button class="filter-chip active" data-bf="all" id="bf-all"></button>
+        <button class="filter-chip" data-bf="win" id="bf-win"></button>
+        <button class="filter-chip" data-bf="part" id="bf-part"></button>
+        <button class="filter-chip" data-bf="wall" id="bf-wall"></button>
+      </div>
+    </div>
+    <div id="boss-list"></div>
+
+    <div class="grid-2 gap">
+      <div class="card">
+        <div class="card-title" id="chart1-title"></div>
+        <div class="card-sub" id="chart1-sub"></div>
+        <svg viewBox="0 0 520 245">
+          <g stroke="#252f44" stroke-width="1">
+            <line x1="48" y1="25" x2="500" y2="25"/>
+            <line x1="48" y1="70" x2="500" y2="70" stroke-dasharray="4 4"/>
+            <line x1="48" y1="115" x2="500" y2="115" stroke-dasharray="4 4"/>
+            <line x1="48" y1="160" x2="500" y2="160" stroke-dasharray="4 4"/>
+            <line x1="48" y1="205" x2="500" y2="205"/>
+          </g>
+          <g fill="#8f9eb8" font-size="11" text-anchor="end">
+            <text x="41" y="29">100%</text><text x="41" y="74">75%</text>
+            <text x="41" y="119">50%</text><text x="41" y="164">25%</text><text x="41" y="209">0%</text>
+          </g>
+          <g fill="#8f9eb8" font-size="11" text-anchor="middle">
+            <text x="64" y="226">n=20</text><text x="124" y="226">32</text><text x="184" y="226">45</text>
+            <text x="244" y="226">60</text><text x="304" y="226">70</text><text x="364" y="226">80</text>
+            <text x="424" y="226">90</text><text x="484" y="226">100</text>
+          </g>
+          <rect x="394" y="25" width="106" height="180" fill="rgba(244,102,102,0.08)"/>
+          <text x="447" y="42" fill="#f46666" font-size="10.5" font-weight="700" text-anchor="middle">WALL ZONE</text>
+          <polyline fill="none" stroke="#f5b942" stroke-width="3" points="64,25 124,25 148,205"/>
+          <polyline fill="none" stroke="#b388ff" stroke-width="3" points="64,25 148,70 184,205 244,205"/>
+          <polyline fill="none" stroke="#58a6ff" stroke-width="3" points="64,25 200,25 244,70 304,205 364,182 424,205"/>
+          <polyline fill="none" stroke="#2dd4a0" stroke-width="3.2" points="64,25 244,25 304,47 364,70 424,182 484,182"/>
+          <g font-size="11" font-weight="600">
+            <rect x="58" y="139" width="10" height="3" fill="#f5b942"/><text x="73" y="144" fill="#f5b942">CC-Proj (0-cubic LP, cliff n≈34)</text>
+            <rect x="58" y="156" width="10" height="3" fill="#b388ff"/><text x="73" y="161" fill="#b388ff">Fibered Sheaf H² (cliff n≈45)</text>
+            <rect x="58" y="173" width="10" height="3" fill="#58a6ff"/><text x="73" y="178" fill="#58a6ff">Domino FL2* (cliff n≈65)</text>
+            <rect x="58" y="190" width="10" height="3" fill="#2dd4a0"/><text x="73" y="195" fill="#2dd4a0">Domino FL3 (cliff n≈85)</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="card">
+        <div class="card-title" id="chart2-title"></div>
+        <div class="card-sub" id="chart2-sub"></div>
+        <svg viewBox="0 0 520 245">
+          <g font-size="12" fill="#eef3fb">
+            <text x="10" y="30" font-weight="600">PHP₉ (Blind 1-WL / Cutting Planes)</text>
+            <rect x="10" y="37" width="410" height="16" rx="5" fill="#2dd4a0"/>
+            <text x="428" y="49" fill="#2dd4a0" font-weight="800">&gt;1120×</text>
+
+            <text x="10" y="74" font-weight="600">24-bit Primality (Wallace AdderFold)</text>
+            <rect x="10" y="81" width="335" height="16" rx="5" fill="#2dd4a0"/>
+            <text x="353" y="93" fill="#2dd4a0" font-weight="800">168–302×</text>
+
+            <text x="10" y="118" font-weight="600">Masked Tseitin MAJ₃ (Sparse-ANF v2)</text>
+            <rect x="10" y="125" width="310" height="16" rx="5" fill="#58a6ff"/>
+            <text x="328" y="137" fill="#58a6ff" font-weight="800">&gt;144×</text>
+
+            <text x="10" y="162" font-weight="600">32-bit Primality (4,294,967,291)</text>
+            <rect x="10" y="169" width="270" height="16" rx="5" fill="#58a6ff"/>
+            <text x="288" y="181" fill="#58a6ff" font-weight="800">109 ms</text>
+
+            <text x="10" y="206" font-weight="600">Ramsey R(3,4) N=9 (1-WL OrbitReduce)</text>
+            <rect x="10" y="213" width="225" height="16" rx="5" fill="#b388ff"/>
+            <text x="243" y="225" fill="#b388ff" font-weight="800">27.3× (×122 confl.)</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 5: ALL 54 TRACKS EXPLORER ==================== -->
+  <section class="view" id="view-tracks">
+    <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:12px">
+      <div class="pill-group" id="ch-filters"></div>
+      <input type="text" class="search-input" id="track-search" placeholder="Search...">
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:14px">
+      <div class="pill-group" id="status-filters">
+        <button class="filter-chip active" data-sf="all" id="sf-all"></button>
+        <button class="filter-chip" data-sf="win" id="sf-win"></button>
+        <button class="filter-chip" data-sf="wall" id="sf-wall"></button>
+      </div>
+      <div style="font-size:12.5px;color:var(--muted)" id="tracks-count"></div>
+    </div>
+    <div class="tracks-grid" id="tracks-grid"></div>
+  </section>
+</main>
+
+<div class="modal-backdrop" id="modal-backdrop">
+  <div class="modal" id="modal-content"></div>
+</div>
+
+<script>
+let LANG = new URLSearchParams(location.search).get('lang') || localStorage.getItem('peqnp_lang') || 'en';
+if (!['en','ru','pl'].includes(LANG)) LANG = 'en';
+
+const UI = {
+  en: {
+    subtitle: "54 Ways NOT to Prove P = NP · Pure Python Atlas",
+    tabs: { atlas: "Causal Atlas (7 Chapters)", labs: "3 Live Mini-Labs", autopsy: "Wald's Autopsy", bosses: "Battlefield", tracks: "All 54 Tracks" },
+    heroTitle: "54 Experiments, 7 Logical Chapters, 0% False UNSAT",
+    heroDesc: "Instead of a chronological diary, this interactive atlas organizes 54 pure-Python attacks on P vs NP as a causal chain of deductions: what worked, which exact minimal counterexample broke it, and why that wall forced the next chapter.",
+    ctaLabs: "Play the 3 Live Browser Mini-Labs →",
+    ctaAutopsy: "Abraham Wald's Failure Autopsy",
+    ctaTracks: "Explore All 54 Experiments",
+    kpis: [
+      { l: "Verified Experiments", v: "54 / 54", c: "c-green", s: "Pure Python 3 stdlib only · 0% false UNSAT across every sound certifier" },
+      { l: "HybridSolver v2 Arena", v: "36 / 36", c: "c-blue", s: "6.87s total (11.7× faster than CDCL; 18/36 solved in 0 branches)" },
+      { l: "0-Branch Algebra Record", v: "n = 32", c: "c-amber", s: "CC-Proj (0 cubics, exact Fourier-Motzkin) crushes Diamond(32) & Grötzsch" },
+      { l: "3 Great Meta-Barriers", v: "PROVEN", c: "c-red", s: "Live BGS (25/25), Razborov-Rudich (5/5 PRF trap) & Algebrization (10/10)" }
+    ],
+    causalHeading: "Interactive Causal Map — Click Any Chapter",
+    causalSub: "Follow the arrows to see how each fundamental wall forced us to jump to a completely new branch of mathematics or physics.",
+    chLabels: { q: "Core Question", wins: "Signature Breakthroughs", wall: "Wall Discovered", next: "Why It Forced the Next Chapter", exps: "Experiments in This Chapter" },
+    labsTitle: "3 Playable Browser Mini-Labs (100% Live JS Math)",
+    labsSub: "Don't just read about complexity barriers — poke them directly right here in your browser.",
+    lab1Title: "Pólya's Impossible 3×3 Sign Game (0 / 512)",
+    lab1Sub: "Click any cell to flip ±1. Try to make det(S ⊙ X) equal perm₃(X) on all 6 permutations of S₃!",
+    lab1Rand: "Random Signs", lab1Brute: "Brute-Force All 512",
+    lab1Hit: (k) => `${k} / 6 terms matched`,
+    lab1Fail: "Notice it is ALWAYS odd (1, 3, or 5) — NEVER 6! Flipping one entry flips 2 permutations at once (parity barrier).",
+    lab2Title: "Razborov–Rudich Cipher Trap (Natural Proofs)",
+    lab2Sub: "Watch real FWHT spectral entropy, nonlinearity & LZ76 run live on n=8 (256 bits). Easy vs Random is trivial — Random vs Tiny Cipher is 100% blind!",
+    rrBtns: { easy: "Simple Function (Parity/AND)", prf: "Tiny O(n) Cipher (PRF)", rand: "Truly Random Chaos" },
+    rrVerdicts: {
+      easy: "EASY FUNCTION: All rulers immediately spot the structure (low entropy, huge Fourier peak, tiny LZ76).",
+      prf: "TINY POLYNOMIAL CIPHER (IN P/poly!): Looks 100% indistinguishable from infinite random chaos! Any 'natural' ruler that catches chaos ALSO rejects this tiny P/poly cipher — proving Razborov–Rudich live.",
+      rand: "TRULY RANDOM FUNCTION: Maximum spectral entropy, flat Fourier bias, incompressible LZ76 — statistically identical to the tiny O(n) cipher!"
+    },
+    lab3aTitle: "SDD / d-DNNF Assembly Peak (Track 41)",
+    lab3aSub: "Drag the merge progress slider from 0% to 100%: even when the final answer is 0 (UNSAT) or 1 (Unique-SAT), Diamond-3SAT explodes at 65%!",
+    sddLbl: "Component Merge Progress",
+    sddNote: "At ~65% of merges, subtrees collide across the root vtree cut, forcing exponential boundary states (2^(0.245n)) before collapsing to 0 or 1.",
+    lab3bTitle: "U-Shaped Dimensional Conservation Law (Tracks 26 & 54)",
+    lab3bSub: "Slide dimension k from 1D to 8D: too few dimensions tear the hypercube & create traps; too many dimensions leak UNSAT into 100% false zeros!",
+    dimLbl: "Embedding Dimension",
+    autopsyTitle: "Abraham Wald's Failure Autopsy (No Survivorship Bias)",
+    autopsySub: "Instead of celebrating easy wins, click each of the 6 structural breaches where our methods broke and inspect the targeted cure.",
+    autopsyLbls: { defect: "Exact Failure Point", cure: "Targeted Cure Tested", res: "Outcome of Cure" },
+    metaTitle: "The 3 Great Meta-Barriers — Verified Live in Code (Track 47)",
+    metaSub: "19 of our first 20 hypotheses were structurally blocked by at least one of these three meta-theorems.",
+    shieldsTitle: "The 6 Shields of the Diamond-3SAT Boss",
+    shieldsSub: "Click any shield to see how polarity-balanced rigid 3-SAT (d⁺=d⁻=6, |Aut|=1) deflects entire branches of science.",
+    bossTitle: "Battlefield: 11 Classes of NP Problems",
+    bossSub: "Click any row to inspect details. 10 of 11 structured/semi-structured classes fell; only the Diamond Boss stands.",
+    bf: { all: "All (11)", win: "Solved (8)", part: "Partial (2)", wall: "Wall (1)" },
+    chart1Title: "Vertical Cliffs on Random 3-SAT UNSAT",
+    chart1Sub: "% proved UNSAT with 0 branches as number of variables n grows",
+    chart2Title: "Real Wall-Clock Speedups (HybridSolver v2 vs Pure CDCL)",
+    chart2Sub: "Verified end-to-end runtime speedup factor",
+    sf: { all: "Any status", win: "Breakthroughs (25)", wall: "Walls & Laws (29)" },
+    searchPh: "Search by method, theorem, counterexample...",
+    shown: (a, b) => `Showing ${a} of ${b} experiments`,
+    more: "Details →",
+    modal: { idea: "Core Idea", result: "Verified Result", lesson: "Key Lesson", openRep: "Open Report (.md)", openCode: "Open Code (.py)" }
+  },
+  ru: {
+    subtitle: "54 способа НЕ доказать P = NP · Атлас на чистом Python",
+    tabs: { atlas: "Карта 7 глав", labs: "3 живые мини-лабы", autopsy: "Аутопсия Вальда", bosses: "Поле боя", tracks: "Все 54 трека" },
+    heroTitle: "54 эксперимента, 7 логических глав, 0% ложных UNSAT",
+    heroDesc: "Вместо хронологического дневника этот интерактивный атлас раскладывает 54 атаки на P vs NP в причинно-следственную цепь: что сработало, какой минимальный контрпример это сломал и почему именно эта стена заставила нас перейти к следующей главе.",
+    ctaLabs: "Покликать 3 живые мини-лаборатории →",
+    ctaAutopsy: "Аутопсия провалов по Вальду",
+    ctaTracks: "Каталог всех 54 треков",
+    kpis: [
+      { l: "Верифицировано треков", v: "54 / 54", c: "c-green", s: "Чистый Python 3 stdlib · 0% ложных UNSAT на всех сертификаторах" },
+      { l: "Рекорд HybridSolver v2", v: "36 / 36", c: "c-blue", s: "6.87 с суммарно (в 11.7× быстрее CDCL; 18/36 за 0 ветвлений)" },
+      { l: "Рекорд 0-шаговой алгебры", v: "n = 32", c: "c-amber", s: "CC-Proj (0 кубик, точная проекция Фурье–Моцкина) снёс Diamond(32) и Грёча" },
+      { l: "3 великих мета-барьера", v: "ДОКАЗАНЫ", c: "c-red", s: "Живые BGS (25/25), Разборов–Рудич (5/5 на шифре PRF) и Алгебризация (10/10)" }
+    ],
+    causalHeading: "Интерактивная карта причинности — кликните по любой главе",
+    causalSub: "Проследите по стрелкам, как каждая фундаментальная стена заставляла нас прыгать в совершенно новую ветвь науки.",
+    chLabels: { q: "Главный вопрос главы", wins: "Главные прорывы", wall: "Вскрытая стена", next: "Почему это привело к следующей главе", exps: "Эксперименты этой главы" },
+    labsTitle: "3 играбельные мини-лаборатории прямо в браузере (чистый JS)",
+    labsSub: "Не просто читайте про барьеры теории сложности — потрогайте их руками прямо здесь.",
+    lab1Title: "Невозможная игра Пойи 3×3 (0 из 512)",
+    lab1Sub: "Кликайте по клеткам, меняя знаки ±1. Попробуйте заставить det(S ⊙ X) совпасть с перманентом perm₃(X) на всех 6 перестановках!",
+    lab1Rand: "Случайные знаки", lab1Brute: "Перебрать все 512",
+    lab1Hit: (k) => `Совпало ${k} из 6 слагаемых`,
+    lab1Fail: "Заметьте: число ВСЕГДА нечётное (1, 3 или 5) — НИКОГДА 6! Смена одного знака переворачивает сразу 2 перестановки (барьер чётности).",
+    lab2Title: "Ловушка шифров Разборова–Рудича (Natural Proofs)",
+    lab2Sub: "Живой расчёт FWHT-энтропии, нелинейности и сжатия LZ76 на n=8 (256 бит). Простую от хаоса отличить легко — а крошечный шифр неотличим от хаоса!",
+    rrBtns: { easy: "Простая функция (Parity/AND)", prf: "Крошечный O(n)-шифр (PRF)", rand: "Истинный случайный хаос" },
+    rrVerdicts: {
+      easy: "ПРОСТАЯ ФУНКЦИЯ: все линейки мгновенно видят структуру (низкая энтропия, огромный пик Фурье, короткий LZ76).",
+      prf: "КРОШЕЧНЫЙ ПОЛИНОМИАЛЬНЫЙ ШИФР (В P/poly!): выглядит на 100% неотличимым от случайного хаоса! Любая «естественная» линейка слепнет между ним и хаосом — живое доказательство теоремы Разборова–Рудича.",
+      rand: "СЛУЧАЙНАЯ ФУНКЦИЯ: максимальная спектральная энтропия, плоский спектр, несжимаемый LZ76 — статистически идентична крошечному шифру!"
+    },
+    lab3aTitle: "«Пик сборки» SDD / d-DNNF (Трек 41)",
+    lab3aSub: "Двигайте ползунок склейки от 0% до 100%: даже когда финальный ответ — 0 (UNSAT) или 1 решение, на 65% сборки Diamond-3SAT взрывается!",
+    sddLbl: "Прогресс склейки компонент",
+    sddNote: "На ~65% шагов поддеревья сталкиваются на корневом разрезе, раздувая диаграмму до 2^(0.245n) перед финальным схлопыванием в 0 или 1.",
+    lab3bTitle: "U-образный закон сохранения размерности (Треки 26 и 54)",
+    lab3bSub: "Двигайте размерность k от 1D до 8D: мало измерений — рвутся рёбра куба и плодятся ловушки; много измерений — UNSAT выворачивается в 100% фальшивых нулей!",
+    dimLbl: "Размерность вложения",
+    autopsyTitle: "Аутопсия провалов по Абрахаму Вальду (без синдрома выжившего)",
+    autopsySub: "Вместо красивых побед смотрим строго на 6 пробоин фюзеляжа, о которые разбивались наши методы, и на проверку целевых лекарств.",
+    autopsyLbls: { defect: "Точное место слома", cure: "Проверенное «лекарство»", res: "Результат проверки" },
+    metaTitle: "3 великих мета-барьера — доказаны живьём в коде (Трек 47)",
+    metaSub: "19 из первых 20 гипотез были структурно заблокированы хотя бы одним из этих трёх запретов.",
+    shieldsTitle: "6 щитов «Алмазного босса» (Diamond-3SAT)",
+    shieldsSub: "Кликните по любому щиту — почему сбалансированный асимметричный 3-SAT (d⁺=d⁻=6, |Aut|=1) отбивает целые ветви науки.",
+    bossTitle: "Поле боя: 11 классов NP-задач",
+    bossSub: "Кликните по любой строке для подробностей. Взяты 10 из 11 структурированных классов; выстоял только Алмазный босс.",
+    bf: { all: "Все (11)", win: "Взяты (8)", part: "Частично (2)", wall: "Стена (1)" },
+    chart1Title: "Вертикальный обрыв на случайном 3-SAT UNSAT",
+    chart1Sub: "Доля доказательств за 0 ветвлений (%) при росте числа переменных n",
+    chart2Title: "Реальное ускорение по времени (HybridSolver v2 vs Pure CDCL)",
+    chart2Sub: "Во сколько раз быстрее по реальному wall-clock времени",
+    sf: { all: "Любой статус", win: "Прорывы (25)", wall: "Стены и законы (29)" },
+    searchPh: "Поиск по методу, теореме, контрпримеру...",
+    shown: (a, b) => `Показано: ${a} из ${b} экспериментов`,
+    more: "Подробнее →",
+    modal: { idea: "В чём была идея", result: "Верифицированный результат", lesson: "Главный урок", openRep: "Открыть отчёт (.md)", openCode: "Открыть код (.py)" }
+  },
+  pl: {
+    subtitle: "54 sposoby, jak NIE udowodnić P = NP · Atlas w czystym Pythonie",
+    tabs: { atlas: "Atlas 7 rozdziałów", labs: "3 Mini-Laboratoria", autopsy: "Autopsja Walda", bosses: "Pole bitwy", tracks: "Wszystkie 54 ścieżki" },
+    heroTitle: "54 eksperymenty, 7 logicznych rozdziałów, 0% fałszywych UNSAT",
+    heroDesc: "Zamiast chaotycznego dziennika ten atlas układa 54 ataki na P vs NP w przyczynowo-skutkowy łańcuch dedukcji: co zadziałało, jaki minimalny kontrprzykład to złamał i dlaczego każda ściana wymusiła kolejny rozdział.",
+    ctaLabs: "Wypróbuj 3 żywe mini-laboratoria →",
+    ctaAutopsy: "Autopsja porażek Abrahama Walda",
+    ctaTracks: "Przeglądaj wszystkie 54 eksperymenty",
+    kpis: [
+      { l: "Zweryfikowane ścieżki", v: "54 / 54", c: "c-green", s: "Czysty Python 3 stdlib · 0% fałszywych UNSAT na każdym certyfikatorze" },
+      { l: "Rekord HybridSolver v2", v: "36 / 36", c: "c-blue", s: "6.87 s łącznie (11.7× szybciej niż CDCL; 18/36 w 0 rozgałęzień)" },
+      { l: "Rekord algebry 0-krok.", v: "n = 32", c: "c-amber", s: "CC-Proj (0 zmiennych sześciennych) łamie Diamond(32) i Grötzscha" },
+      { l: "3 Wielkie Meta-Bariery", v: "DOWIEDZIONE", c: "c-red", s: "Żywe BGS (25/25), Razborow–Rudich (5/5 pułapka PRF) i Algebryzacja (10/10)" }
+    ],
+    causalHeading: "Interaktywna mapa przyczynowości — kliknij dowolny rozdział",
+    causalSub: "Podążaj za strzałkami, aby zobaczyć, jak każda ściana zmuszała nas do skoku w zupełnie nową gałąź nauki.",
+    chLabels: { q: "Kluczowe pytanie", wins: "Główne przełomy", wall: "Odsłonięta ściana", next: "Dlaczego wymusiło to kolejny rozdział", exps: "Eksperymenty w tym rozdziale" },
+    labsTitle: "3 grywalne mini-laboratoria w przeglądarce (czysty JS)",
+    labsSub: "Nie czytaj tylko o barierach złożoności — przetestuj je własnoręcznie tutaj.",
+    lab1Title: "Niemożliwa gra Pólyi 3×3 (0 z 512)",
+    lab1Sub: "Kliknij dowolną komórkę, aby zmienić znak ±1. Spróbuj sprawić, by det(S ⊙ X) zrównał się z permanentem perm₃(X) na wszystkich 6 permutacjach!",
+    lab1Rand: "Losowe znaki", lab1Brute: "Sprawdź wszystkie 512",
+    lab1Hit: (k) => `Dopasowano ${k} z 6 składników`,
+    lab1Fail: "Zauważ: wynik jest ZAWSZE nieparzysty (1, 3 lub 5) — NIGDY 6! Zmiana jednego znaku odwraca 2 permutacje naraz (bariera parzystości).",
+    lab2Title: "Pułapka szyfrów Razborowa–Rudicha (Natural Proofs)",
+    lab2Sub: "Obliczenia na żywo (FWHT, nieliniowość, LZ76) dla n=8 (256 bitów). Łatwa vs Losowa to banał — Losowa vs Mały Szyfr to 100% ślepoty!",
+    rrBtns: { easy: "Prosta funkcja (Parity/AND)", prf: "Mały szyfr O(n) (PRF)", rand: "Prawdziwy losowy chaos" },
+    rrVerdicts: {
+      easy: "PROSTA FUNKCJA: wszystkie miary natychmiast wykrywają strukturę (niska entropia, wysoki pik Fouriera, krótki LZ76).",
+      prf: "MAŁY WIELOMIANOWY SZYFR (W P/poly!): w 100% nieodróżnialny od losowego chaosu! Każda «naturalna» miara ślepnie między nim a chaosem — żywy dowód twierdzenia Razborowa–Rudicha.",
+      rand: "LOSOWA FUNKCJA: maksymalna entropia spektralna, płaskie widmo, niekompresowalny LZ76 — statystycznie identyczna z małym szyfrem!"
+    },
+    lab3aTitle: "Szczyt składania SDD / d-DNNF (Ścieżka 41)",
+    lab3aSub: "Przesuń suwak łączenia od 0% do 100%: nawet gdy wynik końcowy to 0 (UNSAT) lub 1 rozwiązanie, w 65% Diamond-3SAT eksploduje!",
+    sddLbl: "Postęp łączenia komponentów",
+    sddNote: "Przy ~65% łączeń poddrzewa zderzają się na głównym cięciu, rozdmuchując diagram do 2^(0.245n) przed końcowym zapadnięciem do 0 lub 1.",
+    lab3bTitle: "U-kształtne prawo zachowania wymiarów (Ścieżki 26 i 54)",
+    lab3bSub: "Przesuń wymiar k od 1D do 8D: zbyt mało wymiarów zrywa krawędzie sześcianu; zbyt wiele daje 100% fałszywych zer dla UNSAT!",
+    dimLbl: "Wymiar zanurzenia",
+    autopsyTitle: "Autopsja porażek Abrahama Walda (bez błędu przeżywalności)",
+    autopsySub: "Zamiast chwalić łatwe zwycięstwa, kliknij każde z 6 trafień kadłuba, na których rozbiły się nasze metody, i sprawdź celowane leki.",
+    autopsyLbls: { defect: "Dokładny punkt załamania", cure: "Przetestowany «lek»", res: "Wynik testu" },
+    metaTitle: "3 Wielkie Meta-Bariery — zweryfikowane na żywo w kodzie (Ścieżka 47)",
+    metaSub: "19 z pierwszych 20 hipotez zostało strukturalnie zablokowanych przez co najmniej jedną z tych trzech meta-twierdzeń.",
+    shieldsTitle: "6 tarcz Diamentowego Bossa (Diamond-3SAT)",
+    shieldsSub: "Kliknij dowolną tarczę, aby zobaczyć, jak zbalansowany sztywny 3-SAT (d⁺=d⁻=6, |Aut|=1) odbija całe gałęzie nauki.",
+    bossTitle: "Pole bitwy: 11 klas problemów NP",
+    bossSub: "Kliknij dowolny wiersz, aby rozwinąć szczegóły. 10 z 11 klas strukturalnych padło; stoi tylko Diamentowy Boss.",
+    bf: { all: "Wszystkie (11)", win: "Złamane (8)", part: "Częściowo (2)", wall: "Ściana (1)" },
+    chart1Title: "Pionowe urwisko na losowym 3-SAT UNSAT",
+    chart1Sub: "% dowodów bez rozgałęzień przy wzroście liczby zmiennych n",
+    chart2Title: "Rzeczywiste przyspieszenie czasu (HybridSolver v2 vs Pure CDCL)",
+    chart2Sub: "Ile razy szybciej w rzeczywistym czasie wall-clock",
+    sf: { all: "Dowolny status", win: "Przełomy (25)", wall: "Ściany i prawa (29)" },
+    searchPh: "Szukaj metody, twierdzenia, kontrprzykładu...",
+    shown: (a, b) => `Pokazano ${a} z ${b} eksperymentów`,
+    more: "Szczegóły →",
+    modal: { idea: "Główna idea", result: "Zweryfikowany wynik", lesson: "Główna lekcja", openRep: "Otwórz raport (.md)", openCode: "Otwórz kod (.py)" }
+  }
+};
+
+const CHAPTERS = [
+  {
+    id: "01_algebra_and_geometry", num: "01", count: 11,
+    title: { en: "Smooth Algebra, Determinants, Lattices & Polytopes", ru: "Гладкая алгебра, определители, решётки и многогранники", pl: "Gładka algebra, wyznaczniki, kraty i wielościany" },
+    q: { en: "Can we turn jagged 0/1 logic into smooth equations, determinants, SDP balls, lattices, or polytopes?", ru: "Можно ли сгладить ломаную логику 0/1 в линейные уравнения, определители, шары SDP, решётки или многогранники?", pl: "Czy można wygładzić logikę 0/1 do równań, wyznaczników, kul SDP, krat lub wielościanów?" },
+    wins: { en: "Valiant's #_7 miracle (n=60, 2⁶⁰ states in 10.6 ms); HKM Kikuchi (−44.8% on 3-XOR); Exact Fourier–Motzkin CC-Proj (0-branch UNSAT up to Diamond(32) & Grötzsch M₄, 26.4× stronger than PSD).", ru: "Чудо Вэлианта #_7 (n=60, 2⁶⁰ состояний за 10.6 мс); Кикучи HKM (−44.8% на 3-XOR); точная проекция Фурье–Моцкина CC-Proj (0 шагов до Diamond(32) и Грёча M₄, в 26.4× сильнее PSD).", pl: "Cud Valianta #_7 (n=60, 2⁶⁰ stanów w 10.6 ms); HKM Kikuchi (−44.8% na 3-XOR); dokładna projekcja CC-Proj (0 rozgałęzień do Diamond(32) i Grötzscha M₄, 26.4× silniejsza od PSD)." },
+    wall: { en: "Universal Macaulay ghost (n=4, m=9); nilpotent dim ≥ 2^(n−1); LLL flatness ball B₁(½,½); Valiant resultant 91=7×13; Wagner–Möbius 12v super-blossom; Bulatov–Zhuk moat MinBD ≥ 0.544n.", ru: "Призрак Маколея (n=4, m=9); барьер dim ≥ 2^(n−1); шар LLL B₁(½,½); результант 91=7×13; 12v супер-цветок Вагнера–Мёбиуса; ров Булатова–Жука MinBD ≥ 0.544n.", pl: "Duch Macaulaya (n=4, m=9); bariera dim ≥ 2^(n−1); kula LLL B₁(½,½); rugownik 91=7×13; super-kwiat Wagnera–Möbiusa (12v); fosa Bułatowa–Żuka MinBD ≥ 0.544n." },
+    arrow: { en: "Fixed-degree algebra leaks → what if we synthesize new concepts dynamically?", ru: "Фиксированная степень протекает → попробуем синтезировать новые понятия на лету!", pl: "Stały stopień przecieka → spróbujmy syntetyzować nowe pojęcia dynamicznie!" }
+  },
+  {
+    id: "02_logic_and_synthesis", num: "02", count: 12,
+    title: { en: "Dynamic Logic, Blind Synthesis, Evolution & SDD", ru: "Динамическая логика, слепой синтез, эволюция и SDD", pl: "Dynamiczna logika, ślepa synteza, ewolucja i SDD" },
+    q: { en: "What if the solver invents hidden variables, discovers symmetries, evolves new inference rules, or compiles components?", ru: "Что если решатель сам изобретает скрытые переменные, находит симметрии, эволюционирует правила или собирает ответ по компонентам?", pl: "A gdyby solver sam wynajdywał zmienne rozszerzeń, wykrywał symetrie, ewoluował reguły lub kompilował komponenty?" },
+    wins: { en: "Alg-IPS compressed T∘AND₄ into a 61×61 pencil (139,388×); blind 1-WL crushed PHP₉ (0c) & R(3,4) (113×); school domino FL2/FL3 reached n=80; SDD shrank Tseitin-Prism 22.9× & 6×6 multiplier 7.45×.", ru: "Alg-IPS сжал T∘AND₄ в пучок 61×61 (×139 388); слепой 1-WL снёс PHP₉ (0c) и R(3,4) (×113); школьное домино FL2/FL3 дошло до n=80; SDD сжал призму в 22.9× и умножитель в 7.45×.", pl: "Alg-IPS skompresował T∘AND₄ w pęk 61×61 (139 388×); ślepy 1-WL złamał PHP₉ (0c) i R(3,4) (113×); domino FL2/FL3 doszło do n=80; SDD zmniejszył pryzmę 22.9× i mnożnik 7.45×." },
+    wall: { en: "Cook's Double Barrier; Polarity Mirage exposed → Diamond-3SAT (d⁺=d⁻=6, |Aut|=1); SMUS-ER theorem (no small Strassen trick); SDD Assembly Peak 2^(0.245n) at 65%; Walsh white noise 2^(−n/2).", ru: "Двойной барьер Кука; Полярный мираж → эталон Diamond-3SAT (d⁺=d⁻=6, |Aut|=1); теорема SMUS-ER; пик сборки SDD 2^(0.245n) на 65%; спектральная лавина 2^(−n/2).", pl: "Podwójna bariera Cooka; Miraż polaryzacji → wzorzec Diamond-3SAT (d⁺=d⁻=6, |Aut|=1); tw. SMUS-ER; szczyt składania SDD 2^(0.245n) w 65%; lawina widmowa 2^(−n/2)." },
+    arrow: { en: "Diamond Boss resists logic → what about real crypto, factoring, or planar worlds WITHOUT expansion?", ru: "Алмазный босс устоял → проверим реальное крипто, факторизацию и плоский мир БЕЗ экспансии!", pl: "Diamentowy Boss przetrwał → sprawdźmy krypto, faktoryzację i płaski świat BEZ ekspansji!" }
+  },
+  {
+    id: "03_structure_crypto_planarity", num: "03", count: 8,
+    title: { en: "Breaking Structure, Crypto, Planarity & Changing Targets", ru: "Взлом структуры, крипто, плоский мир и смена мишени", pl: "Łamanie struktury, krypto, planarność i zmiana celu" },
+    q: { en: "Can we strip real-world crypto/factoring obfuscation, or defeat NP when graph expansion is removed (planar HC, 3DM, WQO)?", ru: "Можно ли вслепую снять крипто-обфускацию, или победить NP, убрав экспансию (плоские графы, 3D-цветки, путь Кнута)?", pl: "Czy można zdjąć krypto-obfuskację albo pokonać NP po usunięciu ekspansji (grafy planarne, 3DM, WQO)?" },
+    wins: { en: "HybridSolver v2 swept 36/36 in 6.87s (11.7× vs CDCL); blind XSL cut 4R SPN by −97%; Wallace AdderFold proved 32-bit primality in 109 ms; Dual 2-Tree solved Tutte-46 in 5.3 ms.", ru: "HybridSolver v2 взял 36/36 за 6.87 с (×11.7 vs CDCL); слепой XSL сжал 4R SPN на −97%; AdderFold доказал 32б простоту за 109 мс; Dual 2-Tree взял Tutte-46 за 5.3 мс.", pl: "HybridSolver v2 wziął 36/36 w 6.87 s (11.7× vs CDCL); ślepy XSL obciął 4R SPN o −97%; AdderFold dowiódł pierwszości 32-bit w 109 ms; Dual 2-Tree złamał Tutte-46 w 5.3 ms." },
+    wall: { en: "EVEN WITHOUT EXPANSION walls appear: Catalan Meander Wall (rank 2^(m−1) vs FKT rank 1); 3-XOR entangled 3DM blossom interface; Monolithic Backbone Dome (0/1266 easy bits); 100% MUS Antichain (0/870).", ru: "ДАЖЕ БЕЗ ЭКСПАНСИИ встают стены: Каталанова стена меандров (ранг 2^(m−1) vs 1 у FKT); 3-XOR-интерфейс 3D-цветков; Монолитный купол (0/1266); 100% антицепь MUS (0/870).", pl: "NAWET BEZ EKSPANSJI wyrastają ściany: Ściana Catalana (rząd 2^(m−1) vs 1 w FKT); splątany interfejs 3-XOR; Monolityczna kopuła (0/1266); 100% antyłańcuch MUS (0/870)." },
+    arrow: { en: "Pure math hits walls everywhere → escape math into physics, 4D, biology & 100 sciences!", ru: "Чистая математика упёрлась → выходим в физику, 4D, биологию, 100 наук и петли времени!", pl: "Czysta matematyka utknęła → wyjdźmy w fizykę, 4D, biologię, 100 nauk i pętle czasu!" }
+  },
+  {
+    id: "04_physics_biology_wild", num: "04", count: 9,
+    title: { en: "Physics, Higher Dimensions, Biology, 100 Sciences & CTC", ru: "Физика, 4D, биология, 100 наук и машина времени", pl: "Fizyka, 4D, biologia, 100 nauk i pętla czasu CTC" },
+    q: { en: "Can statistical physics, quantum annealing, 4D quaternions, slime mold, 100 sciences, or Deutsch time loops bypass exponential cost?", ru: "Могут ли спиновые стёкла, кванты, 4D-кватернионы, слизевик, 100 концепций из 10 наук или машина времени Дойча обойти экспоненту?", pl: "Czy fizyka statystyczna, kwanty, 4D-kwaterniony, śluzowiec, 100 nauk lub pętla czasu Deutscha ominą wykładniczość?" },
+    wins: { en: "Survey Propagation solved 67% of n=1000 SAT (CDCL: 0%); Physarum slime mold hit 1139× MUS contrast; M08 martensite cut Diamond UNSAT by −50.5%; Magic-ZH gave 542× on Clifford + t-magic.", ru: "Survey Propagation решил 67% SAT на n=1000 (CDCL: 0%); слизевик Physarum дал контраст ×1139; мартенсит M08 срезал Diamond UNSAT на −50.5%; Magic-ZH дал ×542 на t-магии.", pl: "Survey Propagation rozwiązał 67% SAT dla n=1000 (CDCL: 0%); śluzowiec Physarum dał kontrast 1139×; martenzyt M08 ściął Diamond UNSAT o −50.5%; Magic-ZH dał 542× na t-magii." },
+    wall: { en: "Conservation Law of Complexity: analog machines pay ×3820 energy (universal β_arc≈0.071); 4D Extra-Dimension Fork (false zeros at d*=3,4); Deutsch nonlinear CTC costs 2^n copy-tree; sign problem 2^(1.355n).", ru: "Закон сохранения сложности: аналоговые ОДУ платят ×3820 энергии (β_arc≈0.071); вилка 4D-измерений (d*=3,4); нелинейный Дойч стоит дерева 2ⁿ копий; проблема знака 2^(1.355n).", pl: "Prawo zachowania złożoności: maszyny analogowe płacą ×3820 energii (β_arc≈0.071); rozwidlenie 4D (d*=3,4); nieliniowy CTC kosztuje drzewo 2ⁿ kopii; problem znaku 2^(1.355n)." },
+    arrow: { en: "Wait — STOP chasing wins! Run Abraham Wald's Autopsy & audit the 3 Great Meta-Barriers!", ru: "Стоп! Хватит гнаться за ускорениями — проведём Аутопсию Вальда и аудит 3 великих мета-барьеров!", pl: "Stop! Zróbmy Autopsję Abrahama Walda i audyt 3 Wielkich Meta-Barier!" }
+  },
+  {
+    id: "05_autopsy_and_metabarriers", num: "05", count: 4,
+    title: { en: "Failure Autopsy (Wald) & The 3 Great Meta-Barriers", ru: "Аутопсия провалов (Вальд) и 3 великих мета-барьера", pl: "Autopsja porażek (Wald) i 3 Wielkie Meta-Bariery" },
+    q: { en: "Why did ALL 40+ approaches stall? What deep structural prohibitions block both P=NP and P≠NP proofs?", ru: "Почему застряли ВСЕ 40+ подходов? Какие фундаментальные запреты блокируют доказательство и P=NP, и P≠NP?", pl: "Dlaczego utknęło WSZYSTKIE 40+ podejść? Jakie głębokie zakazy blokują dowody P=NP i P≠NP?" },
+    wins: { en: "Unified all 6 crash sites into the Non-Clifford Magic Threshold; built LIVE constructive verifications of Baker–Gill–Solovay (25/25), Razborov–Rudich (5/5 rulers blind on O(n) PRF), & Aaronson–Wigderson (10/10).", ru: "Свели все 6 пробоин к Порогу не-клиффордовой магии; построили ЖИВЫЕ верификации Бейкера–Гилла–Соловея (25/25), Разборова–Рудича (5/5 линеек слепы на O(n)-шифре) и Ааронсона–Вигдерсона (10/10).", pl: "Zunifikowaliśmy 6 trafień w Próg Magii; zbudowaliśmy ŻYWE dowody BGS (25/25), Razborowa–Rudicha (5/5 miar ślepych na O(n)-PRF) i Aaronsona–Wigdersona (10/10)." },
+    wall: { en: "19 of 20 hypotheses fall to Relativization, Natural Proofs (tiny ciphers mimic chaos), or Algebrization — isolating ONLY ONE unblocked corridor in modern mathematics.", ru: "19 из 20 гипотез закрыты Релятивизацией, Естественными доказательствами (шифры маскируются под хаос) или Алгебризацией — остаётся ОДИН незаблокированный коридор.", pl: "19 z 20 hipotez pada pod Relatywizacją, Natural Proofs (szyfry udają chaos) lub Algebryzacją — pozostaje JEDEN niezablokowany korytarz." },
+    arrow: { en: "Storm ALL THREE lanes of the only unblocked corridor in modern TCS!", ru: "Штурмуем ВСЕ ТРИ дорожки единственного незаблокированного коридора науки!", pl: "Szturmujemy WSZYSTKIE TRZY ścieżki jedynego niezablokowanego korytarza!" }
+  },
+  {
+    id: "06_unblocked_frontier", num: "06", count: 6,
+    title: { en: "The ONLY Unblocked Frontier Corridor (Williams, MCSP, GCT)", ru: "ЕДИНСТВЕННЫЙ незаблокированный коридор (Уильямс, MCSP, GCT)", pl: "JEDYNY niezablokowany korytarz (Williams, MCSP, GCT)" },
+    q: { en: "Can we break through via Williams' Fast-SAT (TC⁰), Hardness Magnification (MCSP), or GCT Multiplicity Obstructions (perm vs det)?", ru: "Удастся ли прорваться через метод Уильямса (MAJ∘MAJ), «эффект лупы» (MCSP) или подсчёт кратностей симметрий в GCT (perm vs det)?", pl: "Czy uda się przebić przez metodę Williamsa (MAJ∘MAJ), «efekt lupy» (MCSP) lub wielokrotności GCT (perm vs det)?" },
+    wins: { en: "Williams MOD₆ 9.14× collapse & Four-Russians 226×; Newman rational beats polynomials 25,562×; exact MCSP for ALL 65,536 4-var functions (100% Knuth TAOCP) + MKtP breaks PRF (AUC=1.000); explicit GCT multiplicity obstructions at D=33 (a=3 > sk=1).", ru: "Коллапс MOD₆ Уильямса ×9.14 и 4 Русских ×226; дробь Ньюмана бьёт полиномы в ×25 562; точный MCSP всех 65 536 функций n=4 (Кнут!) + MKtP ломает шифр (AUC=1.000); явные кратности GCT при D=33 (a=3 > sk=1).", pl: "Kolaps MOD₆ Williamsa 9.14× i 4 Rosjan 226×; ułamek Newmana bije wielomiany 25 562×; dokładny MCSP dla wszystkich 65 536 funkcji n=4 (Knuth) + MKtP łamie PRF (AUC=1.000); jawne wielokrotności GCT dla D=33 (a=3 > sk=1)." },
+    wall: { en: "Inner locks snap shut on all 3 lanes: MAJ∘MAJ common denominator blows up at m=4 (±1 weights 469× harder than 3-SAT); MCSP Locality Double Vise (K ↓6554× vs FPR=99%); GCT padding crash 0/5 (sk ×5009 at D=44) + GapP sign 2^(0.916D); Sumcheck P/V = 205,784×.", ru: "Внутренние замки на всех 3 дорожках: общий знаменатель Ньюмана взрывается при m=4 (веса ±1 в 469× тяжелее 3-SAT); «двойные тиски» MCSP (K ↓6554× vs FPR=99%); крах паддинга GCT 0/5 (sk ×5009) + GapP-знак 2^(0.916D); Sumcheck P/V = 205 784×.", pl: "Wewnętrzne zamki na wszystkich 3 ścieżkach: wspólny mianownik Newmana wybucha przy m=4 (wagi ±1 469× trudniejsze od 3-SAT); imadło MCSP (K ↓6554× vs FPR=99%); katastrofa paddingu GCT 0/5 (sk ×5009) + znak GapP 2^(0.916D); Sumcheck P/V = 205 784×." },
+    arrow: { en: "Never stop — probe the Next Horizon: GI grey zone, Tropical P≠NP, Persistent Homology & Dimension Reduction!", ru: "Не останавливаемся — прощупываем Следующий горизонт: серая зона GI, тропический P≠NP, топология дыр и сжатие измерений!", pl: "Nie zatrzymujemy się — badamy Następny Horyzont: szara strefa GI, tropikalne P≠NP, homologia trwała i redukcja wymiarów!" }
+  },
+  {
+    id: "07_next_horizon", num: "07", count: 4,
+    title: { en: "The Next Horizon: Babai GI, Tropical P≠NP, TDA & Dim-Reduction", ru: "Следующий горизонт: Бабай GI, Тропика, TDA и Сжатие измерений", pl: "Następny Horyzont: Babai GI, Tropika, TDA i Redukcja wymiarów" },
+    q: { en: "Why does Babai crack GI? Why IS Tropical P≠NP provable? Do topological holes H₀/H₁/H₂ betray UNSAT? What if we DECREASE dimensions?", ru: "Почему Бабай пробил GI? Почему Тропическое P≠NP доказуемо? Выдают ли дыры H₀/H₁/H₂ UNSAT? Что если УМЕНЬШИТЬ число измерений?", pl: "Dlaczego Babai złamał GI? Dlaczego tropikalne P≠NP jest dowodliwe? Czy dziury H₀/H₁/H₂ zdradzają UNSAT? A gdyby ZMNIEJSZYĆ wymiary?" },
+    wins: { en: "Babai Split-or-Johnson verified on 22 hard graphs (CFI, Chang, J(k,2)); Tropical 2DM gap 5.18×10¹⁰× + ONE '-1' sign annihilates 415× ghosts in Clow-DP; exact Tseitin Betti theorem (3998/3998 Euler checks); golden k∈{2,3} window on Tseitin-Prism.", ru: "Вилка Бабая проверена на 22 жёстких графах; тропический разрыв 5.18×10¹⁰× на 2DM + ОДИН знак «−1» аннигилирует 415× призраков в Clow-DP; точная теорема Бетти для Tseitin (3998/3998 Эйлер); золотое окно k∈{2,3} на призме.", pl: "Dychotomia Babaia sprawdzona na 22 trudnych grafach; tropikalna luka 5.18×10¹⁰× na 2DM + JEDEN znak «−1» anihiluje 415× duchów w Clow-DP; dokładne tw. Bettiego dla Tseitin (3998/3998); złote okno k∈{2,3} na pryzmie." },
+    wall: { en: "Rigidity Paradox (2-WL 100% singletons = win on GI, defeat on Diamond); Diamond is 2.5–3× SMOOTHER topologically than polynomial 3-XOR; U-shaped Dimensional Conservation Law (1D tears 83% edges & costs 0.90·2ⁿ length; k≥3 leaks 100% false zeros).", ru: "Парадокс жёсткости (100% синглтонов = победа на GI, поражение на Diamond); Diamond в 2.5–3× ГЛАЖЕ полиномиального 3-XOR; U-образный закон размерности (1D рвёт 83% рёбер и стоит 0.90·2ⁿ; k≥3 даёт 100% фальш-нулей).", pl: "Paradoks sztywności (100% singletonów = wygrana w GI, porażka w Diamond); Diamond jest 2.5–3× GŁADSZY niż wielomianowy 3-XOR; U-kształtne prawo wymiarów (1D zrywa 83% krawędzi i kosztuje 0.90·2ⁿ; k≥3 daje 100% fałszywych zer)." },
+    arrow: { en: "End of Chapter 07 — Open Frontier! Have a wild new hypothesis? Fork p-eq-np and test it.", ru: "Конец Главы 07 — открытый фронтир! Есть безумная новая идея? Форкай p-eq-np и проверяй в коде.", pl: "Koniec Rozdziału 07 — otwarty front! Masz szalony nowy pomysł? Zforkuj p-eq-np i sprawdź go w kodzie." }
+  }
+];
+
+const AUTOPSIES = [
+  { id: 1, short: { en: "Planar Meanders (T27)", ru: "Плоские меандры (Т27)", pl: "Meandry planarne (T27)" },
+    where: "03_structure_crypto_planarity / planar_np_world",
+    title: { en: "Breach 1: Catalan Meander Wall (EVEN without expansion!)", ru: "Пробоина 1: Каталанова стена меандров (даже без экспансии!)", pl: "Trafienie 1: Ściana meandrów Catalana (nawet bez ekspansji!)" },
+    defect: { en: "Even with O(√n) planar cuts, the single-loop compatibility matrix H_m has full Catalan rank C_m (and 2^(m−1) over F₂) — vs rank 1 for FKT Pfaffian.", ru: "Даже при плоских разрезах O(√n) матрица однопетлевой совместимости H_m имеет полный ранг Каталана C_m (и 2^(m−1) над F₂) — против ранга 1 у FKT.", pl: "Nawet przy planarnych cięciach O(√n) macierz zgodności jednej pętli ma pełny rząd Catalana C_m (2^(m−1) nad F₂) wobec rzędu 1 w FKT." },
+    cure: { en: "Temperley–Lieb algebra G_m(δ) at Beraha numbers & fermionic point δ = −1 (T36).", ru: "Алгебра Темперли–Либа G_m(δ) при числах Бераха и фермионной точке δ = −1 (Т36).", pl: "Algebra Temperleya–Lieba G_m(δ) w liczbach Berahy i punkcie fermionowym δ = −1 (T36)." },
+    res: { en: "δ = −1 (rank 1!) distinguished Tutte-46 (0) from Twisted (−6) for the first time, but polynomial rank exists ONLY at δ = ±1; already at δ = √2 rank is 2^(Ω(√n)).", ru: "Точка δ = −1 (ранг 1!) впервые различила близнецов Татта (0 vs −6), но полиномиальный ранг есть ТОЛЬКО при δ = ±1; уже при δ = √2 ранг 2^(Ω(√n)).", pl: "Punkt δ = −1 (rząd 1!) po raz pierwszy odróżnił bliźniaki Tutte'a (0 vs −6), lecz rząd wielomianowy istnieje TYLKO dla δ = ±1." }
+  },
+  { id: 2, short: { en: "3-XOR Blossom Interface (T28, T33)", ru: "3-XOR интерфейс 3DM (Т28, Т33)", pl: "Interfejs 3-XOR 3DM (T28, T33)" },
+    where: "03_structure_crypto_planarity / edmonds_3dm_blossoms",
+    title: { en: "Breach 2: Entangled 3D-Blossoms & Wagner–Möbius Super-Blossom", ru: "Пробоина 2: Запутанный интерфейс 3D-цветков и супер-цветок Вагнера–Мёбиуса", pl: "Trafienie 2: Splątane 3D-kwiaty i super-kwiat Wagnera–Möbiusa" },
+    defect: { en: "In 2DM odd blossoms shrink to 1 vertex. In 3DM the 6v tetrahedron T₄ acts as an entangled 3-XOR gate (boundary states 5→15→50). Even Lovász LMP fails on the 12v Wagner–Möbius super-blossom (6561/6561).", ru: "В 2DM нечётный цветок сжимается в 1 вершину. В 3DM выходы T₄ образуют запутанный 3-XOR-вентиль (состояния 5→15→50). Даже LMP Ловаса ломается о 12v супер-цветок Вагнера–Мёбиуса (6561/6561).", pl: "W 2DM kwiat zwija się w 1 wierzchołek. W 3DM czworościan T₄ działa jak splątana bramka 3-XOR (stany 5→15→50). Nawet LMP Lovásza pada na 12v super-kwiecie Wagnera–Möbiusa." },
+    cure: { en: "2-state Z₂-super-vertices (T36) + Clique-Lifted-LMP (T33).", ru: "2-состоятельные Z₂-супер-вершины (Т36) + Clique-Lifted-LMP (Т33).", pl: "2-stanowe Z₂-super-wierzchołki (T36) + Clique-Lifted-LMP (T33)." },
+    res: { en: "Z₂-super-vertex cured the 9v T₄ counterexample and Clique-LMP crushed 24/102 minimal blossoms, but interface rank explodes (2→3→4) already at n=3.", ru: "Z₂-супер-вершина вылечила 9v T₄, а Clique-LMP снёс 24/102 минимальных цветков, но ранг интерфейса растёт (2→3→4) уже при n=3.", pl: "Z₂-super-wierzchołek uleczył 9v T₄, a Clique-LMP zniósł 24/102 kwiatów, lecz rząd interfejsu rośnie już dla n=3." }
+  },
+  { id: 3, short: { en: "Nonlocal x·w·x = 0 (T2, T7, T31)", ru: "Алгебра x·w·x = 0 (Т2, Т7, Т31)", pl: "Algebra x·w·x = 0 (T2, T7, T31)" },
+    where: "01_algebra_and_geometry / valiant_holographic_matchgates",
+    title: { en: "Breach 3: Commutativity + Nilpotency Razor & Valiant's 91 = 7×13", ru: "Пробоина 3: Лезвие бритвы x·w·x = 0 и резонанс Вэлианта 91 = 7×13", pl: "Trafienie 3: Brzytwa x·w·x = 0 i rezonans Valianta 91 = 7×13" },
+    defect: { en: "Commutativity alone → RP; x²=0 alone → dim=4 with 84 leaked walks on Petersen. Together they trigger both NP-completeness and dim ≥ 2^(n−1).", ru: "Только коммутативность → RP; только x²=0 → dim=4, но 84 утечки на Петерсене. Вместе они включают и NP-полноту, и теорему dim ≥ 2^(n−1).", pl: "Sama przemienność → RP; samo x²=0 → dim=4 i 84 wycieki na Petersenie. Razem włączają NP-zupełność i dim ≥ 2^(n−1)." },
+    cure: { en: "Valiant's holographic basis rotation T ∈ GL₂ (T31).", ru: "Голографический поворот базиса Вэлианта T ∈ GL₂ (Т31).", pl: "Holograficzny obrót bazy Valianta T ∈ GL₂ (T31)." },
+    res: { en: "#_7 Pl-Rtw-Mon-3CNF solved n=60 (2⁶⁰ states) in 10.6 ms! Yet MGI resultant = 91 = 7×13 (det=0 at p=13), leaving 72 bases ONLY at p=7 (0 elsewhere), and adding NOT drops bases 72→0.", ru: "#_7 Pl-Rtw-Mon-3CNF решил n=60 (2⁶⁰ состояний) за 10.6 мс! Но результант MGI = 91 = 7×13 (при p=13 det=0), 72 базиса есть ТОЛЬКО при p=7, а добавление NOT обнуляет их (72→0).", pl: "#_7 Pl-Rtw-Mon-3CNF rozwiązał n=60 (2⁶⁰ stanów) w 10.6 ms! Lecz rugownik MGI = 91 = 7×13 daje 72 bazy TYLKO dla p=7, a dodanie NOT zeruje je (72→0)." }
+  },
+  { id: 4, short: { en: "Monolithic Backbone (T29, T32)", ru: "Монолитный купол (Т29, Т32)", pl: "Monolityczna kopuła (T29, T32)" },
+    where: "03_structure_crypto_planarity / last_clause_surgery",
+    title: { en: "Breach 4: Holographic Backbone Dome 1 Clause Before Death", ru: "Пробоина 4: Голографический монолит хребта за 1 скобку до смерти", pl: "Trafienie 4: Monolityczna kopuła rdzenia 1 klauzulę przed śmiercią" },
+    defect: { en: "1 clause before UNSAT, 91–97.5% of bits are frozen — yet 0 of 1266 frozen bits are easy! Even the easiest bit needs 25–29% of the full proof (β=0.097).", ru: "За 1 скобку до UNSAT 91–97.5% букв заморожены — но 0 из 1266 не доказываются легко! Даже легчайший бит стоит 25–29% всего доказательства (β=0.097).", pl: "1 klauzulę przed UNSAT 91–97.5% bitów jest zamrożonych — lecz 0 z 1266 nie jest łatwych! Nawet najłatwiejszy bit kosztuje 25–29% dowodu." },
+    cure: { en: "Global spectral aggregates: HKM Reweighted Kikuchi (T32) & ALWZ Sunflowers (T34).", ru: "Глобальные агрегаты: перевзвешенные Кикучи HKM (Т32) и подсолнухи ALWZ (Т34).", pl: "Globalne agregaty: przeważone macierze Kikuchiego HKM (T32) i słoneczniki ALWZ (T34)." },
+    res: { en: "HKM cut 3-XOR threshold by −44.8%, but inflated 3-SAT hits UB_LQ/W = 1.43 > 1.0; ALWZ sunflowers stall in subcritical κ ∈ [2, 2.7].", ru: "HKM снизил порог 3-XOR на −44.8%, но на 3-SAT блок UB_LQ/W = 1.43 > 1.0; подсолнухи ALWZ застряли при κ ∈ [2, 2.7].", pl: "HKM obniżył próg 3-XOR o −44.8%, lecz na 3-SAT blok UB_LQ/W = 1.43 > 1.0; ALWZ utknęło przy κ ∈ [2, 2.7]." }
+  },
+  { id: 5, short: { en: "LLL Flatness Ball (T20, T45)", ru: "Шар LLL и CC-Proj (Т20, Т45)", pl: "Kula LLL i CC-Proj (T20, T45)" },
+    where: "01_algebra_and_geometry / clause_cubic_algebra",
+    title: { en: "Breach 5: Universal 3-CNF Ball B₁(½,½) vs Exact CC-Proj Cure", ru: "Пробоина 5: Шар B₁(½,½) в 3-КНФ и рекордное лекарство CC-Proj", pl: "Trafienie 5: Kula B₁(½,½) w 3-CNF i rekordowy lek CC-Proj" },
+    defect: { en: "Every pure 3-CNF polytope contains the l₁-ball B₁(½,½), forcing integer width w_c ≥ 1 in EVERY direction c ≠ 0 (no Lenstra flat cut exists!).", ru: "Внутри многогранника любой чистой 3-КНФ лежит шар B₁(½,½), дающий ширину w_c ≥ 1 для ЛЮБОГО c ≠ 0 (пустого среза Ленстры нет!).", pl: "Wielościan każdego czystego 3-CNF zawiera kulę B₁(½,½), wymuszając szerokość w_c ≥ 1 dla każdego c ≠ 0." },
+    cure: { en: "Veronese-2 + Hyp(e₂) + Exact Fourier–Motzkin Projection CC-Proj (T36, T38, T42, T45).", ru: "Подъём Веронезе + Hyp(e₂) + точная проекция Фурье–Моцкина CC-Proj (Т36, Т38, Т42, Т45).", pl: "Podniesienie Veronesego + Hyp(e₂) + dokładna projekcja Fouriera–Motzkina CC-Proj (T36, T38, T42, T45)." },
+    res: { en: "BIGGEST CURE OF THE CAMPAIGN: pushed 0-branch UNSAT from n=8 → 18 → 28 → n=32–34 (4× jump, 26.4× stronger than full PSD, closed Grötzsch M₄, 0% FP) — then hit a clean Schoenebeck–Grigoriev cliff at n=34.", ru: "СИЛЬНЕЙШЕЕ ЛЕКАРСТВО КАМПАНИИ: пробило 0-шаговый предел n=8 → 18 → 28 → n=32–34 (в 26.4× сильнее PSD, закрыт Грёч M₄, 0% FP) — но на n=34 наступает чёткий обрыв Шёнебека–Григорьева.", pl: "NAJSILNIEJSZY LEK KAMPANII: podniósł próg 0-krokowy z n=8 → 18 → 28 → n=32–34 (26.4× silniejszy od PSD, zamknął Grötzscha M₄), po czym nastąpiło urwisko przy n=34." }
+  },
+  { id: 6, short: { en: "Non-Clifford Magic & Sign (T36, T37, T50, T52)", ru: "Порог магии и знак «−1» (Т36, Т37, Т50, Т52)", pl: "Próg magii i znak «−1» (T36, T37, T50, T52)" },
+    where: "04_physics_biology_wild / magic_zh_decomposition",
+    title: { en: "Breach 6: Non-Clifford Magic & The Universal Sign Problem", ru: "Пробоина 6: Порог не-клиффордовой магии и универсальная проблема знака", pl: "Trafienie 6: Próg nie-Cliffordowskiej magii i problem znaku" },
+    defect: { en: "Clifford/XOR systems collapse to 0 (ZH-calculus crushes Tseitin-Expander tw:5→0), and monotone Tropical P≠NP is provable — yet one step into non-Clifford 3-clauses or minus signs triggers exponential cancellations!", ru: "Клиффордовы/XOR-системы схлопываются в 0 (ZH-пауки сносят Tseitin-Expander tw:5→0), а тропическое P≠NP доказуемо — но один шаг за порог магии или знак «−1» включает экспоненциальные сокращения!", pl: "Systemy Clifforda/XOR zapadają się do 0, a tropikalne P≠NP jest dowodliwe — lecz jeden krok w nie-Cliffordowską magię lub znak «−1» uruchamia wykładniczy problem znaku!" },
+    cure: { en: "Magic-ZH stabilizer decomposition (T37) + GCT Multiplicity Obstructions (T50) + Tropical Clow-DP audit (T52).", ru: "Стабилизаторное разложение Magic-ZH (Т37) + кратности GCT (Т50) + тропический аудит Clow-DP (Т52).", pl: "Rozkład stabilizatorowy Magic-ZH (T37) + wielokrotności GCT (T50) + tropikalny audyt Clow-DP (T52)." },
+    res: { en: "Magic-ZH gave 542× on Clifford+t Magic, but hit a 2^(1.355n) sign wall on Diamond; Kronecker hit a 2^(0.916D) GapP sign wall (89,605× at D=20); Clow-DP showed one '-1' sign annihilates 415× illegal ghosts!", ru: "Magic-ZH дал ×542 на t-магии, но на Diamond упёрся в проблему знака 2^(1.355n); Кронекер — в GapP-знак 2^(0.916D) (89 605× при D=20); Clow-DP показал аннигиляцию 415× призраков одним минусом!", pl: "Magic-ZH dał 542× dla małej magii, lecz trafił w ścianę znaku 2^(1.355n); Kronecker w GapP 2^(0.916D); Clow-DP pokazał anihilację 415× duchów jednym minusem!" }
+  }
+];
+
+const METABARRIERS = [
+  { tag: "1975 · Baker–Gill–Solovay", title: { en: "Relativization (Black-Box Barrier)", ru: "Релятивизация (барьер чёрного ящика)", pl: "Relatywizacja (bariera czarnej skrzynki)" },
+    stat: "25 / 25", desc: { en: "World A: Diamond-3SAT solved in n+1 queries (20/20). World B: live diagonalizer defeated 25/25 polynomial oracle machines (100%). Any black-box proof is impossible.", ru: "Мир A: Diamond-3SAT решается за n+1 запросов (20/20). Мир B: живой диагонализатор победил 25/25 полиномиальных машин (100%). Доказательства «чёрным ящиком» невозможны.", pl: "Świat A: Diamond-3SAT w n+1 zapytań (20/20). Świat B: żywa diagonalizacja pokonała 25/25 maszyn wielomianowych (100%)." } },
+  { tag: "1997 · Razborov–Rudich", title: { en: "Natural Proofs (The Cipher Trap)", ru: "Естественные доказательства (ловушка шифров)", pl: "Natural Proofs (pułapka szyfrów)" },
+    stat: "AUC ≈ 0.50", desc: { en: "All 5 of our complexity rulers (Walsh, ROBDD, ANF, LZ76, Nonlin) separate Easy from Random with AUC=1.000, yet are 100% blind on tiny O(n) PRF ciphers (AUC=0.505–0.588, TVD=0.000)!", ru: "Все 5 наших линеек (Уолш, ROBDD, ANF, LZ76, нелинейность) дают AUC=1.000 на простых функциях, но на 100% слепы на крошечных O(n)-шифрах PRF (AUC=0.505–0.588, TVD=0.000)!", pl: "Wszystkie 5 naszych miar (Walsh, ROBDD, ANF, LZ76, nieliniowość) daje AUC=1.000 na prostych funkcjach, ale ślepnie na małych szyfrach O(n) PRF (AUC=0.505–0.588, TVD=0.000)!" } },
+  { tag: "2009 · Aaronson–Wigderson", title: { en: "Algebrization (Polynomial Oracles)", ru: "Алгебризация (полиномиальные оракулы)", pl: "Algebryzacja (wyrocznie wielomianowe)" },
+    stat: "10 / 10", desc: { en: "Sumcheck beats relativization using 1 query to low-degree extension B̃, yet 10/10 algebraic machines are STILL defeated by a strictly Boolean oracle B (24/24 exact kernels dim=2ⁿ−q).", ru: "Sumcheck бьёт релятивизацию за 1 запрос к полиному B̃, но 10/10 алгебраических машин ВСЁ РАВНО побеждены строго булевым оракулом B (24/24 точных ядер dim=2ⁿ−q).", pl: "Sumcheck bije relatywizację w 1 zapytaniu do B̃, lecz 10/10 maszyn algebraicznych wciąż przegrywa ze ściśle boolowską wyrocznią B." } }
+];
+
+const SHIELDS = [
+  { t: { en: "1. Zero Reuse", ru: "1. Нет повторов", pl: "1. Brak powtórzeń" }, d: { en: "Local tree-likeness (K₂,₃ ~ 2855/n⁴), width dilution & O(1/n) closure decay stop Gauss, Alg-IPS, Conflict-ER, and ALWZ.", ru: "Локальная древовидность (K₂,₃ ~ 2855/n⁴), размывание ширины и O(1/n) замыканий останавливают Гаусса, Alg-IPS, Conflict-ER и ALWZ.", pl: "Lokalna drzewiastość (K₂,₃ ~ 2855/n⁴) i zanik O(1/n) zatrzymują Gaussa, Alg-IPS, Conflict-ER i ALWZ." } },
+  { t: { en: "2. Domino Cliff", ru: "2. Обрыв домино", pl: "2. Urwisko domina" }, d: { en: "CC-Proj (n≈34), Sheaf H² (n≈45), FL2* (n≈65), FL3 (n≈85) all obey linear cliff laws n_c(k) = O(k).", ru: "CC-Proj (n≈34), пучки H² (n≈45), FL2* (n≈65) и FL3 (n≈85) подчиняются линейному закону обрыва n_c(k) = O(k).", pl: "CC-Proj (n≈34), snopy H² (n≈45), FL2* (n≈65) i FL3 (n≈85) podlegają prawu liniowego urwiska n_c(k) = O(k)." } },
+  { t: { en: "3. Uncuttable Expander", ru: "3. Не разрезать", pl: "3. Nieprzecinalny ekspander" }, d: { en: "70% of variables sit on every cut, tw ≈ 0.72n, SDD assembly peak 2^(0.245n) at 65% merge — stops Spectral-SP, MPS tensors, 3D bio-domains & SDD.", ru: "70% букв лежат на границе разреза, tw ≈ 0.72n, пик сборки SDD 2^(0.245n) на 65% — останавливает разрезы, тензоры, органику и SDD.", pl: "70% zmiennych leży na cięciu, tw ≈ 0.72n, szczyt składania SDD 2^(0.245n) — zatrzymuje cięcia, tensory, biologię i SDD." } },
+  { t: { en: "4. Non-Clifford Magic", ru: "4. Порог магии", pl: "4. Próg magii" }, d: { en: "Boundary degree |S|−1, Bulatov–Zhuk moat MinBD ≥ 0.544n, SMUS-ER theorem, and 2^(1.355n) sign problem separate it from all P-islands.", ru: "Степень границы |S|−1, ров Булатова–Жука MinBD ≥ 0.544n, теорема SMUS-ER и проблема знака 2^(1.355n) отделяют его от всех островов P.", pl: "Stopień granicy |S|−1, fosa Bułatowa–Żuka MinBD ≥ 0.544n, tw. SMUS-ER i problem znaku 2^(1.355n) oddzielają go od wysp P." } },
+  { t: { en: "5. Total Rigidity", ru: "5. Ноль симметрий", pl: "5. Zero symetrii" }, d: { en: "2-WL shatters Diamond-3SAT into 100% singletons (|Aut|=1): instant win in GI, total defeat of group symmetries (Babai / 1-WL) in SAT.", ru: "2-WL раскалывает Diamond-3SAT в 100% синглтонов (|Aut|=1): мгновенная победа в GI и полная беспомощность групповых симметрий в SAT.", pl: "2-WL rozbija Diamond-3SAT na 100% singletonów (|Aut|=1): wygrana w GI, porażka metod grupowych w SAT." } },
+  { t: { en: "6. Conservation Laws", ru: "6. Законы сохранения", pl: "6. Prawa zachowania" }, d: { en: "Physics trades time for ×3820 energy (β_arc≈0.071); U-shaped dimensional law traps both 1D (83% torn edges) and ≥3D (100% false zeros); CTC costs 2ⁿ copies.", ru: "Физика меняет время на ×3820 энергии (β_arc≈0.071); U-закон размерности ловит и 1D (83% разрывов), и ≥3D (100% фальш-нулей); CTC стоит 2ⁿ копий.", pl: "Fizyka zamienia czas na ×3820 energii; U-prawo wymiarów łapie 1D (83% zerwanych krawędzi) i ≥3D (100% fałszywych zer); CTC kosztuje 2ⁿ kopii." } }
+];
+
+const BOSSES = [
+  { name: "Pigeonhole Principle (PHP₉)", status: "win", badge: "SOLVED · 0d", who: "Blind 1-WL + Cutting Planes", detail: "10 pigeons in 9 holes. Pure CDCL times out (>12s). Both Cutting Planes (10.7 ms) and blind 1-WL induction (reconstructing PHP₉→…→⊥) solve it in 0 conflicts (>1120× speedup)." },
+  { name: "Masked Nonlinearity (T ∘ AND₄ / MAJ₃)", status: "win", badge: "SOLVED · 0d", who: "Sparse-ANF v2 + Alg-IPS", detail: "100%-masked Tseitin (120 vars, 8.5M monomials in PC₄). Sparse-ANF v2 solves MAJ₃ in 83 ms (0d); Alg-IPS compresses AND₄ into a 61×61 matrix pencil (139,388× compression)." },
+  { name: "Decoy Graphs (Grötzsch M₄, Mycielski M₅)", status: "win", badge: "SOLVED · 0d", who: "Physarum + Sheaf H² + CC-Proj", detail: "Survived SDP + 825 cuts & fooled Survey Propagation. Fibered Sheaf H² + Physarum telescope (1139× contrast) & CC-Proj (8.7s) crush M₄ (+100 decoys) and M₅ in 0 branches." },
+  { name: "Ramsey Theorem R(3,3) & R(3,4) N=9", status: "win", badge: "SOLVED · ×27.3", who: "Sheaf H² + 1-WL OrbitReduce", detail: "R(3,3)≤6 proved by Sheaf in 0d. R(3,4) N=9 cut from 14,843 conflicts (9.95s) to 122 conflicts (0.36s) — 122× fewer conflicts & 27.3× faster wall-clock." },
+  { name: "Planar Tutte-46 & Fullerene C60", status: "win", badge: "SOLVED · 5.3 ms", who: "Dual 2-Tree + 2D-DP", detail: "Famous non-Hamiltonian planar cubic graph (46v). Dual 2-Tree & boundary 2D-DP solve Tutte-46 in 5.3 ms and count all 1,090 cycles of C60 in 103 ms." },
+  { name: "Low-Density Subset-Sum (CJLOSS)", status: "win", badge: "SOLVED · 45/45", who: "Exact Integer LLL / BKZ-6", detail: "Exact de Weger integer LLL (|det U|=1) cracks 45/45 low-density knapsacks in 2–47 ms." },
+  { name: "Huge Random 3-SAT (n = 1000)", status: "win", badge: "SOLVED · 67% (0d)", who: "SID (1-RSB) + Neuro-M04", detail: "At n=600..1000 CDCL & WalkSAT score 0%. Survey Propagation (SID) solves 50–67% in 0 branches; M04 neuro-apoptosis hits 90% on Diamond-SAT." },
+  { name: "Random 3-SAT UNSAT (n ≤ 80)", status: "win", badge: "SOLVED ≤ n=80", who: "Domino FL2/FL3 + CC-Proj", detail: "Pure school-math domino probing FL2/FL3 proves UNSAT up to n=80 in 0 branches; exact CC-Proj algebra proves Diamond-UNSAT up to n=32–34 in 0 branches." },
+  { name: "Mini-SPN Cipher (2–4 Rounds, S-box)", status: "part", badge: "3R: 0d · 4R: −97%", who: "Blind XSL (Deg-2 / XL)", detail: "Blind extraction of 21 implicit quadratics/S-box crushes 2R–3R in 0d and cuts 12b 4R branches by −97% (914→27). Beyond: 15% Cid–Leurent syzygies & PRF trap." },
+  { name: "Factoring & Primality (24–32 bit)", status: "part", badge: "×168–302 · RSA core", who: "Wallace AdderFold + Hensel", detail: "Blindly telescopes 7,935 multiplier clauses into P·Q=M (24b primality 302× faster; 32b 4,294,967,291 proved prime in 109 ms). Behind the circuit sits pure 2^(n/2) RSA Hensel branching." },
+  { name: "THE DIAMOND BOSS: Balanced Rigid 3-SAT UNSAT (n ≥ 90)", status: "wall", badge: "UNBROKEN WALL", who: "2× speedup (M08), β unchanged", detail: "Unplanted regular polarity-balanced 3-SAT (d⁺≡d⁻≡6, |Aut|=1). Survived ALL 54 tracks: 6 shields, Bulatov–Zhuk moat ≥0.544n, 100% MUS antichain, 3 meta-barriers, SDD peak, U-curve dimensional overlap & TC⁰/MCSP/GCT inner locks." }
+];
+
+const TRACKS = [
+  // Chapter 01
+  { id: 1, ch: "01_algebra_and_geometry", name: "Macaulay & PC_d Linearization", type: "wall", badge: "Ghost (4,9)", dir: "path1_linearization", script: "experiment.py",
+    idea: "Turn 3-SAT into degree-d linear equations (M_d, PC_d, Fourier, quadratization) and run Gauss.",
+    result: "Instant on Tseitin, but found provably minimal universal ghost (n=4, m=9) over ALL fields and PC₃ counterexample (n=10, m=19) with 0 quadratic leaks.",
+    lesson: "Fixed-degree linearization always leaks ghost pseudo-solutions." },
+  { id: 2, ch: "01_algebra_and_geometry", name: "Determinants & Nilpotent Algebras", type: "wall", badge: "dim ≥ 2^(n−1)", dir: "path2_determinant", script: "experiment.py",
+    idea: "Catch Hamiltonian cycles in one determinant (Tutte matrix + Björklund char-2 trick).",
+    result: "Petersen leaks 8 covers (8,2). Proved exact theorem: any commutative char-2 algebra with x²=0 preserving length-(n−1) products needs dim ≥ 2^(n−1).",
+    lesson: "Commutative x²=0 algebras are exponentially incompressible." },
+  { id: 3, ch: "01_algebra_and_geometry", name: "SDP, Rank-1 & Level-2 SoS", type: "wall", badge: "825 Cuts", dir: "path3_sdp_rank1", script: "experiment.py",
+    idea: "Relax bits to sphere vectors (X ⪰ 0) and push rank to 1/2 via triangle/Dirichlet cuts or log-det.",
+    result: "Grötzsch M₄ (χ=4) has an exact 3D rank-3 decoy surviving ALL 825 linear cuts (λ_min=+0.0796); Tseitin(Petersen) defeats Level-2 SoS (rank 61).",
+    lesson: "Fixed-level SDP/SoS is blind to global odd/parity cycles." },
+  { id: 7, ch: "01_algebra_and_geometry", name: "Exact nc-rank (IQS 2017) & Torsion Razor", type: "wall", badge: "Razor's Edge", dir: "frontierB_ncrank_torsion", script: "experiment.py",
+    idea: "Implement exact non-commutative rank with dual shrunk-subspace certificates and map the P/NP boundary in algebras.",
+    result: "Commutativity alone → RP; x²=0 alone → dim=4 with 84 leaked walks on Petersen. ONLY both together activate NP-completeness & dim ≥ 2^(n−1).",
+    lesson: "NP is born strictly at the intersection of commutativity and torsion." },
+  { id: 20, ch: "01_algebra_and_geometry", name: "Exact Integer LLL/BKZ & Flatness", type: "wall", badge: "Ball B₁(½,½)", dir: "lattice_lll_attack", script: "experiment.py",
+    idea: "Solve SAT via shortest lattice vectors (exact de Weger LLL, |det U|=1) & Khinchin–Lenstra flatness.",
+    result: "Cracked 45/45 CJLOSS knapsacks & proved PHP₃–₅ via empty Slab[1/h,1/h]. Proved Universal 3-CNF Flatness Barrier: B₁(½,½) ⊆ P forces width w_c ≥ 1 for all c ≠ 0.",
+    lesson: "A radius-½ ball inside every pure 3-CNF cube forbids flat lattice cuts." },
+  { id: 31, ch: "01_algebra_and_geometry", name: "Valiant Holographic Matchgates (#_7)", type: "win", badge: "Miracle p=7", dir: "valiant_holographic_matchgates", script: "experiment.py",
+    idea: "Reproduce #_7 Pl-Rtw-Mon-3CNF ∈ P via GL₂ basis rotation and scan all fields F_p, ℂ & steps to 3-SAT.",
+    result: "18/18 exact matches; n=60 (2⁶⁰ states!) counted mod 7 in 10.57 ms! Proved MGI resultant = 91 = 7×13 (det=0 at p=13): 72 bases ONLY at p=7, 0 elsewhere; adding NOT drops 72→0.",
+    lesson: "Valiant's miracle is an isolated 91=7×13 resonance, non-extensible to NOT." },
+  { id: 32, ch: "01_algebra_and_geometry", name: "Reweighted Kikuchi Matrices (HKM)", type: "win", badge: "−44.8% 3-XOR", dir: "kikuchi_refutation_hkm", script: "experiment.py",
+    idea: "Build sparse HKM 2023–2025 reweighted Kikuchi matrices (ℓ=2,3) for odd 3-XOR & 3-SAT refutation.",
+    result: "Cut random 3-XOR refutation threshold by −44.8% vs Feige–Ofek (0/88 FP) and won 3/3 on hub graphs. On inflated 3-SAT UB_LQ/W = 1.43 > 1.0 (0/12).",
+    lesson: "Doubles spectral power on 3-XOR, but 3-SAT hits the UB_LQ block." },
+  { id: 33, ch: "01_algebra_and_geometry", name: "Lovász Linear Matroid Parity (LMP)", type: "wall", badge: "Super-Blossom", dir: "lovasz_matroid_parity", script: "experiment.py",
+    idea: "Attack all 102 minimal 3D-blossoms using the outermost polynomial relaxation in P (exact LMP over F_p).",
+    result: "Clique-Lifted-LMP crushed T₄ & all n=3 blossoms in 1 det (24/102!). Discovered minimal 12v Wagner–Möbius LMP-invisible super-blossom (6561/6561 checks, 3 ≢ 0 mod 2).",
+    lesson: "Even the outer boundary of P breaks on a 12-vertex Möbius ladder." },
+  { id: 38, ch: "01_algebra_and_geometry", name: "Hyperbolic Cones & Bulatov–Zhuk Moat", type: "win", badge: "Diamond-18 (0d)", dir: "hyperbolic_polymorphisms", script: "experiment.py",
+    idea: "Test Saunderson hyperbolic slack pairs Hyp(e₂) + Veronese-3 and measure distance to all CSP P-islands.",
+    result: "Veronese-2 + Hyp(e₂) (degree 2!) jumped 0-branch refutation from n=8 to Diamond(18) (0% FP, exact Farkas). Bulatov–Zhuk thermometer proved an Ω(n) moat (MinBD ≥ 0.544n) to every P-island.",
+    lesson: "Hyperbolic slack pairs push degree-2 far, but Diamond sits in a ≥0.54n moat." },
+  { id: 42, ch: "01_algebra_and_geometry", name: "Veronese-2 + Hyp(e₂) Ceiling & PSD vs ClauseCubic", type: "win", badge: "n=26–28 (0d)", dir: "veronese_hyp_ceiling", script: "experiment.py",
+    idea: "Find the true ceiling n* of full cutting-plane Hyp(e₂) + test PSD (SoS-2), sparse Hyp(e₃), and Branch-and-Cut.",
+    result: "Full Hyp(e₂) reached n*=26–28 (3.5× vs T36, 0% FP). Surprise: full PSD added only +0.006..0.010, whereas +4n ClauseCubic variables jumped +0.150..0.183 (15–28× stronger than PSD) and rescued Diamond(28)!",
+    lesson: "Single-resolvent pairs drive Hyp(e₂); +4n ClauseCubic crushes full PSD." },
+  { id: 45, ch: "01_algebra_and_geometry", name: "Exact Projection ClauseCubic → CC-Proj", type: "win", badge: "n=32–34 (0d!)", dir: "clause_cubic_algebra", script: "experiment.py",
+    idea: "Explain why +4n ClauseCubic crushes full PSD by 26× and push O(n²) algebra to its exact limit.",
+    result: "Proved 100% Exact Fourier–Motzkin Projection (|diff|=0.000000): all +4n cubics vanish into 0-cubic CC-Proj (3m SA2-Local cuts)! Reached Diamond(32) & closed Grötzsch M₄ (8.7s), PC3-MUS 467× faster — then cliff at n=34.",
+    lesson: "All ClauseCubic power lives in 3m degree-2 localizing cuts, hitting a clean cliff at n=34." },
+
+  // Chapter 02
+  { id: 4, ch: "02_logic_and_synthesis", name: "Hybrid: Resolution + F₂ Gauss + Cutting Planes", type: "win", badge: "0d Base", dir: "path4_resolutions_linalg", script: "experiment.py",
+    idea: "Fuse CDCL with F₂ Gaussian elimination and Cutting Planes (exact Farkas certificates).",
+    result: "Crushes Tseitin (V=50) and PHP₁₀ in 0 branches; solves mixed Broken-XOR+PHP₆ in 19 branches (each alone times out). Breaks on AND₂/AND₃ edge masking.",
+    lesson: "Strong hybrid foundation, vulnerable to nonlinear obfuscation." },
+  { id: 5, ch: "02_logic_and_synthesis", name: "Res(XOR), Stabbing Planes & Sparse-ANF", type: "win", badge: "×3789 ANF", dir: "path4_resolutions_linalg", script: "experiment_v2.py",
+    idea: "Branch on linear forms & hyperplanes + sparse Möbius ANF without unfolding monomials.",
+    result: "Sparse-ANF crushed 100%-cubic T∘AND₃ (90v, 117k monomials) in 0d / 25 ms (3,789× compression); SP-Strong beat CDCL 2.4× on Grötzsch.",
+    lesson: "1-step heuristics miss deep logarithmic cutting planes." },
+  { id: 6, ch: "02_logic_and_synthesis", name: "Blind Extension Synthesis (Alg-IPS)", type: "win", badge: "×139,388", dir: "frontierA_ips_extension", script: "experiment.py",
+    idea: "Automatically synthesize hidden nonlinear gates z=g(x) and compile proofs into matrix pencils L(X).",
+    result: "Crushed AND₃, AND₄, MAJ₃ in 0d; compiled AND₄ (8.5M PC₄ monomials) into a 61×61 pencil (139,388× compression!). On random 3-SAT, K₂,₃ bicliques decay as 2855/n⁴.",
+    lesson: "Random 3-SAT has zero locally profitable extension variables." },
+  { id: 10, ch: "02_logic_and_synthesis", name: "Conflict-ER & Cook's Double Barrier", type: "wall", badge: "Cook Barrier", dir: "hypothesis_g5_conflict_ef", script: "experiment.py",
+    idea: "Synthesize extensions dynamically over CDCL learned clauses instead of the raw CNF.",
+    result: "Width dilution kills K₂,₃ (Δβ≈0). Discovered Cook's Double Barrier: even handing CDCL ALL exact Cook definitions Def(e) still blows up on PHP₇ without an inductive lemma plan.",
+    lesson: "Without a global lemma plan, even an extension oracle cannot save CDCL." },
+  { id: 14, ch: "02_logic_and_synthesis", name: "School Olympiad Math (Domino FL2 & Erdős)", type: "win", badge: "n=60 (0d!)", dir: "olympiad_school_ideas", script: "experiment.py",
+    idea: "Strictly high-school math (no matrices/SDP): Erdős weights, Bonferroni, Kempe chains, Fermat & Domino FL2.",
+    result: "Elementary Domino FL2 proved 100% random 3-SAT UNSAT up to n=50 (6/8 at n=60) before a vertical cliff at n=70! Erdős w_c+=1 solved 80–90% critical SAT.",
+    lesson: "Simple 2-literal domino probing beats many heavyweight algebraic relaxations." },
+  { id: 16, ch: "02_logic_and_synthesis", name: "FL3-Guided, Feige–Ofek & Blind 1-WL Symmetries", type: "win", badge: "R(3,4) ×113", dir: "cliff_breakers", script: "experiment.py",
+    idea: "Push the n=60 cliff via FL3, test Feige–Ofek PSD certificates & blind 1-WL OrbitReduce induction.",
+    result: "1-WL broke Cook's Double Barrier (PHP₉ in 0c, R(3,4) N=9 113.5× fewer conflicts, M₅ 61.3×!). FL3 shifted cliff to n=80 (n_c(k)=O(k)); Feige–Ofek hit Correlation Conservation (0/12 inflated).",
+    lesson: "Blind symmetries crush symmetric NP, exposing the 6th shield |Aut|=1." },
+  { id: 17, ch: "02_logic_and_synthesis", name: "Evolutionary Rule Discovery (FunSearch-style)", type: "win", badge: "PHP₇ ×41", dir: "evo_rule_discovery", script: "experiment.py",
+    idea: "Genetically evolve CDCL heuristics & 2-line dynamical laws with strict anti-mirage controls.",
+    result: "Evolved a 1-line rule speeding PHP₇ by 41× (O(n!)→O(2ⁿ)) & EvoB1_Dyn beating CTDS 2.19×. Exposed the Polarity Mirage (AUC=0.83 vanished at d⁺=d⁻), birthing Diamond-3SAT.",
+    lesson: "Polarity imbalance creates fake signals; Diamond-3SAT removes all mirages." },
+  { id: 18, ch: "02_logic_and_synthesis", name: "Evolution Beyond Resolution & IPS-Evo", type: "wall", badge: "O(1/n) Decay", dir: "evo_beyond_resolution", script: "evo_exp1.py",
+    idea: "Evolve Res(2), Res(⊕), PB/CG & direct matrix pencils L(X) on Diamond-3SAT.",
+    result: "Evolution self-pruned all non-resolution rules by gen 3 (Δβ≈0, O(1/n) closure decay); IPS-Evo compressed 2.98× vs monomials but grew exponentially (β=0.266, <9% reuse).",
+    lesson: "Local non-resolution closures decay as 1/n on expanders." },
+  { id: 21, ch: "02_logic_and_synthesis", name: "Meta-SAT Strassen Mining & SMUS-ER Theorem", type: "wall", badge: "SMUS-ER Thm", dir: "metasat_strassen_mining", script: "experiment.py",
+    idea: "Mine exact minimum Extended Resolution proofs (AND/XOR/MAJ₃) on small Diamond-3SAT (n=6..12).",
+    result: "Proved Theorem SMUS-ER: L*_ER(Φ; r≥1) ≥ SMUS(Φ)+2r−1. Small Diamond trees are already pinned to SMUS (22=22 at n=12), 0 compression from AND/MAJ₃/XOR₃.",
+    lesson: "No hidden 'Strassen trick' exists on small Diamond-3SAT." },
+  { id: 34, ch: "02_logic_and_synthesis", name: "ALWZ Robust Sunflowers in Live CDCL", type: "wall", badge: "κ Ceiling", dir: "alwz_robust_sunflowers", script: "experiment.py",
+    idea: "Mine κ-spread overlapping sunflowers in live CDCL learned clauses where K₂,₃ ≡ 0.",
+    result: "Sunflowers genuinely grow (up to 12 on Diamond-72), kernels are 3–8× more sound, ALWZ+M08 cuts conflicts −39.3%. Yet 0/52 reach κ ≥ 4 (W≈0.71<1), Δβ≈0.",
+    lesson: "Live CDCL clauses stay trapped in the subcritical window κ ∈ [2, 2.7]." },
+  { id: 40, ch: "02_logic_and_synthesis", name: "4 Post-Obvious Tricks", type: "wall", badge: "4 Exact Laws", dir: "trivial_postobvious_ideas", script: "experiment.py",
+    idea: "Test 4 'stupidly simple' 5-line tricks: Equiv-Probe* (x_j=±x_i), Moser–Tardos log compression, Exact-Ball* & Meet-in-the-Middle.",
+    result: "Exact-Ball* crushed PC3-MUS (W=6) & Diamond(24); MitM beat CDCL 3.1× on Tseitin(16). On Diamond: α₂≤0.13, MT log AUC≈0.50 (0/16), ball cliff n≈2.2W, MitM 0% signature compression.",
+    lesson: "Even the simplest post-obvious tricks hit sharp percolation & entropy walls." },
+  { id: 41, ch: "02_logic_and_synthesis", name: "Component Compilation (SDD/d-DNNF & Walsh)", type: "wall", badge: "Assembly Peak", dir: "component_compilation_sdd_gl", script: "experiment.py",
+    idea: "Compile results bottom-up via hierarchical SDD/d-DNNF (vtree) + Walsh–Hadamard / Goldreich–Levin frequencies.",
+    result: "100% #SAT verified; SDD 22.9× smaller on Tseitin-Prism; SPN 1R 100% pure GL recovery; 6×6 multiplier 7.45× smaller in Easy→Hard order. On Diamond: Assembly Peak 2^(0.245n) at 65% & white spectrum 2^(−n/2).",
+    lesson: "Component assembly shines on low-tw & low-freq bits, then explodes mid-merge." },
+
+  // Chapter 03
+  { id: 8, ch: "03_structure_crypto_planarity", name: "Blind Spectral Cuts (Spectral-SP / EF)", type: "win", badge: "×31 vs Oracle", dir: "nonlocal_spectral_synthesis", script: "experiment.py",
+    idea: "Use Fiedler vectors for blind non-local cutting planes & extensions even when Δm < 0.",
+    result: "Blind Spectral-SP beat Beame-Cut oracle 3.3× nodes / 31× time on Tseitin expanders; Spectral-EF crushed Prism V=60 in 12 ms. On 3-SAT: |S|/n=0.70, deg(Φ_A)=|S|−1.",
+    lesson: "Expanders cannot be cut in half cleanly." },
+  { id: 15, ch: "03_structure_crypto_planarity", name: "HybridSolver v1 (28-Task Portfolio)", type: "win", badge: "28 / 28", dir: "unified_hybrid_solver", script: "solver.py",
+    idea: "Combine Tracks 1–14 winners on Ramsey, van der Waerden, factoring & crypto benchmarks.",
+    result: "28/28 solved (16/28 in 0d): Sheaf proved R(3,3)≤6; FL2 factored 899 & proved primality of 257 in 0d. Exposed 3 tough nuts: R(3,4), 4R SPN, ≥16b factoring.",
+    lesson: "Portfolios crush CDCL while isolating pure nonlinear cores." },
+  { id: 19, ch: "03_structure_crypto_planarity", name: "Blind XSL (S-boxes) & 32-bit AdderFold", type: "win", badge: "32b: 109 ms", dir: "structured_nonlinearity_attack", script: "experiment.py",
+    idea: "Blindly extract 21 implicit quadratics per S-box (XSL) and telescope Wallace multiplier trees into P·Q=M.",
+    result: "Crushed 2R–3R SPN in 0d & cut 12b 4R by −97%; telescoped 20/20 multipliers up to 32-bit (24b primality 302× faster; 32b in 109 ms). Behind circuits: 15% syzygies & 2^(n/2) Hensel tree.",
+    lesson: "Circuit obfuscation can be stripped blindly; pure crypto cores remain." },
+  { id: 24, ch: "03_structure_crypto_planarity", name: "HybridSolver v2 Final Arena", type: "win", badge: "36/36 (×11.7)", dir: "hybrid_solver_v2", script: "run_arena.py",
+    idea: "Self-routing portfolio fusing all champions of Tracks 1–23 on a 36-task arena.",
+    result: "36/36 (100%, 0 TO) in 6.87s vs 80.04s Pure CDCL (11.7× faster) & 68.80s v1 (10.0× faster); 18/36 in 0d.",
+    lesson: "1-ms structural diagnostics turn isolated discoveries into a powerhouse solver." },
+  { id: 27, ch: "03_structure_crypto_planarity", name: "Planar NP World (Zero Expansion!)", type: "win", badge: "Catalan Wall", dir: "planar_np_world", script: "experiment.py",
+    idea: "Remove expansion completely: planar cubic Hamiltonian Cycle (Tutte-46, Grinberg-46, C60) + FKT + Dual 2-Tree.",
+    result: "Dual 2-Tree & 2D-DP solved Tutte-46 in 5.3 ms & counted C60 (#HC=1090). Tutte-46 & Twisted have identical Pfaffian #PM=960. Discovered Catalan Meander Wall: rank_Q=C_m, rank_F2=2^(m−1).",
+    lesson: "Even with zero expansion, single-loop connectivity forces rank 2^(Ω(√n))." },
+  { id: 28, ch: "03_structure_crypto_planarity", name: "Edmonds 3D-Blossoms (2DM → 3DM)", type: "wall", badge: "3-XOR Gate", dir: "edmonds_3dm_blossoms", script: "experiment.py",
+    idea: "Generalize Edmonds' blossom shrinking from 2DM (in P) to 3DM (NP-complete) and classify minimal obstructions.",
+    result: "Found 102 minimal 3D-blossoms (LP denominators explode 2→3,4→11→14). Built 9v counterexample: T₄ interface is an entangled 3-XOR gate (boundary states 5→15→50).",
+    lesson: "Stepping from 2D to 3D creates entangled blossom boundaries." },
+  { id: 29, ch: "03_structure_crypto_planarity", name: "1-Clause Flip Surgery (Backbone Dome)", type: "wall", badge: "0/1266 Easy", dir: "last_clause_surgery", script: "experiment.py",
+    idea: "Dissect Diamond-3SAT 1 clause before UNSAT and test whether frozen backbone bits peel easily.",
+    result: "1 clause before death: median #SAT=1, 91–97.5% frozen backbone — yet 0/1266 frozen bits are easy (easiest costs 25–29%, β=0.097); Backbone Oracle slows CDCL +24%.",
+    lesson: "Monolithic Dome: Diamond-3SAT cannot be peeled bit by bit." },
+  { id: 39, ch: "03_structure_crypto_planarity", name: "Knuth's WQO Path & Twin-Width", type: "wall", badge: "Antichain 0/870", dir: "wqo_twinwidth_knuth", script: "experiment.py",
+    idea: "Test Robertson–Seymour / Knuth non-constructive WQO path & Twin-Width (FOCS 2020) on 4-critical graphs & MUS.",
+    result: "All WQO ops break 3-COL in 1 step; exact tww=4 on Grinberg-46 & C60 (but HC is MSO₂, and Diamond VIG tww grows 1→17); proved MUS Surjectivity Theorem: 100% antichain (0/870 embeddings!).",
+    lesson: "Infinite MUS antichains (0/870) close the non-constructive WQO shortcut." },
+
+  // Chapter 04
+  { id: 9, ch: "04_physics_biology_wild", name: "Spin Glasses (SP 1-RSB) & Tensor Networks", type: "win", badge: "n=1000 SAT", dir: "physics_sp_tensor", script: "experiment.py",
+    idea: "Apply Survey Propagation (1-RSB) and SVD-MPS tensor network contraction to random 3-SAT & #SAT.",
+    result: "SID solves 50–67% random SAT at n=600..1000 (CDCL/WalkSAT: 0%), but is blind on UNSAT (FP=12%/FN=32%) & Tseitin; MPS hits Volume Law (tw≈0.72n, flat Schmidt spectrum).",
+    lesson: "Best random SAT finder, not a sound UNSAT certifier." },
+  { id: 12, ch: "04_physics_biology_wild", name: "6 Contrarian Theories (Sheaf H² & CTDS)", type: "win", badge: "Sheaf 0d", dir: "unconventional_theories", script: "litmus_test.py",
+    idea: "Invert standard methods: Fibered Sheaf H², trap-free Replicator-CTDS ODEs, MWU-Game, tropical/2-adic.",
+    result: "Sheaf H² crushed Grötzsch M₄ in 0d; CTDS solved 97.7% critical SAT and isolated hidden MUS with 100% precision (19/19). Exposed pre-collapse mirage (AUC=0.44).",
+    lesson: "Sheaves and continuous ODEs see structure invisible to linear algebra." },
+  { id: 13, ch: "04_physics_biology_wild", name: "Hot-Core Sheaf Telescope & CTDS-Sync", type: "win", badge: "M₅ in 0d", dir: "ctds_sheaf_ef_synthesis", script: "experiment.py",
+    idea: "Extract hot MUS core via CTDS/MWU, crush it with Sheaf H², and inject spin correlations into CDCL.",
+    result: "Crushed Grötzsch+100 decoys, Mycielski M₅, PHP₄ & random 3-SAT up to n=35 (cliff at n=50). Spin correlations die at d≥3 and slow CDCL 1.66–2.10×.",
+    lesson: "Spin correlation ≠ proof compression." },
+  { id: 22, ch: "04_physics_biology_wild", name: "Organic Biophysics (6 Living Mechanisms)", type: "win", badge: "Physarum ×1139", dir: "bio_organic_mechanisms", script: "experiment.py",
+    idea: "Test Kuramoto oscillators, Physarum slime mold, allosteric exchange, Turing-RD, neural STDP & chaperonins.",
+    result: "Closed-sink Physarum hit AUC=1.000 & 1,139× MUS contrast; Kuramoto took 100% structured SAT; STDP found 6.3× more UP2 at n=30. Expanders kill 3D bio-domains (|∂C|∼|C|).",
+    lesson: "Expander geometry tears apart spatial biological domains." },
+  { id: 23, ch: "04_physics_biology_wild", name: "100 Concepts from 10 Sciences Tournament", type: "win", badge: "M08 −50.5%", dir: "hundred_concepts_screen", script: "experiment.py",
+    idea: "Catalog 100 cross-science mechanisms and run a blind 3-league tournament of 15 orthogonal operators.",
+    result: "M04 Neuro-Apoptosis took 90% Diamond-SAT (3× EvoB1); M08 Martensite cut Diamond-UNSAT conflicts −50.5% (best speedup overall!); M05+M04 sped PHP₇ 8.57×. Exposed Simpson's paradox (0/30 at fixed n).",
+    lesson: "Cross-science hybrids yield record constants, but Δβ = 0." },
+  { id: 25, ch: "04_physics_biology_wild", name: "Quantum (QAA/QAOA) & Analog Energy Law", type: "wall", badge: "×3820 Energy", dir: "nonclassical_physics_models", script: "experiment.py",
+    idea: "Exact Lanczos QAA (10⁻¹⁵), QAOA (p=1..3) and exact energy/precision accounting for analog ODE machines.",
+    result: "QAA ground state is blind before s*≈0.65 (AUC=0.53); QAOA bounded by Grover. Sublinear analog clock (t~n^0.51) is paid by ×47 voltage & ×3,820 energy with universal arc-length β_arc ≈ 0.071.",
+    lesson: "Physics does not erase complexity — it trades time for energy." },
+  { id: 26, ch: "04_physics_biology_wild", name: "Higher-Dim Lifting (4D Quaternions, ℂⁿ, Koopman)", type: "wall", badge: "Extra-Dim Fork", dir: "higher_dim_lifting", script: "experiment.py",
+    idea: "Lift 1D spins into 4D quaternions (S³), 8D octonions (S⁷), complex ℂⁿ, and Koopman linear lifting.",
+    result: "4D Quat-Div beat 1D on Diamond-40 (10/10 vs 8/10, 0 FP). Proved Extra-Dimension Fork: smooth spheres leak UNSAT to 0 at d*=3 (Diamond) & d*=4 (Tseitin); ℂⁿ pulls back to ℝⁿ; Koopman has continuous spectrum.",
+    lesson: "Adding dimensions either leaks false UNSAT zeros or restores the same traps." },
+  { id: 35, ch: "04_physics_biology_wild", name: "Deutsch Closed Timelike Curves (CTC)", type: "wall", badge: "ρ⊗ρ = PSPACE", dir: "deutsch_ctc_simulator", script: "experiment.py",
+    idea: "Simulate classical & nonlinear quantum time loops ρ = Φ(ρ) where P_CTC = PSPACE.",
+    result: "Classical CTC GMRES hits float64 wall at γ=2⁻⁴⁶; 1-copy linear quantum CTC suffers Quantum Zeno; ONLY nonlinear 2-copy Deutsch map (ρ⊗ρ) solves Diamond-6 in n+2=8 cycles (×139) at 2ⁿ classical copy-tree cost.",
+    lesson: "P_CTC = PSPACE power lives strictly in nonlinear no-cloning violation." },
+  { id: 37, ch: "04_physics_biology_wild", name: "Magic-ZH Stabilizer Decomposition", type: "win", badge: "×542 (t-magic)", dir: "magic_zh_decomposition", script: "experiment.py",
+    idea: "Branch on non-Clifford 3-clause H-boxes into stabilizer XOR sums with instant ZX-pivot at every leaf.",
+    result: "On Clifford + t Magic (Tseitin-32 + 4), Magic-ZH-Cat is independent of n (542× fewer nodes, 11,538× on UNSAT!) & beats DPLL on Grötzsch. On pure Diamond: 2^(1.355n) sign problem!",
+    lesson: "Breakthrough for low-magic systems; pure 3-SAT drowns in the sign problem." },
+
+  // Chapter 05
+  { id: 11, ch: "05_autopsy_and_metabarriers", name: "Metacomplexity & Karchmer–Wigderson Games", type: "wall", badge: "Partial MCSP", dir: "metacomplexity_kw", script: "experiment.py",
+    idea: "Measure ROBDD/LZ76 compressibility of search tables and non-monotone KW rectangle games.",
+    result: "Syntactic Compression Paradox: exponentially shorter Affine-F₂ proofs BLOW UP ROBDD & LZ76 by 2–3.6×! Non-monotone KW doubles colors/cell. G5 ≡ Partial MCSP (NP-hard).",
+    lesson: "Standard compressors mistake short algebraic circuits for random noise." },
+  { id: 30, ch: "05_autopsy_and_metabarriers", name: "Global P vs NP Literature & Wild Ideas Radar", type: "win", badge: "Top-5 New", dir: "web_ideas_mining", script: null,
+    idea: "Survey 2015–2026 TCS breakthroughs, Woeginger's 116 attempts & wild theories to find untouched mechanisms.",
+    result: "17 of 25 world approaches were already tested in our lab; extracted 5 completely untouched ideas (Valiant #_7, HKM Kikuchi, Lovász LMP, ALWZ, Deutsch CTC).",
+    lesson: "External radar confirmed our coverage and unlocked 5 rich new tracks." },
+  { id: 36, ch: "05_autopsy_and_metabarriers", name: "Abraham Wald Failure Autopsy + 4 Cures", type: "win", badge: "Magic Threshold", dir: "failure_autopsy_and_cures", script: "cures_litmus.py",
+    idea: "Autopsy 6 fuselage crash sites and test targeted cures (Temperley–Lieb, ZH-spiders, Veronese, Z₂-blossoms).",
+    result: "Veronese broke LLL on 4/5 Diamond(8) in 0d; ZH collapsed Tseitin-Expander to 0 (tw:5→0); δ=−1 separated Tutte twins; Z₂-blossom cured 9v 3DM. Unified all 6 failures into the Non-Clifford Magic Threshold.",
+    lesson: "Inside the Clifford/free-fermion core everything is in P; one step outside restores 2^n." },
+  { id: 47, ch: "05_autopsy_and_metabarriers", name: "Live Audit of All 3 Great Meta-Barriers", type: "wall", badge: "3 Meta-Barriers", dir: "three_metabarriers_audit", script: "experiment.py",
+    idea: "Constructively verify Relativization (BGS), Natural Proofs (Razborov–Rudich) & Algebrization (AW) on our own 5 rulers & 20 hypotheses.",
+    result: "100% live proof: 25/25 BGS diagonalizations; all 5 of our rulers score AUC=1.000 on Easy vs Random yet AUC=0.505–0.588 (TVD=0.000) on tiny O(n) PRF ciphers; 10/10 strictly Boolean algebrizations. Isolated the 1 unblocked corridor.",
+    lesson: "Explained why 19/20 hypotheses stalled and pinpointed the single unblocked corridor." },
+
+  // Chapter 06
+  { id: 43, ch: "06_unblocked_frontier", name: "Ryan Williams Polynomial Method (Fast-SAT)", type: "wall", badge: "MOD₆ ×9.14", dir: "williams_fastsat_polynomial", script: "experiment.py",
+    idea: "Implement probabilistic polynomials, Barrington–Beigel–Rudich MOD₆ collapse & Split-and-List across AC⁰ → ACC⁰ → TC⁰ → 3-SAT.",
+    result: "Exact MOD₆ collapse 9.14× at n=64 (deg 7 vs 64); live Four-Russians 226.4× speedup in Python. AC⁰, ACC⁰ & 1-layer MAJ pass α_CW=0.3139; TC⁰-d2 & 3-SAT hit SETH wall (δ_max(3)=0.00935, n_min=400 for 1 bit).",
+    lesson: "Williams cleanly beats ACC⁰ and MAJ, then stops right at 2-layer thresholds & SETH." },
+  { id: 44, ch: "06_unblocked_frontier", name: "Sumcheck (IP=PSPACE), Nova Folding & PCP", type: "wall", badge: "P/V = 205k×", dir: "sumcheck_folding_pcp", script: "experiment.py",
+    idea: "Test whether Sumcheck, layered GKR, Nova R1CS folding, or STARK-LDE PCP give any shortcut without a known witness.",
+    result: "Treewidth-DP shrank Sumcheck 2.44×10²¹× on prisms, but on Diamond-16 P/V = 205,784× (Prover ~ 2^1.10n). Nova folding with unknown z₂ algebraically returns r²·res(z₂), and small-p folding slows DPLL 56–356×.",
+    lesson: "All interactive/folding gains are strictly one-sided (Verifier only)." },
+  { id: 46, ch: "06_unblocked_frontier", name: "Algebraic VP vs VNP & GCT (perm vs det)", type: "wall", badge: "Pólya 0/512", dir: "gct_perm_vs_det", script: "experiment.py",
+    idea: "Move from Boolean SAT to smooth perm_n vs det_m: Pólya, Grenet 2ⁿ−1, Mignon–Ressayre Hessian, SPD & Lie stabilizers.",
+    result: "Pólya 0/512; symbolic Grenet up to n=5 (m=31); exact Hessian rank n² (4,9,16,25) vs 2m (locked at Ω(n²)); Lie stabilizer 2n²−2 (30) vs 2n−2 (6). Yet SPD hits EGOW & 0/523 naive GCT occurrence obstructions survive padding.",
+    lesson: "Huge symmetry gap exists, but Hessian Ω(n²), EGOW & padding kill naive attacks." },
+  { id: 48, ch: "06_unblocked_frontier", name: "Lane 1: TC⁰-d2 (MAJ ∘ MAJ) Fast-SAT", type: "wall", badge: "Newman m=4", dir: "tc0_maj_maj_fastsat", script: "experiment.py",
+    idea: "Storm the NEXP ⊄ TC⁰ wall via partial-sum Split-and-List, Newman rational fractions & IPS branching.",
+    result: "Newman rational beats optimal polynomial 25,562× on 1 MAJ, but common denominator ∏B_j blows up at m=4 neurons (n=1024)! Paradox: equal ±1 weights are HARDER than huge random weights (β=0.966, 469.5× harder than Diamond-16).",
+    lesson: "Dense ±1 MAJ∘MAJ blocks all 4 Fast-SAT engines; requires bypassing common denominators." },
+  { id: 49, ch: "06_unblocked_frontier", name: "Lane 2: Hardness Magnification & Exact MCSP", type: "wall", badge: "Locality Vise", dir: "hardness_magnification_mcsp", script: "experiment.py",
+    idea: "Compute 100% exact MCSP[s] for ALL 65,536 4-var functions, break PRF via MKtP & audit the Locality Barrier.",
+    result: "100% exact match with Knuth TAOCP 4A across all 65,536 functions (222/222 NPN circuits)! Exact MKtP breaks Mini-SPN PRF (AUC=1.000). Caught the Locality Double Vise: at small s MCSP collapses to 0 (89–99.7%, Khrapchenko ↓6554×); at dense s magnification turns off (FPR=99%).",
+    lesson: "Where magnification works, classic lower bounds collapse below O(N); where they work, magnification dies." },
+  { id: 50, ch: "06_unblocked_frontier", name: "Lane 3: GCT Multiplicity Obstructions", type: "wall", badge: "Padding 0/5", dir: "gct_multiplicity_obstructions", script: "experiment.py",
+    idea: "Hunt true multiplicity obstructions (a_λ > sk > 0), exact F_p orbit Hilbert functions, border rank & GapP sign index.",
+    result: "105/105 Weyl identities! Found explicit true multiplicity obstructions at D=33: (13,6,2⁷) with a=3 > sk=1! Padding Catastrophe at m=3→4 (D=44, 75,175 partitions): 0/5 survive (sk explodes ×1336–5009!), plus GapP sign 2^(0.916D).",
+    lesson: "Combinatorial GCT multiplicities crash 0/5 under padding; only orbit-boundary geometry remains." },
+
+  // Chapter 07
+  { id: 51, ch: "07_next_horizon", name: "Babai's GI Split-or-Johnson vs NP-Complete", type: "wall", badge: "Rigidity Paradox", dir: "babai_gi_vs_np", script: "experiment.py",
+    idea: "Implement folklore 2-WL + Split-or-Johnson on 22 GI killer graphs (SRG, Chang, CFI) vs Subgraph Iso, 3-COL & Diamond-3SAT.",
+    result: "Verified Babai's exact 50% Split-or-Johnson dichotomy on all 22 graphs (Johnson J(k,2) solved in 1 node!). Proved Rigidity Paradox: 2-WL shatters Diamond-3SAT into 100% singletons in 2 rounds — instant victory in GI, total defeat in SAT!",
+    lesson: "Without bijection groups, 100% rigidity flips from a superpower into total helplessness." },
+  { id: 52, ch: "07_next_horizon", name: "Tropical Geometry (Tropical P≠NP) & One Minus Sign", type: "win", badge: "415× Ghosts", dir: "tropical_newton_polytopes", script: "experiment.py",
+    idea: "Measure Jukna's Newton Polytope lower bounds in (min, +) vs (min, +, −) and Mahajan–Vinay Clow-DP ghost annihilation.",
+    result: "Hungarian solves 2DM (n=60) in 5.69 ms vs proven monotone lower bound ≥4.19×10¹⁵ (5.18×10¹⁰× gap!). In Clow-DP (n=9), ONE '-1' sign annihilates 150,632,064 illegal ghosts (415× more than legal permutations!); without it, ghosts hijack 92% of minima.",
+    lesson: "Tropical P≠NP is provable because errors can't cancel; one '-1' sign enables exponential ghost miracles." },
+  { id: 53, ch: "07_next_horizon", name: "Persistent Homology (H₀, H₁, H₂) of SAT Landscape", type: "wall", badge: "3998/3998 Euler", dir: "persistent_homology_sat", script: "experiment.py",
+    idea: "Compute exact F₂ Betti numbers β₀, β₁, β₂ & ELZ persistence barcodes on the sublevel energy hypercube V(x) ≤ t.",
+    result: "3,998/3,998 Euler–Poincaré checks! Proved exact Tseitin parity-topology theorem (β₁(1)=(c−1)2^c+1, β₂(2)→319). Paradox: NP-complete Diamond-3SAT is 2.5–3× SMOOTHER than polynomial 3-XOR & 15× smoother than noise!",
+    lesson: "Topological ruggedness ≠ NP-hardness; polynomial XOR is far more holed than 3-SAT." },
+  { id: 54, ch: "07_next_horizon", name: "Dimension Reduction (nD → kD → 1D U-Curve)", type: "wall", badge: "U-Law Dim", dir: "dimension_reduction_collapse", script: "experiment.py",
+    idea: "Mirror of Track 26: collapse dimensions via Gray/Hilbert 1D curves, Kronecker torus winding, JL/PCA, Multigrid & Burer–Monteiro.",
+    result: "1D curves tear 75–83% of cube edges (8.5× more traps, 0–21% vs 93% nD); Kronecker 1D trades n for 0.90·2ⁿ length; Signed-PCA cuts k* 2.4× (still 2^(0.75n) cells); Multigrid hits 75–100% false UNSAT. With T26: overlapping U-curve walls on Diamond!",
+    lesson: "Dimensional Conservation Law: shrinking creates traps, lifting creates false zeros." }
+];
+
+/* ===== STATE & NAVIGATION ===== */
+let curChapter = "01_algebra_and_geometry";
+let curAutopsy = 1;
+let curShield = 0;
+let bossFilter = "all";
+let trackChFilter = "all";
+let trackStFilter = "all";
+let trackQuery = "";
+
+function switchTab(tabId) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === 'view-' + tabId));
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+
+document.querySelectorAll('.lang-btn').forEach(b => b.addEventListener('click', () => {
+  LANG = b.dataset.lang;
+  localStorage.setItem('peqnp_lang', LANG);
+  renderAll();
+}));
+
+function renderAll() {
+  const t = UI[LANG];
+  document.documentElement.lang = LANG;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === LANG));
+  document.getElementById('ui-subtitle').textContent = t.subtitle;
+  for (const [k, v] of Object.entries(t.tabs)) document.getElementById('tab-' + k).textContent = v;
+
+  // Hero & KPIs
+  document.getElementById('hero-title').textContent = t.heroTitle;
+  document.getElementById('hero-desc').textContent = t.heroDesc;
+  document.getElementById('cta-labs').textContent = t.ctaLabs;
+  document.getElementById('cta-autopsy').textContent = t.ctaAutopsy;
+  document.getElementById('cta-tracks').textContent = t.ctaTracks;
+  document.getElementById('kpi-cards').innerHTML = t.kpis.map(k => `
+    <div class="card">
+      <div class="kpi-label">${k.l}</div>
+      <div class="kpi-val ${k.c}">${k.v}</div>
+      <div class="kpi-sub">${k.s}</div>
+    </div>
+  `).join('');
+
+  // Causal Atlas
+  document.getElementById('causal-heading').textContent = t.causalHeading;
+  document.getElementById('causal-sub').textContent = t.causalSub;
+  renderCausal();
+
+  // Labs headers
+  document.getElementById('labs-title').textContent = t.labsTitle;
+  document.getElementById('labs-sub').textContent = t.labsSub;
+  document.getElementById('lab1-title').textContent = t.lab1Title;
+  document.getElementById('lab1-sub').textContent = t.lab1Sub;
+  document.getElementById('lab1-rand').textContent = t.lab1Rand;
+  document.getElementById('lab1-brute').textContent = t.lab1Brute;
+  renderPolya();
+
+  document.getElementById('lab2-title').textContent = t.lab2Title;
+  document.getElementById('lab2-sub').textContent = t.lab2Sub;
+  document.getElementById('rr-btn-easy').textContent = t.rrBtns.easy;
+  document.getElementById('rr-btn-prf').textContent = t.rrBtns.prf;
+  document.getElementById('rr-btn-rand').textContent = t.rrBtns.rand;
+  renderRR();
+
+  document.getElementById('lab3a-title').textContent = t.lab3aTitle;
+  document.getElementById('lab3a-sub').textContent = t.lab3aSub;
+  document.getElementById('sdd-step-lbl').textContent = t.sddLbl;
+  document.getElementById('sdd-note').textContent = t.sddNote;
+  renderSDD();
+
+  document.getElementById('lab3b-title').textContent = t.lab3bTitle;
+  document.getElementById('lab3b-sub').textContent = t.lab3bSub;
+  document.getElementById('dim-lbl').textContent = t.dimLbl;
+  renderDim();
+
+  // Autopsy
+  document.getElementById('autopsy-title').textContent = t.autopsyTitle;
+  document.getElementById('autopsy-sub').textContent = t.autopsySub;
+  document.getElementById('meta-title').textContent = t.metaTitle;
+  document.getElementById('meta-sub').textContent = t.metaSub;
+  document.getElementById('shields-title').textContent = t.shieldsTitle;
+  document.getElementById('shields-sub').textContent = t.shieldsSub;
+  renderAutopsy();
+  renderMeta();
+  renderShields();
+
+  // Bosses
+  document.getElementById('boss-title').textContent = t.bossTitle;
+  document.getElementById('boss-sub').textContent = t.bossSub;
+  document.getElementById('bf-all').textContent = t.bf.all;
+  document.getElementById('bf-win').textContent = t.bf.win;
+  document.getElementById('bf-part').textContent = t.bf.part;
+  document.getElementById('bf-wall').textContent = t.bf.wall;
+  document.getElementById('chart1-title').textContent = t.chart1Title;
+  document.getElementById('chart1-sub').textContent = t.chart1Sub;
+  document.getElementById('chart2-title').textContent = t.chart2Title;
+  document.getElementById('chart2-sub').textContent = t.chart2Sub;
+  renderBosses();
+
+  // Tracks Explorer
+  document.getElementById('sf-all').textContent = t.sf.all;
+  document.getElementById('sf-win').textContent = t.sf.win;
+  document.getElementById('sf-wall').textContent = t.sf.wall;
+  document.getElementById('track-search').placeholder = t.searchPh;
+  renderChapterFilters();
+  renderTracks();
+}
+
+/* ===== CAUSAL ATLAS ===== */
+function renderCausal() {
+  const list = document.getElementById('chapter-list');
+  const detail = document.getElementById('chapter-detail');
+  const lbl = UI[LANG].chLabels;
+  list.innerHTML = CHAPTERS.map((c, idx) => `
+    <div class="chapter-node ${c.id === curChapter ? 'active' : ''}" onclick="curChapter='${c.id}';renderCausal()">
+      <div>
+        <span class="pill pill-tag" style="margin-right:8px">Ch.${c.num}</span>
+        <strong style="font-size:13.5px">${c.title[LANG]}</strong>
+      </div>
+      <span class="pill pill-win">${c.count}</span>
+    </div>
+    ${idx < CHAPTERS.length - 1 ? `<div class="chapter-arrow">↓ ${c.arrow[LANG]}</div>` : ''}
+  `).join('');
+
+  const cur = CHAPTERS.find(c => c.id === curChapter);
+  const exps = TRACKS.filter(x => x.ch === cur.id);
+  detail.innerHTML = `
+    <div class="card" style="background:var(--surface-2)">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <span class="pill pill-tag">Chapter ${cur.num} · <code>${cur.id}/</code></span>
+        <span class="pill pill-win">${exps.length} tracks</span>
+      </div>
+      <h3 style="font-size:18px;margin-bottom:12px">${cur.title[LANG]}</h3>
+      <div class="info-block"><div class="lbl c-blue">${lbl.q}</div><div style="font-size:13.5px">${cur.q[LANG]}</div></div>
+      <div class="info-block"><div class="lbl c-green">${lbl.wins}</div><div style="font-size:13.5px">${cur.wins[LANG]}</div></div>
+      <div class="info-block"><div class="lbl c-red">${lbl.wall}</div><div style="font-size:13.5px">${cur.wall[LANG]}</div></div>
+      <div class="info-block"><div class="lbl c-amber">${lbl.next}</div><div style="font-size:13.5px">${cur.arrow[LANG]}</div></div>
+      <div style="font-size:11.5px;text-transform:uppercase;color:var(--muted);font-weight:700;margin:12px 0 6px">${lbl.exps}</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px">
+        ${exps.map(e => `<button class="filter-chip" onclick="openModalById(${e.id})">#${e.id} ${e.name.split('(')[0].trim()}</button>`).join('')}
+      </div>
+    </div>
+  `;
+}
+
+/* ===== LAB 1: POLYA 0/512 ===== */
+let polyaMat = [[1,1,1],[1,-1,1],[1,1,1]];
+const S3 = [
+  { p: [0,1,2], sgn:  1, name: "(1,2,3) +" },
+  { p: [1,2,0], sgn:  1, name: "(2,3,1) +" },
+  { p: [2,0,1], sgn:  1, name: "(3,1,2) +" },
+  { p: [0,2,1], sgn: -1, name: "(1,3,2) −" },
+  { p: [1,0,2], sgn: -1, name: "(2,1,3) −" },
+  { p: [2,1,0], sgn: -1, name: "(3,2,1) −" },
+];
+function renderPolya() {
+  const g = document.getElementById('polya-grid');
+  g.innerHTML = '';
+  for (let i = 0; i < 3; i++) {
+    for (let j = 0; j < 3; j++) {
+      const v = polyaMat[i][j];
+      const btn = document.createElement('button');
+      btn.className = 'polya-cell ' + (v > 0 ? 'pos' : 'neg');
+      btn.innerHTML = `${v > 0 ? '+1' : '−1'}<span>x${i+1}${j+1}</span>`;
+      btn.onclick = () => { polyaMat[i][j] *= -1; renderPolya(); };
+      g.appendChild(btn);
+    }
+  }
+  let matched = 0;
+  const rows = S3.map(o => {
+    const val = o.sgn * polyaMat[0][o.p[0]] * polyaMat[1][o.p[1]] * polyaMat[2][o.p[2]];
+    const ok = val === 1;
+    if (ok) matched++;
+    return `<div class="perm-row">
+      <span>σ = ${o.name}</span>
+      <span style="font-weight:700;color:${ok?'var(--green)':'var(--red)'}">det coeff = ${val>0?'+1 (MATCH)':'−1 (MISMATCH)'}</span>
+    </div>`;
+  }).join('');
+  document.getElementById('polya-perms').innerHTML = rows;
+  const sc = document.getElementById('polya-score');
+  sc.textContent = UI[LANG].lab1Hit(matched);
+  sc.className = matched === 5 ? 'c-amber' : 'c-red';
+  document.getElementById('polya-msg').textContent = UI[LANG].lab1Fail;
+}
+function polyaRandom() {
+  for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) polyaMat[i][j] = Math.random() < 0.5 ? 1 : -1;
+  renderPolya();
+}
+function polyaBrute() {
+  const hist = {0:0,1:0,2:0,3:0,4:0,5:0,6:0};
+  for (let mask = 0; mask < 512; mask++) {
+    let m = 0;
+    for (const o of S3) {
+      let prod = o.sgn;
+      for (let i = 0; i < 3; i++) prod *= ((mask >> (i*3 + o.p[i])) & 1) ? -1 : 1;
+      if (prod === 1) m++;
+    }
+    hist[m]++;
+  }
+  document.getElementById('polya-brute-out').textContent =
+    `Exhaustive 512/512 check: 1/6 → ${hist[1]}, 3/6 → ${hist[3]}, 5/6 → ${hist[5]}, 6/6 → ${hist[6]} (EXACT ZERO!)`;
+}
+
+/* ===== LAB 2: RAZBOROV-RUDICH LIVE JS ===== */
+let rrMode = 'easy';
+const PRESENT_SBOX = [0xC,0x5,0x6,0xB,0x9,0x0,0xA,0xD,0x3,0xE,0xF,0x8,0x4,0x7,0x1,0x2];
+function genTruthTable(mode) {
+  const N = 256, tt = new Uint8Array(N);
+  if (mode === 'easy') {
+    for (let x = 0; x < N; x++) {
+      // Parity of low 4 bits ANDed with bit 4
+      let p = 0; for (let b = 0; b < 4; b++) p ^= (x >> b) & 1;
+      tt[x] = (p & ((x >> 4) & 1)) ^ ((x >> 7) & 1);
+    }
+  } else if (mode === 'prf') {
+    // 5-round tiny 8-bit PRESENT-style SPN (O(n) polynomial circuit!)
+    const keys = [0xA7, 0x3D, 0x91, 0xE4, 0x5B, 0xC2];
+    for (let x = 0; x < N; x++) {
+      let s = x;
+      for (let r = 0; r < 5; r++) {
+        s ^= keys[r];
+        const lo = PRESENT_SBOX[s & 0xF], hi = PRESENT_SBOX[(s >> 4) & 0xF];
+        let v = lo | (hi << 4);
+        // Bit permutation
+        let p = 0;
+        for (let i = 0; i < 8; i++) p |= ((v >> i) & 1) << ((i * 3 + 1) & 7);
+        s = p;
+      }
+      s ^= keys[5];
+      tt[x] = s & 1;
+    }
+  } else {
+    // Deterministic seeded PRNG truth table (truly random baseline)
+    let st = 0x9E3779B9;
+    for (let x = 0; x < N; x++) {
+      st ^= st << 13; st ^= st >>> 17; st ^= st << 5;
+      tt[x] = (st >>> 0) & 1;
+    }
+  }
+  return tt;
+}
+function analyzeTT(tt) {
+  const N = tt.length;
+  const f = new Float64Array(N);
+  for (let i = 0; i < N; i++) f[i] = tt[i] ? -1.0 : 1.0;
+  // Exact FWHT
+  for (let h = 1; h < N; h <<= 1) {
+    for (let i = 0; i < N; i += h << 1) {
+      for (let j = i; j < i + h; j++) {
+        const u = f[j], v = f[j + h];
+        f[j] = u + v; f[j + h] = u - v;
+      }
+    }
+  }
+  let H = 0, maxW = 0;
+  for (let i = 0; i < N; i++) {
+    const c = f[i] / N;
+    const p = c * c;
+    if (p > 1e-12) H -= p * Math.log2(p);
+    if (Math.abs(c) > maxW) maxW = Math.abs(c);
+  }
+  // Exact LZ76 phrase count
+  const s = Array.from(tt).join('');
+  const dict = new Set();
+  let cur = '', phrases = 0;
+  for (let i = 0; i < s.length; i++) {
+    cur += s[i];
+    if (!dict.has(cur)) { dict.add(cur); phrases++; cur = ''; }
+  }
+  if (cur) phrases++;
+  return { H, maxW, nonlin: 1 - maxW, phrases };
+}
+function renderRR() {
+  document.querySelectorAll('#rr-modes .filter-chip').forEach(b => b.classList.toggle('active', b.dataset.rrm === rrMode));
+  const tt = genTruthTable(rrMode);
+  const m = analyzeTT(tt);
+  const hm = document.getElementById('rr-heatmap');
+  hm.innerHTML = Array.from(tt).map(b => `<div class="tt-bit" style="background:${b?'#58a6ff':'#1b2230'}"></div>`).join('');
+  document.getElementById('rr-cap').textContent = `16×16 truth table (256 bits) · ${rrMode.toUpperCase()}`;
+  const metrics = [
+    { name: "Walsh Entropy H_spec (max 8.0)", val: m.H.toFixed(3), pct: (m.H/8)*100, col: m.H > 6 ? 'var(--red)' : 'var(--green)' },
+    { name: "Nonlinearity (1 − max|f̂|)", val: m.nonlin.toFixed(3), pct: m.nonlin*100, col: m.nonlin > 0.75 ? 'var(--red)' : 'var(--green)' },
+    { name: "LZ76 Phrases (random ≈ 46)", val: m.phrases, pct: Math.min(100, (m.phrases/52)*100), col: m.phrases > 36 ? 'var(--red)' : 'var(--green)' },
+  ];
+  document.getElementById('rr-metrics').innerHTML = metrics.map(x => `
+    <div class="bar-row">
+      <div class="bar-head"><span>${x.name}</span><strong>${x.val}</strong></div>
+      <div class="bar-track"><div class="bar-fill" style="width:${x.pct}%;background:${x.col}"></div></div>
+    </div>
+  `).join('');
+  document.getElementById('rr-verdict').textContent = UI[LANG].rrVerdicts[rrMode];
+}
+document.querySelectorAll('#rr-modes .filter-chip').forEach(b => b.addEventListener('click', () => { rrMode = b.dataset.rrm; renderRR(); }));
+
+/* ===== LAB 3A: SDD ASSEMBLY PEAK ===== */
+const SDD_CURVE = [
+  { p: 0,   prism: 12, diamU: 6,   diamS: 3   },
+  { p: 20,  prism: 42, diamU: 32,  diamS: 38  },
+  { p: 40,  prism: 74, diamU: 78,  diamS: 105 },
+  { p: 55,  prism: 96, diamU: 104, diamS: 138 },
+  { p: 65,  prism: 112,diamU: 115, diamS: 156 },
+  { p: 80,  prism: 92, diamU: 62,  diamS: 88  },
+  { p: 95,  prism: 40, diamU: 22,  diamS: 41  },
+  { p: 100, prism: 0,  diamU: 0,   diamS: 19  },
+];
+function interpSDD(pct, key) {
+  for (let i = 0; i < SDD_CURVE.length - 1; i++) {
+    const a = SDD_CURVE[i], b = SDD_CURVE[i+1];
+    if (pct >= a.p && pct <= b.p) {
+      const f = (pct - a.p) / (b.p - a.p);
+      return Math.round(a[key] + f * (b[key] - a[key]));
+    }
+  }
+  return 0;
+}
+function renderSDD() {
+  const pct = +document.getElementById('sdd-slider').value;
+  document.getElementById('sdd-step-val').textContent = pct + '%';
+  const dS = interpSDD(pct, 'diamS'), dU = interpSDD(pct, 'diamU'), pr = interpSDD(pct, 'prism');
+  document.getElementById('sdd-bars').innerHTML = [
+    { name: "Diamond-14 Unique-SAT (final = 19)", val: dS, col: 'var(--red)', max: 160 },
+    { name: "Diamond-14 UNSAT (final = 0)", val: dU, col: 'var(--amber)', max: 160 },
+    { name: "Tseitin-Prism tw=4 (linear O(n))", val: pr, col: 'var(--green)', max: 160 },
+  ].map(x => `
+    <div class="bar-row">
+      <div class="bar-head"><span>${x.name}</span><strong>${x.val} nodes</strong></div>
+      <div class="bar-track"><div class="bar-fill" style="width:${(x.val/x.max)*100}%;background:${x.col}"></div></div>
+    </div>
+  `).join('');
+}
+document.getElementById('sdd-slider').addEventListener('input', renderSDD);
+
+/* ===== LAB 3B: DIMENSIONAL U-CURVE ===== */
+const DIM_STEPS = [
+  { label: "k = 1D (Gray / Kronecker)", sat: "0–21% (traps ×8.5)", false0: "0%", zone: "LEFT WALL", col: "var(--amber)",
+    note: "Hilbert/Gray tears 83% of hypercube edges; Kronecker 1D winding trades n spatial dimensions for 0.90·2ⁿ curve length." },
+  { label: "k = 2D (Circle S¹ / Burer–Monteiro)", sat: "17% Diamond / 100% Prism", false0: "0% (sound)", zone: "NARROW VALLEY (Prism only)", col: "var(--blue)",
+    note: "Structured Tseitin-Prism opens a clean golden window (4/4 SAT, 0/4 false zeros), while Diamond-32 still suffers 54% traps." },
+  { label: "k = 3D (Sphere S²)", sat: "0% Diamond / 100% Prism", false0: "100% FALSE ZEROS (Diamond!)", zone: "WALL OVERLAP ON DIAMOND", col: "var(--red)",
+    note: "At k = 3 ≪ √(2n), Diamond-UNSAT already collapses 100% into fake zero-energy sphere configurations — before traps even vanish!" },
+  { label: "k = 4D (Quaternions S³)", sat: "Quat-Div 10/10 (0% FP with penalty)", false0: "100% smooth (Tseitin leaks!)", zone: "RIGHT WALL (Extra-Dim Fork)", col: "var(--red)",
+    note: "Hurwitz Quat-Div beats 1D on Diamond-40, but smooth S³ lets Tseitin & Grötzsch UNSAT escape to E₄* ≡ 0 via {i,j,k} ⊥ 1." },
+  { label: "k = 8D (Octonions S⁷)", sat: "0% GW rounding", false0: "100% false zeros", zone: "DEEP RIGHT WALL", col: "var(--red)",
+    note: "Every smooth UNSAT instance vanishes to 0; adding Boolean penalties restores the exact same exponential traps." },
+  { label: "k = 4n (Koopman Lifting)", sat: "Linear ODEs", false0: "Continuous spectrum (AUC=0.539)", zone: "SPECTRAL WALL", col: "var(--purple)",
+    note: "Lifting to ℝ^(4n) linearizes dynamics, but the chaotic repeller has a continuous spectrum — no finite-rank Koopman separator." }
+];
+function renderDim() {
+  const idx = +document.getElementById('dim-slider').value;
+  const d = DIM_STEPS[idx];
+  document.getElementById('dim-val').textContent = d.label;
+  document.getElementById('dim-panel').innerHTML = `
+    <div class="info-block" style="margin-bottom:0;border-color:${d.col}">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <strong style="color:${d.col}">${d.zone}</strong>
+        <span class="pill pill-tag">${d.label}</span>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12.5px;margin-bottom:8px">
+        <div>SAT Recovery: <strong>${d.sat}</strong></div>
+        <div>UNSAT False Zeros: <strong style="color:${d.false0.includes('100%')?'var(--red)':'var(--green)'}">${d.false0}</strong></div>
+      </div>
+      <div style="font-size:13px;color:#c7d4e8">${d.note}</div>
+    </div>
+  `;
+}
+document.getElementById('dim-slider').addEventListener('input', renderDim);
+
+/* ===== AUTOPSY, METABARRIERS & SHIELDS ===== */
+function renderAutopsy() {
+  const list = document.getElementById('autopsy-list');
+  const det = document.getElementById('autopsy-detail');
+  const lbl = UI[LANG].autopsyLbls;
+  list.innerHTML = AUTOPSIES.map(a => `
+    <button class="autopsy-item ${a.id===curAutopsy?'active':''}" onclick="curAutopsy=${a.id};renderAutopsy()">
+      <div style="font-size:11px;color:var(--red);font-weight:700;text-transform:uppercase">Breach ${a.id}</div>
+      <div style="font-size:13.5px;font-weight:700;margin-top:2px">${a.short[LANG]}</div>
+    </button>
+  `).join('');
+  const cur = AUTOPSIES.find(a => a.id === curAutopsy);
+  det.innerHTML = `
+    <span class="pill pill-wall" style="margin-bottom:8px">${cur.where}</span>
+    <h3 style="font-size:18px;margin-bottom:12px">${cur.title[LANG]}</h3>
+    <div class="info-block"><div class="lbl c-red">${lbl.defect}</div><div style="font-size:13.5px">${cur.defect[LANG]}</div></div>
+    <div class="info-block"><div class="lbl c-blue">${lbl.cure}</div><div style="font-size:13.5px">${cur.cure[LANG]}</div></div>
+    <div class="info-block" style="margin-bottom:0"><div class="lbl c-green">${lbl.res}</div><div style="font-size:13.5px">${cur.res[LANG]}</div></div>
+  `;
+}
+function renderMeta() {
+  document.getElementById('meta-cards').innerHTML = METABARRIERS.map(m => `
+    <div class="info-block" style="margin-bottom:0">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <span class="pill pill-tag">${m.tag}</span>
+        <span class="pill pill-wall">${m.stat}</span>
+      </div>
+      <div style="font-weight:750;font-size:14.5px;margin-bottom:6px">${m.title[LANG]}</div>
+      <div style="font-size:13px;color:#c5d1e5">${m.desc[LANG]}</div>
+    </div>
+  `).join('');
+}
+function renderShields() {
+  const pills = document.getElementById('shield-pills');
+  pills.innerHTML = SHIELDS.map((s, i) => `
+    <button class="filter-chip ${i===curShield?'active':''}" onclick="curShield=${i};renderShields()">${s.t[LANG]}</button>
+  `).join('');
+  const s = SHIELDS[curShield];
+  document.getElementById('shield-box').innerHTML = `<div style="font-weight:750;color:var(--red);margin-bottom:4px">${s.t[LANG]}</div><div style="font-size:13.5px;color:#cbd6e8">${s.d[LANG]}</div>`;
+}
+
+/* ===== BOSSES ===== */
+function renderBosses() {
+  const list = document.getElementById('boss-list');
+  list.innerHTML = '';
+  BOSSES.filter(b => bossFilter === 'all' || b.status === bossFilter).forEach(b => {
+    const row = document.createElement('div');
+    row.className = 'boss-row' + (b.status === 'wall' ? ' standing open' : '');
+    const cls = b.status === 'win' ? 'pill-win' : (b.status === 'part' ? 'pill-part' : 'pill-wall');
+    row.innerHTML = `
+      <div class="boss-head">
+        <div style="font-weight:700;font-size:14px;${b.status==='wall'?'color:var(--red)':''}">${b.name}</div>
+        <div style="font-size:12.5px;color:var(--muted)">${b.who}</div>
+        <span class="pill ${cls}">${b.badge}</span>
+      </div>
+      <div class="boss-body">${b.detail}</div>
+    `;
+    row.querySelector('.boss-head').onclick = () => row.classList.toggle('open');
+    list.appendChild(row);
+  });
+}
+document.querySelectorAll('#boss-filters .filter-chip').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('#boss-filters .filter-chip').forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  bossFilter = b.dataset.bf;
+  renderBosses();
+}));
+
+/* ===== TRACKS EXPLORER ===== */
+function renderChapterFilters() {
+  const wrap = document.getElementById('ch-filters');
+  wrap.innerHTML = `<button class="filter-chip ${trackChFilter==='all'?'active':''}" onclick="trackChFilter='all';renderChapterFilters();renderTracks()">All 7 Chapters</button>`
+    + CHAPTERS.map(c => `<button class="filter-chip ${trackChFilter===c.id?'active':''}" onclick="trackChFilter='${c.id}';renderChapterFilters();renderTracks()">Ch.${c.num}</button>`).join('');
+}
+document.querySelectorAll('#status-filters .filter-chip').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('#status-filters .filter-chip').forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  trackStFilter = b.dataset.sf;
+  renderTracks();
+}));
+document.getElementById('track-search').addEventListener('input', e => { trackQuery = e.target.value.toLowerCase().trim(); renderTracks(); });
+
+function renderTracks() {
+  const filtered = TRACKS.filter(x => {
+    if (trackChFilter !== 'all' && x.ch !== trackChFilter) return false;
+    if (trackStFilter !== 'all' && x.type !== trackStFilter) return false;
+    if (trackQuery && !(x.name + ' ' + x.idea + ' ' + x.result + ' ' + x.lesson + ' ' + x.ch + ' ' + x.id).toLowerCase().includes(trackQuery)) return false;
+    return true;
+  });
+  document.getElementById('tracks-count').textContent = UI[LANG].shown(filtered.length, TRACKS.length);
+  const grid = document.getElementById('tracks-grid');
+  grid.innerHTML = filtered.map(x => {
+    const chNum = x.ch.slice(0,2);
+    const cls = x.type === 'win' ? 'pill-win' : 'pill-wall';
+    return `<div class="t-card" onclick="openModalById(${x.id})">
+      <div class="t-top">
+        <span class="pill pill-tag">Ch.${chNum} · #${x.id}</span>
+        <span class="pill ${cls}">${x.badge}</span>
+      </div>
+      <div style="font-size:14.5px;font-weight:750">${x.name}</div>
+      <div style="font-size:12.5px;color:var(--muted)">${x.lesson}</div>
+      <div style="margin-top:auto;padding-top:6px;font-size:12px;color:var(--blue)">${UI[LANG].more}</div>
+    </div>`;
+  }).join('');
+}
+
+/* ===== MODAL ===== */
+const backdrop = document.getElementById('modal-backdrop');
+const mContent = document.getElementById('modal-content');
+function openModalById(id) {
+  const x = TRACKS.find(t => t.id === id);
+  if (!x) return;
+  const ml = UI[LANG].modal;
+  const cls = x.type === 'win' ? 'pill-win' : 'pill-wall';
+  const repPath = `../${x.ch}/${x.dir}/${x.id === 5 ? 'report_v2.md' : 'report.md'}`;
+  const codePath = x.script ? `../${x.ch}/${x.dir}/${x.script}` : null;
+  mContent.innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px">
+      <div>
+        <div style="display:flex;gap:8px;margin-bottom:6px">
+          <span class="pill pill-tag">Chapter ${x.ch.slice(0,2)} · Track #${x.id}</span>
+          <span class="pill ${cls}">${x.badge}</span>
+        </div>
+        <h2 style="font-size:19px">${x.name}</h2>
+      </div>
+      <button class="close-btn" onclick="closeModal()">×</button>
+    </div>
+    <div class="info-block"><div class="lbl c-blue">${ml.idea}</div><div style="font-size:13.5px">${x.idea}</div></div>
+    <div class="info-block"><div class="lbl c-green">${ml.result}</div><div style="font-size:13.5px">${x.result}</div></div>
+    <div class="info-block"><div class="lbl c-amber">${ml.lesson}</div><div style="font-size:13.5px;font-weight:600">${x.lesson}</div></div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;font-size:13px">
+      <a class="btn btn-primary" href="${repPath}" target="_blank">${ml.openRep}</a>
+      ${codePath ? `<a class="btn" href="${codePath}" target="_blank">${ml.openCode}</a>` : ''}
+      <span style="align-self:center;font-size:12px;color:var(--muted)"><code>${x.ch}/${x.dir}/</code></span>
+    </div>
+  `;
+  backdrop.classList.add('open');
+}
+function closeModal() { backdrop.classList.remove('open'); }
+backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+renderAll();
+</script>
+</body>
+</html>

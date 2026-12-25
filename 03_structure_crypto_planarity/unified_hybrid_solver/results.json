@@ -1,0 +1,1865 @@
+[
+  {
+    "name": "Ramsey R(3,3) N=5",
+    "category": "Ramsey",
+    "num_vars": 10,
+    "num_clauses": 20,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 6,
+      "conflicts": 2,
+      "propagations": 10,
+      "elapsed_ms": 0.17
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M2:MWU-HotCore",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 7.05,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          1.2,
+          "OPEN m=20 (BVE:2)"
+        ],
+        [
+          "M0a:FL1",
+          0.12,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.06,
+          "xors=0,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          4.33,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          0.5,
+          "OPEN anf(9eq,43cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          0.14,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          0.49,
+          "OPEN pairs=0,forced=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          0.12,
+          "sat=True"
+        ]
+      ]
+    },
+    "verify": "Valid 2-coloring of K_5 (red=5/10, no red K_3, no blue K_3)"
+  },
+  {
+    "name": "Ramsey R(3,3) N=6",
+    "category": "Ramsey",
+    "num_vars": 15,
+    "num_clauses": 40,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "UNSAT",
+      "decisions": 26,
+      "conflicts": 20,
+      "propagations": 66,
+      "elapsed_ms": 0.4
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M2:HotCore-Sheaf(H2)",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 455.02,
+      "notes": "CNF-Fiber(H2)(k=40)",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          0.8,
+          "OPEN m=40 (none)"
+        ],
+        [
+          "M0a:FL1",
+          3.18,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.09,
+          "xors=0,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          1.19,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          0.79,
+          "OPEN anf(20eq,76cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          0.2,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          23.33,
+          "OPEN pairs=0,forced=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          16.56,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          408.71,
+          "ref=True (CNF-Fiber(H2)(k=40))"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "Ramsey R(3,4) N=8",
+    "category": "Ramsey",
+    "num_vars": 28,
+    "num_clauses": 126,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 49,
+      "conflicts": 24,
+      "propagations": 95,
+      "elapsed_ms": 1.04
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M2:MWU-HotCore",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 24.18,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          2.65,
+          "OPEN m=126 (none)"
+        ],
+        [
+          "M0a:FL1",
+          0.53,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.15,
+          "xors=0,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.04,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          11.52,
+          "OPEN 0eq"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          0.85,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          7.63,
+          "OPEN pairs=0,forced=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          0.43,
+          "sat=True"
+        ]
+      ]
+    },
+    "verify": "Valid 2-coloring of K_8 (red=10/28, no red K_3, no blue K_4)"
+  },
+  {
+    "name": "Ramsey R(3,4) N=9",
+    "category": "Ramsey",
+    "num_vars": 36,
+    "num_clauses": 210,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "UNSAT",
+      "decisions": 16785,
+      "conflicts": 14843,
+      "propagations": 160715,
+      "elapsed_ms": 10323.98
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M4:CDCL+MWU+F2",
+      "decisions": 15223,
+      "conflicts": 13361,
+      "propagations": 144641,
+      "elapsed_ms": 9021.19,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          4.18,
+          "OPEN m=210 (none)"
+        ],
+        [
+          "M0a:FL1",
+          0.98,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.24,
+          "xors=0,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.05,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          20.9,
+          "OPEN 0eq"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          1.5,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          15.27,
+          "OPEN pairs=0,forced=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          52.41,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          0.39,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          305.88,
+          "sat=False (walksat_fail(dec=0))"
+        ],
+        [
+          "M3b:Replicator-CTDS",
+          112.55,
+          "sat=False (timeout(r=0))"
+        ],
+        [
+          "M4:CDCL+MWU+F2",
+          8506.02,
+          "UNSAT d=15223,c=13361"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "vdW W(2,3) N=8",
+    "category": "Van der Waerden",
+    "num_vars": 8,
+    "num_clauses": 24,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 3,
+      "conflicts": 0,
+      "propagations": 5,
+      "elapsed_ms": 0.09
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M0:SchoolPreproc",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 2.09,
+      "notes": "BCE:11,BVE:2,PLE:4,SelfSub:10,Sub:4",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          1.99,
+          "SAT m=0 (BCE:11,BVE:2,PLE:4,SelfSub:10,Sub:4)"
+        ]
+      ]
+    },
+    "verify": "Valid W(2,3) coloring len=8: 10011001"
+  },
+  {
+    "name": "vdW W(2,3) N=9",
+    "category": "Van der Waerden",
+    "num_vars": 9,
+    "num_clauses": 32,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "UNSAT",
+      "decisions": 5,
+      "conflicts": 6,
+      "propagations": 30,
+      "elapsed_ms": 0.18
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M0:SchoolPreproc",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 3.82,
+      "notes": "BCE:1,BVE:5,SelfSub:32,Sub:17,UP:3",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          3.73,
+          "UNSAT m=1 (BCE:1,BVE:5,SelfSub:32,Sub:17,UP:3)"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "vdW W(2,4) N=28",
+    "category": "Van der Waerden",
+    "num_vars": 28,
+    "num_clauses": 234,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 9,
+      "conflicts": 2,
+      "propagations": 31,
+      "elapsed_ms": 0.63
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M2:MWU-HotCore",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 31.66,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          4.52,
+          "OPEN m=234 (none)"
+        ],
+        [
+          "M0a:FL1",
+          0.86,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.5,
+          "xors=0,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.05,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          10.54,
+          "OPEN anf(98eq,967cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          1.67,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          10.59,
+          "OPEN pairs=0,forced=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          2.27,
+          "sat=True"
+        ]
+      ]
+    },
+    "verify": "Valid W(2,4) coloring len=28: 100010110111000101101110..."
+  },
+  {
+    "name": "vdW W(2,4) N=34",
+    "category": "Van der Waerden",
+    "num_vars": 34,
+    "num_clauses": 352,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 34,
+      "conflicts": 28,
+      "propagations": 403,
+      "elapsed_ms": 2.86
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M4:CDCL+MWU+F2",
+      "decisions": 120,
+      "conflicts": 100,
+      "propagations": 1001,
+      "elapsed_ms": 242.5,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          7.02,
+          "OPEN m=352 (none)"
+        ],
+        [
+          "M0a:FL1",
+          1.24,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.74,
+          "xors=0,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.07,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          17.8,
+          "OPEN anf(147eq,1441cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          2.46,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          18.35,
+          "OPEN pairs=0,forced=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          72.04,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          0.62,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          11.96,
+          "sat=False (nonconv(sp=1))"
+        ],
+        [
+          "M3b:Replicator-CTDS",
+          100.88,
+          "sat=False (timeout(r=0))"
+        ],
+        [
+          "M4:CDCL+MWU+F2",
+          8.17,
+          "SAT d=120,c=100"
+        ]
+      ]
+    },
+    "verify": "Valid W(2,4) coloring len=34: 101000111011010001110100..."
+  },
+  {
+    "name": "vdW W(2,4) N=35",
+    "category": "Van der Waerden",
+    "num_vars": 35,
+    "num_clauses": 374,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "UNSAT",
+      "decisions": 223,
+      "conflicts": 208,
+      "propagations": 2652,
+      "elapsed_ms": 18.48
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M4:CDCL+MWU+F2",
+      "decisions": 285,
+      "conflicts": 261,
+      "propagations": 3311,
+      "elapsed_ms": 573.1,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          7.91,
+          "OPEN m=374 (none)"
+        ],
+        [
+          "M0a:FL1",
+          2.01,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.79,
+          "xors=0,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.08,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          20.0,
+          "OPEN anf(156eq,1534cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          2.59,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          21.49,
+          "OPEN pairs=0,forced=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          85.3,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          0.68,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          304.3,
+          "sat=False (nonconv(sp=1))"
+        ],
+        [
+          "M3b:Replicator-CTDS",
+          103.88,
+          "sat=False (timeout(r=0))"
+        ],
+        [
+          "M4:CDCL+MWU+F2",
+          22.92,
+          "UNSAT d=285,c=261"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "Factor M=143",
+    "category": "Factorization",
+    "num_vars": 81,
+    "num_clauses": 363,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 46,
+      "conflicts": 21,
+      "propagations": 480,
+      "elapsed_ms": 2.18
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M2:MWU-HotCore",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 72.71,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          54.01,
+          "OPEN m=215 (BCE:2,BVE:6,SelfSub:30,Sub:22,UP:26)"
+        ],
+        [
+          "M0a:FL1",
+          7.69,
+          "OPEN forced=32"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.16,
+          "xors=17,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.68,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          0.12,
+          "OPEN anf(2eq,5cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          0.33,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          8.01,
+          "OPEN pairs=232,forced=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          0.28,
+          "sat=True"
+        ]
+      ]
+    },
+    "verify": "13 * 11 = 143 (target 143)"
+  },
+  {
+    "name": "Factor M=221",
+    "category": "Factorization",
+    "num_vars": 81,
+    "num_clauses": 363,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 33,
+      "conflicts": 18,
+      "propagations": 481,
+      "elapsed_ms": 2.22
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M0:FL2",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 82.95,
+      "notes": "pairs=60",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          47.7,
+          "OPEN m=243 (BCE:1,BVE:5,SelfSub:29,Sub:18,UP:22)"
+        ],
+        [
+          "M0a:FL1",
+          3.05,
+          "OPEN forced=6"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.49,
+          "xors=24,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          21.29,
+          "ref=False,cg=2"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          1.84,
+          "OPEN anf(38eq,91cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          1.27,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          5.56,
+          "ALL_FORCED_SAT pairs=60,forced=48"
+        ]
+      ]
+    },
+    "verify": "13 * 17 = 221 (target 221)"
+  },
+  {
+    "name": "Factor M=899",
+    "category": "Factorization",
+    "num_vars": 131,
+    "num_clauses": 620,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 29,
+      "conflicts": 9,
+      "propagations": 450,
+      "elapsed_ms": 2.4
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M2:MWU-HotCore",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 258.74,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          132.92,
+          "OPEN m=411 (BCE:1,BVE:7,PLE:1,SelfSub:53,Sub:32,UP:36)"
+        ],
+        [
+          "M0a:FL1",
+          5.44,
+          "OPEN forced=4"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.92,
+          "xors=35,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.94,
+          "ref=False,cg=3"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          3.87,
+          "OPEN anf(72eq,196cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          2.28,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          108.15,
+          "OPEN pairs=808,forced=64"
+        ],
+        [
+          "M2:MWU-HotCore",
+          0.52,
+          "sat=True"
+        ]
+      ]
+    },
+    "verify": "29 * 31 = 899 (target 899)"
+  },
+  {
+    "name": "Factor M=64507",
+    "category": "Factorization",
+    "num_vars": 353,
+    "num_clauses": 1799,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 186,
+      "conflicts": 109,
+      "propagations": 14832,
+      "elapsed_ms": 53.71
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M4:CDCL+MWU+F2",
+      "decisions": 119,
+      "conflicts": 79,
+      "propagations": 11013,
+      "elapsed_ms": 236.28,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          12.23,
+          "OPEN m=1681 (UP:25)"
+        ],
+        [
+          "M1a:F2-Gauss",
+          4.04,
+          "xors=126,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.0,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          0.0,
+          "OPEN skipped(large)"
+        ],
+        [
+          "M2:MWU-HotCore",
+          150.17,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          3.94,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          18.67,
+          "sat=False (nonconv(sp=1))"
+        ],
+        [
+          "M4:CDCL+MWU+F2",
+          41.95,
+          "SAT d=119,c=79"
+        ]
+      ]
+    },
+    "verify": "251 * 257 = 64507 (target 64507)"
+  },
+  {
+    "name": "Factor M=256027",
+    "category": "Factorization",
+    "num_vars": 451,
+    "num_clauses": 2328,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 238,
+      "conflicts": 140,
+      "propagations": 24912,
+      "elapsed_ms": 90.23
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M4:CDCL+MWU+F2",
+      "decisions": 347,
+      "conflicts": 185,
+      "propagations": 24221,
+      "elapsed_ms": 349.39,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          15.78,
+          "OPEN m=2194 (UP:28)"
+        ],
+        [
+          "M1a:F2-Gauss",
+          5.33,
+          "xors=160,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.0,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          0.0,
+          "OPEN skipped(large)"
+        ],
+        [
+          "M2:MWU-HotCore",
+          187.65,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          4.98,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          40.33,
+          "sat=False (nonconv(sp=1))"
+        ],
+        [
+          "M4:CDCL+MWU+F2",
+          88.45,
+          "SAT d=347,c=185"
+        ]
+      ]
+    },
+    "verify": "509 * 503 = 256027 (target 256027)"
+  },
+  {
+    "name": "Primality M=101",
+    "category": "Factorization",
+    "num_vars": 70,
+    "num_clauses": 308,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "UNSAT",
+      "decisions": 54,
+      "conflicts": 36,
+      "propagations": 690,
+      "elapsed_ms": 2.8
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M0:FL2",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 56.44,
+      "notes": "pairs=63",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          39.16,
+          "OPEN m=195 (BCE:1,BVE:5,SelfSub:30,Sub:17,UP:21)"
+        ],
+        [
+          "M0a:FL1",
+          2.46,
+          "OPEN forced=4"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.43,
+          "xors=21,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          6.59,
+          "ref=False,cg=2"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          1.5,
+          "OPEN anf(30eq,79cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          1.12,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          3.84,
+          "UNSAT pairs=63,forced=4"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "Primality M=257",
+    "category": "Factorization",
+    "num_vars": 117,
+    "num_clauses": 548,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "UNSAT",
+      "decisions": 70,
+      "conflicts": 56,
+      "propagations": 2840,
+      "elapsed_ms": 9.69
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M0:FL2",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 222.37,
+      "notes": "pairs=529",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          153.11,
+          "OPEN m=370 (BVE:5,SelfSub:54,Sub:29,UP:33)"
+        ],
+        [
+          "M0a:FL1",
+          5.13,
+          "OPEN forced=3"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.84,
+          "xors=37,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          16.55,
+          "ref=False,cg=3"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          3.33,
+          "OPEN anf(58eq,162cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          2.1,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          38.85,
+          "UNSAT pairs=529,forced=21"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "Primality M=65521",
+    "category": "Factorization",
+    "num_vars": 353,
+    "num_clauses": 1799,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "UNSAT",
+      "decisions": 418,
+      "conflicts": 324,
+      "propagations": 38430,
+      "elapsed_ms": 132.52
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M4:CDCL+MWU+F2",
+      "decisions": 376,
+      "conflicts": 264,
+      "propagations": 36164,
+      "elapsed_ms": 349.25,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          12.3,
+          "OPEN m=1681 (UP:25)"
+        ],
+        [
+          "M1a:F2-Gauss",
+          4.06,
+          "xors=126,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.0,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          0.0,
+          "OPEN skipped(large)"
+        ],
+        [
+          "M2:MWU-HotCore",
+          157.87,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          4.52,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          39.02,
+          "sat=False (nonconv(sp=1))"
+        ],
+        [
+          "M4:CDCL+MWU+F2",
+          126.53,
+          "UNSAT d=376,c=264"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "SPN-8b 2R KeyRec",
+    "category": "Cryptanalysis",
+    "num_vars": 104,
+    "num_clauses": 448,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 13,
+      "conflicts": 11,
+      "propagations": 418,
+      "elapsed_ms": 2.3
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M4:CDCL+MWU+F2",
+      "decisions": 44,
+      "conflicts": 7,
+      "propagations": 221,
+      "elapsed_ms": 491.26,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          6.74,
+          "OPEN m=352 (UP:32)"
+        ],
+        [
+          "M0a:FL1",
+          2.37,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.86,
+          "xors=48,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.21,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          7.72,
+          "OPEN anf(88eq,609cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          2.05,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          284.31,
+          "OPEN pairs=96,forced=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          53.3,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          0.97,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          11.99,
+          "sat=False (nonconv(sp=1))"
+        ],
+        [
+          "M3b:Replicator-CTDS",
+          113.63,
+          "sat=False (timeout(r=0))"
+        ],
+        [
+          "M4:CDCL+MWU+F2",
+          5.69,
+          "SAT d=44,c=7"
+        ]
+      ]
+    },
+    "verify": "Recovered key=0x1f (exact), verified 2 (P,C) pairs"
+  },
+  {
+    "name": "SPN-8b 3R KeyRec",
+    "category": "Cryptanalysis",
+    "num_vars": 136,
+    "num_clauses": 624,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 45,
+      "conflicts": 39,
+      "propagations": 1405,
+      "elapsed_ms": 6.76
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M4:CDCL+MWU+F2",
+      "decisions": 46,
+      "conflicts": 8,
+      "propagations": 369,
+      "elapsed_ms": 148.57,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          10.73,
+          "OPEN m=528 (UP:32)"
+        ],
+        [
+          "M0a:FL1",
+          4.76,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          1.28,
+          "xors=64,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.27,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          17.01,
+          "OPEN anf(140eq,909cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          3.98,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          77.38,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          1.43,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          22.31,
+          "sat=False (nonconv(sp=1))"
+        ],
+        [
+          "M4:CDCL+MWU+F2",
+          7.47,
+          "SAT d=46,c=8"
+        ]
+      ]
+    },
+    "verify": "Recovered key=0x1c (exact), verified 2 (P,C) pairs"
+  },
+  {
+    "name": "SPN-12b 3R KeyRec",
+    "category": "Cryptanalysis",
+    "num_vars": 204,
+    "num_clauses": 936,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 321,
+      "conflicts": 279,
+      "propagations": 13239,
+      "elapsed_ms": 54.5
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M4:CDCL+MWU+F2",
+      "decisions": 308,
+      "conflicts": 210,
+      "propagations": 9914,
+      "elapsed_ms": 252.79,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          15.12,
+          "OPEN m=792 (UP:48)"
+        ],
+        [
+          "M0a:FL1",
+          4.6,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          1.86,
+          "xors=96,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.0,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          18.46,
+          "OPEN anf(146eq,1319cols,u=0)"
+        ],
+        [
+          "M2:MWU-HotCore",
+          92.68,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          1.92,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          35.01,
+          "sat=False (nonconv(sp=1))"
+        ],
+        [
+          "M4:CDCL+MWU+F2",
+          80.19,
+          "SAT d=308,c=210"
+        ]
+      ]
+    },
+    "verify": "Recovered key=0x5af (exact), verified 2 (P,C) pairs"
+  },
+  {
+    "name": "SPN-12b 4R KeyRec",
+    "category": "Cryptanalysis",
+    "num_vars": 252,
+    "num_clauses": 1200,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "SAT",
+      "decisions": 914,
+      "conflicts": 793,
+      "propagations": 42124,
+      "elapsed_ms": 184.47
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M4:CDCL+MWU+F2",
+      "decisions": 900,
+      "conflicts": 743,
+      "propagations": 40618,
+      "elapsed_ms": 486.96,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          6.79,
+          "OPEN m=1056 (UP:48)"
+        ],
+        [
+          "M0a:FL1",
+          5.7,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          2.47,
+          "xors=120,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.0,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          0.0,
+          "OPEN skipped(large)"
+        ],
+        [
+          "M2:MWU-HotCore",
+          107.87,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          5.86,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          29.3,
+          "sat=False (nonconv(sp=1))"
+        ],
+        [
+          "M4:CDCL+MWU+F2",
+          325.32,
+          "SAT d=900,c=743"
+        ]
+      ]
+    },
+    "verify": "Recovered key=0xb86 (exact), verified 2 (P,C) pairs"
+  },
+  {
+    "name": "SPN-8b 2R NoColl",
+    "category": "Cryptanalysis",
+    "num_vars": 112,
+    "num_clauses": 473,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "UNSAT",
+      "decisions": 796,
+      "conflicts": 652,
+      "propagations": 22378,
+      "elapsed_ms": 95.01
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M4:CDCL+MWU+F2",
+      "decisions": 722,
+      "conflicts": 622,
+      "propagations": 18503,
+      "elapsed_ms": 607.79,
+      "notes": "",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          152.2,
+          "OPEN m=299 (BCE:16,BVE:27,UP:8)"
+        ],
+        [
+          "M0a:FL1",
+          1.52,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.73,
+          "xors=29,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.2,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          7.23,
+          "OPEN anf(80eq,625cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          1.81,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          160.61,
+          "OPEN pairs=10,forced=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          43.31,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          0.72,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          17.63,
+          "sat=False (nonconv(sp=1))"
+        ],
+        [
+          "M3b:Replicator-CTDS",
+          105.79,
+          "sat=False (timeout(r=0))"
+        ],
+        [
+          "M4:CDCL+MWU+F2",
+          114.7,
+          "UNSAT d=722,c=622"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "SPN-8b 2R ImpDiff",
+    "category": "Cryptanalysis",
+    "num_vars": 104,
+    "num_clauses": 448,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "UNSAT",
+      "decisions": 578,
+      "conflicts": 438,
+      "propagations": 8038,
+      "elapsed_ms": 33.62
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M4:CDCL+MWU+F2",
+      "decisions": 479,
+      "conflicts": 365,
+      "propagations": 5099,
+      "elapsed_ms": 368.48,
+      "notes": "xor_p=16,xor_c=4",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          155.09,
+          "OPEN m=378 (BVE:19,SelfSub:16,Sub:16)"
+        ],
+        [
+          "M0a:FL1",
+          1.57,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.95,
+          "xors=45,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.14,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          8.86,
+          "OPEN anf(107eq,637cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          2.27,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          66.81,
+          "OPEN pairs=0,forced=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          50.59,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          0.75,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          20.35,
+          "sat=False (nonconv(sp=1))"
+        ],
+        [
+          "M4:CDCL+MWU+F2",
+          59.79,
+          "UNSAT d=479,c=365"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "T(20,f) o_30 AND_3",
+    "category": "Control Boss",
+    "num_vars": 90,
+    "num_clauses": 664,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "TIMEOUT",
+      "decisions": 54023,
+      "conflicts": 34691,
+      "propagations": 297342,
+      "elapsed_ms": 12000.61
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M1c:Sparse-ANF",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 48.01,
+      "notes": "anf(20eq,31cols,d<=3)",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          15.36,
+          "OPEN m=664 (none)"
+        ],
+        [
+          "M0a:FL1",
+          2.61,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.79,
+          "xors=0,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.0,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          27.46,
+          "UNSAT anf(20eq,31cols,d<=3)"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "Mycielski M5 (3-COL)",
+    "category": "Control Boss",
+    "num_vars": 69,
+    "num_clauses": 236,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "UNSAT",
+      "decisions": 36,
+      "conflicts": 30,
+      "propagations": 1021,
+      "elapsed_ms": 2.02
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M2:HotCore-Sheaf(H2)",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 2482.38,
+      "notes": "ALO-Domain-Fiber(H2)(P=23)",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          41.0,
+          "OPEN m=213 (BVE:23)"
+        ],
+        [
+          "M0a:FL1",
+          1.34,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.4,
+          "xors=0,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.29,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          4.33,
+          "OPEN anf(71eq,496cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          15.77,
+          "OPEN bva_ext=8"
+        ],
+        [
+          "M0b:FL2",
+          39.3,
+          "OPEN pairs=0,forced=0"
+        ],
+        [
+          "M2:MWU-HotCore",
+          36.88,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          2342.55,
+          "ref=True (ALO-Domain-Fiber(H2)(P=23))"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "PHP_8",
+    "category": "Control Boss",
+    "num_vars": 72,
+    "num_clauses": 297,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "TIMEOUT",
+      "decisions": 13180,
+      "conflicts": 10480,
+      "propagations": 167118,
+      "elapsed_ms": 12000.55
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M1b:CP-Farkas",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 7.73,
+      "notes": "cg_cuts=56",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          2.64,
+          "OPEN m=297 (none)"
+        ],
+        [
+          "M0a:FL1",
+          1.21,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.5,
+          "xors=0,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          2.87,
+          "ref=True,cg=56"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "Rand 3-SAT n=50 (UNSAT)",
+    "category": "Control Boss",
+    "num_vars": 50,
+    "num_clauses": 213,
+    "expected": "UNSAT",
+    "pure_cdcl": {
+      "status": "UNSAT",
+      "decisions": 21,
+      "conflicts": 19,
+      "propagations": 289,
+      "elapsed_ms": 1.2
+    },
+    "hybrid": {
+      "status": "UNSAT",
+      "solved_by": "M0:FL2",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 23.27,
+      "notes": "pairs=59",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          3.3,
+          "OPEN m=213 (none)"
+        ],
+        [
+          "M0a:FL1",
+          0.75,
+          "OPEN forced=0"
+        ],
+        [
+          "M1a:F2-Gauss",
+          0.44,
+          "xors=0,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.05,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          4.5,
+          "OPEN anf(30eq,186cols,u=0)"
+        ],
+        [
+          "M1c:BVA+Gate+F2",
+          1.12,
+          "OPEN bva_ext=0"
+        ],
+        [
+          "M0b:FL2",
+          12.62,
+          "UNSAT pairs=59,forced=35"
+        ]
+      ]
+    },
+    "verify": "UNSAT-SOUND"
+  },
+  {
+    "name": "Rand 3-SAT n=300 (SAT)",
+    "category": "Control Boss",
+    "num_vars": 300,
+    "num_clauses": 1260,
+    "expected": "SAT",
+    "pure_cdcl": {
+      "status": "TIMEOUT",
+      "decisions": 22303,
+      "conflicts": 17458,
+      "propagations": 1100155,
+      "elapsed_ms": 12001.35
+    },
+    "hybrid": {
+      "status": "SAT",
+      "solved_by": "M3a:SID(1-RSB)",
+      "decisions": 0,
+      "conflicts": 0,
+      "propagations": 0,
+      "elapsed_ms": 2054.45,
+      "notes": "dec=44,sp=12+WalkSAT",
+      "stage_trace": [
+        [
+          "M0a:SchoolPreproc",
+          8.79,
+          "OPEN m=1255 (PLE:1)"
+        ],
+        [
+          "M1a:F2-Gauss",
+          3.07,
+          "xors=0,st=OK,imp=0"
+        ],
+        [
+          "M1b:CP-Farkas",
+          0.0,
+          "ref=False,cg=0"
+        ],
+        [
+          "M1c:Sparse-ANF",
+          0.0,
+          "OPEN skipped(large)"
+        ],
+        [
+          "M2:MWU-HotCore",
+          120.11,
+          "sat=False"
+        ],
+        [
+          "M2:FiberedSheaf(H2)",
+          2.56,
+          "ref=False (alive)"
+        ],
+        [
+          "M3a:SID-1RSB",
+          1915.37,
+          "sat=True (dec=44,sp=12+WalkSAT)"
+        ]
+      ]
+    },
+    "verify": "Satisfies all 1260/1260 clauses on n=300"
+  }
+]

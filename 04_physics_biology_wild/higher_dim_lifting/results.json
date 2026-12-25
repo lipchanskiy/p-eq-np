@@ -1,0 +1,1252 @@
+{
+  "timestamp": "2026-12-24 17:17:07",
+  "exp1": {
+    "sat": {
+      "d=1 (S0-Disc)": {
+        "Diamond-SAT n=20": {
+          "solved": 12,
+          "total": 12,
+          "rate": 1.0,
+          "mean_e": 0.0,
+          "mean_min_unsat": 0,
+          "e0_hits": 12,
+          "gw_hits": 0
+        },
+        "Diamond-SAT n=30": {
+          "solved": 12,
+          "total": 12,
+          "rate": 1.0,
+          "mean_e": 0.0,
+          "mean_min_unsat": 0,
+          "e0_hits": 12,
+          "gw_hits": 0
+        },
+        "Diamond-SAT n=40": {
+          "solved": 10,
+          "total": 10,
+          "rate": 1.0,
+          "mean_e": 0.0,
+          "mean_min_unsat": 0,
+          "e0_hits": 10,
+          "gw_hits": 0
+        },
+        "Tseitin-SAT (21v)": {
+          "solved": 5,
+          "total": 5,
+          "rate": 1.0,
+          "mean_e": 0.0,
+          "mean_min_unsat": 0,
+          "e0_hits": 5,
+          "gw_hits": 0
+        },
+        "Grotzsch-e (33v)": {
+          "solved": 5,
+          "total": 5,
+          "rate": 1.0,
+          "mean_e": 0.0,
+          "mean_min_unsat": 0,
+          "e0_hits": 5,
+          "gw_hits": 0
+        }
+      },
+      "d=1 (1D-Box)": {
+        "Diamond-SAT n=20": {
+          "solved": 12,
+          "total": 12,
+          "rate": 1.0,
+          "mean_e": 0.4770272346524016,
+          "mean_min_unsat": 0,
+          "e0_hits": 12,
+          "gw_hits": 0
+        },
+        "Diamond-SAT n=30": {
+          "solved": 11,
+          "total": 12,
+          "rate": 0.9166666666666666,
+          "mean_e": 0.23310448641798828,
+          "mean_min_unsat": 0.08333333333333333,
+          "e0_hits": 11,
+          "gw_hits": 0
+        },
+        "Diamond-SAT n=40": {
+          "solved": 8,
+          "total": 10,
+          "rate": 0.8,
+          "mean_e": 0.1813559209743575,
+          "mean_min_unsat": 0.2,
+          "e0_hits": 8,
+          "gw_hits": 0
+        },
+        "Tseitin-SAT (21v)": {
+          "solved": 4,
+          "total": 5,
+          "rate": 0.8,
+          "mean_e": 0.6195175239488151,
+          "mean_min_unsat": 0.4,
+          "e0_hits": 4,
+          "gw_hits": 0
+        },
+        "Grotzsch-e (33v)": {
+          "solved": 5,
+          "total": 5,
+          "rate": 1.0,
+          "mean_e": 0.10450244252372945,
+          "mean_min_unsat": 0,
+          "e0_hits": 5,
+          "gw_hits": 0
+        }
+      },
+      "d=2 (S1-SDP)": {
+        "Diamond-SAT n=20": {
+          "solved": 10,
+          "total": 12,
+          "rate": 0.8333333333333334,
+          "mean_e": 0.046118557681024394,
+          "mean_min_unsat": 0.25,
+          "e0_hits": 6,
+          "gw_hits": 4
+        },
+        "Diamond-SAT n=30": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.08333333333333333,
+          "mean_e": 0.04779755843015093,
+          "mean_min_unsat": 1.9166666666666667,
+          "e0_hits": 0,
+          "gw_hits": 1
+        },
+        "Diamond-SAT n=40": {
+          "solved": 2,
+          "total": 10,
+          "rate": 0.2,
+          "mean_e": 0.042553669696552776,
+          "mean_min_unsat": 2,
+          "e0_hits": 1,
+          "gw_hits": 1
+        },
+        "Tseitin-SAT (21v)": {
+          "solved": 5,
+          "total": 5,
+          "rate": 1.0,
+          "mean_e": 0.17536254013371233,
+          "mean_min_unsat": 0,
+          "e0_hits": 2,
+          "gw_hits": 3
+        },
+        "Grotzsch-e (33v)": {
+          "solved": 5,
+          "total": 5,
+          "rate": 1.0,
+          "mean_e": 0.0692830793239613,
+          "mean_min_unsat": 0,
+          "e0_hits": 0,
+          "gw_hits": 5
+        }
+      },
+      "d=3 (S2-SDP)": {
+        "Diamond-SAT n=20": {
+          "solved": 6,
+          "total": 12,
+          "rate": 0.5,
+          "mean_e": 0.0029473298843829218,
+          "mean_min_unsat": 0.8333333333333334,
+          "e0_hits": 1,
+          "gw_hits": 5
+        },
+        "Diamond-SAT n=30": {
+          "solved": 2,
+          "total": 12,
+          "rate": 0.16666666666666666,
+          "mean_e": 1.1049675209135306e-05,
+          "mean_min_unsat": 1.6666666666666667,
+          "e0_hits": 1,
+          "gw_hits": 1
+        },
+        "Diamond-SAT n=40": {
+          "solved": 1,
+          "total": 10,
+          "rate": 0.1,
+          "mean_e": 1.2128585704179059e-06,
+          "mean_min_unsat": 3.2,
+          "e0_hits": 0,
+          "gw_hits": 1
+        },
+        "Tseitin-SAT (21v)": {
+          "solved": 5,
+          "total": 5,
+          "rate": 1.0,
+          "mean_e": 0.08002385231083692,
+          "mean_min_unsat": 0,
+          "e0_hits": 3,
+          "gw_hits": 2
+        },
+        "Grotzsch-e (33v)": {
+          "solved": 5,
+          "total": 5,
+          "rate": 1.0,
+          "mean_e": 0.017289355020925993,
+          "mean_min_unsat": 0,
+          "e0_hits": 0,
+          "gw_hits": 5
+        }
+      },
+      "d=4 (S3-SDP/H)": {
+        "Diamond-SAT n=20": {
+          "solved": 4,
+          "total": 12,
+          "rate": 0.3333333333333333,
+          "mean_e": 2.1528307201973957e-09,
+          "mean_min_unsat": 0.9166666666666666,
+          "e0_hits": 1,
+          "gw_hits": 3
+        },
+        "Diamond-SAT n=30": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.08333333333333333,
+          "mean_e": 7.42519551557486e-19,
+          "mean_min_unsat": 2.1666666666666665,
+          "e0_hits": 0,
+          "gw_hits": 1
+        },
+        "Diamond-SAT n=40": {
+          "solved": 1,
+          "total": 10,
+          "rate": 0.1,
+          "mean_e": 5.6506394277124323e-11,
+          "mean_min_unsat": 2.8,
+          "e0_hits": 0,
+          "gw_hits": 1
+        },
+        "Tseitin-SAT (21v)": {
+          "solved": 5,
+          "total": 5,
+          "rate": 1.0,
+          "mean_e": 0.02277236641579571,
+          "mean_min_unsat": 0,
+          "e0_hits": 0,
+          "gw_hits": 5
+        },
+        "Grotzsch-e (33v)": {
+          "solved": 5,
+          "total": 5,
+          "rate": 1.0,
+          "mean_e": 0.007736671914051491,
+          "mean_min_unsat": 0,
+          "e0_hits": 0,
+          "gw_hits": 5
+        }
+      },
+      "d=4 (Quat-Div)": {
+        "Diamond-SAT n=20": {
+          "solved": 12,
+          "total": 12,
+          "rate": 1.0,
+          "mean_e": 0.3984576379862091,
+          "mean_min_unsat": 0,
+          "e0_hits": 11,
+          "gw_hits": 1
+        },
+        "Diamond-SAT n=30": {
+          "solved": 10,
+          "total": 12,
+          "rate": 0.8333333333333334,
+          "mean_e": 0.3373474024574457,
+          "mean_min_unsat": 0.16666666666666666,
+          "e0_hits": 9,
+          "gw_hits": 1
+        },
+        "Diamond-SAT n=40": {
+          "solved": 10,
+          "total": 10,
+          "rate": 1.0,
+          "mean_e": 0.3916109243426247,
+          "mean_min_unsat": 0,
+          "e0_hits": 6,
+          "gw_hits": 4
+        },
+        "Tseitin-SAT (21v)": {
+          "solved": 5,
+          "total": 5,
+          "rate": 1.0,
+          "mean_e": 0.597794816790697,
+          "mean_min_unsat": 0,
+          "e0_hits": 5,
+          "gw_hits": 0
+        },
+        "Grotzsch-e (33v)": {
+          "solved": 5,
+          "total": 5,
+          "rate": 1.0,
+          "mean_e": 0.25021418932808887,
+          "mean_min_unsat": 0,
+          "e0_hits": 3,
+          "gw_hits": 2
+        }
+      },
+      "d=4 (Quat-NC)": {
+        "Diamond-SAT n=20": {
+          "solved": 7,
+          "total": 12,
+          "rate": 0.5833333333333334,
+          "mean_e": 0.08975045996998719,
+          "mean_min_unsat": 0.5833333333333334,
+          "e0_hits": 6,
+          "gw_hits": 1
+        },
+        "Diamond-SAT n=30": {
+          "solved": 6,
+          "total": 12,
+          "rate": 0.5,
+          "mean_e": 0.03525505406079823,
+          "mean_min_unsat": 0.6666666666666666,
+          "e0_hits": 6,
+          "gw_hits": 0
+        },
+        "Diamond-SAT n=40": {
+          "solved": 1,
+          "total": 10,
+          "rate": 0.1,
+          "mean_e": 0.049487193971571884,
+          "mean_min_unsat": 2.6,
+          "e0_hits": 1,
+          "gw_hits": 0
+        },
+        "Tseitin-SAT (21v)": {
+          "solved": 2,
+          "total": 5,
+          "rate": 0.4,
+          "mean_e": 1.5446683638929003e-05,
+          "mean_min_unsat": 1.2,
+          "e0_hits": 1,
+          "gw_hits": 1
+        },
+        "Grotzsch-e (33v)": {
+          "solved": 2,
+          "total": 5,
+          "rate": 0.4,
+          "mean_e": 0.0016993242427135082,
+          "mean_min_unsat": 0.8,
+          "e0_hits": 2,
+          "gw_hits": 0
+        }
+      },
+      "d=8 (S7-SDP/O)": {
+        "Diamond-SAT n=20": {
+          "solved": 5,
+          "total": 12,
+          "rate": 0.4166666666666667,
+          "mean_e": 0.0,
+          "mean_min_unsat": 0.9166666666666666,
+          "e0_hits": 0,
+          "gw_hits": 5
+        },
+        "Diamond-SAT n=30": {
+          "solved": 0,
+          "total": 12,
+          "rate": 0.0,
+          "mean_e": 0.0,
+          "mean_min_unsat": 2.1666666666666665,
+          "e0_hits": 0,
+          "gw_hits": 0
+        },
+        "Diamond-SAT n=40": {
+          "solved": 0,
+          "total": 10,
+          "rate": 0.0,
+          "mean_e": 0.0,
+          "mean_min_unsat": 3.9,
+          "e0_hits": 0,
+          "gw_hits": 0
+        },
+        "Tseitin-SAT (21v)": {
+          "solved": 5,
+          "total": 5,
+          "rate": 1.0,
+          "mean_e": 7.356507530922909e-06,
+          "mean_min_unsat": 0,
+          "e0_hits": 0,
+          "gw_hits": 5
+        },
+        "Grotzsch-e (33v)": {
+          "solved": 4,
+          "total": 5,
+          "rate": 0.8,
+          "mean_e": 5.637942896050854e-05,
+          "mean_min_unsat": 0.2,
+          "e0_hits": 0,
+          "gw_hits": 4
+        }
+      }
+    },
+    "unsat": {
+      "d=1 (S0)": {
+        "Diamond-U n=20": {
+          "mean_e": 1.0,
+          "min_e": 1.0,
+          "false_zero_cnt": 0,
+          "total": 8,
+          "mean_bool_align": 1.0
+        },
+        "Diamond-U n=30": {
+          "mean_e": 1.25,
+          "min_e": 1.0,
+          "false_zero_cnt": 0,
+          "total": 8,
+          "mean_bool_align": 1.0
+        },
+        "Diamond-U n=40": {
+          "mean_e": 1.1666666666666667,
+          "min_e": 1.0,
+          "false_zero_cnt": 0,
+          "total": 6,
+          "mean_bool_align": 1.0
+        },
+        "Tseitin-U (21v)": {
+          "mean_e": 1.0,
+          "min_e": 1.0,
+          "false_zero_cnt": 0,
+          "total": 5,
+          "mean_bool_align": 1.0
+        },
+        "Grotzsch M4": {
+          "mean_e": 1.0,
+          "min_e": 1.0,
+          "false_zero_cnt": 0,
+          "total": 3,
+          "mean_bool_align": 1.0
+        }
+      },
+      "d=2 (S1)": {
+        "Diamond-U n=20": {
+          "mean_e": 0.0513340205468183,
+          "min_e": 0.015476418766480062,
+          "false_zero_cnt": 0,
+          "total": 8,
+          "mean_bool_align": 0.38101713766971756
+        },
+        "Diamond-U n=30": {
+          "mean_e": 0.02590661371928361,
+          "min_e": 0.0003280648225765801,
+          "false_zero_cnt": 1,
+          "total": 8,
+          "mean_bool_align": 0.4168267712546587
+        },
+        "Diamond-U n=40": {
+          "mean_e": 0.04057140240575616,
+          "min_e": 0.006834872518483236,
+          "false_zero_cnt": 0,
+          "total": 6,
+          "mean_bool_align": 0.41338400729319286
+        },
+        "Tseitin-U (21v)": {
+          "mean_e": 0.03851571790491589,
+          "min_e": 0.03717822659653044,
+          "false_zero_cnt": 0,
+          "total": 5,
+          "mean_bool_align": 0.5881539316921439
+        },
+        "Grotzsch M4": {
+          "mean_e": 0.028115617030230664,
+          "min_e": 0.02410579609432772,
+          "false_zero_cnt": 0,
+          "total": 3,
+          "mean_bool_align": 0.5829412524743235
+        }
+      },
+      "d=3 (S2)": {
+        "Diamond-U n=20": {
+          "mean_e": 1.6168423449792078e-05,
+          "min_e": 2.4723264670767215e-12,
+          "false_zero_cnt": 8,
+          "total": 8,
+          "mean_bool_align": 0.19245428966194594
+        },
+        "Diamond-U n=30": {
+          "mean_e": 7.147328502455987e-07,
+          "min_e": 0.0,
+          "false_zero_cnt": 8,
+          "total": 8,
+          "mean_bool_align": 0.21707561024972585
+        },
+        "Diamond-U n=40": {
+          "mean_e": 6.892941800570134e-08,
+          "min_e": 6.915321457800427e-11,
+          "false_zero_cnt": 6,
+          "total": 6,
+          "mean_bool_align": 0.20843100528989877
+        },
+        "Tseitin-U (21v)": {
+          "mean_e": 0.0005640298135897813,
+          "min_e": 0.0003124476486022345,
+          "false_zero_cnt": 5,
+          "total": 5,
+          "mean_bool_align": 0.48972542640092964
+        },
+        "Grotzsch M4": {
+          "mean_e": 0.001789068173511022,
+          "min_e": 0.0016109057226023566,
+          "false_zero_cnt": 0,
+          "total": 3,
+          "mean_bool_align": 0.37485853967736943
+        }
+      },
+      "d=4 (S3/H)": {
+        "Diamond-U n=20": {
+          "mean_e": 0.0,
+          "min_e": 0.0,
+          "false_zero_cnt": 8,
+          "total": 8,
+          "mean_bool_align": 0.11657890636088052
+        },
+        "Diamond-U n=30": {
+          "mean_e": 1.3506841904527053e-12,
+          "min_e": 0.0,
+          "false_zero_cnt": 8,
+          "total": 8,
+          "mean_bool_align": 0.13848664394154647
+        },
+        "Diamond-U n=40": {
+          "mean_e": 0.0,
+          "min_e": 0.0,
+          "false_zero_cnt": 6,
+          "total": 6,
+          "mean_bool_align": 0.14030673758831777
+        },
+        "Tseitin-U (21v)": {
+          "mean_e": 4.67277236383933e-08,
+          "min_e": 3.904370422596511e-09,
+          "false_zero_cnt": 5,
+          "total": 5,
+          "mean_bool_align": 0.22202296413474149
+        },
+        "Grotzsch M4": {
+          "mean_e": 4.726345788293384e-05,
+          "min_e": 2.2019811292185488e-05,
+          "false_zero_cnt": 3,
+          "total": 3,
+          "mean_bool_align": 0.2701712638822535
+        }
+      },
+      "d=5 (S4)": {
+        "Diamond-U n=20": {
+          "mean_e": 0.0,
+          "min_e": 0.0,
+          "false_zero_cnt": 8,
+          "total": 8,
+          "mean_bool_align": 0.08333732204333084
+        },
+        "Diamond-U n=30": {
+          "mean_e": 0.0,
+          "min_e": 0.0,
+          "false_zero_cnt": 8,
+          "total": 8,
+          "mean_bool_align": 0.09815240226806873
+        },
+        "Diamond-U n=40": {
+          "mean_e": 0.0,
+          "min_e": 0.0,
+          "false_zero_cnt": 6,
+          "total": 6,
+          "mean_bool_align": 0.09663713645782164
+        },
+        "Tseitin-U (21v)": {
+          "mean_e": 8.763116411058266e-11,
+          "min_e": 7.576915168541135e-11,
+          "false_zero_cnt": 5,
+          "total": 5,
+          "mean_bool_align": 0.1245395128124934
+        },
+        "Grotzsch M4": {
+          "mean_e": 5.751135914379116e-06,
+          "min_e": 4.816433038431968e-06,
+          "false_zero_cnt": 3,
+          "total": 3,
+          "mean_bool_align": 0.2569255986340097
+        }
+      },
+      "d=6 (S5)": {
+        "Diamond-U n=20": {
+          "mean_e": 0.0,
+          "min_e": 0.0,
+          "false_zero_cnt": 8,
+          "total": 8,
+          "mean_bool_align": 0.07464642310794822
+        },
+        "Diamond-U n=30": {
+          "mean_e": 0.0,
+          "min_e": 0.0,
+          "false_zero_cnt": 8,
+          "total": 8,
+          "mean_bool_align": 0.07181659228639997
+        },
+        "Diamond-U n=40": {
+          "mean_e": 0.0,
+          "min_e": 0.0,
+          "false_zero_cnt": 6,
+          "total": 6,
+          "mean_bool_align": 0.09172304800207821
+        },
+        "Tseitin-U (21v)": {
+          "mean_e": 8.770395446621298e-11,
+          "min_e": 8.106198875993676e-11,
+          "false_zero_cnt": 5,
+          "total": 5,
+          "mean_bool_align": 0.11037369989040664
+        },
+        "Grotzsch M4": {
+          "mean_e": 3.011639534911345e-06,
+          "min_e": 2.662685360495692e-06,
+          "false_zero_cnt": 3,
+          "total": 3,
+          "mean_bool_align": 0.1971908573423208
+        }
+      },
+      "d=8 (S7/O)": {
+        "Diamond-U n=20": {
+          "mean_e": 0.0,
+          "min_e": 0.0,
+          "false_zero_cnt": 8,
+          "total": 8,
+          "mean_bool_align": 0.0627210885148587
+        },
+        "Diamond-U n=30": {
+          "mean_e": 0.0,
+          "min_e": 0.0,
+          "false_zero_cnt": 8,
+          "total": 8,
+          "mean_bool_align": 0.048794964456318354
+        },
+        "Diamond-U n=40": {
+          "mean_e": 0.0,
+          "min_e": 0.0,
+          "false_zero_cnt": 6,
+          "total": 6,
+          "mean_bool_align": 0.04518686754878665
+        },
+        "Tseitin-U (21v)": {
+          "mean_e": 8.473557285459367e-11,
+          "min_e": 8.073749810390134e-11,
+          "false_zero_cnt": 5,
+          "total": 5,
+          "mean_bool_align": 0.08160228919850532
+        },
+        "Grotzsch M4": {
+          "mean_e": 2.9389835041022738e-06,
+          "min_e": 2.250981894565453e-06,
+          "false_zero_cnt": 3,
+          "total": 3,
+          "mean_bool_align": 0.19698650618432056
+        }
+      },
+      "d=4 Quat-Div": {
+        "Diamond-U n=20": {
+          "mean_e": 0.4547866917473462,
+          "min_e": 0.3157886475644444,
+          "false_zero_cnt": 0,
+          "total": 8,
+          "mean_bool_align": 0.8351364479679025
+        },
+        "Diamond-U n=30": {
+          "mean_e": 0.5888513237950387,
+          "min_e": 0.31367063496423553,
+          "false_zero_cnt": 0,
+          "total": 8,
+          "mean_bool_align": 0.8596494420887386
+        },
+        "Diamond-U n=40": {
+          "mean_e": 0.6582963052897499,
+          "min_e": 0.3677372423141491,
+          "false_zero_cnt": 0,
+          "total": 6,
+          "mean_bool_align": 0.8949257088505289
+        },
+        "Tseitin-U (21v)": {
+          "mean_e": 0.3436573199852405,
+          "min_e": 0.3284217296776942,
+          "false_zero_cnt": 0,
+          "total": 5,
+          "mean_bool_align": 0.8169991251514293
+        },
+        "Grotzsch M4": {
+          "mean_e": 0.38142503209169204,
+          "min_e": 0.36587771327990537,
+          "false_zero_cnt": 0,
+          "total": 3,
+          "mean_bool_align": 0.9140720906354143
+        }
+      },
+      "d=4 Quat-NC": {
+        "Diamond-U n=20": {
+          "mean_e": 0.057676326934391765,
+          "min_e": 0.032900345313591664,
+          "false_zero_cnt": 0,
+          "total": 8,
+          "mean_bool_align": 0.5066017718078641
+        },
+        "Diamond-U n=30": {
+          "mean_e": 0.057522816712273286,
+          "min_e": 0.020573496878804172,
+          "false_zero_cnt": 0,
+          "total": 8,
+          "mean_bool_align": 0.5249308940579543
+        },
+        "Diamond-U n=40": {
+          "mean_e": 0.059823196506419485,
+          "min_e": 0.013496854588912456,
+          "false_zero_cnt": 0,
+          "total": 6,
+          "mean_bool_align": 0.5599531426127978
+        },
+        "Tseitin-U (21v)": {
+          "mean_e": 1.8463409750999433e-05,
+          "min_e": 2.622652906766065e-06,
+          "false_zero_cnt": 5,
+          "total": 5,
+          "mean_bool_align": 0.3332588376062497
+        },
+        "Grotzsch M4": {
+          "mean_e": 7.58429836067479e-05,
+          "min_e": 4.0112208428690145e-05,
+          "false_zero_cnt": 3,
+          "total": 3,
+          "mean_bool_align": 0.41486449712525214
+        }
+      }
+    },
+    "fork": {
+      "d=4": [
+        {
+          "lambda": 0.0,
+          "sat_solved": 1,
+          "sat_total": 10,
+          "sat_rate": 0.1,
+          "diam_u_ecl": 8.859382709424968e-12,
+          "diam_u_tot": 8.859382709424968e-12,
+          "bool_align": 0.11875233982306324,
+          "grotzsch_ecl": 0.00023465374199030896,
+          "tseitin_ecl": 3.3097001579150984e-07
+        },
+        {
+          "lambda": 0.005,
+          "sat_solved": 1,
+          "sat_total": 10,
+          "sat_rate": 0.1,
+          "diam_u_ecl": 0.0014583112062702484,
+          "diam_u_tot": 0.09692985890397018,
+          "bool_align": 0.3635230153486671,
+          "grotzsch_ecl": 0.014275127586548173,
+          "tseitin_ecl": 0.0006683535164747017
+        },
+        {
+          "lambda": 0.02,
+          "sat_solved": 4,
+          "sat_total": 10,
+          "sat_rate": 0.4,
+          "diam_u_ecl": 0.042958311792555284,
+          "diam_u_tot": 0.25400405927937164,
+          "bool_align": 0.6482570875219728,
+          "grotzsch_ecl": 0.05739812558591307,
+          "tseitin_ecl": 0.008501160223705267
+        },
+        {
+          "lambda": 0.08,
+          "sat_solved": 3,
+          "sat_total": 10,
+          "sat_rate": 0.3,
+          "diam_u_ecl": 0.22147594920462427,
+          "diam_u_tot": 0.6186644890309714,
+          "bool_align": 0.8345047750723553,
+          "grotzsch_ecl": 0.14437978685819494,
+          "tseitin_ecl": 0.12798015772829327
+        },
+        {
+          "lambda": 0.25,
+          "sat_solved": 1,
+          "sat_total": 10,
+          "sat_rate": 0.1,
+          "diam_u_ecl": 0.7505261512156247,
+          "diam_u_tot": 1.5901481035496785,
+          "bool_align": 0.8880504063554595,
+          "grotzsch_ecl": 0.5206297370989396,
+          "tseitin_ecl": 0.28926858253936755
+        },
+        {
+          "lambda": 0.8,
+          "sat_solved": 4,
+          "sat_total": 10,
+          "sat_rate": 0.4,
+          "diam_u_ecl": 2.9588903097820687,
+          "diam_u_tot": 3.871103113105527,
+          "bool_align": 0.9619911331948559,
+          "grotzsch_ecl": 3.9999999999849987,
+          "tseitin_ecl": 0.9999999999959996
+        },
+        {
+          "lambda": 2.5,
+          "sat_solved": 4,
+          "sat_total": 10,
+          "sat_rate": 0.4,
+          "diam_u_ecl": 11.124999999955495,
+          "diam_u_tot": 11.125000000105494,
+          "bool_align": 0.999999999998,
+          "grotzsch_ecl": 7.999999999972998,
+          "tseitin_ecl": 6.9999999999719975
+        }
+      ],
+      "d=8": [
+        {
+          "lambda": 0.0,
+          "sat_solved": 0,
+          "sat_total": 10,
+          "sat_rate": 0.0,
+          "diam_u_ecl": 0.0,
+          "diam_u_tot": 0.0,
+          "bool_align": 0.04914457670150288,
+          "grotzsch_ecl": 4.8165536675031295e-06,
+          "tseitin_ecl": 8.291967272161929e-11
+        },
+        {
+          "lambda": 0.005,
+          "sat_solved": 2,
+          "sat_total": 10,
+          "sat_rate": 0.2,
+          "diam_u_ecl": 0.0012651457958320798,
+          "diam_u_tot": 0.09587257493124877,
+          "bool_align": 0.3692838057638887,
+          "grotzsch_ecl": 0.016154703321105968,
+          "tseitin_ecl": 0.0037227528361401707
+        },
+        {
+          "lambda": 0.02,
+          "sat_solved": 2,
+          "sat_total": 10,
+          "sat_rate": 0.2,
+          "diam_u_ecl": 0.03490400871385097,
+          "diam_u_tot": 0.25432912236828864,
+          "bool_align": 0.6342914772426039,
+          "grotzsch_ecl": 0.05749733837118037,
+          "tseitin_ecl": 0.034050130761777896
+        },
+        {
+          "lambda": 0.08,
+          "sat_solved": 3,
+          "sat_total": 10,
+          "sat_rate": 0.3,
+          "diam_u_ecl": 0.24058455675826362,
+          "diam_u_tot": 0.6239550723287071,
+          "bool_align": 0.8402622851789819,
+          "grotzsch_ecl": 0.1444207033067116,
+          "tseitin_ecl": 0.04166666666648547
+        },
+        {
+          "lambda": 0.25,
+          "sat_solved": 3,
+          "sat_total": 10,
+          "sat_rate": 0.3,
+          "diam_u_ecl": 0.6406653640682142,
+          "diam_u_tot": 1.2889748059801585,
+          "bool_align": 0.9135587410784074,
+          "grotzsch_ecl": 0.26038206086232013,
+          "tseitin_ecl": 0.28591798722271117
+        },
+        {
+          "lambda": 0.8,
+          "sat_solved": 3,
+          "sat_total": 10,
+          "sat_rate": 0.3,
+          "diam_u_ecl": 3.649435169241735,
+          "diam_u_tot": 4.337488563363475,
+          "bool_align": 0.9713311085782608,
+          "grotzsch_ecl": 3.9999999999839986,
+          "tseitin_ecl": 0.9999999999959996
+        },
+        {
+          "lambda": 2.5,
+          "sat_solved": 2,
+          "sat_total": 10,
+          "sat_rate": 0.2,
+          "diam_u_ecl": 11.624999999953495,
+          "diam_u_tot": 11.625000000103494,
+          "bool_align": 0.999999999998,
+          "grotzsch_ecl": 2.999999999987999,
+          "tseitin_ecl": 4.999999999979998
+        }
+      ]
+    },
+    "elapsed_s": 285.0328543509968
+  },
+  "exp2": {
+    "exact_sat_vs_real": {
+      "Diamond-15 SAT": {
+        "r_solved": 10,
+        "c_solved": 9,
+        "total": 12,
+        "r_mean_ecl": 0.09810228422479751,
+        "c_mean_ecl": 0.09884597771747575,
+        "c_mean_ymid": 0.41885954500322636,
+        "c_mean_yend": 0.0001550850465831545
+      },
+      "Diamond-15 UNSAT": {
+        "r_solved": 0,
+        "c_solved": 0,
+        "total": 12,
+        "r_mean_ecl": 0.4152218975555488,
+        "c_mean_ecl": 0.4074881353164982,
+        "c_mean_ymid": 0.4761483937647222,
+        "c_mean_yend": 0.00029070834102551944
+      },
+      "Diamond-25 SAT": {
+        "r_solved": 7,
+        "c_solved": 5,
+        "total": 12,
+        "r_mean_ecl": 0.16888353227281616,
+        "c_mean_ecl": 0.2772701842674538,
+        "c_mean_ymid": 0.572605851117843,
+        "c_mean_yend": 0.0002416434939233496
+      },
+      "Diamond-25 UNSAT": {
+        "r_solved": 0,
+        "c_solved": 0,
+        "total": 12,
+        "r_mean_ecl": 0.5599063197823013,
+        "c_mean_ecl": 0.5700153773707176,
+        "c_mean_ymid": 0.6503592804792574,
+        "c_mean_yend": 0.0021006756424224037
+      },
+      "Diamond-35 SAT": {
+        "r_solved": 7,
+        "c_solved": 6,
+        "total": 12,
+        "r_mean_ecl": 0.20962918266031827,
+        "c_mean_ecl": 0.2825326023338628,
+        "c_mean_ymid": 0.6782184433342604,
+        "c_mean_yend": 0.0009672314102090036
+      },
+      "Diamond-35 UNSAT": {
+        "r_solved": 0,
+        "c_solved": 0,
+        "total": 12,
+        "r_mean_ecl": 0.7844442616301528,
+        "c_mean_ecl": 0.7635321684981986,
+        "c_mean_ymid": 0.6698258288541672,
+        "c_mean_yend": 0.0004854725886999471
+      },
+      "PC3-MUS (10v)": {
+        "r_solved": 0,
+        "c_solved": 0,
+        "total": 1,
+        "r_mean_ecl": 0.21375957919752334,
+        "c_mean_ecl": 0.21376044714122366,
+        "c_mean_ymid": 0.2657620832206539,
+        "c_mean_yend": 4.888078669539102e-05
+      }
+    },
+    "unsat_ghosts": {
+      "PC3-MUS (10v)": {
+        "sum_ecl": 1.5342191895006717e-05,
+        "sum_ynorm": 0.006245414881196994,
+        "re_ecl": 0.00024831367876832584,
+        "re_ynorm": 0.8865002582799442
+      },
+      "Diamond-15 SAT": {
+        "sum_ecl": 1.810692495694715e-05,
+        "sum_ynorm": 0.6758657039579203,
+        "re_ecl": 0.0040745048550463086,
+        "re_ynorm": 0.5108655651711311
+      },
+      "Diamond-15 UNSAT": {
+        "sum_ecl": 1.971278591643693e-05,
+        "sum_ynorm": 0.5813888148164014,
+        "re_ecl": 0.02997164691657093,
+        "re_ynorm": 1.3523575374248598
+      },
+      "Diamond-25 SAT": {
+        "sum_ecl": 2.13873897068059e-05,
+        "sum_ynorm": 1.1143081035185574,
+        "re_ecl": 0.015739391390817162,
+        "re_ynorm": 1.205442941668335
+      },
+      "Diamond-25 UNSAT": {
+        "sum_ecl": 2.6646670734355374e-05,
+        "sum_ynorm": 1.3090434984218626,
+        "re_ecl": 0.033743424574947924,
+        "re_ynorm": 1.4445481819113284
+      },
+      "Diamond-35 SAT": {
+        "sum_ecl": 4.2860631834898684e-05,
+        "sum_ynorm": 1.7145985805053527,
+        "re_ecl": 0.011358654713025513,
+        "re_ynorm": 1.2673622972293959
+      },
+      "Diamond-35 UNSAT": {
+        "sum_ecl": 3.40933140574858e-05,
+        "sum_ynorm": 1.5700972225563095,
+        "re_ecl": 0.034365698579149014,
+        "re_ynorm": 1.7510293649670476
+      }
+    },
+    "anti_mirage_auc": {
+      "n=15": {
+        "n_unsolved_sat": 3,
+        "n_unsolved_unsat": 12,
+        "mode": "unsolved",
+        "auc_sum_y": 0.3055555555555556,
+        "p_sum_y": 0.36731634182908546,
+        "auc_re_y": 0.8333333333333334,
+        "p_re_y": 0.10444777611194403,
+        "auc_mid_y": 0.7222222222222222,
+        "p_mid_y": 0.30684657671164417,
+        "auc_ecl": 0.3888888888888889,
+        "p_ecl": 0.6266866566716641
+      },
+      "n=25": {
+        "n_unsolved_sat": 7,
+        "n_unsolved_unsat": 12,
+        "mode": "unsolved",
+        "auc_sum_y": 0.6904761904761905,
+        "p_sum_y": 0.1934032983508246,
+        "auc_re_y": 0.6309523809523809,
+        "p_re_y": 0.392303848075962,
+        "auc_mid_y": 0.7976190476190477,
+        "p_mid_y": 0.046476761619190406,
+        "auc_ecl": 0.5952380952380952,
+        "p_ecl": 0.5377311344327836
+      },
+      "n=35": {
+        "n_unsolved_sat": 6,
+        "n_unsolved_unsat": 12,
+        "mode": "unsolved",
+        "auc_sum_y": 0.4027777777777778,
+        "p_sum_y": 0.559720139930035,
+        "auc_re_y": 0.8611111111111112,
+        "p_re_y": 0.01649175412293853,
+        "auc_mid_y": 0.4722222222222222,
+        "p_mid_y": 0.8840579710144928,
+        "auc_ecl": 0.7361111111111112,
+        "p_ecl": 0.12843578210894552
+      }
+    },
+    "elapsed_s": 53.41673314200307
+  },
+  "exp3": {
+    "sanity_solved_vs_unsat": {
+      "rho1": {
+        "mean_solved_sat": 0.9908925020171571,
+        "mean_unsat": 1.0459171170335786,
+        "auc": 0.8520408163265306,
+        "p_val": 0.0009995002498750624
+      },
+      "gap": {
+        "mean_solved_sat": 0.044394913818831906,
+        "mean_unsat": 0.01433136445880105,
+        "auc": 0.2729591836734694,
+        "p_val": 0.026486756621689155
+      },
+      "mean_top10": {
+        "mean_solved_sat": 0.8845422290829702,
+        "mean_unsat": 1.004727352181563,
+        "auc": 0.8571428571428571,
+        "p_val": 0.0009995002498750624
+      },
+      "spec_std": {
+        "mean_solved_sat": 0.17782877241660283,
+        "mean_unsat": 0.07842070895912359,
+        "auc": 0.20918367346938777,
+        "p_val": 0.0079960019990005
+      },
+      "pred_err": {
+        "mean_solved_sat": 0.22809869322271786,
+        "mean_unsat": 0.6225909477150944,
+        "auc": 0.8826530612244898,
+        "p_val": 0.0009995002498750624
+      },
+      "eff_rank": {
+        "mean_solved_sat": 2.6687045056617524,
+        "mean_unsat": 5.188805647279217,
+        "auc": 0.8826530612244898,
+        "p_val": 0.0004997501249375312
+      }
+    },
+    "unsolved_ctds": {
+      "n=20": {
+        "n": 20,
+        "D": 80,
+        "n_unsolved_sat": 14,
+        "n_unsat": 14,
+        "linear_1n_pred_err_sat": 1.0697759306134107,
+        "linear_1n_pred_err_unsat": 0.7694024918331813,
+        "features": {
+          "rho1": {
+            "mean_unsolved_sat": 1.0236456846357627,
+            "mean_unsat": 1.0459171170335786,
+            "auc": 0.6887755102040817,
+            "p_val": 0.08895552223888056
+          },
+          "gap": {
+            "mean_unsolved_sat": 0.0002273325246764538,
+            "mean_unsat": 0.01433136445880105,
+            "auc": 0.5510204081632653,
+            "p_val": 0.39730134932533734
+          },
+          "mean_top10": {
+            "mean_unsolved_sat": 1.003931317431858,
+            "mean_unsat": 1.004727352181563,
+            "auc": 0.5102040816326531,
+            "p_val": 0.9425287356321839
+          },
+          "spec_std": {
+            "mean_unsolved_sat": 0.05696526086181215,
+            "mean_unsat": 0.07842070895912359,
+            "auc": 0.673469387755102,
+            "p_val": 0.11544227886056972
+          },
+          "pred_err": {
+            "mean_unsolved_sat": 0.6372905559639879,
+            "mean_unsat": 0.6225909477150944,
+            "auc": 0.4846938775510204,
+            "p_val": 0.9095452273863068
+          },
+          "eff_rank": {
+            "mean_unsolved_sat": 4.511001685558179,
+            "mean_unsat": 5.188805647279217,
+            "auc": 0.6989795918367347,
+            "p_val": 0.0814592703648176
+          }
+        }
+      },
+      "n=30": {
+        "n": 30,
+        "D": 120,
+        "n_unsolved_sat": 14,
+        "n_unsat": 14,
+        "linear_1n_pred_err_sat": 0.6292783475757483,
+        "linear_1n_pred_err_unsat": 0.6558815605482474,
+        "features": {
+          "rho1": {
+            "mean_unsolved_sat": 1.0305211509620114,
+            "mean_unsat": 1.025112348889148,
+            "auc": 0.49489795918367346,
+            "p_val": 0.9780109945027486
+          },
+          "gap": {
+            "mean_unsolved_sat": 0.0012391953282887558,
+            "mean_unsat": 0.005328506220622674,
+            "auc": 0.5357142857142857,
+            "p_val": 0.7371314342828585
+          },
+          "mean_top10": {
+            "mean_unsolved_sat": 1.0007237116007606,
+            "mean_unsat": 0.9976156513855496,
+            "auc": 0.4897959183673469,
+            "p_val": 0.9480259870064968
+          },
+          "spec_std": {
+            "mean_unsolved_sat": 0.07477957547154758,
+            "mean_unsat": 0.07911249314209187,
+            "auc": 0.5306122448979592,
+            "p_val": 0.8015992003998001
+          },
+          "pred_err": {
+            "mean_unsolved_sat": 0.5813551494007841,
+            "mean_unsat": 0.6802664444259036,
+            "auc": 0.673469387755102,
+            "p_val": 0.13393303348325838
+          },
+          "eff_rank": {
+            "mean_unsolved_sat": 4.359708920930228,
+            "mean_unsat": 4.677495549501246,
+            "auc": 0.6071428571428571,
+            "p_val": 0.34132933533233384
+          }
+        }
+      },
+      "n=40": {
+        "n": 40,
+        "D": 160,
+        "n_unsolved_sat": 14,
+        "n_unsat": 14,
+        "linear_1n_pred_err_sat": 0.5002102761713927,
+        "linear_1n_pred_err_unsat": 0.47607518116200315,
+        "features": {
+          "rho1": {
+            "mean_unsolved_sat": 1.0241530277336857,
+            "mean_unsat": 1.0267739385699806,
+            "auc": 0.5459183673469388,
+            "p_val": 0.6741629185407296
+          },
+          "gap": {
+            "mean_unsolved_sat": 0.000628777216876375,
+            "mean_unsat": 0.0045499702774318375,
+            "auc": 0.5025510204081632,
+            "p_val": 1.0
+          },
+          "mean_top10": {
+            "mean_unsolved_sat": 1.000558651338132,
+            "mean_unsat": 1.0025220325964976,
+            "auc": 0.5306122448979592,
+            "p_val": 0.8120939530234883
+          },
+          "spec_std": {
+            "mean_unsolved_sat": 0.080849883933459,
+            "mean_unsat": 0.06277282767639017,
+            "auc": 0.3877551020408163,
+            "p_val": 0.34132933533233384
+          },
+          "pred_err": {
+            "mean_unsolved_sat": 0.5743066716126007,
+            "mean_unsat": 0.5970638008999735,
+            "auc": 0.5969387755102041,
+            "p_val": 0.4217891054472764
+          },
+          "eff_rank": {
+            "mean_unsolved_sat": 4.161025841330982,
+            "mean_unsat": 4.7449508104461735,
+            "auc": 0.7346938775510204,
+            "p_val": 0.029985007496251874
+          }
+        }
+      }
+    },
+    "unsolved_m04_n30": {
+      "rho1": {
+        "mean_unsolved_sat": 0.9510969123670908,
+        "mean_unsat": 0.955104580713066,
+        "auc": 0.5763888888888888,
+        "p_val": 0.5402298850574713
+      },
+      "gap": {
+        "mean_unsolved_sat": 0.0027361112739105096,
+        "mean_unsat": 0.0,
+        "auc": 0.4166666666666667,
+        "p_val": 0.4862568715642179
+      },
+      "mean_top10": {
+        "mean_unsolved_sat": 0.8883136878402758,
+        "mean_unsat": 0.903567621701699,
+        "auc": 0.7708333333333334,
+        "p_val": 0.02448775612193903
+      },
+      "spec_std": {
+        "mean_unsolved_sat": 0.2075447435461042,
+        "mean_unsat": 0.21480872875369486,
+        "auc": 0.5625,
+        "p_val": 0.6251874062968515
+      },
+      "pred_err": {
+        "mean_unsolved_sat": 0.9606450887329975,
+        "mean_unsat": 0.9276139680545568,
+        "auc": 0.20833333333333334,
+        "p_val": 0.014992503748125937
+      },
+      "eff_rank": {
+        "mean_unsolved_sat": 20.62454801589454,
+        "mean_unsat": 20.981615793824094,
+        "auc": 0.5694444444444444,
+        "p_val": 0.5807096451774113
+      }
+    },
+    "elapsed_s": 116.7751540679892
+  },
+  "total_elapsed_s": 470.16208342699974
+}

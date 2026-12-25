@@ -1,0 +1,875 @@
+{
+  "cure1_temperley_lieb": {
+    "catalans": [
+      1,
+      2,
+      5,
+      14,
+      42,
+      132
+    ],
+    "f2_ranks": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "ranks_table": {
+      "delta=0 (H_m, k=2)": [
+        1,
+        2,
+        5,
+        14,
+        42,
+        132
+      ],
+      "delta=1 (FKT, k=3)": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "delta=-1 (Alt, -k=3)": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "delta=sqrt(2) (Ising, k=4)": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "delta=phi (Fib, k=5)": [
+        1,
+        2,
+        5,
+        13,
+        34,
+        89
+      ],
+      "delta=sqrt(3) (Potts3, k=6)": [
+        1,
+        2,
+        5,
+        14,
+        41,
+        122
+      ],
+      "delta=2cos(pi/7) (k=7)": [
+        1,
+        2,
+        5,
+        14,
+        42,
+        131
+      ],
+      "delta=2cos(pi/8) (k=8)": [
+        1,
+        2,
+        5,
+        14,
+        42,
+        132
+      ],
+      "delta=2 (Potts4, k=inf)": [
+        1,
+        2,
+        5,
+        14,
+        42,
+        132
+      ],
+      "delta=3 (Generic)": [
+        1,
+        2,
+        5,
+        14,
+        42,
+        132
+      ]
+    },
+    "cheb_factorization": {
+      "1": {
+        "const": "1",
+        "factors": [],
+        "det_H_m": "1"
+      },
+      "2": {
+        "const": "1",
+        "factors": [
+          "(delta-1)^1",
+          "(delta+1)^1"
+        ],
+        "det_H_m": "-1"
+      },
+      "3": {
+        "const": "1",
+        "factors": [
+          "(delta-1)^4",
+          "(delta+1)^4",
+          "(delta^2-2)^1"
+        ],
+        "det_H_m": "-2"
+      },
+      "4": {
+        "const": "1",
+        "factors": [
+          "(delta-1)^13",
+          "(delta+1)^13",
+          "(delta^2-2)^6",
+          "(delta^2-delta-1)^1",
+          "(delta^2+delta-1)^1"
+        ],
+        "det_H_m": "-64"
+      }
+    },
+    "planar_evals": {
+      "Tutte-46 (NonHam)": {
+        "deg": 4,
+        "Z_0": 0,
+        "Z_p1": 960,
+        "Z_m1": 0,
+        "Z_sqrt2": 2152.0571,
+        "Z_phi": 3002.6377
+      },
+      "Tutte-Twisted-46 (Ham)": {
+        "deg": 4,
+        "Z_0": 32,
+        "Z_p1": 960,
+        "Z_m1": -6,
+        "Z_sqrt2": 2149.513,
+        "Z_phi": 3008.3114
+      },
+      "Grinberg-46 (NonHam)": {
+        "deg": 4,
+        "Z_0": 0,
+        "Z_p1": 1140,
+        "Z_m1": -1008,
+        "Z_sqrt2": 1951.3649,
+        "Z_phi": 2470.0541
+      },
+      "Holton-McKay-38 (NonHam)": {
+        "deg": 3,
+        "Z_0": 0,
+        "Z_p1": 413,
+        "Z_m1": 5,
+        "Z_sqrt2": 853.5778,
+        "Z_phi": 1149.5236
+      },
+      "HM-Twisted-38 (Ham)": {
+        "deg": 3,
+        "Z_0": 12,
+        "Z_p1": 395,
+        "Z_m1": 27,
+        "Z_sqrt2": 814.4651,
+        "Z_phi": 1097.7465
+      },
+      "Dodecahedron-20 (Ham)": {
+        "deg": 3,
+        "Z_0": 30,
+        "Z_p1": 36,
+        "Z_m1": 24,
+        "Z_sqrt2": 46.9706,
+        "Z_phi": 55.4164
+      }
+    },
+    "quad_verified_count": 37,
+    "time_s": 0.722
+  },
+  "cure2_zh_calculus": {
+    "benchmarks": [
+      {
+        "name": "Tseitin(K4) UNSAT",
+        "status": "UNSAT",
+        "before": {
+          "z_spiders": 6,
+          "hboxes": 16,
+          "parities": 0,
+          "wires": 48,
+          "tw": 4
+        },
+        "after": {
+          "z_spiders": 0,
+          "hboxes": 0,
+          "parities": 0,
+          "wires": 0,
+          "tw": 0
+        },
+        "verified": "OK (0)",
+        "rules": {
+          "ZH_extract_XOR3": 4,
+          "ZX_clifford_pivot": 2
+        }
+      },
+      {
+        "name": "Tseitin(K4) SAT",
+        "status": "SAT",
+        "before": {
+          "z_spiders": 6,
+          "hboxes": 16,
+          "parities": 0,
+          "wires": 48,
+          "tw": 4
+        },
+        "after": {
+          "z_spiders": 0,
+          "hboxes": 0,
+          "parities": 0,
+          "wires": 0,
+          "tw": 0
+        },
+        "verified": "OK (8)",
+        "rules": {
+          "ZH_extract_XOR3": 4,
+          "ZX_clifford_pivot": 3,
+          "BA_deg0": 3
+        }
+      },
+      {
+        "name": "Tseitin(K3,3) UNSAT",
+        "status": "UNSAT",
+        "before": {
+          "z_spiders": 9,
+          "hboxes": 24,
+          "parities": 0,
+          "wires": 72,
+          "tw": 5
+        },
+        "after": {
+          "z_spiders": 0,
+          "hboxes": 0,
+          "parities": 0,
+          "wires": 0,
+          "tw": 0
+        },
+        "verified": "OK (0)",
+        "rules": {
+          "ZH_extract_XOR3": 6,
+          "ZX_clifford_pivot": 4
+        }
+      },
+      {
+        "name": "Tseitin(K3,3) SAT",
+        "status": "SAT",
+        "before": {
+          "z_spiders": 9,
+          "hboxes": 24,
+          "parities": 0,
+          "wires": 72,
+          "tw": 5
+        },
+        "after": {
+          "z_spiders": 0,
+          "hboxes": 0,
+          "parities": 0,
+          "wires": 0,
+          "tw": 0
+        },
+        "verified": "OK (16)",
+        "rules": {
+          "ZH_extract_XOR3": 6,
+          "ZX_clifford_pivot": 5,
+          "BA_deg0": 4
+        }
+      },
+      {
+        "name": "Tseitin(10) UNSAT",
+        "status": "UNSAT",
+        "before": {
+          "z_spiders": 15,
+          "hboxes": 40,
+          "parities": 0,
+          "wires": 120,
+          "tw": 5
+        },
+        "after": {
+          "z_spiders": 0,
+          "hboxes": 0,
+          "parities": 0,
+          "wires": 0,
+          "tw": 0
+        },
+        "verified": "OK (0)",
+        "rules": {
+          "ZH_extract_XOR3": 10,
+          "ZX_clifford_pivot": 8,
+          "BA_deg0": 2
+        }
+      },
+      {
+        "name": "Tseitin(10) SAT",
+        "status": "SAT",
+        "before": {
+          "z_spiders": 15,
+          "hboxes": 40,
+          "parities": 0,
+          "wires": 120,
+          "tw": 5
+        },
+        "after": {
+          "z_spiders": 0,
+          "hboxes": 0,
+          "parities": 0,
+          "wires": 0,
+          "tw": 0
+        },
+        "verified": "OK (64)",
+        "rules": {
+          "ZH_extract_XOR3": 10,
+          "ZX_clifford_pivot": 9,
+          "BA_deg0": 6
+        }
+      },
+      {
+        "name": "Tseitin(16) UNSAT",
+        "status": "UNSAT",
+        "before": {
+          "z_spiders": 24,
+          "hboxes": 64,
+          "parities": 0,
+          "wires": 192,
+          "tw": 5
+        },
+        "after": {
+          "z_spiders": 0,
+          "hboxes": 0,
+          "parities": 0,
+          "wires": 0,
+          "tw": 0
+        },
+        "verified": "EXACT(0)",
+        "rules": {
+          "ZH_extract_XOR3": 16,
+          "ZX_clifford_pivot": 14,
+          "BA_deg0": 5
+        }
+      },
+      {
+        "name": "Rand-3SAT(16, a=1.5)",
+        "status": "SAT",
+        "before": {
+          "z_spiders": 16,
+          "hboxes": 24,
+          "parities": 0,
+          "wires": 72,
+          "tw": 7
+        },
+        "after": {
+          "z_spiders": 15,
+          "hboxes": 24,
+          "parities": 0,
+          "wires": 71,
+          "tw": 7
+        },
+        "verified": "OK (2493)",
+        "rules": {
+          "BA_deg1": 1
+        }
+      },
+      {
+        "name": "K4 3-COL UNSAT",
+        "status": "UNSAT",
+        "before": {
+          "z_spiders": 12,
+          "hboxes": 34,
+          "parities": 0,
+          "wires": 72,
+          "tw": 7
+        },
+        "after": {
+          "z_spiders": 12,
+          "hboxes": 34,
+          "parities": 0,
+          "wires": 72,
+          "tw": 7
+        },
+        "verified": "OK (0)",
+        "rules": {}
+      },
+      {
+        "name": "Grotzsch M4 UNSAT",
+        "status": "UNSAT",
+        "before": {
+          "z_spiders": 33,
+          "hboxes": 104,
+          "parities": 0,
+          "wires": 219,
+          "tw": 14
+        },
+        "after": {
+          "z_spiders": 33,
+          "hboxes": 104,
+          "parities": 0,
+          "wires": 219,
+          "tw": 14
+        },
+        "verified": "n>16",
+        "rules": {}
+      },
+      {
+        "name": "Grotzsch - e SAT",
+        "status": "SAT",
+        "before": {
+          "z_spiders": 33,
+          "hboxes": 101,
+          "parities": 0,
+          "wires": 213,
+          "tw": 13
+        },
+        "after": {
+          "z_spiders": 33,
+          "hboxes": 101,
+          "parities": 0,
+          "wires": 213,
+          "tw": 13
+        },
+        "verified": "n>16",
+        "rules": {}
+      },
+      {
+        "name": "PC3-MUS (10,19)",
+        "status": "UNSAT",
+        "before": {
+          "z_spiders": 10,
+          "hboxes": 19,
+          "parities": 0,
+          "wires": 57,
+          "tw": 7
+        },
+        "after": {
+          "z_spiders": 10,
+          "hboxes": 19,
+          "parities": 0,
+          "wires": 57,
+          "tw": 7
+        },
+        "verified": "OK (0)",
+        "rules": {}
+      },
+      {
+        "name": "Diamond(8) SAT",
+        "status": "SAT",
+        "before": {
+          "z_spiders": 8,
+          "hboxes": 32,
+          "parities": 0,
+          "wires": 96,
+          "tw": 7
+        },
+        "after": {
+          "z_spiders": 8,
+          "hboxes": 28,
+          "parities": 0,
+          "wires": 81,
+          "tw": 6
+        },
+        "verified": "OK (2)",
+        "rules": {
+          "O_ortho": 3,
+          "H0_subsume": 1
+        }
+      },
+      {
+        "name": "Diamond(8) UNSAT",
+        "status": "UNSAT",
+        "before": {
+          "z_spiders": 8,
+          "hboxes": 32,
+          "parities": 0,
+          "wires": 96,
+          "tw": 7
+        },
+        "after": {
+          "z_spiders": 8,
+          "hboxes": 30,
+          "parities": 0,
+          "wires": 88,
+          "tw": 7
+        },
+        "verified": "OK (0)",
+        "rules": {
+          "O_ortho": 2
+        }
+      },
+      {
+        "name": "Diamond(12) SAT",
+        "status": "SAT",
+        "before": {
+          "z_spiders": 12,
+          "hboxes": 48,
+          "parities": 0,
+          "wires": 144,
+          "tw": 9
+        },
+        "after": {
+          "z_spiders": 12,
+          "hboxes": 48,
+          "parities": 0,
+          "wires": 144,
+          "tw": 9
+        },
+        "verified": "OK (3)",
+        "rules": {}
+      },
+      {
+        "name": "Diamond(12) UNSAT",
+        "status": "UNSAT",
+        "before": {
+          "z_spiders": 12,
+          "hboxes": 48,
+          "parities": 0,
+          "wires": 144,
+          "tw": 10
+        },
+        "after": {
+          "z_spiders": 12,
+          "hboxes": 46,
+          "parities": 0,
+          "wires": 136,
+          "tw": 10
+        },
+        "verified": "OK (0)",
+        "rules": {
+          "O_ortho": 2
+        }
+      },
+      {
+        "name": "Diamond(16) UNSAT",
+        "status": "UNSAT",
+        "before": {
+          "z_spiders": 16,
+          "hboxes": 64,
+          "parities": 0,
+          "wires": 192,
+          "tw": 12
+        },
+        "after": {
+          "z_spiders": 16,
+          "hboxes": 63,
+          "parities": 0,
+          "wires": 188,
+          "tw": 12
+        },
+        "verified": "OK (0)",
+        "rules": {
+          "O_ortho": 1
+        }
+      },
+      {
+        "name": "Diamond(16) SAT",
+        "status": "SAT",
+        "before": {
+          "z_spiders": 16,
+          "hboxes": 64,
+          "parities": 0,
+          "wires": 192,
+          "tw": 13
+        },
+        "after": {
+          "z_spiders": 16,
+          "hboxes": 64,
+          "parities": 0,
+          "wires": 192,
+          "tw": 13
+        },
+        "verified": "OK (1)",
+        "rules": {}
+      },
+      {
+        "name": "Diamond(20) UNSAT",
+        "status": "UNSAT",
+        "before": {
+          "z_spiders": 20,
+          "hboxes": 80,
+          "parities": 0,
+          "wires": 240,
+          "tw": 16
+        },
+        "after": {
+          "z_spiders": 20,
+          "hboxes": 79,
+          "parities": 0,
+          "wires": 236,
+          "tw": 16
+        },
+        "verified": "n>16",
+        "rules": {
+          "O_ortho": 1
+        }
+      },
+      {
+        "name": "Diamond(20) SAT",
+        "status": "SAT",
+        "before": {
+          "z_spiders": 20,
+          "hboxes": 80,
+          "parities": 0,
+          "wires": 240,
+          "tw": 15
+        },
+        "after": {
+          "z_spiders": 20,
+          "hboxes": 79,
+          "parities": 0,
+          "wires": 236,
+          "tw": 14
+        },
+        "verified": "n>16",
+        "rules": {
+          "O_ortho": 1
+        }
+      }
+    ],
+    "verified_exact": 16,
+    "time_s": 3.487
+  },
+  "cure3a_veronese": {
+    "rows": [
+      {
+        "name": "Tiny-3CNF (3,8)",
+        "mode": "Veronese-Pure",
+        "expected": "UNSAT",
+        "n": 3,
+        "N": 6,
+        "m_ineq": 41,
+        "lp_status": "FEASIBLE",
+        "ghost_slack": 0.25,
+        "w_min": 0.5,
+        "best_interval": "[0.250,0.750]",
+        "best_type": "LLL_quad",
+        "cert": "Slab[1/4,3/4]",
+        "time_ms": 22.9
+      },
+      {
+        "name": "Tiny-3CNF (3,8)",
+        "mode": "Veronese+Tri",
+        "expected": "UNSAT",
+        "n": 3,
+        "N": 6,
+        "m_ineq": 45,
+        "lp_status": "FEASIBLE",
+        "ghost_slack": 0.25,
+        "w_min": 0.5,
+        "best_interval": "[0.250,0.750]",
+        "best_type": "LLL_quad",
+        "cert": "Slab[1/4,3/4]",
+        "time_ms": 25.0
+      },
+      {
+        "name": "Tseitin(K4) UNSAT",
+        "mode": "Veronese-Pure",
+        "expected": "UNSAT",
+        "n": 6,
+        "N": 21,
+        "m_ineq": 109,
+        "lp_status": "FEASIBLE",
+        "ghost_slack": 0.25,
+        "w_min": 1.0,
+        "best_interval": "[0.000,1.000]",
+        "best_type": "y_ij",
+        "cert": "NONE",
+        "time_ms": 533.7
+      },
+      {
+        "name": "Tseitin(K4) UNSAT",
+        "mode": "Veronese+Tri",
+        "expected": "UNSAT",
+        "n": 6,
+        "N": 21,
+        "m_ineq": 125,
+        "lp_status": "FEASIBLE",
+        "ghost_slack": 0.25,
+        "w_min": 1.0,
+        "best_interval": "[0.000,1.000]",
+        "best_type": "y_ij",
+        "cert": "NONE",
+        "time_ms": 689.2
+      },
+      {
+        "name": "Tseitin(K4) SAT",
+        "mode": "Veronese-Pure",
+        "expected": "SAT",
+        "n": 6,
+        "N": 21,
+        "m_ineq": 109,
+        "lp_status": "FEASIBLE",
+        "ghost_slack": 0.25,
+        "w_min": 1.0,
+        "best_interval": "[0.000,1.000]",
+        "best_type": "y_ij",
+        "cert": "NONE",
+        "time_ms": 583.2
+      },
+      {
+        "name": "Tseitin(K4) SAT",
+        "mode": "Veronese+Tri",
+        "expected": "SAT",
+        "n": 6,
+        "N": 21,
+        "m_ineq": 125,
+        "lp_status": "FEASIBLE",
+        "ghost_slack": 0.25,
+        "w_min": 1.0,
+        "best_interval": "[0.000,1.000]",
+        "best_type": "y_ij",
+        "cert": "NONE",
+        "time_ms": 725.0
+      },
+      {
+        "name": "Diamond(8) UNSAT",
+        "mode": "Veronese-Pure",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 36,
+        "m_ineq": 212,
+        "lp_status": "FEASIBLE",
+        "ghost_slack": 0.25,
+        "w_min": 0.5,
+        "best_interval": "[0.000,0.500]",
+        "best_type": "LLL_quad",
+        "cert": "NONE",
+        "time_ms": 6197.8
+      },
+      {
+        "name": "Diamond(8) UNSAT",
+        "mode": "Veronese+Tri",
+        "expected": "UNSAT",
+        "n": 8,
+        "N": 36,
+        "m_ineq": 328,
+        "lp_status": "FEASIBLE",
+        "ghost_slack": 0.25,
+        "w_min": 0.8661,
+        "best_interval": "[0.062,0.929]",
+        "best_type": "LLL_quad",
+        "cert": "Slab[1/16,13/14]",
+        "time_ms": 9079.3
+      },
+      {
+        "name": "Diamond(8) SAT",
+        "mode": "Veronese-Pure",
+        "expected": "SAT",
+        "n": 8,
+        "N": 36,
+        "m_ineq": 212,
+        "lp_status": "FEASIBLE",
+        "ghost_slack": 0.25,
+        "w_min": 0.5,
+        "best_interval": "[0.500,1.000]",
+        "best_type": "LLL_quad",
+        "cert": "NONE",
+        "time_ms": 6515.6
+      },
+      {
+        "name": "Diamond(8) SAT",
+        "mode": "Veronese+Tri",
+        "expected": "SAT",
+        "n": 8,
+        "N": 36,
+        "m_ineq": 304,
+        "lp_status": "FEASIBLE",
+        "ghost_slack": 0.25,
+        "w_min": 0.5,
+        "best_interval": "[0.500,1.000]",
+        "best_type": "LLL_quad",
+        "cert": "NONE",
+        "time_ms": 14223.3
+      },
+      {
+        "name": "PC3-MUS (10,19)",
+        "mode": "Veronese-Pure",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 211,
+        "lp_status": "FEASIBLE",
+        "ghost_slack": 0.25,
+        "w_min": 0.75,
+        "best_interval": "[0.000,0.750]",
+        "best_type": "y_ij",
+        "cert": "NONE",
+        "time_ms": 944.4
+      },
+      {
+        "name": "PC3-MUS (10,19)",
+        "mode": "Veronese+Tri",
+        "expected": "UNSAT",
+        "n": 10,
+        "N": 55,
+        "m_ineq": 283,
+        "lp_status": "FEASIBLE",
+        "ghost_slack": 0.25,
+        "w_min": 0.75,
+        "best_interval": "[0.000,0.750]",
+        "best_type": "y_ij",
+        "cert": "NONE",
+        "time_ms": 2237.6
+      }
+    ],
+    "time_s": 41.844
+  },
+  "cure3b_3dm_supervertex": {
+    "counterexample_9v": {
+      "z2_no": false,
+      "z2_yes": true
+    },
+    "flower_interface_ranks": [
+      {
+        "name": "T4 (n=2, D=2)",
+        "n": 2,
+        "edges": 4,
+        "allowed_1exits": 4,
+        "total_1exits": 8,
+        "rank_Q_X_YZ": 2,
+        "rank_F2_X_YZ": 2
+      },
+      {
+        "name": "Flower n=3, D=3",
+        "n": 3,
+        "edges": 7,
+        "allowed_1exits": 7,
+        "total_1exits": 27,
+        "rank_Q_X_YZ": 3,
+        "rank_F2_X_YZ": 3
+      },
+      {
+        "name": "Flower n=3, D=4",
+        "n": 3,
+        "edges": 7,
+        "allowed_1exits": 6,
+        "total_1exits": 27,
+        "rank_Q_X_YZ": 3,
+        "rank_F2_X_YZ": 3
+      },
+      {
+        "name": "Mobius n=4, D=2",
+        "n": 4,
+        "edges": 8,
+        "allowed_1exits": 8,
+        "total_1exits": 64,
+        "rank_Q_X_YZ": 4,
+        "rank_F2_X_YZ": 4
+      },
+      {
+        "name": "Prime n=5, D=11",
+        "n": 5,
+        "edges": 13,
+        "allowed_1exits": 8,
+        "total_1exits": 125,
+        "rank_Q_X_YZ": 4,
+        "rank_F2_X_YZ": 4
+      }
+    ]
+  },
+  "total_time_s": 46.06
+}

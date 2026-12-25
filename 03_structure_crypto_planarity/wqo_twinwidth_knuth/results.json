@@ -1,0 +1,1096 @@
+{
+  "track": 39,
+  "name": "wqo_twinwidth_knuth",
+  "hypothesis": "G15",
+  "total_time_s": 181.7,
+  "experiment_1": {
+    "critical_catalog": [
+      {
+        "name": "W_5",
+        "V": 6,
+        "E": 10,
+        "triangle_free": false,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "W_7",
+        "V": 8,
+        "E": 14,
+        "triangle_free": false,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "W_9",
+        "V": 10,
+        "E": 18,
+        "triangle_free": false,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "W_11",
+        "V": 12,
+        "E": 22,
+        "triangle_free": false,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "W_13",
+        "V": 14,
+        "E": 26,
+        "triangle_free": false,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "W_15",
+        "V": 16,
+        "E": 30,
+        "triangle_free": false,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "H_1(K4)",
+        "V": 4,
+        "E": 6,
+        "triangle_free": false,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "H_2(Moser)",
+        "V": 7,
+        "E": 11,
+        "triangle_free": false,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "H_3",
+        "V": 10,
+        "E": 16,
+        "triangle_free": false,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "H_4",
+        "V": 13,
+        "E": 21,
+        "triangle_free": false,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "H_5",
+        "V": 16,
+        "E": 26,
+        "triangle_free": false,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "H_6",
+        "V": 19,
+        "E": 31,
+        "triangle_free": false,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "Grotzsch_M4",
+        "V": 11,
+        "E": 20,
+        "triangle_free": true,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "M(C7)*_crit",
+        "V": 15,
+        "E": 28,
+        "triangle_free": true,
+        "not_3col": true,
+        "v_4crit": true,
+        "e_4crit": true,
+        "k4_minor": true
+      },
+      {
+        "name": "Mycielski_M5",
+        "V": 23,
+        "E": 71,
+        "triangle_free": true,
+        "not_3col": true,
+        "v_4crit": false,
+        "e_4crit": false,
+        "k4_minor": true
+      }
+    ],
+    "antichain_8_induced_hits": 0,
+    "antichain_8_subgraph_hits": 0,
+    "antichain_8_hom_hits": 14,
+    "antichain_8_hom_pairs": [
+      [
+        "W_7",
+        "W_5"
+      ],
+      [
+        "W_9",
+        "W_5"
+      ],
+      [
+        "W_9",
+        "W_7"
+      ],
+      [
+        "W_11",
+        "W_5"
+      ],
+      [
+        "W_11",
+        "W_7"
+      ],
+      [
+        "W_11",
+        "W_9"
+      ],
+      [
+        "H_2(Moser)",
+        "W_5"
+      ],
+      [
+        "H_3",
+        "W_5"
+      ],
+      [
+        "H_3",
+        "W_7"
+      ],
+      [
+        "H_3",
+        "H_2(Moser)"
+      ],
+      [
+        "Grotzsch_M4",
+        "W_5"
+      ],
+      [
+        "M(C7)*_crit",
+        "W_5"
+      ],
+      [
+        "M(C7)*_crit",
+        "W_7"
+      ],
+      [
+        "M(C7)*_crit",
+        "Grotzsch_M4"
+      ]
+    ],
+    "odd_cycles_induced_hits": 0,
+    "breakers": [
+      {
+        "operation": "Vertex-Minor (1 local comp)",
+        "op": "local_comp",
+        "min_V": 4,
+        "min_E": 3,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "chi_before": 2,
+        "chi_after": 4,
+        "step": "G*0"
+      },
+      {
+        "operation": "Pivot-Minor  (1 edge pivot)",
+        "op": "pivot",
+        "min_V": 5,
+        "min_E": 6,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "chi_before": 3,
+        "chi_after": 4,
+        "step": "G^(0,1)"
+      },
+      {
+        "operation": "Graph Minor  (1 edge contr)",
+        "op": "contract",
+        "min_V": 5,
+        "min_E": 7,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "chi_before": 3,
+        "chi_after": 4,
+        "step": "G/(2,4)"
+      },
+      {
+        "operation": "Immersion    (1 edge lift)",
+        "op": "lift",
+        "min_V": 5,
+        "min_E": 7,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "chi_before": 3,
+        "chi_after": 4,
+        "step": "lift(2-4-3)"
+      },
+      {
+        "operation": "Topol. Minor (1 deg-2 smth)",
+        "op": "smooth",
+        "min_V": 5,
+        "min_E": 7,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "chi_before": 3,
+        "chi_after": 4,
+        "step": "smooth(v=4)"
+      }
+    ],
+    "sat_breaker": {
+      "n": 3,
+      "m": 4,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ],
+      "sat_before": true,
+      "sat_after": false
+    }
+  },
+  "experiment_2": {
+    "Positive Controls (Exact Low tww)": [
+      {
+        "name": "Cograph(20)",
+        "V": 20,
+        "E": 141,
+        "lb1": 0,
+        "tww_ub": 0,
+        "exact": true,
+        "time_s": 0.004,
+        "note": "P4-free: exact tww=0"
+      },
+      {
+        "name": "BinaryTree(31)",
+        "V": 31,
+        "E": 30,
+        "lb1": 0,
+        "tww_ub": 2,
+        "exact": false,
+        "time_s": 0.075,
+        "note": "Tree: tww<=2"
+      },
+      {
+        "name": "Cycle C_12",
+        "V": 12,
+        "E": 12,
+        "lb1": 2,
+        "tww_ub": 2,
+        "exact": true,
+        "time_s": 0.003,
+        "note": "Cycle: exact tww=2"
+      },
+      {
+        "name": "Cycle C_30",
+        "V": 30,
+        "E": 30,
+        "lb1": 2,
+        "tww_ub": 2,
+        "exact": true,
+        "time_s": 0.047,
+        "note": "Cycle: exact tww=2"
+      },
+      {
+        "name": "Grid 4x4",
+        "V": 16,
+        "E": 24,
+        "lb1": 2,
+        "tww_ub": 3,
+        "exact": false,
+        "time_s": 0.014,
+        "note": "2D grid: exact tww=3"
+      },
+      {
+        "name": "Grid 6x6",
+        "V": 36,
+        "E": 60,
+        "lb1": 2,
+        "tww_ub": 3,
+        "exact": false,
+        "time_s": 0.215,
+        "note": "2D grid: tww<=4"
+      },
+      {
+        "name": "Grid 8x8",
+        "V": 64,
+        "E": 112,
+        "lb1": 2,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 1.076,
+        "note": "2D grid: tww<=4"
+      },
+      {
+        "name": "Grid 10x10",
+        "V": 100,
+        "E": 180,
+        "lb1": 2,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 2.054,
+        "note": "2D grid: tww<=4"
+      }
+    ],
+    "Planar Cubic Bosses (All Planar: tww <= 8)": [
+      {
+        "name": "Dodecahedron-20",
+        "V": 20,
+        "E": 30,
+        "lb1": 4,
+        "tww_ub": 4,
+        "exact": true,
+        "time_s": 0.015,
+        "note": "Planar cubic Ham"
+      },
+      {
+        "name": "Holton-McKay-38",
+        "V": 38,
+        "E": 57,
+        "lb1": 2,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 0.193,
+        "note": "Minimal 3-conn NonHam"
+      },
+      {
+        "name": "Tutte-46",
+        "V": 46,
+        "E": 69,
+        "lb1": 2,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 0.355,
+        "note": "Tutte NonHam (MSO2!)"
+      },
+      {
+        "name": "Grinberg-46",
+        "V": 46,
+        "E": 69,
+        "lb1": 4,
+        "tww_ub": 4,
+        "exact": true,
+        "time_s": 0.267,
+        "note": "Grinberg NonHam"
+      },
+      {
+        "name": "Fullerene-C60",
+        "V": 60,
+        "E": 90,
+        "lb1": 4,
+        "tww_ub": 4,
+        "exact": true,
+        "time_s": 0.6,
+        "note": "C60 Ham (1090 HCs)"
+      }
+    ],
+    "Non-Planar Chromatic Bosses": [
+      {
+        "name": "Petersen(10)",
+        "V": 10,
+        "E": 15,
+        "lb1": 4,
+        "tww_ub": 4,
+        "exact": true,
+        "time_s": 0.002,
+        "note": "Non-planar cubic, chi=3"
+      },
+      {
+        "name": "Grotzsch M4(11)",
+        "V": 11,
+        "E": 20,
+        "lb1": 2,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 0.004,
+        "note": "Triangle-free, chi=4"
+      },
+      {
+        "name": "Mycielski M5(23)",
+        "V": 23,
+        "E": 71,
+        "lb1": 2,
+        "tww_ub": 5,
+        "exact": false,
+        "time_s": 0.044,
+        "note": "Triangle-free, chi=5"
+      }
+    ],
+    "CNF Incidence Graphs (Structured & Crypto Bosses)": [
+      {
+        "name": "PHP_4 (I)",
+        "V": 65,
+        "E": 100,
+        "lb1": 2,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 0.934,
+        "note": "n=20, m=45"
+      },
+      {
+        "name": "PHP_5 (I)",
+        "V": 111,
+        "E": 180,
+        "lb1": 2,
+        "tww_ub": 5,
+        "exact": false,
+        "time_s": 2.278,
+        "note": "n=30, m=81"
+      },
+      {
+        "name": "PHP_6 (I)",
+        "V": 175,
+        "E": 294,
+        "lb1": 2,
+        "tww_ub": 5,
+        "exact": false,
+        "time_s": 2.694,
+        "note": "n=42, m=133"
+      },
+      {
+        "name": "Tseitin-Prism(12)",
+        "V": 66,
+        "E": 144,
+        "lb1": 0,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 0.919,
+        "note": "n=18, m=48 (tw<=4)"
+      },
+      {
+        "name": "Tseitin-Prism(20)",
+        "V": 110,
+        "E": 240,
+        "lb1": 0,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 1.463,
+        "note": "n=30, m=80 (tw<=4)"
+      },
+      {
+        "name": "Tseitin-Prism(30)",
+        "V": 165,
+        "E": 360,
+        "lb1": 0,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 0.817,
+        "note": "n=45, m=120 (tw<=4)"
+      },
+      {
+        "name": "Tseitin-Exp(12)",
+        "V": 66,
+        "E": 144,
+        "lb1": 0,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 0.945,
+        "note": "n=18, m=48 (expander)"
+      },
+      {
+        "name": "Tseitin-Exp(20)",
+        "V": 110,
+        "E": 240,
+        "lb1": 0,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 1.493,
+        "note": "n=30, m=80 (expander)"
+      },
+      {
+        "name": "Tseitin-Exp(30)",
+        "V": 165,
+        "E": 360,
+        "lb1": 0,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 0.843,
+        "note": "n=45, m=120 (expander)"
+      },
+      {
+        "name": "PC3-MUS (n=10)",
+        "V": 29,
+        "E": 57,
+        "lb1": 0,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 0.073,
+        "note": "n=10, m=19"
+      },
+      {
+        "name": "Mini-SPN 8b 2R",
+        "V": 280,
+        "E": 748,
+        "lb1": 0,
+        "tww_ub": 6,
+        "exact": false,
+        "time_s": 5.211,
+        "note": "n=56, m=224"
+      },
+      {
+        "name": "Mini-SPN 8b 4R",
+        "V": 488,
+        "E": 1384,
+        "lb1": 0,
+        "tww_ub": 6,
+        "exact": false,
+        "time_s": 15.905,
+        "note": "n=88, m=400"
+      }
+    ],
+    "Diamond-3SAT Unsigned Incidence Graphs I(Phi) [V=5n]": [
+      {
+        "name": "Diamond-3SAT n=12 (I)",
+        "V": 60,
+        "E": 144,
+        "lb1": 0,
+        "tww_ub": 6,
+        "exact": false,
+        "time_s": 0.965,
+        "note": "n=12, m=48, Delta=12"
+      },
+      {
+        "name": "Diamond-3SAT n=20 (I)",
+        "V": 100,
+        "E": 240,
+        "lb1": 0,
+        "tww_ub": 8,
+        "exact": false,
+        "time_s": 3.103,
+        "note": "n=20, m=80, Delta=12"
+      },
+      {
+        "name": "Diamond-3SAT n=30 (I)",
+        "V": 150,
+        "E": 360,
+        "lb1": 0,
+        "tww_ub": 8,
+        "exact": false,
+        "time_s": 3.741,
+        "note": "n=30, m=120, Delta=12"
+      },
+      {
+        "name": "Diamond-3SAT n=40 (I)",
+        "V": 200,
+        "E": 480,
+        "lb1": 0,
+        "tww_ub": 9,
+        "exact": false,
+        "time_s": 8.359,
+        "note": "n=40, m=160, Delta=12"
+      },
+      {
+        "name": "Diamond-3SAT n=50 (I)",
+        "V": 250,
+        "E": 600,
+        "lb1": 0,
+        "tww_ub": 10,
+        "exact": false,
+        "time_s": 12.91,
+        "note": "n=50, m=200, Delta=12"
+      }
+    ],
+    "Diamond-3SAT Signed Incidence Graphs I^pm(Phi) [V=6n]": [
+      {
+        "name": "Diamond-3SAT n=12 (I^pm)",
+        "V": 72,
+        "E": 156,
+        "lb1": 2,
+        "tww_ub": 7,
+        "exact": false,
+        "time_s": 1.705,
+        "note": "2n=24, m=48"
+      },
+      {
+        "name": "Diamond-3SAT n=20 (I^pm)",
+        "V": 120,
+        "E": 260,
+        "lb1": 2,
+        "tww_ub": 8,
+        "exact": false,
+        "time_s": 3.503,
+        "note": "2n=40, m=80"
+      },
+      {
+        "name": "Diamond-3SAT n=30 (I^pm)",
+        "V": 180,
+        "E": 390,
+        "lb1": 2,
+        "tww_ub": 10,
+        "exact": false,
+        "time_s": 4.635,
+        "note": "2n=60, m=120"
+      },
+      {
+        "name": "Diamond-3SAT n=40 (I^pm)",
+        "V": 240,
+        "E": 520,
+        "lb1": 2,
+        "tww_ub": 11,
+        "exact": false,
+        "time_s": 9.133,
+        "note": "2n=80, m=160"
+      },
+      {
+        "name": "Diamond-3SAT n=50 (I^pm)",
+        "V": 300,
+        "E": 650,
+        "lb1": 2,
+        "tww_ub": 12,
+        "exact": false,
+        "time_s": 18.348,
+        "note": "2n=100, m=200"
+      }
+    ],
+    "Diamond-3SAT Primal VIG vs Dense G(n, 0.5) [V=n]": [
+      {
+        "name": "Diamond-3SAT n=12 (VIG)",
+        "V": 12,
+        "E": 60,
+        "lb1": 0,
+        "tww_ub": 1,
+        "exact": false,
+        "time_s": 0.003,
+        "note": "primal var graph, E=60"
+      },
+      {
+        "name": "Diamond-3SAT n=20 (VIG)",
+        "V": 20,
+        "E": 149,
+        "lb1": 1,
+        "tww_ub": 4,
+        "exact": false,
+        "time_s": 0.025,
+        "note": "primal var graph, E=149"
+      },
+      {
+        "name": "Diamond-3SAT n=30 (VIG)",
+        "V": 30,
+        "E": 255,
+        "lb1": 7,
+        "tww_ub": 9,
+        "exact": false,
+        "time_s": 0.111,
+        "note": "primal var graph, E=255"
+      },
+      {
+        "name": "Diamond-3SAT n=40 (VIG)",
+        "V": 40,
+        "E": 367,
+        "lb1": 10,
+        "tww_ub": 14,
+        "exact": false,
+        "time_s": 0.435,
+        "note": "primal var graph, E=367"
+      },
+      {
+        "name": "Diamond-3SAT n=50 (VIG)",
+        "V": 50,
+        "E": 485,
+        "lb1": 10,
+        "tww_ub": 17,
+        "exact": false,
+        "time_s": 0.861,
+        "note": "primal var graph, E=485"
+      },
+      {
+        "name": "Dense G(12, 0.5)",
+        "V": 12,
+        "E": 37,
+        "lb1": 2,
+        "tww_ub": 3,
+        "exact": false,
+        "time_s": 0.004,
+        "note": "dense random baseline"
+      },
+      {
+        "name": "Dense G(20, 0.5)",
+        "V": 20,
+        "E": 94,
+        "lb1": 4,
+        "tww_ub": 6,
+        "exact": false,
+        "time_s": 0.027,
+        "note": "dense random baseline"
+      },
+      {
+        "name": "Dense G(30, 0.5)",
+        "V": 30,
+        "E": 203,
+        "lb1": 6,
+        "tww_ub": 9,
+        "exact": false,
+        "time_s": 0.1,
+        "note": "dense random baseline"
+      },
+      {
+        "name": "Dense G(40, 0.5)",
+        "V": 40,
+        "E": 403,
+        "lb1": 10,
+        "tww_ub": 13,
+        "exact": false,
+        "time_s": 0.423,
+        "note": "dense random baseline"
+      },
+      {
+        "name": "Dense G(50, 0.5)",
+        "V": 50,
+        "E": 604,
+        "lb1": 11,
+        "tww_ub": 18,
+        "exact": false,
+        "time_s": 0.913,
+        "note": "dense random baseline"
+      }
+    ],
+    "diamond_multiseed": [
+      {
+        "n": 12,
+        "V": 60,
+        "ubs": [
+          6,
+          6,
+          6
+        ],
+        "mean": 6.0,
+        "ratio_sqrt_n": 1.732
+      },
+      {
+        "n": 20,
+        "V": 100,
+        "ubs": [
+          8,
+          7,
+          7
+        ],
+        "mean": 7.33,
+        "ratio_sqrt_n": 1.64
+      },
+      {
+        "n": 30,
+        "V": 150,
+        "ubs": [
+          8,
+          8,
+          8
+        ],
+        "mean": 8.0,
+        "ratio_sqrt_n": 1.461
+      },
+      {
+        "n": 40,
+        "V": 200,
+        "ubs": [
+          9,
+          9,
+          9
+        ],
+        "mean": 9.0,
+        "ratio_sqrt_n": 1.423
+      }
+    ]
+  },
+  "experiment_3": {
+    "muses_by_n": {
+      "8": {
+        "count": 8,
+        "clause_counts": [
+          15,
+          13,
+          16,
+          17,
+          13,
+          17,
+          14,
+          16
+        ],
+        "mean_m": 15.12
+      },
+      "10": {
+        "count": 8,
+        "clause_counts": [
+          19,
+          22,
+          20,
+          18,
+          18,
+          23,
+          18,
+          20
+        ],
+        "mean_m": 19.75
+      },
+      "12": {
+        "count": 7,
+        "clause_counts": [
+          24,
+          27,
+          26,
+          25,
+          26,
+          22,
+          29
+        ],
+        "mean_m": 25.57
+      },
+      "14": {
+        "count": 7,
+        "clause_counts": [
+          30,
+          33,
+          27,
+          26,
+          29,
+          25,
+          29
+        ],
+        "mean_m": 28.43
+      }
+    },
+    "total_pairs": 870,
+    "signed_subformula_hits": 0,
+    "strict_hom_hits": 0,
+    "general_hom_taut_hits": 0,
+    "unsigned_hypergraph_sub_hits": 0,
+    "restriction_3cl_sat": "652/652",
+    "time_check_s": 16.92,
+    "antichain_growth": [
+      {
+        "n": 8,
+        "sampled": 20,
+        "unique_non_iso": 20,
+        "antichain_size": 20,
+        "mean_clauses": 15.55,
+        "mean_mus_tww": 3.8,
+        "mus_twws": [
+          4,
+          4,
+          4,
+          3,
+          4
+        ]
+      },
+      {
+        "n": 10,
+        "sampled": 20,
+        "unique_non_iso": 20,
+        "antichain_size": 20,
+        "mean_clauses": 19.65,
+        "mean_mus_tww": 3.8,
+        "mus_twws": [
+          4,
+          4,
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "n": 12,
+        "sampled": 20,
+        "unique_non_iso": 20,
+        "antichain_size": 20,
+        "mean_clauses": 24.15,
+        "mean_mus_tww": 4.6,
+        "mus_twws": [
+          4,
+          5,
+          5,
+          5,
+          4
+        ]
+      },
+      {
+        "n": 14,
+        "sampled": 20,
+        "unique_non_iso": 20,
+        "antichain_size": 20,
+        "mean_clauses": 29.65,
+        "mean_mus_tww": 5.0,
+        "mus_twws": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    ]
+  }
+}

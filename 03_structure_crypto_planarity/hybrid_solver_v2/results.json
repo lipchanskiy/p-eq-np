@@ -1,0 +1,1887 @@
+{
+  "timeout_sec": 12.0,
+  "num_benchmarks": 36,
+  "summary": {
+    "pure_solved": 31,
+    "v1_solved": 33,
+    "v2_solved": 36,
+    "v2_zero_branch": 18,
+    "v2_zero_conflict": 18,
+    "v2_faster_vs_cdcl": 16,
+    "v2_faster_vs_v1": 30,
+    "v2_fewer_conflicts_vs_cdcl": 34,
+    "v2_fewer_conflicts_vs_v1": 20,
+    "total_sec_pure": 80.037,
+    "total_sec_v1": 68.802,
+    "total_sec_v2": 6.87
+  },
+  "records": [
+    {
+      "idx": 1,
+      "name": "Ramsey R(3,3) N=5",
+      "category": "Ramsey",
+      "num_vars": 10,
+      "num_clauses": 20,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 6,
+        "conflicts": 2,
+        "propagations": 10,
+        "elapsed_ms": 0.16
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M2:MWU-HotCore",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 2.88
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S2:M04_Refractory",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 1.4,
+        "notes": "flips=3",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.15,
+            "SYM(1/20)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            1.04,
+            "OPEN m=20 (BVE:2)"
+          ],
+          [
+            "S2:M04_Refractory",
+            0.08,
+            "sat=True,flips=3"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.12,
+      "speedup_time_vs_v1": 2.06,
+      "verify": "Valid 2-coloring of K_5 (red=5/10, no red K_3, no blue K_3)"
+    },
+    {
+      "idx": 2,
+      "name": "Ramsey R(3,3) N=6",
+      "category": "Ramsey",
+      "num_vars": 15,
+      "num_clauses": 40,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 26,
+        "conflicts": 20,
+        "propagations": 66,
+        "elapsed_ms": 0.39
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M2:HotCore-Sheaf(H2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 385.52
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:1-WL+OrbitReduce",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 23.71,
+        "notes": "layers=5",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.22,
+            "SYM(1/30)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            0.79,
+            "OPEN m=40 (none)"
+          ],
+          [
+            "S2:M04_Refractory",
+            10.01,
+            "sat=False,flips=2500"
+          ],
+          [
+            "S1:1-WL+OrbitReduce",
+            12.49,
+            "UNSAT L=5 rem=0"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.02,
+      "speedup_time_vs_v1": 16.26,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 3,
+      "name": "Ramsey R(3,4) N=8",
+      "category": "Ramsey",
+      "num_vars": 28,
+      "num_clauses": 126,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 49,
+        "conflicts": 24,
+        "propagations": 95,
+        "elapsed_ms": 1.02
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M2:MWU-HotCore",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 22.58
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S2:M04_Refractory",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 4.05,
+        "notes": "flips=11",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.66,
+            "SYM(2/56)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            2.56,
+            "OPEN m=126 (none)"
+          ],
+          [
+            "S2:M04_Refractory",
+            0.33,
+            "sat=True,flips=11"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.25,
+      "speedup_time_vs_v1": 5.58,
+      "verify": "Valid 2-coloring of K_8 (red=12/28, no red K_3, no blue K_4)"
+    },
+    {
+      "idx": 4,
+      "name": "Ramsey R(3,4) N=9",
+      "category": "Ramsey",
+      "num_vars": 36,
+      "num_clauses": 210,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 16785,
+        "conflicts": 14843,
+        "propagations": 160715,
+        "elapsed_ms": 9945.36
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 15223,
+        "conflicts": 13361,
+        "propagations": 144641,
+        "elapsed_ms": 8675.03
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:Orbit+S3:CDCL+M08",
+        "decisions": 124,
+        "conflicts": 122,
+        "propagations": 3166,
+        "elapsed_ms": 364.97,
+        "notes": "orbit_L=7",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            1.16,
+            "SYM(2/72)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            3.93,
+            "OPEN m=210 (none)"
+          ],
+          [
+            "S2:M04_Refractory",
+            16.96,
+            "sat=False,flips=2500"
+          ],
+          [
+            "S1:1-WL+OrbitReduce",
+            328.13,
+            "OPEN L=7 rem=124"
+          ],
+          [
+            "S1:Orbit+S3:CDCL+M08",
+            13.89,
+            "UNSAT 124d/122c"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 27.25,
+      "speedup_time_vs_v1": 23.77,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 5,
+      "name": "vdW W(2,3) N=8",
+      "category": "Van der Waerden",
+      "num_vars": 8,
+      "num_clauses": 24,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 3,
+        "conflicts": 0,
+        "propagations": 5,
+        "elapsed_ms": 0.09
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M0:SchoolPreproc",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 2.04
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S0:SchoolPreproc",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 2.08,
+        "notes": "BCE:11,BVE:2,PLE:4,SelfSub:10,Sub:4",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.15,
+            "SYM(4/16)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            1.84,
+            "SAT m=0 (BCE:11,BVE:2,PLE:4,SelfSub:10,Sub:4)"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.04,
+      "speedup_time_vs_v1": 0.98,
+      "verify": "Valid W(2,3) coloring len=8: 10011001"
+    },
+    {
+      "idx": 6,
+      "name": "vdW W(2,3) N=9",
+      "category": "Van der Waerden",
+      "num_vars": 9,
+      "num_clauses": 32,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 5,
+        "conflicts": 6,
+        "propagations": 30,
+        "elapsed_ms": 0.18
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M0:SchoolPreproc",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 3.75
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S0:SchoolPreproc",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 3.92,
+        "notes": "BCE:1,BVE:5,SelfSub:32,Sub:17,UP:3",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.18,
+            "SYM(5/18)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            3.67,
+            "UNSAT m=1 (BCE:1,BVE:5,SelfSub:32,Sub:17,UP:3)"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.05,
+      "speedup_time_vs_v1": 0.96,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 7,
+      "name": "vdW W(2,4) N=28",
+      "category": "Van der Waerden",
+      "num_vars": 28,
+      "num_clauses": 234,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 9,
+        "conflicts": 2,
+        "propagations": 31,
+        "elapsed_ms": 0.6
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M2:MWU-HotCore",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 31.54
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S2:M04_Refractory",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 7.44,
+        "notes": "flips=15",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            1.1,
+            "SYM(14/56)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            4.44,
+            "OPEN m=234 (none)"
+          ],
+          [
+            "S2:M04_Refractory",
+            0.57,
+            "sat=True,flips=15"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.08,
+      "speedup_time_vs_v1": 4.24,
+      "verify": "Valid W(2,4) coloring len=28: 001000111011010001110100..."
+    },
+    {
+      "idx": 8,
+      "name": "vdW W(2,4) N=34",
+      "category": "Van der Waerden",
+      "num_vars": 34,
+      "num_clauses": 352,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 34,
+        "conflicts": 28,
+        "propagations": 403,
+        "elapsed_ms": 2.97
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 120,
+        "conflicts": 100,
+        "propagations": 1001,
+        "elapsed_ms": 249.61
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S1:Orbit+S3:CDCL+M08",
+        "decisions": 52,
+        "conflicts": 47,
+        "propagations": 1196,
+        "elapsed_ms": 53.72,
+        "notes": "orbit_L=1",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            1.65,
+            "SYM(17/68)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            6.88,
+            "OPEN m=352 (none)"
+          ],
+          [
+            "S2:M04_Refractory",
+            17.07,
+            "sat=False,flips=2500"
+          ],
+          [
+            "S1:1-WL+OrbitReduce",
+            17.52,
+            "OPEN L=1 rem=341"
+          ],
+          [
+            "S1:Orbit+S3:CDCL+M08",
+            8.83,
+            "SAT 52d/47c"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.06,
+      "speedup_time_vs_v1": 4.65,
+      "verify": "Valid W(2,4) coloring len=34: 110111000101101110001011..."
+    },
+    {
+      "idx": 9,
+      "name": "vdW W(2,4) N=35",
+      "category": "Van der Waerden",
+      "num_vars": 35,
+      "num_clauses": 374,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 223,
+        "conflicts": 208,
+        "propagations": 2652,
+        "elapsed_ms": 17.28
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 285,
+        "conflicts": 261,
+        "propagations": 3311,
+        "elapsed_ms": 578.28
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:Orbit+S3:CDCL+M08",
+        "decisions": 122,
+        "conflicts": 122,
+        "propagations": 2651,
+        "elapsed_ms": 66.39,
+        "notes": "orbit_L=1",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            1.81,
+            "SYM(18/70)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            7.17,
+            "OPEN m=374 (none)"
+          ],
+          [
+            "S2:M04_Refractory",
+            17.67,
+            "sat=False,flips=2500"
+          ],
+          [
+            "S1:1-WL+OrbitReduce",
+            17.97,
+            "OPEN L=1 rem=363"
+          ],
+          [
+            "S1:Orbit+S3:CDCL+M08",
+            20.02,
+            "UNSAT 122d/122c"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.26,
+      "speedup_time_vs_v1": 8.71,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 10,
+      "name": "Factor M=143",
+      "category": "Factorization",
+      "num_vars": 81,
+      "num_clauses": 363,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 46,
+        "conflicts": 21,
+        "propagations": 480,
+        "elapsed_ms": 2.13
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M2:MWU-HotCore",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 71.24
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S1:AdderFold+Hensel",
+        "decisions": 4,
+        "conflicts": 3,
+        "propagations": 0,
+        "elapsed_ms": 2.8,
+        "notes": "folded 17FA+4HA+28PP -> P*Q=143 (1.3ms), leaves=3",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.44,
+            "ADDER"
+          ],
+          [
+            "S1:AdderFold+Hensel",
+            1.53,
+            "SAT folded 17FA+4HA+28PP -> P*Q=143 (1.3ms), leaves=3"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.76,
+      "speedup_time_vs_v1": 25.42,
+      "verify": "13 * 11 = 143 (target 143)"
+    },
+    {
+      "idx": 11,
+      "name": "Factor M=899",
+      "category": "Factorization",
+      "num_vars": 131,
+      "num_clauses": 620,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 29,
+        "conflicts": 9,
+        "propagations": 450,
+        "elapsed_ms": 2.36
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M2:MWU-HotCore",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 259.49
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S1:AdderFold+Hensel",
+        "decisions": 8,
+        "conflicts": 7,
+        "propagations": 0,
+        "elapsed_ms": 4.47,
+        "notes": "folded 31FA+5HA+45PP -> P*Q=899 (2.0ms), leaves=7",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.72,
+            "ADDER"
+          ],
+          [
+            "S1:AdderFold+Hensel",
+            2.39,
+            "SAT folded 31FA+5HA+45PP -> P*Q=899 (2.0ms), leaves=7"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.53,
+      "speedup_time_vs_v1": 58.01,
+      "verify": "29 * 31 = 899 (target 899)"
+    },
+    {
+      "idx": 12,
+      "name": "Factor M=64507",
+      "category": "Factorization",
+      "num_vars": 353,
+      "num_clauses": 1799,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 186,
+        "conflicts": 109,
+        "propagations": 14832,
+        "elapsed_ms": 54.49
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 119,
+        "conflicts": 79,
+        "propagations": 11013,
+        "elapsed_ms": 235.29
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S1:AdderFold+Hensel",
+        "decisions": 96,
+        "conflicts": 95,
+        "propagations": 0,
+        "elapsed_ms": 13.5,
+        "notes": "folded 97FA+8HA+120PP -> P*Q=64507 (6.4ms), leaves=95",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            2.17,
+            "ADDER"
+          ],
+          [
+            "S1:AdderFold+Hensel",
+            7.39,
+            "SAT folded 97FA+8HA+120PP -> P*Q=64507 (6.4ms), leaves=95"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 4.04,
+      "speedup_time_vs_v1": 17.43,
+      "verify": "251 * 257 = 64507 (target 64507)"
+    },
+    {
+      "idx": 13,
+      "name": "Factor M=256027",
+      "category": "Factorization",
+      "num_vars": 451,
+      "num_clauses": 2328,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 238,
+        "conflicts": 140,
+        "propagations": 24912,
+        "elapsed_ms": 89.38
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 347,
+        "conflicts": 185,
+        "propagations": 24221,
+        "elapsed_ms": 343.91
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S1:AdderFold+Hensel",
+        "decisions": 128,
+        "conflicts": 127,
+        "propagations": 0,
+        "elapsed_ms": 17.16,
+        "notes": "folded 127FA+9HA+153PP -> P*Q=256027 (7.9ms), leaves=127",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            2.81,
+            "ADDER"
+          ],
+          [
+            "S1:AdderFold+Hensel",
+            9.27,
+            "SAT folded 127FA+9HA+153PP -> P*Q=256027 (7.9ms), leaves=127"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 5.21,
+      "speedup_time_vs_v1": 20.04,
+      "verify": "509 * 503 = 256027 (target 256027)"
+    },
+    {
+      "idx": 14,
+      "name": "Factor M=16777207 (24b)",
+      "category": "Factorization",
+      "num_vars": 817,
+      "num_clauses": 4323,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 4256,
+        "conflicts": 2701,
+        "propagations": 647246,
+        "elapsed_ms": 2589.84
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 7893,
+        "conflicts": 5346,
+        "propagations": 1210927,
+        "elapsed_ms": 6063.42
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S1:AdderFold+Hensel",
+        "decisions": 1024,
+        "conflicts": 1023,
+        "propagations": 0,
+        "elapsed_ms": 34.77,
+        "notes": "folded 241FA+12HA+276PP -> P*Q=16777207 (15.2ms), leaves=1023",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            5.51,
+            "ADDER"
+          ],
+          [
+            "S1:AdderFold+Hensel",
+            19.46,
+            "SAT folded 241FA+12HA+276PP -> P*Q=16777207 (15.2ms), leaves=1023"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 74.49,
+      "speedup_time_vs_v1": 174.41,
+      "verify": "4093 * 4099 = 16777207 (target 16777207)"
+    },
+    {
+      "idx": 15,
+      "name": "Primality M=101",
+      "category": "Factorization",
+      "num_vars": 70,
+      "num_clauses": 308,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 54,
+        "conflicts": 36,
+        "propagations": 690,
+        "elapsed_ms": 2.74
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M0:FL2",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 54.68
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:AdderFold+Hensel",
+        "decisions": 7,
+        "conflicts": 8,
+        "propagations": 0,
+        "elapsed_ms": 2.13,
+        "notes": "folded 14FA+4HA+24PP -> P*Q=101 (1.0ms), proved UNSAT in 3 leaves",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.36,
+            "ADDER"
+          ],
+          [
+            "S1:AdderFold+Hensel",
+            1.1,
+            "UNSAT folded 14FA+4HA+24PP -> P*Q=101 (1.0ms), proved UNSAT in 3 leaves"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 1.29,
+      "speedup_time_vs_v1": 25.71,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 16,
+      "name": "Primality M=257",
+      "category": "Factorization",
+      "num_vars": 117,
+      "num_clauses": 548,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 70,
+        "conflicts": 56,
+        "propagations": 2840,
+        "elapsed_ms": 9.68
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M0:FL2",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 175.09
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:AdderFold+Hensel",
+        "decisions": 15,
+        "conflicts": 16,
+        "propagations": 0,
+        "elapsed_ms": 3.6,
+        "notes": "folded 27FA+5HA+40PP -> P*Q=257 (1.8ms), proved UNSAT in 9 leaves",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.62,
+            "ADDER"
+          ],
+          [
+            "S1:AdderFold+Hensel",
+            1.9,
+            "UNSAT folded 27FA+5HA+40PP -> P*Q=257 (1.8ms), proved UNSAT in 9 leaves"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 2.69,
+      "speedup_time_vs_v1": 48.69,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 17,
+      "name": "Primality M=65521",
+      "category": "Factorization",
+      "num_vars": 353,
+      "num_clauses": 1799,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 418,
+        "conflicts": 324,
+        "propagations": 38430,
+        "elapsed_ms": 132.26
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 376,
+        "conflicts": 264,
+        "propagations": 36164,
+        "elapsed_ms": 326.76
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:AdderFold+Hensel",
+        "decisions": 127,
+        "conflicts": 128,
+        "propagations": 0,
+        "elapsed_ms": 12.51,
+        "notes": "folded 97FA+8HA+120PP -> P*Q=65521 (6.3ms), proved UNSAT in 127 leaves",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            2.18,
+            "ADDER"
+          ],
+          [
+            "S1:AdderFold+Hensel",
+            6.86,
+            "UNSAT folded 97FA+8HA+120PP -> P*Q=65521 (6.3ms), proved UNSAT in 127 leaves"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 10.57,
+      "speedup_time_vs_v1": 26.12,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 18,
+      "name": "Primality M=16777213 (24b)",
+      "category": "Factorization",
+      "num_vars": 817,
+      "num_clauses": 4323,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 8477,
+        "conflicts": 5617,
+        "propagations": 1294965,
+        "elapsed_ms": 6027.48
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 8065,
+        "conflicts": 5587,
+        "propagations": 1272587,
+        "elapsed_ms": 6088.18
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:AdderFold+Hensel",
+        "decisions": 2047,
+        "conflicts": 2048,
+        "propagations": 0,
+        "elapsed_ms": 35.82,
+        "notes": "folded 241FA+12HA+276PP -> P*Q=16777213 (16.1ms), proved UNSAT in 2047 leaves",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            5.48,
+            "ADDER"
+          ],
+          [
+            "S1:AdderFold+Hensel",
+            21.46,
+            "UNSAT folded 241FA+12HA+276PP -> P*Q=16777213 (16.1ms), proved UNSAT in 2047 leaves"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 168.29,
+      "speedup_time_vs_v1": 169.99,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 19,
+      "name": "Primality M=4294967291(32b)",
+      "category": "Factorization",
+      "num_vars": 1473,
+      "num_clauses": 7935,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "TIMEOUT",
+        "decisions": 10349,
+        "conflicts": 6416,
+        "propagations": 2612149,
+        "elapsed_ms": 12000.28
+      },
+      "hybrid_v1": {
+        "status": "TIMEOUT",
+        "solved_by": "TIMEOUT",
+        "decisions": 10584,
+        "conflicts": 6655,
+        "propagations": 2592066,
+        "elapsed_ms": 12007.59
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:AdderFold+Hensel",
+        "decisions": 32767,
+        "conflicts": 32768,
+        "propagations": 0,
+        "elapsed_ms": 134.43,
+        "notes": "folded 449FA+16HA+496PP -> P*Q=4294967291 (28.4ms), proved UNSAT in 32767 leaves",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            10.23,
+            "ADDER"
+          ],
+          [
+            "S1:AdderFold+Hensel",
+            108.21,
+            "UNSAT folded 449FA+16HA+496PP -> P*Q=4294967291 (28.4ms), proved UNSAT in 32767 leaves"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 89.27,
+      "speedup_time_vs_v1": 89.27,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 20,
+      "name": "SPN-8b 2R KeyRec",
+      "category": "Cryptanalysis",
+      "num_vars": 104,
+      "num_clauses": 448,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 13,
+        "conflicts": 11,
+        "propagations": 418,
+        "elapsed_ms": 2.44
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 44,
+        "conflicts": 7,
+        "propagations": 221,
+        "elapsed_ms": 465.28
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S1:Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 31.61,
+        "notes": "0-branch Deg-2 exact solve (3 iters)",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.51,
+            "SBOX"
+          ],
+          [
+            "S1:Blind-XSL",
+            30.0,
+            "SAT (Blind-XSL(Deg-2), blk=0)"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.08,
+      "speedup_time_vs_v1": 14.72,
+      "verify": "Recovered key=0x1f (exact), verified 2 (P,C) pairs"
+    },
+    {
+      "idx": 21,
+      "name": "SPN-8b 3R KeyRec",
+      "category": "Cryptanalysis",
+      "num_vars": 136,
+      "num_clauses": 624,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 45,
+        "conflicts": 39,
+        "propagations": 1405,
+        "elapsed_ms": 6.59
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 46,
+        "conflicts": 8,
+        "propagations": 369,
+        "elapsed_ms": 124.53
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S1:Blind-XSL(XL-D3)",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 523.84,
+        "notes": "0-branch XL D=3 exact solve (6603x4507, rk=4429, +30lin)",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.7,
+            "SBOX"
+          ],
+          [
+            "S1:Blind-XSL",
+            521.63,
+            "SAT (Blind-XSL(XL-D3), blk=0)"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.01,
+      "speedup_time_vs_v1": 0.24,
+      "verify": "Recovered key=0x1c (exact), verified 2 (P,C) pairs"
+    },
+    {
+      "idx": 22,
+      "name": "SPN-12b 3R KeyRec",
+      "category": "Cryptanalysis",
+      "num_vars": 204,
+      "num_clauses": 936,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 321,
+        "conflicts": 279,
+        "propagations": 13239,
+        "elapsed_ms": 54.53
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 308,
+        "conflicts": 210,
+        "propagations": 9914,
+        "elapsed_ms": 238.16
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S3:CDCL+Deg2+F2",
+        "decisions": 24,
+        "conflicts": 19,
+        "propagations": 670,
+        "elapsed_ms": 688.99,
+        "notes": "d2_calls=48,d2_p=100,d2_c=15",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            1.05,
+            "SBOX"
+          ],
+          [
+            "S1:Blind-XSL",
+            127.19,
+            "OPEN (Blind-XSL(OPEN), blk=18)"
+          ],
+          [
+            "S3:CDCL+OnlineDeg2+F2",
+            558.61,
+            "SAT 24d/19c"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.08,
+      "speedup_time_vs_v1": 0.35,
+      "verify": "Recovered key=0x5af (exact), verified 2 (P,C) pairs"
+    },
+    {
+      "idx": 23,
+      "name": "SPN-12b 4R KeyRec",
+      "category": "Cryptanalysis",
+      "num_vars": 252,
+      "num_clauses": 1200,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 914,
+        "conflicts": 793,
+        "propagations": 42124,
+        "elapsed_ms": 179.28
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 900,
+        "conflicts": 743,
+        "propagations": 40618,
+        "elapsed_ms": 482.13
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S3:CDCL+Deg2+F2",
+        "decisions": 27,
+        "conflicts": 23,
+        "propagations": 1448,
+        "elapsed_ms": 1450.89,
+        "notes": "d2_calls=63,d2_p=149,d2_c=17",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            1.33,
+            "SBOX"
+          ],
+          [
+            "S1:Blind-XSL",
+            226.98,
+            "OPEN (Blind-XSL(OPEN), blk=24)"
+          ],
+          [
+            "S3:CDCL+OnlineDeg2+F2",
+            1219.84,
+            "SAT 27d/23c"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.12,
+      "speedup_time_vs_v1": 0.33,
+      "verify": "Recovered key=0xb86 (exact), verified 2 (P,C) pairs"
+    },
+    {
+      "idx": 24,
+      "name": "SPN-8b 2R NoColl",
+      "category": "Cryptanalysis",
+      "num_vars": 112,
+      "num_clauses": 473,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 796,
+        "conflicts": 652,
+        "propagations": 22378,
+        "elapsed_ms": 95.3
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 677,
+        "conflicts": 584,
+        "propagations": 17959,
+        "elapsed_ms": 583.71
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 39.73,
+        "notes": "0-branch Deg-2 refutation (EXTRA_CLAUSE_UNSAT)",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.89,
+            "SBOX"
+          ],
+          [
+            "S1:Blind-XSL",
+            37.81,
+            "UNSAT (Blind-XSL(Deg-2), blk=0)"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 2.4,
+      "speedup_time_vs_v1": 14.69,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 25,
+      "name": "SPN-8b 2R ImpDiff",
+      "category": "Cryptanalysis",
+      "num_vars": 104,
+      "num_clauses": 448,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 578,
+        "conflicts": 438,
+        "propagations": 8038,
+        "elapsed_ms": 33.33
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 444,
+        "conflicts": 308,
+        "propagations": 4157,
+        "elapsed_ms": 353.45
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:Blind-XSL(Deg-2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 31.69,
+        "notes": "0-branch Deg-2 refutation (DEG2_UNSAT)",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.52,
+            "SBOX"
+          ],
+          [
+            "S1:Blind-XSL",
+            30.22,
+            "UNSAT (Blind-XSL(Deg-2), blk=0)"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 1.05,
+      "speedup_time_vs_v1": 11.15,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 26,
+      "name": "PHP_9 (10->9, 90v)",
+      "category": "Combinatorics",
+      "num_vars": 90,
+      "num_clauses": 415,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "TIMEOUT",
+        "decisions": 14176,
+        "conflicts": 10098,
+        "propagations": 175909,
+        "elapsed_ms": 12001.08
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M1b:CP-Farkas",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 10.75
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:CP-Farkas",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 10.71,
+        "notes": "cg_cuts=72",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            1.66,
+            "ALO+BIN+SYM(2/180)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            4.48,
+            "OPEN m=415 (none)"
+          ],
+          [
+            "S1:CP-Farkas",
+            3.83,
+            "ref=True,cg=72"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 1120.77,
+      "speedup_time_vs_v1": 1.0,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 27,
+      "name": "Grötzsch M4 3-COL (33v)",
+      "category": "GraphColoring",
+      "num_vars": 33,
+      "num_clauses": 104,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 27,
+        "conflicts": 23,
+        "propagations": 400,
+        "elapsed_ms": 1.06
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M2:HotCore-Sheaf(H2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 138.61
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:Physarum+Sheaf(H2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 186.51,
+        "notes": "ALO-Domain-Fiber(H2)(P=11)",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.47,
+            "ALO+BIN+SYM(6/66)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            18.84,
+            "OPEN m=60 (BCE:33,BVE:16)"
+          ],
+          [
+            "S1:CP-Farkas",
+            4.05,
+            "ref=False,cg=41"
+          ],
+          [
+            "S1:1-WL+OrbitReduce",
+            31.13,
+            "OPEN L=3 rem=43"
+          ],
+          [
+            "S1:Physarum+Sheaf(H2)",
+            131.77,
+            "ref=True (ALO-Domain-Fiber(H2)(P=11))"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.01,
+      "speedup_time_vs_v1": 0.74,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 28,
+      "name": "Mycielski M5 (3-COL)",
+      "category": "Control Boss",
+      "num_vars": 69,
+      "num_clauses": 236,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 36,
+        "conflicts": 30,
+        "propagations": 1021,
+        "elapsed_ms": 2.05
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M2:HotCore-Sheaf(H2)",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 2325.3
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:1-WL+OrbitReduce",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 145.35,
+        "notes": "layers=6",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            1.3,
+            "ALO+BIN+SYM(14/138)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            40.07,
+            "OPEN m=213 (BVE:23)"
+          ],
+          [
+            "S1:CP-Farkas",
+            0.42,
+            "ref=False,cg=0"
+          ],
+          [
+            "S1:1-WL+OrbitReduce",
+            103.11,
+            "UNSAT L=6 rem=0"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.01,
+      "speedup_time_vs_v1": 16.0,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 29,
+      "name": "Mycielski M5 4-COL (92v)",
+      "category": "GraphColoring",
+      "num_vars": 92,
+      "num_clauses": 445,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 2921,
+        "conflicts": 2438,
+        "propagations": 66695,
+        "elapsed_ms": 711.1
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 3485,
+        "conflicts": 2782,
+        "propagations": 77647,
+        "elapsed_ms": 1350.59
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:Orbit+S3:CDCL+M08",
+        "decisions": 29,
+        "conflicts": 28,
+        "propagations": 2078,
+        "elapsed_ms": 399.75,
+        "notes": "orbit_L=6",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            2.27,
+            "ALO+BIN+SYM(14/184)"
+          ],
+          [
+            "S0:SchoolPreproc",
+            101.39,
+            "OPEN m=360 (BCE:85)"
+          ],
+          [
+            "S1:CP-Farkas",
+            1.96,
+            "ref=False,cg=76"
+          ],
+          [
+            "S1:1-WL+OrbitReduce",
+            288.51,
+            "OPEN L=6 rem=216"
+          ],
+          [
+            "S1:Orbit+S3:CDCL+M08",
+            4.69,
+            "UNSAT 29d/28c"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 1.78,
+      "speedup_time_vs_v1": 3.38,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 30,
+      "name": "T(20,f) o_30 AND_4 (120v)",
+      "category": "LiftedTseitin",
+      "num_vars": 120,
+      "num_clauses": 1331,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "TIMEOUT",
+        "decisions": 71300,
+        "conflicts": 40173,
+        "propagations": 373566,
+        "elapsed_ms": 12000.17
+      },
+      "hybrid_v1": {
+        "status": "TIMEOUT",
+        "solved_by": "TIMEOUT",
+        "decisions": 64838,
+        "conflicts": 37378,
+        "propagations": 352156,
+        "elapsed_ms": 12007.69
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:Sparse-ANF-v2",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 252.11,
+        "notes": "anf_v2(20eq,31cols,d<=4)",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            1.12,
+            "HIGH-ANF"
+          ],
+          [
+            "S0:SchoolPreproc",
+            7.17,
+            "OPEN m=1331 (none)"
+          ],
+          [
+            "S1:Sparse-ANF-v2",
+            240.55,
+            "UNSAT anf_v2(20eq,31cols,d<=4)"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 47.6,
+      "speedup_time_vs_v1": 47.6,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 31,
+      "name": "T(20,f) o_30 MAJ_3 (90v)",
+      "category": "LiftedTseitin",
+      "num_vars": 90,
+      "num_clauses": 2160,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "TIMEOUT",
+        "decisions": 63125,
+        "conflicts": 38161,
+        "propagations": 164251,
+        "elapsed_ms": 12000.15
+      },
+      "hybrid_v1": {
+        "status": "TIMEOUT",
+        "solved_by": "TIMEOUT",
+        "decisions": 60292,
+        "conflicts": 36158,
+        "propagations": 159184,
+        "elapsed_ms": 12007.22
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:Sparse-ANF-v2",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 83.35,
+        "notes": "anf_v2(20eq,91cols,d<=2)",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            2.21,
+            "HIGH-ANF"
+          ],
+          [
+            "S0:SchoolPreproc",
+            15.09,
+            "OPEN m=2160 (none)"
+          ],
+          [
+            "S1:Sparse-ANF-v2",
+            59.8,
+            "UNSAT anf_v2(20eq,91cols,d<=2)"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 143.97,
+      "speedup_time_vs_v1": 143.97,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 32,
+      "name": "Rand 3-SAT UNSAT n=70",
+      "category": "Random3SAT",
+      "num_vars": 70,
+      "num_clauses": 298,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 67,
+        "conflicts": 66,
+        "propagations": 1476,
+        "elapsed_ms": 4.79
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 78,
+        "conflicts": 69,
+        "propagations": 1548,
+        "elapsed_ms": 545.92
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S1:fl3_guided",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 467.07,
+        "notes": "m2=0,rounds=5",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            1.11,
+            "SPARSE-3SAT"
+          ],
+          [
+            "S0:SchoolPreproc",
+            0.69,
+            "OPEN(UP/PLE) m=298"
+          ],
+          [
+            "S2:M04_Refractory",
+            16.29,
+            "sat=False,flips=3000"
+          ],
+          [
+            "S1:fl3_guided",
+            448.29,
+            "PROVED_UNSAT m2=0"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.01,
+      "speedup_time_vs_v1": 1.17,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 33,
+      "name": "Rand 3-SAT n=300 (SAT)",
+      "category": "Control Boss",
+      "num_vars": 300,
+      "num_clauses": 1260,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "TIMEOUT",
+        "decisions": 22492,
+        "conflicts": 17611,
+        "propagations": 1109697,
+        "elapsed_ms": 12001.26
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M3a:SID(1-RSB)",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 1819.31
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S2:SID(1-RSB)",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 1676.48,
+        "notes": "dec=44,sp=12+WalkSAT",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.97,
+            "SPARSE-3SAT"
+          ],
+          [
+            "S0:SchoolPreproc",
+            3.43,
+            "OPEN(UP/PLE) m=1255"
+          ],
+          [
+            "S2:SID(1-RSB)",
+            1669.05,
+            "sat=True (dec=44,sp=12+WalkSAT)"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 7.16,
+      "speedup_time_vs_v1": 1.09,
+      "verify": "Satisfies all 1260/1260 clauses on n=300"
+    },
+    {
+      "idx": 34,
+      "name": "Diamond-3SAT SAT n=45",
+      "category": "Diamond-3SAT",
+      "num_vars": 45,
+      "num_clauses": 180,
+      "expected": "SAT",
+      "pure_cdcl": {
+        "status": "SAT",
+        "decisions": 105,
+        "conflicts": 88,
+        "propagations": 1461,
+        "elapsed_ms": 4.88
+      },
+      "hybrid_v1": {
+        "status": "SAT",
+        "solved_by": "M2:MWU-HotCore",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 53.09
+      },
+      "hybrid_v2": {
+        "status": "SAT",
+        "solved_by": "S2:M04_Refractory",
+        "decisions": 0,
+        "conflicts": 0,
+        "propagations": 0,
+        "elapsed_ms": 5.1,
+        "notes": "flips=608",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.15,
+            "DIAM-REG"
+          ],
+          [
+            "S0:SchoolPreproc",
+            0.43,
+            "OPEN(UP/PLE) m=180"
+          ],
+          [
+            "S2:M04_Refractory",
+            4.06,
+            "sat=True,flips=608"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.96,
+      "speedup_time_vs_v1": 10.41,
+      "verify": "Diamond-45 (d+=d-=6,|Aut|=1) 180/180 OK"
+    },
+    {
+      "idx": 35,
+      "name": "Diamond-3SAT UNSAT n=60",
+      "category": "Diamond-3SAT",
+      "num_vars": 60,
+      "num_clauses": 240,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 268,
+        "conflicts": 234,
+        "propagations": 4894,
+        "elapsed_ms": 16.51
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 206,
+        "conflicts": 172,
+        "propagations": 3392,
+        "elapsed_ms": 207.01
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S3:CDCL+M08",
+        "decisions": 135,
+        "conflicts": 129,
+        "propagations": 4575,
+        "elapsed_ms": 35.61,
+        "notes": "M08",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.19,
+            "DIAM-REG"
+          ],
+          [
+            "S0:SchoolPreproc",
+            0.55,
+            "OPEN(UP/PLE) m=240"
+          ],
+          [
+            "S2:M04_Refractory",
+            16.46,
+            "sat=False,flips=3000"
+          ],
+          [
+            "S3:CDCL+M08",
+            17.87,
+            "UNSAT 135d/129c"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.46,
+      "speedup_time_vs_v1": 5.81,
+      "verify": "UNSAT-SOUND"
+    },
+    {
+      "idx": 36,
+      "name": "Diamond-3SAT UNSAT n=72",
+      "category": "Diamond-3SAT",
+      "num_vars": 72,
+      "num_clauses": 288,
+      "expected": "UNSAT",
+      "pure_cdcl": {
+        "status": "UNSAT",
+        "decisions": 619,
+        "conflicts": 516,
+        "propagations": 12141,
+        "elapsed_ms": 46.23
+      },
+      "hybrid_v1": {
+        "status": "UNSAT",
+        "solved_by": "M4:CDCL+MWU+F2",
+        "decisions": 454,
+        "conflicts": 393,
+        "propagations": 9065,
+        "elapsed_ms": 534.76
+      },
+      "hybrid_v2": {
+        "status": "UNSAT",
+        "solved_by": "S3:CDCL+M08",
+        "decisions": 229,
+        "conflicts": 215,
+        "propagations": 8707,
+        "elapsed_ms": 52.05,
+        "notes": "M08",
+        "stage_trace": [
+          [
+            "S0:Diagnose",
+            0.24,
+            "DIAM-REG"
+          ],
+          [
+            "S0:SchoolPreproc",
+            0.66,
+            "OPEN(UP/PLE) m=288"
+          ],
+          [
+            "S2:M04_Refractory",
+            15.18,
+            "sat=False,flips=3000"
+          ],
+          [
+            "S3:CDCL+M08",
+            35.28,
+            "UNSAT 229d/215c"
+          ]
+        ]
+      },
+      "speedup_time_vs_cdcl": 0.89,
+      "speedup_time_vs_v1": 10.27,
+      "verify": "UNSAT-SOUND"
+    }
+  ]
+}

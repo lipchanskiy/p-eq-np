@@ -1,0 +1,1549 @@
+{
+  "meta": {
+    "track": 51,
+    "hypothesis": "G27",
+    "elapsed_sec": 83.78
+  },
+  "part1": [
+    {
+      "pair": "Prism(3) vs K_{3,3}",
+      "type": "3-reg (6v)",
+      "n": 6,
+      "wl1_colors": [
+        1,
+        1
+      ],
+      "wl1_dist": false,
+      "wl2_pair_colors": [
+        4,
+        3
+      ],
+      "wl2_dist": true,
+      "ind1_2wl_dist": true,
+      "ind2_2wl_dist": true
+    },
+    {
+      "pair": "Petersen vs Prism(5)",
+      "type": "3-reg (10v)",
+      "n": 10,
+      "wl1_colors": [
+        1,
+        1
+      ],
+      "wl1_dist": false,
+      "wl2_pair_colors": [
+        3,
+        6
+      ],
+      "wl2_dist": true,
+      "ind1_2wl_dist": true,
+      "ind2_2wl_dist": true
+    },
+    {
+      "pair": "Desargues vs Dodecahedron",
+      "type": "3-reg (20v)",
+      "n": 20,
+      "wl1_colors": [
+        1,
+        1
+      ],
+      "wl1_dist": false,
+      "wl2_pair_colors": [
+        6,
+        6
+      ],
+      "wl2_dist": true,
+      "ind1_2wl_dist": true,
+      "ind2_2wl_dist": true
+    },
+    {
+      "pair": "Rook(4,4) vs Shrikhande",
+      "type": "SRG(16,6,2,2)",
+      "n": 16,
+      "wl1_colors": [
+        1,
+        1
+      ],
+      "wl1_dist": false,
+      "wl2_pair_colors": [
+        3,
+        3
+      ],
+      "wl2_dist": false,
+      "ind1_2wl_dist": true,
+      "ind2_2wl_dist": true
+    },
+    {
+      "pair": "T(8)=J(8,2) vs Chang_1",
+      "type": "SRG(28,12,6,4)",
+      "n": 28,
+      "wl1_colors": [
+        1,
+        1
+      ],
+      "wl1_dist": false,
+      "wl2_pair_colors": [
+        3,
+        3
+      ],
+      "wl2_dist": false,
+      "ind1_2wl_dist": true,
+      "ind2_2wl_dist": true
+    },
+    {
+      "pair": "Chang_1 vs Chang_2",
+      "type": "SRG(28,12,6,4)",
+      "n": 28,
+      "wl1_colors": [
+        1,
+        1
+      ],
+      "wl1_dist": false,
+      "wl2_pair_colors": [
+        3,
+        3
+      ],
+      "wl2_dist": false,
+      "ind1_2wl_dist": true,
+      "ind2_2wl_dist": true
+    },
+    {
+      "pair": "Chang_2 vs Chang_3",
+      "type": "SRG(28,12,6,4)",
+      "n": 28,
+      "wl1_colors": [
+        1,
+        1
+      ],
+      "wl1_dist": false,
+      "wl2_pair_colors": [
+        3,
+        3
+      ],
+      "wl2_dist": false,
+      "ind1_2wl_dist": true,
+      "ind2_2wl_dist": true
+    },
+    {
+      "pair": "CFI(K_4) vs CFI~(K_4)",
+      "type": "CFI tw=3 (28v)",
+      "n": 28,
+      "wl1_colors": [
+        2,
+        2
+      ],
+      "wl1_dist": false,
+      "wl2_pair_colors": [
+        10,
+        10
+      ],
+      "wl2_dist": false,
+      "ind1_2wl_dist": true,
+      "ind2_2wl_dist": true
+    },
+    {
+      "pair": "CFI(Prism) vs CFI~(Prism)",
+      "type": "CFI tw=3 (42v)",
+      "n": 42,
+      "wl1_colors": [
+        2,
+        2
+      ],
+      "wl1_dist": false,
+      "wl2_pair_colors": [
+        36,
+        36
+      ],
+      "wl2_dist": false,
+      "ind1_2wl_dist": true,
+      "ind2_2wl_dist": true
+    },
+    {
+      "pair": "CFI(K_{3,3}) vs CFI~(K_{3,3})",
+      "type": "CFI tw=3 (42v)",
+      "n": 42,
+      "wl1_colors": [
+        2,
+        2
+      ],
+      "wl1_dist": false,
+      "wl2_pair_colors": [
+        15,
+        15
+      ],
+      "wl2_dist": false,
+      "ind1_2wl_dist": true,
+      "ind2_2wl_dist": true
+    },
+    {
+      "pair": "CFI(K_5) vs CFI~(K_5)",
+      "type": "CFI tw=4 (60v)",
+      "n": 60,
+      "wl1_colors": [
+        2,
+        2
+      ],
+      "wl1_dist": false,
+      "wl2_pair_colors": [
+        15,
+        15
+      ],
+      "wl2_dist": false,
+      "ind1_2wl_dist": false,
+      "ind2_2wl_dist": true
+    }
+  ],
+  "part2": {
+    "rows": [
+      {
+        "graph": "Prism(3)",
+        "n": 6,
+        "max_cell_after_1ind": 2,
+        "max_cell_ratio_1ind": 0.3333,
+        "cell_sizes_1ind": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 2,
+        "depth_2wl": 2,
+        "nodes_1wl_ss": 9,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 19,
+        "nodes_2wl_noprun_trunc": false,
+        "nodes_2wl_ss": 9,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 9,
+        "johnson_reduced": false,
+        "aut_order": 12,
+        "orbit_tower": [
+          6,
+          2
+        ],
+        "time_babai_ms": 1.75,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "K_{3,3}",
+        "n": 6,
+        "max_cell_after_1ind": 3,
+        "max_cell_ratio_1ind": 0.5,
+        "cell_sizes_1ind": [
+          3,
+          2,
+          1
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 4,
+        "depth_2wl": 4,
+        "nodes_1wl_ss": 23,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 127,
+        "nodes_2wl_noprun_trunc": false,
+        "nodes_2wl_ss": 23,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 23,
+        "johnson_reduced": false,
+        "aut_order": 72,
+        "orbit_tower": [
+          6,
+          2,
+          3,
+          2
+        ],
+        "time_babai_ms": 2.65,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "Petersen",
+        "n": 10,
+        "max_cell_after_1ind": 6,
+        "max_cell_ratio_1ind": 0.6,
+        "cell_sizes_1ind": [
+          6,
+          3,
+          1
+        ],
+        "branch": "HIGH",
+        "depth_1wl": 4,
+        "depth_2wl": 4,
+        "nodes_1wl_ss": 24,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 221,
+        "nodes_2wl_noprun_trunc": false,
+        "nodes_2wl_ss": 22,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 22,
+        "johnson_reduced": false,
+        "aut_order": 120,
+        "orbit_tower": [
+          10,
+          3,
+          2,
+          2
+        ],
+        "time_babai_ms": 9.56,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "Paley(13)",
+        "n": 13,
+        "max_cell_after_1ind": 6,
+        "max_cell_ratio_1ind": 0.4615,
+        "cell_sizes_1ind": [
+          6,
+          6,
+          1
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 2,
+        "depth_2wl": 2,
+        "nodes_1wl_ss": 12,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 92,
+        "nodes_2wl_noprun_trunc": false,
+        "nodes_2wl_ss": 12,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 12,
+        "johnson_reduced": false,
+        "aut_order": 78,
+        "orbit_tower": [
+          13,
+          6
+        ],
+        "time_babai_ms": 13.32,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "Shrikhande",
+        "n": 16,
+        "max_cell_after_1ind": 6,
+        "max_cell_ratio_1ind": 0.375,
+        "cell_sizes_1ind": [
+          6,
+          6,
+          3,
+          1
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 3,
+        "depth_2wl": 4,
+        "nodes_1wl_ss": 21,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 353,
+        "nodes_2wl_noprun_trunc": false,
+        "nodes_2wl_ss": 28,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 28,
+        "johnson_reduced": false,
+        "aut_order": 192,
+        "orbit_tower": [
+          16,
+          3,
+          2,
+          2
+        ],
+        "time_babai_ms": 45.22,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "Rook(4,4)",
+        "n": 16,
+        "max_cell_after_1ind": 9,
+        "max_cell_ratio_1ind": 0.5625,
+        "cell_sizes_1ind": [
+          9,
+          6,
+          1
+        ],
+        "branch": "HIGH",
+        "depth_1wl": 5,
+        "depth_2wl": 5,
+        "nodes_1wl_ss": 43,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 2033,
+        "nodes_2wl_noprun_trunc": false,
+        "nodes_2wl_ss": 43,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 43,
+        "johnson_reduced": false,
+        "aut_order": 1152,
+        "orbit_tower": [
+          16,
+          6,
+          2,
+          3,
+          2
+        ],
+        "time_babai_ms": 53.04,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "Desargues",
+        "n": 20,
+        "max_cell_after_1ind": 6,
+        "max_cell_ratio_1ind": 0.3,
+        "cell_sizes_1ind": [
+          6,
+          6,
+          3,
+          3,
+          1,
+          1
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 4,
+        "depth_2wl": 4,
+        "nodes_1wl_ss": 25,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 441,
+        "nodes_2wl_noprun_trunc": false,
+        "nodes_2wl_ss": 22,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 22,
+        "johnson_reduced": false,
+        "aut_order": 240,
+        "orbit_tower": [
+          20,
+          3,
+          2,
+          2
+        ],
+        "time_babai_ms": 70.62,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "Dodecahedron",
+        "n": 20,
+        "max_cell_after_1ind": 6,
+        "max_cell_ratio_1ind": 0.3,
+        "cell_sizes_1ind": [
+          6,
+          6,
+          3,
+          3,
+          1,
+          1
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 3,
+        "depth_2wl": 3,
+        "nodes_1wl_ss": 14,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 201,
+        "nodes_2wl_noprun_trunc": false,
+        "nodes_2wl_ss": 14,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 14,
+        "johnson_reduced": false,
+        "aut_order": 120,
+        "orbit_tower": [
+          20,
+          3,
+          2
+        ],
+        "time_babai_ms": 42.1,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "J(6,2)",
+        "n": 15,
+        "max_cell_after_1ind": 8,
+        "max_cell_ratio_1ind": 0.5333,
+        "cell_sizes_1ind": [
+          8,
+          6,
+          1
+        ],
+        "branch": "JOHNSON",
+        "depth_1wl": 4,
+        "depth_2wl": 4,
+        "nodes_1wl_ss": 34,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 1186,
+        "nodes_2wl_noprun_trunc": false,
+        "nodes_2wl_ss": 34,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 1,
+        "johnson_reduced": true,
+        "aut_order": 720,
+        "orbit_tower": [
+          6,
+          5,
+          4,
+          3,
+          2
+        ],
+        "time_babai_ms": 0.48,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "J(7,2)",
+        "n": 21,
+        "max_cell_after_1ind": 10,
+        "max_cell_ratio_1ind": 0.4762,
+        "cell_sizes_1ind": [
+          10,
+          10,
+          1
+        ],
+        "branch": "JOHNSON",
+        "depth_1wl": 6,
+        "depth_2wl": 5,
+        "nodes_1wl_ss": 63,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 150,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 59,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 1,
+        "johnson_reduced": true,
+        "aut_order": 5040,
+        "orbit_tower": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2
+        ],
+        "time_babai_ms": 0.92,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "T(8)=J(8,2)",
+        "n": 28,
+        "max_cell_after_1ind": 15,
+        "max_cell_ratio_1ind": 0.5357,
+        "cell_sizes_1ind": [
+          15,
+          12,
+          1
+        ],
+        "branch": "JOHNSON",
+        "depth_1wl": 6,
+        "depth_2wl": 6,
+        "nodes_1wl_ss": 88,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 150,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 88,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 1,
+        "johnson_reduced": true,
+        "aut_order": 40320,
+        "orbit_tower": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2
+        ],
+        "time_babai_ms": 1.78,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "J(9,2)",
+        "n": 36,
+        "max_cell_after_1ind": 21,
+        "max_cell_ratio_1ind": 0.5833,
+        "cell_sizes_1ind": [
+          21,
+          14,
+          1
+        ],
+        "branch": "JOHNSON",
+        "depth_1wl": 7,
+        "depth_2wl": 7,
+        "nodes_1wl_ss": 125,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 40,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 125,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 1,
+        "johnson_reduced": true,
+        "aut_order": 362880,
+        "orbit_tower": [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2
+        ],
+        "time_babai_ms": 3.18,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "J(10,2)",
+        "n": 45,
+        "max_cell_after_1ind": 28,
+        "max_cell_ratio_1ind": 0.6222,
+        "cell_sizes_1ind": [
+          28,
+          16,
+          1
+        ],
+        "branch": "JOHNSON",
+        "depth_1wl": 8,
+        "depth_2wl": 8,
+        "nodes_1wl_ss": 171,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 40,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 60,
+        "nodes_2wl_ss_trunc": true,
+        "nodes_babai": 1,
+        "johnson_reduced": true,
+        "aut_order": 3628800,
+        "orbit_tower": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2
+        ],
+        "time_babai_ms": 5.97,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "Chang_1",
+        "n": 28,
+        "max_cell_after_1ind": 12,
+        "max_cell_ratio_1ind": 0.4286,
+        "cell_sizes_1ind": [
+          12,
+          12,
+          3,
+          1
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 5,
+        "depth_2wl": 6,
+        "nodes_1wl_ss": 64,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 150,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 37,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 37,
+        "johnson_reduced": false,
+        "aut_order": 384,
+        "orbit_tower": [
+          4,
+          3,
+          2,
+          4,
+          2,
+          2
+        ],
+        "time_babai_ms": 264.63,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "Chang_2",
+        "n": 28,
+        "max_cell_after_1ind": 4,
+        "max_cell_ratio_1ind": 0.1429,
+        "cell_sizes_1ind": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          2
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 2,
+        "depth_2wl": 3,
+        "nodes_1wl_ss": 68,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 150,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 32,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 32,
+        "johnson_reduced": false,
+        "aut_order": 96,
+        "orbit_tower": [
+          24,
+          2,
+          2
+        ],
+        "time_babai_ms": 244.82,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "Chang_3",
+        "n": 28,
+        "max_cell_after_1ind": 10,
+        "max_cell_ratio_1ind": 0.3571,
+        "cell_sizes_1ind": [
+          10,
+          5,
+          5,
+          5,
+          2,
+          1
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 4,
+        "depth_2wl": 4,
+        "nodes_1wl_ss": 111,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 150,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 51,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 51,
+        "johnson_reduced": false,
+        "aut_order": 360,
+        "orbit_tower": [
+          18,
+          2,
+          5,
+          2
+        ],
+        "time_babai_ms": 367.28,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "CFI(K_4)",
+        "n": 28,
+        "max_cell_after_1ind": 9,
+        "max_cell_ratio_1ind": 0.3214,
+        "cell_sizes_1ind": [
+          9,
+          9,
+          6,
+          3,
+          1
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 5,
+        "depth_2wl": 5,
+        "nodes_1wl_ss": 116,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 150,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 75,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 75,
+        "johnson_reduced": false,
+        "aut_order": 576,
+        "orbit_tower": [
+          12,
+          3,
+          2,
+          4,
+          2
+        ],
+        "time_babai_ms": 780.3,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "CFI~(K_4)",
+        "n": 28,
+        "max_cell_after_1ind": 6,
+        "max_cell_ratio_1ind": 0.2143,
+        "cell_sizes_1ind": [
+          6,
+          6,
+          6,
+          3,
+          3,
+          3
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 5,
+        "depth_2wl": 4,
+        "nodes_1wl_ss": 116,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 150,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 44,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 44,
+        "johnson_reduced": false,
+        "aut_order": 192,
+        "orbit_tower": [
+          12,
+          2,
+          4,
+          2
+        ],
+        "time_babai_ms": 460.07,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "CFI(Prism)",
+        "n": 42,
+        "max_cell_after_1ind": 8,
+        "max_cell_ratio_1ind": 0.1905,
+        "cell_sizes_1ind": [
+          8,
+          4,
+          4,
+          4,
+          4,
+          2
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 5,
+        "depth_2wl": 5,
+        "nodes_1wl_ss": 82,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 40,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 64,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 64,
+        "johnson_reduced": false,
+        "aut_order": 192,
+        "orbit_tower": [
+          6,
+          4,
+          2,
+          2,
+          2
+        ],
+        "time_babai_ms": 2257.22,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "CFI~(Prism)",
+        "n": 42,
+        "max_cell_after_1ind": 8,
+        "max_cell_ratio_1ind": 0.1905,
+        "cell_sizes_1ind": [
+          8,
+          4,
+          4,
+          4,
+          4,
+          2
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 5,
+        "depth_2wl": 5,
+        "nodes_1wl_ss": 75,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 40,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 48,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 48,
+        "johnson_reduced": false,
+        "aut_order": 192,
+        "orbit_tower": [
+          6,
+          4,
+          2,
+          2,
+          2
+        ],
+        "time_babai_ms": 1669.83,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "CFI(K_{3,3})",
+        "n": 42,
+        "max_cell_after_1ind": 12,
+        "max_cell_ratio_1ind": 0.2857,
+        "cell_sizes_1ind": [
+          12,
+          8,
+          6,
+          6,
+          3,
+          3
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 6,
+        "depth_2wl": 6,
+        "nodes_1wl_ss": 76,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 40,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 71,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 71,
+        "johnson_reduced": false,
+        "aut_order": 1152,
+        "orbit_tower": [
+          18,
+          4,
+          2,
+          2,
+          2,
+          2
+        ],
+        "time_babai_ms": 2411.21,
+        "perm_invariance_ok": true
+      },
+      {
+        "graph": "CFI~(K_{3,3})",
+        "n": 42,
+        "max_cell_after_1ind": 12,
+        "max_cell_ratio_1ind": 0.2857,
+        "cell_sizes_1ind": [
+          12,
+          8,
+          6,
+          6,
+          3,
+          3
+        ],
+        "branch": "SPLIT",
+        "depth_1wl": 6,
+        "depth_2wl": 6,
+        "nodes_1wl_ss": 76,
+        "nodes_1wl_trunc": false,
+        "nodes_2wl_noprun": 40,
+        "nodes_2wl_noprun_trunc": true,
+        "nodes_2wl_ss": 71,
+        "nodes_2wl_ss_trunc": false,
+        "nodes_babai": 71,
+        "johnson_reduced": false,
+        "aut_order": 1152,
+        "orbit_tower": [
+          18,
+          4,
+          2,
+          2,
+          2,
+          2
+        ],
+        "time_babai_ms": 2399.15,
+        "perm_invariance_ok": true
+      }
+    ],
+    "non_iso_verified": 12,
+    "cfi_k5_60v": {
+      "n": 60,
+      "max_cell_after_1ind": 16,
+      "max_cell_ratio_1ind": 0.2667,
+      "wl2_0ind_dist": false,
+      "wl2_1ind_dist": false,
+      "wl2_2ind_dist": true
+    }
+  },
+  "part3a_subgraph_iso": [
+    {
+      "graph": "Rook(4,4)",
+      "class": "SRG(16,6,2,2)",
+      "n": 16,
+      "wl2_vcolors": 1,
+      "wl2_pcolors": 3,
+      "cliques": {
+        "3": 32,
+        "4": 8,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      },
+      "omega": 4
+    },
+    {
+      "graph": "Shrikhande",
+      "class": "SRG(16,6,2,2)",
+      "n": 16,
+      "wl2_vcolors": 1,
+      "wl2_pcolors": 3,
+      "cliques": {
+        "3": 32,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      },
+      "omega": 3
+    },
+    {
+      "graph": "T(8)=J(8,2)",
+      "class": "SRG(28,12,6,4)",
+      "n": 28,
+      "wl2_vcolors": 1,
+      "wl2_pcolors": 3,
+      "cliques": {
+        "3": 336,
+        "4": 280,
+        "5": 168,
+        "6": 56,
+        "7": 8
+      },
+      "omega": 7
+    },
+    {
+      "graph": "Chang_1",
+      "class": "SRG(28,12,6,4)",
+      "n": 28,
+      "wl2_vcolors": 1,
+      "wl2_pcolors": 3,
+      "cliques": {
+        "3": 336,
+        "4": 248,
+        "5": 72,
+        "6": 8,
+        "7": 0
+      },
+      "omega": 6
+    },
+    {
+      "graph": "Chang_2",
+      "class": "SRG(28,12,6,4)",
+      "n": 28,
+      "wl2_vcolors": 1,
+      "wl2_pcolors": 3,
+      "cliques": {
+        "3": 336,
+        "4": 240,
+        "5": 48,
+        "6": 0,
+        "7": 0
+      },
+      "omega": 5
+    },
+    {
+      "graph": "Chang_3",
+      "class": "SRG(28,12,6,4)",
+      "n": 28,
+      "wl2_vcolors": 1,
+      "wl2_pcolors": 3,
+      "cliques": {
+        "3": 336,
+        "4": 240,
+        "5": 48,
+        "6": 3,
+        "7": 0
+      },
+      "omega": 6
+    },
+    {
+      "graph": "Rigid4Reg+K4",
+      "class": "4-reg |Aut|=1 (16v)",
+      "n": 16,
+      "wl2_vcolors": 16,
+      "wl2_pcolors": 256,
+      "cliques": {
+        "3": 8,
+        "4": 1,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      },
+      "omega": 4
+    },
+    {
+      "graph": "Rigid4Reg-NoK4",
+      "class": "4-reg |Aut|=1 (16v)",
+      "n": 16,
+      "wl2_vcolors": 16,
+      "wl2_pcolors": 256,
+      "cliques": {
+        "3": 6,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      },
+      "omega": 3
+    }
+  ],
+  "part3b_3col": [
+    {
+      "graph": "K_3 (2-COL control)",
+      "n": 3,
+      "k": 2,
+      "status": "UNSAT",
+      "wl1_vcolors": 1,
+      "wl2_vcolors": 1,
+      "aut_order": 6,
+      "pc3_refuted": true,
+      "pc3_pruned_pairs": 18,
+      "pc3_initial_pairs": 18,
+      "cdcl_conflicts": 2
+    },
+    {
+      "graph": "K_4 (3-COL control)",
+      "n": 4,
+      "k": 3,
+      "status": "UNSAT",
+      "wl1_vcolors": 1,
+      "wl2_vcolors": 1,
+      "aut_order": 24,
+      "pc3_refuted": false,
+      "pc3_pruned_pairs": 0,
+      "pc3_initial_pairs": 84,
+      "cdcl_conflicts": 7
+    },
+    {
+      "graph": "Petersen",
+      "n": 10,
+      "k": 3,
+      "status": "SAT",
+      "wl1_vcolors": 1,
+      "wl2_vcolors": 1,
+      "aut_order": 120,
+      "pc3_refuted": false,
+      "pc3_pruned_pairs": 0,
+      "pc3_initial_pairs": 750,
+      "cdcl_conflicts": 0
+    },
+    {
+      "graph": "Grotzsch M_4",
+      "n": 11,
+      "k": 3,
+      "status": "UNSAT",
+      "wl1_vcolors": 3,
+      "wl2_vcolors": 3,
+      "aut_order": 10,
+      "pc3_refuted": false,
+      "pc3_pruned_pairs": 0,
+      "pc3_initial_pairs": 903,
+      "cdcl_conflicts": 23
+    },
+    {
+      "graph": "M_4 - e",
+      "n": 11,
+      "k": 3,
+      "status": "SAT",
+      "wl1_vcolors": 7,
+      "wl2_vcolors": 7,
+      "aut_order": 2,
+      "pc3_refuted": false,
+      "pc3_pruned_pairs": 0,
+      "pc3_initial_pairs": 909,
+      "cdcl_conflicts": 0
+    },
+    {
+      "graph": "Rigid-M_4 (|Aut|=1)",
+      "n": 17,
+      "k": 3,
+      "status": "UNSAT",
+      "wl1_vcolors": 17,
+      "wl2_vcolors": 17,
+      "aut_order": 1,
+      "pc3_refuted": false,
+      "pc3_pruned_pairs": 0,
+      "pc3_initial_pairs": 2343,
+      "cdcl_conflicts": 27
+    },
+    {
+      "graph": "Mycielski M_5 (3-COL)",
+      "n": 23,
+      "k": 3,
+      "status": "UNSAT",
+      "wl1_vcolors": 7,
+      "wl2_vcolors": 7,
+      "aut_order": 10,
+      "pc3_refuted": false,
+      "pc3_pruned_pairs": 0,
+      "pc3_initial_pairs": 4197,
+      "cdcl_conflicts": 30
+    },
+    {
+      "graph": "Mycielski M_5 (4-COL)",
+      "n": 23,
+      "k": 4,
+      "status": "UNSAT",
+      "wl1_vcolors": 7,
+      "wl2_vcolors": 7,
+      "aut_order": 10,
+      "pc3_refuted": false,
+      "pc3_pruned_pairs": 0,
+      "pc3_initial_pairs": 7620,
+      "cdcl_conflicts": 2744
+    }
+  ],
+  "part3c_diamond_rigidity": [
+    {
+      "instance": "Diam(12)-U1",
+      "n": 12,
+      "m": 48,
+      "seed": 12002,
+      "status": "UNSAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 24,
+      "wl2_pair_colors": 576,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 10
+    },
+    {
+      "instance": "Diam(12)-U2",
+      "n": 12,
+      "m": 48,
+      "seed": 12004,
+      "status": "UNSAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 24,
+      "wl2_pair_colors": 576,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 10
+    },
+    {
+      "instance": "Diam(12)-U3",
+      "n": 12,
+      "m": 48,
+      "seed": 12006,
+      "status": "UNSAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 24,
+      "wl2_pair_colors": 576,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 10
+    },
+    {
+      "instance": "Diam(12)-S4",
+      "n": 12,
+      "m": 48,
+      "seed": 12001,
+      "status": "SAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 24,
+      "wl2_pair_colors": 576,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 1
+    },
+    {
+      "instance": "Diam(16)-U1",
+      "n": 16,
+      "m": 64,
+      "seed": 16001,
+      "status": "UNSAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 32,
+      "wl2_pair_colors": 1024,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 17
+    },
+    {
+      "instance": "Diam(16)-U2",
+      "n": 16,
+      "m": 64,
+      "seed": 16003,
+      "status": "UNSAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 32,
+      "wl2_pair_colors": 1024,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 13
+    },
+    {
+      "instance": "Diam(16)-U3",
+      "n": 16,
+      "m": 64,
+      "seed": 16004,
+      "status": "UNSAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 32,
+      "wl2_pair_colors": 1024,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 11
+    },
+    {
+      "instance": "Diam(16)-S4",
+      "n": 16,
+      "m": 64,
+      "seed": 16002,
+      "status": "SAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 32,
+      "wl2_pair_colors": 1024,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 12
+    },
+    {
+      "instance": "Diam(20)-U1",
+      "n": 20,
+      "m": 80,
+      "seed": 20001,
+      "status": "UNSAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 40,
+      "wl2_pair_colors": 1600,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 21
+    },
+    {
+      "instance": "Diam(20)-U2",
+      "n": 20,
+      "m": 80,
+      "seed": 20002,
+      "status": "UNSAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 40,
+      "wl2_pair_colors": 1600,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 12
+    },
+    {
+      "instance": "Diam(20)-U3",
+      "n": 20,
+      "m": 80,
+      "seed": 20003,
+      "status": "UNSAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 40,
+      "wl2_pair_colors": 1600,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 11
+    },
+    {
+      "instance": "Diam(20)-S4",
+      "n": 20,
+      "m": 80,
+      "seed": 20005,
+      "status": "SAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 40,
+      "wl2_pair_colors": 1600,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 6
+    },
+    {
+      "instance": "Diam(24)-U1",
+      "n": 24,
+      "m": 96,
+      "seed": 24001,
+      "status": "UNSAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 48,
+      "wl2_pair_colors": 2304,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 28
+    },
+    {
+      "instance": "Diam(24)-U2",
+      "n": 24,
+      "m": 96,
+      "seed": 24003,
+      "status": "UNSAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 48,
+      "wl2_pair_colors": 2304,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 10
+    },
+    {
+      "instance": "Diam(24)-U3",
+      "n": 24,
+      "m": 96,
+      "seed": 24004,
+      "status": "UNSAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 48,
+      "wl2_pair_colors": 2304,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 26
+    },
+    {
+      "instance": "Diam(24)-S4",
+      "n": 24,
+      "m": 96,
+      "seed": 24002,
+      "status": "SAT",
+      "wl1_lit_colors": 1,
+      "wl1_clause_colors": 1,
+      "wl2_lit_colors": 48,
+      "wl2_pair_colors": 2304,
+      "wl2_rounds": 2,
+      "singleton_pct": 100.0,
+      "aut_order": 1,
+      "cdcl_conflicts": 18
+    }
+  ],
+  "part3d_sat_2wl_vs_fl2": [
+    {
+      "n": 16,
+      "num_unsat": 5,
+      "num_sat_ctrl": 2,
+      "pc3_solved": 0,
+      "fl1_2wl_solved": 0,
+      "fl2_scc_solved": 4,
+      "fl2_2wl_solved": 5,
+      "fl2_star_solved": 5,
+      "avg_m2_fl2_raw": 57.2,
+      "avg_m2_fl2_2wl": 57.2,
+      "alpha2_fl2_2wl": 3.58,
+      "sat_fp": 0,
+      "avg_cdcl_conflicts": 13.4
+    },
+    {
+      "n": 18,
+      "num_unsat": 5,
+      "num_sat_ctrl": 2,
+      "pc3_solved": 0,
+      "fl1_2wl_solved": 0,
+      "fl2_scc_solved": 5,
+      "fl2_2wl_solved": 5,
+      "fl2_star_solved": 5,
+      "avg_m2_fl2_raw": 56.6,
+      "avg_m2_fl2_2wl": 56.6,
+      "alpha2_fl2_2wl": 3.14,
+      "sat_fp": 0,
+      "avg_cdcl_conflicts": 15.8
+    },
+    {
+      "n": 20,
+      "num_unsat": 5,
+      "num_sat_ctrl": 2,
+      "pc3_solved": 0,
+      "fl1_2wl_solved": 0,
+      "fl2_scc_solved": 1,
+      "fl2_2wl_solved": 5,
+      "fl2_star_solved": 5,
+      "avg_m2_fl2_raw": 35.8,
+      "avg_m2_fl2_2wl": 35.8,
+      "alpha2_fl2_2wl": 1.79,
+      "sat_fp": 0,
+      "avg_cdcl_conflicts": 15.4
+    },
+    {
+      "n": 22,
+      "num_unsat": 5,
+      "num_sat_ctrl": 2,
+      "pc3_solved": 0,
+      "fl1_2wl_solved": 0,
+      "fl2_scc_solved": 3,
+      "fl2_2wl_solved": 4,
+      "fl2_star_solved": 5,
+      "avg_m2_fl2_raw": 36.4,
+      "avg_m2_fl2_2wl": 41.8,
+      "alpha2_fl2_2wl": 1.9,
+      "sat_fp": 0,
+      "avg_cdcl_conflicts": 19.4
+    },
+    {
+      "n": 24,
+      "num_unsat": 5,
+      "num_sat_ctrl": 2,
+      "pc3_solved": 0,
+      "fl1_2wl_solved": 0,
+      "fl2_scc_solved": 1,
+      "fl2_2wl_solved": 4,
+      "fl2_star_solved": 5,
+      "avg_m2_fl2_raw": 33.4,
+      "avg_m2_fl2_2wl": 39.6,
+      "alpha2_fl2_2wl": 1.65,
+      "sat_fp": 0,
+      "avg_cdcl_conflicts": 20.4
+    },
+    {
+      "n": 26,
+      "num_unsat": 5,
+      "num_sat_ctrl": 2,
+      "pc3_solved": 0,
+      "fl1_2wl_solved": 0,
+      "fl2_scc_solved": 0,
+      "fl2_2wl_solved": 0,
+      "fl2_star_solved": 5,
+      "avg_m2_fl2_raw": 21.2,
+      "avg_m2_fl2_2wl": 53.0,
+      "alpha2_fl2_2wl": 2.04,
+      "sat_fp": 0,
+      "avg_cdcl_conflicts": 21.8
+    },
+    {
+      "n": 28,
+      "num_unsat": 5,
+      "num_sat_ctrl": 2,
+      "pc3_solved": 0,
+      "fl1_2wl_solved": 0,
+      "fl2_scc_solved": 0,
+      "fl2_2wl_solved": 0,
+      "fl2_star_solved": 5,
+      "avg_m2_fl2_raw": 21.8,
+      "avg_m2_fl2_2wl": 40.0,
+      "alpha2_fl2_2wl": 1.43,
+      "sat_fp": 0,
+      "avg_cdcl_conflicts": 30.2
+    },
+    {
+      "n": 30,
+      "num_unsat": 5,
+      "num_sat_ctrl": 2,
+      "pc3_solved": 0,
+      "fl1_2wl_solved": 0,
+      "fl2_scc_solved": 0,
+      "fl2_2wl_solved": 0,
+      "fl2_star_solved": 5,
+      "avg_m2_fl2_raw": 15.6,
+      "avg_m2_fl2_2wl": 27.4,
+      "alpha2_fl2_2wl": 0.91,
+      "sat_fp": 0,
+      "avg_cdcl_conflicts": 30.2
+    },
+    {
+      "n": 34,
+      "num_unsat": 5,
+      "num_sat_ctrl": 2,
+      "pc3_solved": 0,
+      "fl1_2wl_solved": 0,
+      "fl2_scc_solved": 0,
+      "fl2_2wl_solved": 0,
+      "fl2_star_solved": 5,
+      "avg_m2_fl2_raw": 9.6,
+      "avg_m2_fl2_2wl": 14.0,
+      "alpha2_fl2_2wl": 0.41,
+      "sat_fp": 0,
+      "avg_cdcl_conflicts": 44.6
+    }
+  ]
+}

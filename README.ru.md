@@ -10,7 +10,7 @@
 [![Ложных UNSAT](https://img.shields.io/badge/ложных%20UNSAT-0%25-2dd4a0?style=flat-square)](#дисциплина-анти-миража)
 [![License: MIT](https://img.shields.io/badge/license-MIT-58a6ff?style=flat-square)](LICENSE)
 
-**[Открыть интерактивный атлас и 3 живые мини-лаборатории в браузере (`docs/index.html`)](docs/index.html)**
+**[Открыть интерактивный атлас и 3 живые мини-лаборатории (GitHub Pages)](https://lipchanskiy.github.io/p-eq-np/?lang=ru)**
 
 </div>
 
@@ -62,7 +62,7 @@ flowchart TD
 **Ноль внешних зависимостей.** Нужен только стандартный Python 3.9+.
 
 ```bash
-git clone https://github.com/<your-username>/p-eq-np.git
+git clone https://github.com/lipchanskiy/p-eq-np.git
 cd p-eq-np
 
 # Показать все 54 эксперимента по 7 логическим главам

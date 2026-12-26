@@ -1550,8 +1550,11 @@ function openModalById(id) {
   if (!x) return;
   const ml = UI[LANG].modal;
   const cls = x.type === 'win' ? 'pill-win' : 'pill-wall';
-  const repPath = `../${x.ch}/${x.dir}/${x.id === 5 ? 'report_v2.md' : 'report.md'}`;
-  const codePath = x.script ? `../${x.ch}/${x.dir}/${x.script}` : null;
+  const REPO_BASE = location.hostname.endsWith('github.io')
+    ? 'https://github.com/lipchanskiy/p-eq-np/blob/main'
+    : '..';
+  const repPath = `${REPO_BASE}/${x.ch}/${x.dir}/${x.id === 5 ? 'report_v2.md' : 'report.md'}`;
+  const codePath = x.script ? `${REPO_BASE}/${x.ch}/${x.dir}/${x.script}` : null;
   mContent.innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px">
       <div>

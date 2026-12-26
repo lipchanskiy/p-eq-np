@@ -10,7 +10,7 @@
 [![Fałszywe UNSAT](https://img.shields.io/badge/fałszywe%20UNSAT-0%25-2dd4a0?style=flat-square)](#dyscyplina-anty-mirażowa)
 [![License: MIT](https://img.shields.io/badge/license-MIT-58a6ff?style=flat-square)](LICENSE)
 
-**[Otwórz Interaktywny Atlas i 3 grywalne mini-laboratoria w przeglądarce (`docs/index.html`)](docs/index.html)**
+**[Otwórz Interaktywny Atlas i 3 grywalne mini-laboratoria (GitHub Pages)](https://lipchanskiy.github.io/p-eq-np/?lang=pl)**
 
 </div>
 
@@ -62,7 +62,7 @@ flowchart TD
 **Zero zewnętrznych zależności.** Wymagany jest wyłącznie standardowy Python 3.9+.
 
 ```bash
-git clone https://github.com/<twoj-login>/p-eq-np.git
+git clone https://github.com/lipchanskiy/p-eq-np.git
 cd p-eq-np
 
 # Wyświetl wszystkie 54 eksperymenty pogrupowane w 7 logicznych rozdziałów

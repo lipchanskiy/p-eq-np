@@ -10,7 +10,7 @@
 [![False UNSAT](https://img.shields.io/badge/false%20UNSAT-0%25-2dd4a0?style=flat-square)](#methodology-anti-mirage-discipline)
 [![License: MIT](https://img.shields.io/badge/license-MIT-58a6ff?style=flat-square)](LICENSE)
 
-**[Explore the Interactive Atlas & 3 Playable Browser Mini-Labs (`docs/index.html`)](docs/index.html)**
+**[Explore the Interactive Atlas & 3 Playable Browser Mini-Labs (GitHub Pages)](https://lipchanskiy.github.io/p-eq-np/)**
 
 </div>
 
@@ -62,7 +62,7 @@ flowchart TD
 **Zero dependencies.** Only Python 3.9+ standard library is required.
 
 ```bash
-git clone https://github.com/<your-username>/p-eq-np.git
+git clone https://github.com/lipchanskiy/p-eq-np.git
 cd p-eq-np
 
 # List all 54 experiments grouped by the 7 logical chapters

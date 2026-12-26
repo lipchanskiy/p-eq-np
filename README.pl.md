@@ -1,12 +1,12 @@
 <div align="center">
 
 # `p-eq-np`
-### 54 sposoby, jak **NIE** udowodnić P = NP: interaktywna autopsja w czystym Pythonie
+### 57 sposobów, jak **NIE** udowodnić P = NP: interaktywna autopsja w czystym Pythonie
 
 [English](README.md) · [Русский](README.ru.md) · **Polski**
 
 [![Python 3 Stdlib Only](https://img.shields.io/badge/python-3%20stdlib%20only-3776AB?style=flat-square&logo=python&logoColor=white)](#szybki-start)
-[![Eksperymenty](https://img.shields.io/badge/zweryfikowane%20eksperymenty-54-2dd4a0?style=flat-square)](#logiczna-mapa-7-rozdziałów)
+[![Eksperymenty](https://img.shields.io/badge/zweryfikowane%20eksperymenty-57-2dd4a0?style=flat-square)](#logiczna-mapa-8-rozdziałów)
 [![Fałszywe UNSAT](https://img.shields.io/badge/fałszywe%20UNSAT-0%25-2dd4a0?style=flat-square)](#dyscyplina-anty-mirażowa)
 [![License: MIT](https://img.shields.io/badge/license-MIT-58a6ff?style=flat-square)](LICENSE)
 
@@ -17,15 +17,15 @@
 ---
 
 > **Szczere zastrzeżenie na start:** nie, to repozytorium **nie** dowodzi $P = NP$ (ani $P \neq NP$).
-> Jest to natomiast **w 100% uruchamialne laboratorium bez żadnych zewnętrznych bibliotek**, obejmujące **54 niezależne podejścia** z matematyki, informatyki teoretycznej, fizyki, biologii i 100 koncepcji z 10 nauk — ułożone nie w przypadkowej kolejności chronologicznej, lecz jako **mapa przyczynowo-skutkowa**: co zadziałało, o jaką ścianę się rozbiliśmy i dlaczego każda ściana wymusiła kolejny krok.
+> Jest to natomiast **w 100% uruchamialne laboratorium bez żadnych zewnętrznych bibliotek**, obejmujące **57 niezależnych podejść** z matematyki, informatyki teoretycznej, fizyki, biologii i 100 koncepcji z 10 nauk — ułożone nie w przypadkowej kolejności chronologicznej, lecz jako **mapa przyczynowo-skutkowa**: co zadziałało, o jaką ścianę się rozbiliśmy i dlaczego każda ściana wymusiła kolejny krok.
 
 Wokół problemu $P$ vs $NP$ istnieje ogromna przepaść: artykuły popularnonaukowe kończą się na *„łatwiej sprawdzić Sudoku niż je rozwiązać”*, a prace naukowe to 60-stronicowe PDF-y bez jednej linijki kodu. `p-eq-np` zasypuje tę przepaść: każdą słynną barierę — od linearyzacji Macaulaya, krat LLL i holograficznego cudu Valianta `#_7`, przez macierze Kikuchiego, pętle czasowe Deutscha, kolaps `MOD_6` Williamsa, dokładny `MCSP` na wszystkich 65 536 funkcjach 4 zmiennych, wielokrotności `GCT`, przełom Babaia w `GI`, tropikalne `P ≠ NP` aż po pułapkę szyfrów Razborowa–Rudicha — możesz **uruchomić lokalnie w kilka sekund, używając wyłącznie standardowego Pythona 3**.
 
 ---
 
-## Logiczna mapa 7 rozdziałów
+## Logiczna mapa 8 rozdziałów
 
-Zainspirowana metodą **Abrahama Walda** (analizą miejsc, w których samoloty dostają trafienia, zamiast świętowania jedynie tych, które wróciły), struktura układa wszystkie 54 eksperymenty w przejrzysty łańcuch dedukcji:
+Zainspirowana metodą **Abrahama Walda** (analizą miejsc, w których samoloty dostają trafienia, zamiast świętowania jedynie tych, które wróciły), struktura układa wszystkie 57 eksperymentów w przejrzysty łańcuch dedukcji:
 
 ```mermaid
 flowchart TD
@@ -36,6 +36,7 @@ flowchart TD
     C5["05. Autopsja Walda i 3 Wielkie Meta-Bariery<br/>Relatywizacja (25/25) · Natural Proofs (5/5 pułapka PRF) · Algebryzacja (10/10)"]
     C6["06. JEDYNY niezablokowany korytarz współczesnej nauki<br/>Williams i TC0-d2 · Lupa MCSP · Wielokrotności GCT"]
     C7["07. Następny horyzont<br/>Babai GI (2-WL) · Tropikalne P != NP · Homologia trwała · Redukcja wymiarów"]
+    C8["08. Podwykładnicze #3-SAT i nowe granice<br/>SWAP=I-2*singlet (ETH) · Uniwersalny Gauss-CSP · Wyznacznikowy PCP i IP2"]
 
     C1 -->|"Bariery stałego stopnia i nie-Cliffordowskiej magii"| C2
     C2 -->|"6-tarczowy Diamentowy Boss (3-SAT)"| C3
@@ -43,6 +44,7 @@ flowchart TD
     C4 -->|"Prawo zachowania złożoności (×3820 energii)"| C5
     C5 -->|"19/20 hipotez zablokowanych -> 1 wąski korytarz"| C6
     C6 -->|"Wewnętrzne zamki: Newman, imadło MCSP, padding 0/5"| C7
+    C7 -->|"Jeden znak «−1» anihiluje duchy -> sprawdzamy skrzyżowania i F_p!"| C8
 ```
 
 | Rozdział | Kluczowe pytanie | Najważniejsze przełomy | Odsłonięte fundamentalne ściany |
@@ -54,6 +56,7 @@ flowchart TD
 | **[`05_autopsy_and_metabarriers/`](05_autopsy_and_metabarriers/)** *(4 ścieżki)* | Dlaczego **każdy** atak utknął? Autopsja Walda i 3 Wielkie Meta-Bariery | Konstruktywna weryfikacja w kodzie wszystkich 3 barier: **Baker–Gill–Solovay (`25/25`)**, **Razborow–Rudich (`5/5` miar ślepych wobec małego szyfru `PRF`: `AUC≈0.50`)**, **Aaronson–Wigderson (`10/10`)** | 19 z 20 hipotez strukturalnie zablokowanych przez Relatywizację, Natural Proofs lub Algebryzację — wyłoniony **jedyny niezablokowany korytarz** |
 | **[`06_unblocked_frontier/`](06_unblocked_frontier/)** *(6 ścieżek)* | Co się dzieje przy szturmie wszystkich 3 ścieżek niezablokowanego korytarza? | Kolaps `MOD_6` Williamsa (**9.14×**) i metoda 4 Rosjan (**226×**); **dokładny `MCSP` dla wszystkich 65 536 funkcji `n=4`** (100% zgodności z tabelą Knutha) + `MKtP` łamie `PRF` (`AUC=1.000`); jawne przeszkody wielokrotności `GCT` przy `D=33` (`a=3 > sk=1`) | Wspólny mianownik Newmana w `MAJ∘MAJ` (`m=4`, równe wagi `±1` **469×** trudniejsze niż 3-SAT); „Podwójne imadło” bariery lokalności MCSP (`K ↓6554×` vs `FPR=99%`); **katastrofa paddingu GCT `0/5`** (`sk ×5009` dla `D=44`) + problem znaku `GapP` (`2^{0.916D}`) |
 | **[`07_next_horizon/`](07_next_horizon/)** *(4 ścieżki)* | Co dalej — `GI`, tropikalne `P ≠ NP`, topologia dziur i redukcja wymiarów? | Dychotomia Babaia *Split-or-Johnson* na 22 trudnych grafach; **Tropikalne `P ≠ NP`** (luka `5.18×10^{10}×` na `2DM` + **anihilacja 415× duchów jednym znakiem `-1`**); dokładne tw. Bettiego dla `Tseitin` (`3998/3998` testów Eulera) | **Paradoks sztywności** (`100%` singletonów = zwycięstwo w `GI`, porażka w `Diamond-3SAT`); `Diamond` jest `2.5–3×` *gładszy* topologicznie niż wielomianowy `3-XOR`; **U-kształtne prawo zachowania wymiarów** ($n\text{D}\to 1\text{D}$ zrywa `83%` krawędzi i zamienia $n$ na długość $0.90\cdot 2^n$) |
+| **[`08_subexponential_and_new_frontiers/`](08_subexponential_and_new_frontiers/)** *(3 ścieżki)* | Czy `SWAP = I − 2·singlet` łamie `ETH`, czy jedna reguła Gaussa rozwiązuje wszystkie P-CSP i jak wyznaczniki dają PCP? | Dokładna tożsamość `SWAP = I − 2·singlet` (`row·col < 12^λ`, `20/20` `#3-SAT`!); **Uniwersalny `Gauss-Deletion`** łamie Lichtera–Pago (`2 ms`), 6 klas P-CSP, surowe `Grötzsch M4`, `Mycielski M5` (`302 ms`) i **`Diamond(36)` w 0d!**; Wyznacznikowy PCP łapie oszusta w **3 zapytania (`85%`)** | Galaktyczny próg ETH ($n_{\text{cross}} \approx 10^{71}$ na kroku 1, $10^{1.33\times 10^9}$ dla $2^{0.5n}$); urwisko `Gauss-Deletion(k=3)` przy `n=34–38` (tabele-duchy `7 ≡ 1 mod 2`); sztywność `IP₂` i prostokąt `12×5` |
 
 ---
 
@@ -65,14 +68,15 @@ flowchart TD
 git clone https://github.com/lipchanskiy/p-eq-np.git
 cd p-eq-np
 
-# Wyświetl wszystkie 54 eksperymenty pogrupowane w 7 logicznych rozdziałów
+# Wyświetl wszystkie 57 eksperymentów pogrupowane w 8 logicznych rozdziałów
 python3 run_lab.py --list
 
-# Uruchom 5 szybkich eksperymentów pokazowych (~25 sekund łącznie)
+# Uruchom 6 szybkich eksperymentów pokazowych (~35 sekund łącznie)
 python3 run_lab.py --showcase
 
 # Uruchom dowolny eksperyment po numerze lub nazwie
 python3 run_lab.py 31           # Holograficzny cud Valianta #_7 (n=60 w 10 ms)
+python3 run_lab.py swap-eth     # SWAP = I - 2*singlet #3-SAT i galaktyczny próg ETH
 python3 run_lab.py tropical     # Tropikalne P != NP i anihilacja 415x duchów jednym minusem
 python3 run_lab.py metabarriers # Żywe BGS (25/25) + pułapka Razborowa-Rudicha + Algebryzacja
 ```
@@ -93,5 +97,5 @@ Każdy eksperyment w tym repozytorium spełnia cztery rygorystyczne zasady:
 
 ## Więcej w repozytorium
 - Interaktywny trójjęzyczny atlas (`EN / RU / PL`) + mini-laboratoria: [`docs/index.html`](docs/index.html)
-- Pełny dziennik techniczny (54 ścieżki, 30 hipotez Г1–Г30): [`RESEARCH_LOG.md`](RESEARCH_LOG.md)
+- Pełny dziennik techniczny (57 ścieżek, 33 hipotezy Г1–Г33): [`RESEARCH_LOG.md`](RESEARCH_LOG.md)
 - Wersja angielska: [`README.md`](README.md) · Wersja rosyjska: [`README.ru.md`](README.ru.md)

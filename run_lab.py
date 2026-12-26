@@ -25,6 +25,7 @@ CHAPTERS = [
     ("05_autopsy_and_metabarriers", "05. Failure Autopsy (Abraham Wald) & The 3 Great Meta-Barriers"),
     ("06_unblocked_frontier", "06. Assaulting the ONLY Unblocked Corridor in Complexity Theory"),
     ("07_next_horizon", "07. The Next Horizon: Babai GI, Tropical P != NP, TDA & Dimension Reduction"),
+    ("08_subexponential_and_new_frontiers", "08. Subexponential #3-SAT, Unified Gauss-CSP & Determinant-PCP"),
 ]
 
 # (id, chapter, slug, script_relpath, title, is_showcase)
@@ -96,11 +97,16 @@ EXPERIMENTS = [
     (52, "07_next_horizon", "tropical",    "07_next_horizon/tropical_newton_polytopes/experiment.py", "Tropical Geometry (Tropical P != NP) & Power of One Minus Sign (415x ghosts)", True),
     (53, "07_next_horizon", "homology",    "07_next_horizon/persistent_homology_sat/experiment.py", "Persistent Homology (Betti H0/H1/H2) of SAT Energy Landscapes", False),
     (54, "07_next_horizon", "dim-reduce",  "07_next_horizon/dimension_reduction_collapse/experiment.py", "Dimension Reduction (nD -> kD -> 1D): Gray/Kronecker/JL/Burer-Monteiro U-Curve", False),
+
+    # Chapter 08
+    (55, "08_subexponential_and_new_frontiers", "swap-eth",    "08_subexponential_and_new_frontiers/swap_singlet_eth_tensors/experiment.py", "Subexponential #3-SAT Tensor Crossing (SWAP = I - 2*singlet & Galactic n ~ 10^71)", True),
+    (56, "08_subexponential_and_new_frontiers", "gauss-csp",   "08_subexponential_and_new_frontiers/gauss_deletion_csp/experiment.py", "Unified Gauss-Deletion CSP (Lichter-Pago 2ms, Grötzsch/M_5 0d, Diamond-36 0d!)", False),
+    (57, "08_subexponential_and_new_frontiers", "det-pcp",     "08_subexponential_and_new_frontiers/determinant_pcp_and_ip_tc0/experiment.py", "Determinant-PCP (Rank-1 Mixing Lines, 85% catch in 3 queries) & IP_2 Rigidity", False),
 ]
 
 
 def list_experiments(chapter_filter=None):
-    print("\n=== p-eq-np: 54 Experiments Organized into 7 Logical Chapters ===\n")
+    print("\n=== p-eq-np: 57 Experiments Organized into 8 Logical Chapters ===\n")
     for ch_dir, ch_title in CHAPTERS:
         if chapter_filter and not ch_dir.startswith(chapter_filter):
             continue
@@ -131,9 +137,9 @@ def run_single(exp):
 def main():
     parser = argparse.ArgumentParser(description="p-eq-np zero-dependency experiment runner")
     parser.add_argument("target", nargs="?", help="Experiment ID (e.g. 31) or slug (e.g. tropical)")
-    parser.add_argument("--list", action="store_true", help="List all 54 experiments by 7 logical chapters")
-    parser.add_argument("--chapter", help="Filter list by chapter prefix (e.g. 01, 06, 07)")
-    parser.add_argument("--showcase", action="store_true", help="Run 5 fast signature experiments (~25s total)")
+    parser.add_argument("--list", action="store_true", help="List all 57 experiments by 8 logical chapters")
+    parser.add_argument("--chapter", help="Filter list by chapter prefix (e.g. 01, 06, 08)")
+    parser.add_argument("--showcase", action="store_true", help="Run 6 fast signature experiments (~35s total)")
     args = parser.parse_args()
 
     if args.list or args.chapter or (not args.target and not args.showcase):

@@ -1,0 +1,2454 @@
+{
+  "part0_cross_verify": [
+    {
+      "name": "PC3-MUS k=2",
+      "raw": "PASS",
+      "mob": "PASS",
+      "del": 10
+    },
+    {
+      "name": "PC3-MUS k=3",
+      "raw": "UNSAT",
+      "mob": "UNSAT",
+      "del": 84
+    },
+    {
+      "name": "K4 3-COL k=2",
+      "raw": "PASS",
+      "mob": "PASS"
+    },
+    {
+      "name": "K4 3-COL k=3",
+      "raw": "UNSAT",
+      "mob": "UNSAT"
+    },
+    {
+      "name": "Grotzsch M4 k=3 global",
+      "F2": false,
+      "F3": true
+    }
+  ],
+  "part1_lichter_pago": {
+    "k=1": {
+      "global_Z_Q_Fp": {
+        "k": 1,
+        "n_vars_lin": 92,
+        "n_eqs_lin": 89,
+        "bezout_weights": {
+          "M2_branch_s0": -8,
+          "M3_branch_s1": 9,
+          "sum": 1
+        },
+        "exact_Z_residual": 0,
+        "exact_Q_nonneg_residual": "0",
+        "w_Z_range": [
+          -8,
+          9
+        ],
+        "global_Fp": {
+          "2": true,
+          "3": true,
+          "5": true,
+          "7": true
+        },
+        "blp_plus_aip_fooled": true
+      },
+      "pure_k_consistency": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.0015963459736667573
+      },
+      "gd_p2_only": {
+        "status": "PASS",
+        "deletions": 7,
+        "surv_s": 1
+      },
+      "gd_p3_only": {
+        "status": "PASS",
+        "deletions": 13,
+        "surv_s": 1
+      },
+      "gd_full": {
+        "status": "UNSAT",
+        "deletions": 2,
+        "del_by_p": {
+          "2": 1,
+          "3": 1
+        },
+        "rounds": 1,
+        "checks": 2,
+        "time_s": 0.0020017469651065767,
+        "trace": [
+          {
+            "scope": [
+              0
+            ],
+            "tau": [
+              0
+            ],
+            "killer_p": 2
+          },
+          {
+            "scope": [
+              0
+            ],
+            "tau": [
+              1
+            ],
+            "killer_p": 3
+          }
+        ],
+        "surv_sizes": {
+          "(0,)": 0,
+          "(1,)": 2,
+          "(2,)": 2,
+          "(3,)": 2,
+          "(4,)": 2,
+          "(5,)": 2,
+          "(6,)": 2,
+          "(7,)": 3,
+          "(8,)": 3,
+          "(9,)": 3,
+          "(10,)": 3,
+          "(11,)": 3,
+          "(12,)": 3
+        }
+      },
+      "sat_mod2_control": {
+        "status": "PASS",
+        "deletions": 13,
+        "del_by_p": {
+          "2": 12,
+          "3": 1
+        },
+        "surv_s": 1
+      },
+      "sat_mod3_control": {
+        "status": "PASS",
+        "deletions": 7,
+        "del_by_p": {
+          "2": 7,
+          "3": 0
+        },
+        "surv_s": 1
+      }
+    },
+    "k=2": {
+      "global_Z_Q_Fp": {
+        "k": 2,
+        "n_vars_lin": 563,
+        "n_eqs_lin": 673,
+        "bezout_weights": {
+          "M2_branch_s0": -8,
+          "M3_branch_s1": 9,
+          "sum": 1
+        },
+        "exact_Z_residual": 0,
+        "exact_Q_nonneg_residual": "0",
+        "w_Z_range": [
+          -8,
+          9
+        ],
+        "global_Fp": {
+          "2": true,
+          "3": true,
+          "5": true,
+          "7": true
+        },
+        "blp_plus_aip_fooled": true
+      },
+      "pure_k_consistency": {
+        "status": "PASS",
+        "deletions": 90,
+        "rounds": 2,
+        "time_s": 0.03871613898081705
+      },
+      "gd_p2_only": {
+        "status": "PASS",
+        "deletions": 7,
+        "surv_s": 1
+      },
+      "gd_p3_only": {
+        "status": "PASS",
+        "deletions": 13,
+        "surv_s": 1
+      },
+      "gd_full": {
+        "status": "UNSAT",
+        "deletions": 2,
+        "del_by_p": {
+          "2": 1,
+          "3": 1
+        },
+        "rounds": 1,
+        "checks": 2,
+        "time_s": 0.01081615302246064,
+        "trace": [
+          {
+            "scope": [
+              0
+            ],
+            "tau": [
+              0
+            ],
+            "killer_p": 2
+          },
+          {
+            "scope": [
+              0
+            ],
+            "tau": [
+              1
+            ],
+            "killer_p": 3
+          }
+        ],
+        "surv_sizes": {
+          "(0,)": 0,
+          "(1,)": 2,
+          "(2,)": 2,
+          "(3,)": 2,
+          "(4,)": 2,
+          "(5,)": 2,
+          "(6,)": 2,
+          "(7,)": 3,
+          "(8,)": 3,
+          "(9,)": 3,
+          "(10,)": 3,
+          "(11,)": 3,
+          "(12,)": 3
+        }
+      },
+      "sat_mod2_control": {
+        "status": "PASS",
+        "deletions": 13,
+        "del_by_p": {
+          "2": 12,
+          "3": 1
+        },
+        "surv_s": 1
+      },
+      "sat_mod3_control": {
+        "status": "PASS",
+        "deletions": 7,
+        "del_by_p": {
+          "2": 7,
+          "3": 0
+        },
+        "surv_s": 1
+      }
+    }
+  },
+  "part2_polynomial_spectrum": [
+    {
+      "family": "1. 2-SAT (Majority)",
+      "name": "2-SAT cycle (6v, UNSAT)",
+      "n": 6,
+      "d": 2,
+      "truth": "UNSAT",
+      "pure_k2": "UNSAT",
+      "pure_k2_del": 5,
+      "global_Fp_k2": "PASS",
+      "gd2": "UNSAT",
+      "gd2_del": 5,
+      "gd2_ms": 1.6,
+      "gd3": "UNSAT",
+      "gd3_ms": 2.4
+    },
+    {
+      "family": "1. 2-SAT (Majority)",
+      "name": "2-SAT coupled (10v, UNSAT)",
+      "n": 10,
+      "d": 2,
+      "truth": "UNSAT",
+      "pure_k2": "UNSAT",
+      "pure_k2_del": 16,
+      "global_Fp_k2": "PASS",
+      "gd2": "UNSAT",
+      "gd2_del": 16,
+      "gd2_ms": 1.0,
+      "gd3": "UNSAT",
+      "gd3_ms": 4.0
+    },
+    {
+      "family": "1. 2-SAT (Majority)",
+      "name": "2-SAT cycle-1 (6v, SAT)",
+      "n": 6,
+      "d": 2,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 10,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 10,
+      "gd2_ms": 10.0,
+      "gd3": "PASS",
+      "gd3_ms": 42.4
+    },
+    {
+      "family": "2. Horn-3SAT (Min)",
+      "name": "Horn-3SAT chain (8v, UNSAT)",
+      "n": 8,
+      "d": 2,
+      "truth": "UNSAT",
+      "pure_k2": "UNSAT",
+      "pure_k2_del": 7,
+      "global_Fp_k2": "PASS",
+      "gd2": "UNSAT",
+      "gd2_del": 5,
+      "gd2_ms": 4.4,
+      "gd3": "UNSAT",
+      "gd3_ms": 14.8
+    },
+    {
+      "family": "2. Horn-3SAT (Min)",
+      "name": "Renamable-Horn (10v, UNSAT)",
+      "n": 10,
+      "d": 2,
+      "truth": "UNSAT",
+      "pure_k2": "UNSAT",
+      "pure_k2_del": 11,
+      "global_Fp_k2": "PASS",
+      "gd2": "UNSAT",
+      "gd2_del": 5,
+      "gd2_ms": 1.5,
+      "gd3": "UNSAT",
+      "gd3_ms": 6.8
+    },
+    {
+      "family": "2. Horn-3SAT (Min)",
+      "name": "Horn-3SAT (8v, SAT)",
+      "n": 8,
+      "d": 2,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 9,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 6,
+      "gd2_ms": 28.5,
+      "gd3": "PASS",
+      "gd3_ms": 226.3
+    },
+    {
+      "family": "3. 3-XOR / Tseitin (F_2)",
+      "name": "Tseitin(K_4) UNSAT",
+      "n": 6,
+      "d": 2,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "UNSAT",
+      "gd2": "UNSAT",
+      "gd2_del": 2,
+      "gd2_ms": 1.0,
+      "gd3": "UNSAT",
+      "gd3_ms": 2.6
+    },
+    {
+      "family": "3. 3-XOR / Tseitin (F_2)",
+      "name": "Tseitin(K_4) SAT",
+      "n": 6,
+      "d": 2,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 27.9,
+      "gd3": "PASS",
+      "gd3_ms": 201.6
+    },
+    {
+      "family": "3. 3-XOR / Tseitin (F_2)",
+      "name": "Tseitin(Prism) UNSAT",
+      "n": 9,
+      "d": 2,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "UNSAT",
+      "gd2": "UNSAT",
+      "gd2_del": 2,
+      "gd2_ms": 2.0,
+      "gd3": "UNSAT",
+      "gd3_ms": 11.2
+    },
+    {
+      "family": "3. 3-XOR / Tseitin (F_2)",
+      "name": "Tseitin(Prism) SAT",
+      "n": 9,
+      "d": 2,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 134.6,
+      "gd3": "PASS",
+      "gd3_ms": 6482.8
+    },
+    {
+      "family": "3. 3-XOR / Tseitin (F_2)",
+      "name": "Tseitin(K_3_3) UNSAT",
+      "n": 9,
+      "d": 2,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "UNSAT",
+      "gd2": "UNSAT",
+      "gd2_del": 2,
+      "gd2_ms": 2.0,
+      "gd3": "UNSAT",
+      "gd3_ms": 11.6
+    },
+    {
+      "family": "3. 3-XOR / Tseitin (F_2)",
+      "name": "Tseitin(K_3_3) SAT",
+      "n": 9,
+      "d": 2,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 132.9,
+      "gd3": "PASS",
+      "gd3_ms": 3256.8
+    },
+    {
+      "family": "3. 3-XOR / Tseitin (F_2)",
+      "name": "Tseitin(Petersen) UNSAT",
+      "n": 15,
+      "d": 2,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "UNSAT",
+      "gd2": "UNSAT",
+      "gd2_del": 0,
+      "gd2_ms": 0.9,
+      "gd3": "UNSAT",
+      "gd3_ms": 6.4
+    },
+    {
+      "family": "3. 3-XOR / Tseitin (F_2)",
+      "name": "Tseitin(Petersen) SAT",
+      "n": 15,
+      "d": 2,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 7.2,
+      "gd3": "PASS",
+      "gd3_ms": 72.3
+    },
+    {
+      "family": "4. Mod-3 Linear (F_3)",
+      "name": "Linear3(K_4) UNSAT",
+      "n": 6,
+      "d": 3,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "UNSAT",
+      "gd2": "UNSAT",
+      "gd2_del": 3,
+      "gd2_ms": 5.3,
+      "gd3": "UNSAT",
+      "gd3_ms": 18.8
+    },
+    {
+      "family": "4. Mod-3 Linear (F_3)",
+      "name": "Linear3(K_4) SAT",
+      "n": 6,
+      "d": 3,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 226.5,
+      "gd3": "PASS",
+      "gd3_ms": 2428.5
+    },
+    {
+      "family": "4. Mod-3 Linear (F_3)",
+      "name": "Linear3(Prism) UNSAT",
+      "n": 9,
+      "d": 3,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "UNSAT",
+      "gd2": "UNSAT",
+      "gd2_del": 3,
+      "gd2_ms": 11.3,
+      "gd3": "UNSAT (by k=2)",
+      "gd3_ms": 0.0
+    },
+    {
+      "family": "4. Mod-3 Linear (F_3)",
+      "name": "Linear3(Prism) SAT",
+      "n": 9,
+      "d": 3,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 1174.4,
+      "gd3": "PASS (monotone)",
+      "gd3_ms": 0.0
+    },
+    {
+      "family": "4. Mod-3 Linear (F_3)",
+      "name": "Linear3(K_3_3) UNSAT",
+      "n": 9,
+      "d": 3,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "UNSAT",
+      "gd2": "UNSAT",
+      "gd2_del": 3,
+      "gd2_ms": 11.2,
+      "gd3": "UNSAT (by k=2)",
+      "gd3_ms": 0.0
+    },
+    {
+      "family": "4. Mod-3 Linear (F_3)",
+      "name": "Linear3(K_3_3) SAT",
+      "n": 9,
+      "d": 3,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 0,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 1164.2,
+      "gd3": "PASS (monotone)",
+      "gd3_ms": 0.0
+    },
+    {
+      "family": "5. Mix 2SAT+Tseitin+Horn",
+      "name": "Mix A: Horn->2SAT->Tseitin (12v, UNSAT)",
+      "n": 12,
+      "d": 2,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 5,
+      "global_Fp_k2": "PASS",
+      "gd2": "UNSAT",
+      "gd2_del": 3,
+      "gd2_ms": 1.8,
+      "gd3": "UNSAT",
+      "gd3_ms": 6.6
+    },
+    {
+      "family": "5. Mix 2SAT+Tseitin+Horn",
+      "name": "Mix B: Tseitin->2SAT->Horn (12v, UNSAT)",
+      "n": 12,
+      "d": 2,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 10,
+      "global_Fp_k2": "PASS",
+      "gd2": "UNSAT",
+      "gd2_del": 4,
+      "gd2_ms": 1.3,
+      "gd3": "UNSAT",
+      "gd3_ms": 6.7
+    },
+    {
+      "family": "5. Mix 2SAT+Tseitin+Horn",
+      "name": "Mix A-SAT (12v, SAT)",
+      "n": 12,
+      "d": 2,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 4,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 37,
+      "gd2_ms": 13.3,
+      "gd3": "PASS",
+      "gd3_ms": 394.8
+    },
+    {
+      "family": "5. Mix 2SAT+Tseitin+Horn",
+      "name": "Mix B-SAT (12v, SAT)",
+      "n": 12,
+      "d": 2,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 2,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 7,
+      "gd2_ms": 8.0,
+      "gd3": "PASS",
+      "gd3_ms": 255.4
+    },
+    {
+      "family": "6. Lichter-Pago (XOR2vLin3)",
+      "name": "Lichter-Pago UNSAT",
+      "n": 13,
+      "d": 3,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 90,
+      "global_Fp_k2": "PASS",
+      "gd2": "UNSAT",
+      "gd2_del": 2,
+      "gd2_ms": 10.8,
+      "gd3": "UNSAT (by k=2)",
+      "gd3_ms": 0.0
+    },
+    {
+      "family": "6. Lichter-Pago (XOR2vLin3)",
+      "name": "Lichter-Pago SAT-mod2",
+      "n": 13,
+      "d": 3,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 90,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 13,
+      "gd2_ms": 1210.7,
+      "gd3": "PASS (monotone)",
+      "gd3_ms": 0.0
+    },
+    {
+      "family": "6. Lichter-Pago (XOR2vLin3)",
+      "name": "Lichter-Pago SAT-mod3",
+      "n": 13,
+      "d": 3,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k2_del": 90,
+      "global_Fp_k2": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 7,
+      "gd2_ms": 2765.0,
+      "gd3": "PASS (monotone)",
+      "gd3_ms": 0.0
+    }
+  ],
+  "part3a_3col": [
+    {
+      "name": "K_4 (4v, 6e)",
+      "V": 4,
+      "E": 6,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k3": "UNSAT",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 0.9,
+      "k3_global_F2": "UNSAT",
+      "k3_global_F3": "UNSAT",
+      "gd3": "UNSAT",
+      "gd3_killer_p": 2,
+      "gd3_ms": 1.8
+    },
+    {
+      "name": "K_4 - e (4v, 5e, SAT)",
+      "V": 4,
+      "E": 5,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k3": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 0.7,
+      "k3_global_F2": "PASS",
+      "k3_global_F3": "PASS",
+      "gd3": "PASS",
+      "gd3_killer_p": 0,
+      "gd3_ms": 11.5
+    },
+    {
+      "name": "Grotzsch M_4 (11v, 20e)",
+      "V": 11,
+      "E": 20,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k3": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 11.0,
+      "k3_global_F2": "UNSAT",
+      "k3_global_F3": "PASS",
+      "gd3": "UNSAT",
+      "gd3_killer_p": 2,
+      "gd3_ms": 29.3
+    },
+    {
+      "name": "Grotzsch M_4 - e (11v, 19e, SAT)",
+      "V": 11,
+      "E": 19,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k3": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 10.6,
+      "k3_global_F2": "PASS",
+      "k3_global_F3": "PASS",
+      "gd3": "TIMEOUT",
+      "gd3_killer_p": 0,
+      "gd3_ms": 2015.1
+    },
+    {
+      "name": "Mycielski M_5 (23v, 71e)",
+      "V": 23,
+      "E": 71,
+      "truth": "UNSAT",
+      "pure_k2": "PASS",
+      "pure_k3": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 111.4,
+      "k3_global_F2": "UNSAT",
+      "k3_global_F3": "PASS",
+      "gd3": "UNSAT",
+      "gd3_killer_p": 2,
+      "gd3_ms": 302.0
+    },
+    {
+      "name": "M_5 3-col subgraph (23v, SAT)",
+      "V": 23,
+      "E": 48,
+      "truth": "SAT",
+      "pure_k2": "PASS",
+      "pure_k3": "PASS",
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 75.7,
+      "k3_global_F2": "PASS",
+      "k3_global_F3": "PASS",
+      "gd3": "TIMEOUT",
+      "gd3_killer_p": 0,
+      "gd3_ms": 2039.8
+    }
+  ],
+  "part3a_pc3_mus": {
+    "pk2": {
+      "status": "PASS",
+      "deletions": 0,
+      "rounds": 1,
+      "time_s": 0.00750674499431625
+    },
+    "pk3": {
+      "status": "UNSAT",
+      "deletions": 243,
+      "rounds": 2,
+      "time_s": 0.07367011200403795
+    },
+    "gd2": {
+      "status": "PASS",
+      "deletions": 10,
+      "rounds": 3,
+      "checks": 586,
+      "fixed_vars": 0,
+      "surv_total": 190,
+      "time_s": 0.011270351998973638,
+      "ghost_dissection": {
+        "verified_marginals": 216,
+        "clause_support_hist": {
+          "1": 12,
+          "3": 3,
+          "7": 3
+        },
+        "ghost_clauses_gt1_weight": 6,
+        "private_cubic_clauses": 10,
+        "total_3clauses": 18,
+        "violated_by_singleton_rounding": 3
+      }
+    },
+    "gd3": {
+      "status": "UNSAT",
+      "deletions": 84,
+      "rounds": 1,
+      "checks": 354,
+      "time_s": 0.014475698990281671
+    },
+    "sat_twin_k2": {
+      "status": "PASS",
+      "deletions": 0,
+      "rounds": 1,
+      "checks": 200,
+      "fixed_vars": 0,
+      "surv_total": 200,
+      "time_s": 0.002803643001243472
+    },
+    "sat_twin_k3": {
+      "status": "PASS",
+      "deletions": 301,
+      "rounds": 3,
+      "checks": 1799,
+      "fixed_vars": 3,
+      "surv_total": 649,
+      "time_s": 0.1843231919920072
+    }
+  },
+  "part3b_diamond_summary": [
+    {
+      "n": 8,
+      "n_unsat": 3,
+      "n_sat": 2,
+      "pk2_unsat": 3,
+      "gd2_unsat": 3,
+      "gd2_avg_del": 17.0,
+      "gd2_avg_ms": 3.4,
+      "gd3_unsat": 3,
+      "gd3_timeout": 0,
+      "gd3_avg_del": 13.7,
+      "gd3_avg_ms": 3.8,
+      "sat_fp": 0,
+      "sat_k2_pass": "2/2",
+      "sat_k3_pass": "2/2"
+    },
+    {
+      "n": 10,
+      "n_unsat": 3,
+      "n_sat": 2,
+      "pk2_unsat": 0,
+      "gd2_unsat": 2,
+      "gd2_avg_del": 29.7,
+      "gd2_avg_ms": 13.3,
+      "gd3_unsat": 3,
+      "gd3_timeout": 0,
+      "gd3_avg_del": 18.7,
+      "gd3_avg_ms": 10.1,
+      "sat_fp": 0,
+      "sat_k2_pass": "2/2",
+      "sat_k3_pass": "2/2"
+    },
+    {
+      "n": 12,
+      "n_unsat": 3,
+      "n_sat": 2,
+      "pk2_unsat": 0,
+      "gd2_unsat": 3,
+      "gd2_avg_del": 58.3,
+      "gd2_avg_ms": 23.3,
+      "gd3_unsat": 3,
+      "gd3_timeout": 0,
+      "gd3_avg_del": 38.7,
+      "gd3_avg_ms": 23.7,
+      "sat_fp": 0,
+      "sat_k2_pass": "2/2",
+      "sat_k3_pass": "2/2"
+    },
+    {
+      "n": 14,
+      "n_unsat": 3,
+      "n_sat": 2,
+      "pk2_unsat": 0,
+      "gd2_unsat": 0,
+      "gd2_avg_del": 1.7,
+      "gd2_avg_ms": 20.1,
+      "gd3_unsat": 3,
+      "gd3_timeout": 0,
+      "gd3_avg_del": 355.7,
+      "gd3_avg_ms": 127.2,
+      "sat_fp": 0,
+      "sat_k2_pass": "2/2",
+      "sat_k3_pass": "2/2"
+    },
+    {
+      "n": 16,
+      "n_unsat": 3,
+      "n_sat": 2,
+      "pk2_unsat": 0,
+      "gd2_unsat": 2,
+      "gd2_avg_del": 54.3,
+      "gd2_avg_ms": 39.5,
+      "gd3_unsat": 3,
+      "gd3_timeout": 0,
+      "gd3_avg_del": 133.0,
+      "gd3_avg_ms": 102.0,
+      "sat_fp": 0,
+      "sat_k2_pass": "2/2",
+      "sat_k3_pass": "1/1"
+    },
+    {
+      "n": 18,
+      "n_unsat": 3,
+      "n_sat": 2,
+      "pk2_unsat": 0,
+      "gd2_unsat": 0,
+      "gd2_avg_del": 1.3,
+      "gd2_avg_ms": 33.7,
+      "gd3_unsat": 3,
+      "gd3_timeout": 0,
+      "gd3_avg_del": 417.7,
+      "gd3_avg_ms": 201.3,
+      "sat_fp": 0,
+      "sat_k2_pass": "2/2",
+      "sat_k3_pass": "1/1"
+    },
+    {
+      "n": 20,
+      "n_unsat": 3,
+      "n_sat": 2,
+      "pk2_unsat": 0,
+      "gd2_unsat": 0,
+      "gd2_avg_del": 3.7,
+      "gd2_avg_ms": 68.0,
+      "gd3_unsat": 3,
+      "gd3_timeout": 0,
+      "gd3_avg_del": 405.0,
+      "gd3_avg_ms": 319.5,
+      "sat_fp": 0,
+      "sat_k2_pass": "2/2",
+      "sat_k3_pass": "1/1"
+    },
+    {
+      "n": 24,
+      "n_unsat": 3,
+      "n_sat": 2,
+      "pk2_unsat": 0,
+      "gd2_unsat": 0,
+      "gd2_avg_del": 1.0,
+      "gd2_avg_ms": 50.5,
+      "gd3_unsat": 3,
+      "gd3_timeout": 0,
+      "gd3_avg_del": 1184.3,
+      "gd3_avg_ms": 1117.9,
+      "sat_fp": 0,
+      "sat_k2_pass": "2/2",
+      "sat_k3_pass": "0/0"
+    },
+    {
+      "n": 28,
+      "n_unsat": 2,
+      "n_sat": 0,
+      "pk2_unsat": 0,
+      "gd2_unsat": 0,
+      "gd2_avg_del": 1.0,
+      "gd2_avg_ms": 98.0,
+      "gd3_unsat": 2,
+      "gd3_timeout": 0,
+      "gd3_avg_del": 1511.5,
+      "gd3_avg_ms": 3674.6,
+      "sat_fp": 0,
+      "sat_k2_pass": "0/0",
+      "sat_k3_pass": "0/0"
+    },
+    {
+      "n": 32,
+      "n_unsat": 2,
+      "n_sat": 0,
+      "pk2_unsat": 0,
+      "gd2_unsat": 0,
+      "gd2_avg_del": 0.5,
+      "gd2_avg_ms": 101.6,
+      "gd3_unsat": 1,
+      "gd3_timeout": 1,
+      "gd3_avg_del": 3513.0,
+      "gd3_avg_ms": 12401.8,
+      "sat_fp": 0,
+      "sat_k2_pass": "0/0",
+      "sat_k3_pass": "0/0"
+    },
+    {
+      "n": 34,
+      "n_unsat": 2,
+      "n_sat": 0,
+      "pk2_unsat": 0,
+      "gd2_unsat": 0,
+      "gd2_avg_del": 0.0,
+      "gd2_avg_ms": 79.8,
+      "gd3_unsat": 0,
+      "gd3_timeout": 2,
+      "gd3_avg_del": 3830.0,
+      "gd3_avg_ms": 16004.5,
+      "sat_fp": 0,
+      "sat_k2_pass": "0/0",
+      "sat_k3_pass": "0/0"
+    },
+    {
+      "n": 36,
+      "n_unsat": 2,
+      "n_sat": 0,
+      "pk2_unsat": 0,
+      "gd2_unsat": 0,
+      "gd2_avg_del": 3.5,
+      "gd2_avg_ms": 209.0,
+      "gd3_unsat": 1,
+      "gd3_timeout": 1,
+      "gd3_avg_del": 4693.5,
+      "gd3_avg_ms": 13273.5,
+      "sat_fp": 0,
+      "sat_k2_pass": "0/0",
+      "sat_k3_pass": "0/0"
+    },
+    {
+      "n": 40,
+      "n_unsat": 2,
+      "n_sat": 0,
+      "pk2_unsat": 0,
+      "gd2_unsat": 0,
+      "gd2_avg_del": 0.0,
+      "gd2_avg_ms": 111.8,
+      "gd3_unsat": 0,
+      "gd3_timeout": 2,
+      "gd3_avg_del": 232.0,
+      "gd3_avg_ms": 16000.4,
+      "sat_fp": 0,
+      "sat_k2_pass": "0/0",
+      "sat_k3_pass": "0/0"
+    }
+  ],
+  "part3b_diamond_detail": [
+    {
+      "n": 8,
+      "seed": 4,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 5,
+      "pk2": {
+        "status": "UNSAT",
+        "deletions": 29,
+        "rounds": 2,
+        "time_s": 0.006093152973335236
+      },
+      "gd2": {
+        "status": "UNSAT",
+        "deletions": 13,
+        "rounds": 1,
+        "checks": 51,
+        "time_s": 0.0032403969671577215
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 15,
+        "rounds": 1,
+        "checks": 51,
+        "time_s": 0.004045367008075118
+      }
+    },
+    {
+      "n": 8,
+      "seed": 5,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 5,
+      "pk2": {
+        "status": "UNSAT",
+        "deletions": 36,
+        "rounds": 2,
+        "time_s": 0.0059064929955638945
+      },
+      "gd2": {
+        "status": "UNSAT",
+        "deletions": 28,
+        "rounds": 1,
+        "checks": 72,
+        "time_s": 0.004453424015082419
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 13,
+        "rounds": 1,
+        "checks": 52,
+        "time_s": 0.0036934009985998273
+      }
+    },
+    {
+      "n": 8,
+      "seed": 6,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 7,
+      "pk2": {
+        "status": "UNSAT",
+        "deletions": 47,
+        "rounds": 3,
+        "time_s": 0.009653433982748538
+      },
+      "gd2": {
+        "status": "UNSAT",
+        "deletions": 10,
+        "rounds": 1,
+        "checks": 48,
+        "time_s": 0.00256511103361845
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 13,
+        "rounds": 1,
+        "checks": 48,
+        "time_s": 0.0035968939773738384
+      }
+    },
+    {
+      "n": 8,
+      "seed": 1,
+      "truth": "SAT",
+      "cdcl_conflicts": 2,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 5,
+        "rounds": 2,
+        "time_s": 0.008889817981980741
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 42,
+        "rounds": 3,
+        "checks": 210,
+        "fixed_vars": 3,
+        "surv_total": 66,
+        "time_s": 0.012875446991529316
+      },
+      "gd3": {
+        "status": "PASS",
+        "deletions": 79,
+        "rounds": 3,
+        "checks": 378,
+        "fixed_vars": 3,
+        "surv_total": 177,
+        "time_s": 0.062481682980433106
+      }
+    },
+    {
+      "n": 8,
+      "seed": 2,
+      "truth": "SAT",
+      "cdcl_conflicts": 2,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 45,
+        "rounds": 4,
+        "time_s": 0.010537515976466238
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 79,
+        "rounds": 3,
+        "checks": 152,
+        "fixed_vars": 8,
+        "surv_total": 36,
+        "time_s": 0.01256275101331994
+      },
+      "gd3": {
+        "status": "PASS",
+        "deletions": 83,
+        "rounds": 3,
+        "checks": 208,
+        "fixed_vars": 8,
+        "surv_total": 92,
+        "time_s": 0.04095349297858775
+      }
+    },
+    {
+      "n": 10,
+      "seed": 5,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 7,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 9,
+        "rounds": 3,
+        "time_s": 0.024478860024828464
+      },
+      "gd2": {
+        "status": "UNSAT",
+        "deletions": 37,
+        "rounds": 1,
+        "checks": 168,
+        "time_s": 0.007671895960811526
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 18,
+        "rounds": 1,
+        "checks": 132,
+        "time_s": 0.00926761596929282
+      }
+    },
+    {
+      "n": 10,
+      "seed": 6,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 6,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 10,
+        "rounds": 3,
+        "time_s": 0.02403247100301087
+      },
+      "gd2": {
+        "status": "UNSAT",
+        "deletions": 44,
+        "rounds": 2,
+        "checks": 262,
+        "time_s": 0.01067678100662306
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 14,
+        "rounds": 1,
+        "checks": 180,
+        "time_s": 0.010276640008669347
+      }
+    },
+    {
+      "n": 10,
+      "seed": 8,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 6,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.009636976988986135
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 8,
+        "rounds": 3,
+        "checks": 586,
+        "fixed_vars": 0,
+        "surv_total": 192,
+        "time_s": 0.02141699695494026
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 24,
+        "rounds": 1,
+        "checks": 120,
+        "time_s": 0.010744122031610459
+      }
+    },
+    {
+      "n": 10,
+      "seed": 1,
+      "truth": "SAT",
+      "cdcl_conflicts": 3,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "time_s": 0.016672594007104635
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "checks": 399,
+        "fixed_vars": 0,
+        "surv_total": 199,
+        "time_s": 0.011677002999931574
+      },
+      "gd3": {
+        "status": "PASS",
+        "deletions": 744,
+        "rounds": 3,
+        "checks": 1136,
+        "fixed_vars": 10,
+        "surv_total": 175,
+        "time_s": 0.17449788696831092
+      }
+    },
+    {
+      "n": 10,
+      "seed": 2,
+      "truth": "SAT",
+      "cdcl_conflicts": 4,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 106,
+        "rounds": 5,
+        "time_s": 0.02615457703359425
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 67,
+        "rounds": 3,
+        "checks": 230,
+        "fixed_vars": 10,
+        "surv_total": 55,
+        "time_s": 0.015800127992406487
+      },
+      "gd3": {
+        "status": "PASS",
+        "deletions": 164,
+        "rounds": 3,
+        "checks": 399,
+        "fixed_vars": 10,
+        "surv_total": 175,
+        "time_s": 0.1333838279824704
+      }
+    },
+    {
+      "n": 12,
+      "seed": 2,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 9,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 8,
+        "rounds": 3,
+        "time_s": 0.04059923498425633
+      },
+      "gd2": {
+        "status": "UNSAT",
+        "deletions": 52,
+        "rounds": 2,
+        "checks": 418,
+        "time_s": 0.024936499015893787
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 33,
+        "rounds": 1,
+        "checks": 216,
+        "time_s": 0.021989787986967713
+      }
+    },
+    {
+      "n": 12,
+      "seed": 4,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 10,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.016142823034897447
+      },
+      "gd2": {
+        "status": "UNSAT",
+        "deletions": 83,
+        "rounds": 3,
+        "checks": 574,
+        "time_s": 0.028345691971480846
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 33,
+        "rounds": 1,
+        "checks": 320,
+        "time_s": 0.024514482996892184
+      }
+    },
+    {
+      "n": 12,
+      "seed": 7,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 8,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 8,
+        "rounds": 4,
+        "time_s": 0.055924381013028324
+      },
+      "gd2": {
+        "status": "UNSAT",
+        "deletions": 40,
+        "rounds": 2,
+        "checks": 408,
+        "time_s": 0.016521350014954805
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 50,
+        "rounds": 1,
+        "checks": 342,
+        "time_s": 0.02451213903259486
+      }
+    },
+    {
+      "n": 12,
+      "seed": 1,
+      "truth": "SAT",
+      "cdcl_conflicts": 6,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.014729491958860308
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 121,
+        "rounds": 7,
+        "checks": 1706,
+        "fixed_vars": 0,
+        "surv_total": 167,
+        "time_s": 0.12410553498193622
+      },
+      "gd3": {
+        "status": "PASS",
+        "deletions": 1158,
+        "rounds": 3,
+        "checks": 3315,
+        "fixed_vars": 0,
+        "surv_total": 662,
+        "time_s": 1.4801642080419697
+      }
+    },
+    {
+      "n": 12,
+      "seed": 3,
+      "truth": "SAT",
+      "cdcl_conflicts": 8,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 5,
+        "rounds": 2,
+        "time_s": 0.028677188965957612
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 69,
+        "rounds": 4,
+        "checks": 602,
+        "fixed_vars": 12,
+        "surv_total": 78,
+        "time_s": 0.03521975304465741
+      },
+      "gd3": {
+        "status": "PASS",
+        "deletions": 724,
+        "rounds": 3,
+        "checks": 1194,
+        "fixed_vars": 12,
+        "surv_total": 298,
+        "time_s": 0.5014073660131544
+      }
+    },
+    {
+      "n": 14,
+      "seed": 1,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 12,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.022999333043117076
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "checks": 783,
+        "fixed_vars": 0,
+        "surv_total": 391,
+        "time_s": 0.023445149010512978,
+        "ghost_dissection": {
+          "verified_marginals": 636,
+          "clause_support_hist": {
+            "1": 47,
+            "3": 2,
+            "7": 4
+          },
+          "ghost_clauses_gt1_weight": 6,
+          "private_cubic_clauses": 48,
+          "total_3clauses": 53,
+          "violated_by_singleton_rounding": 6
+        }
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 475,
+        "rounds": 1,
+        "checks": 1527,
+        "time_s": 0.1539674189989455
+      }
+    },
+    {
+      "n": 14,
+      "seed": 3,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 9,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 3,
+        "rounds": 2,
+        "time_s": 0.04762485402170569
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 4,
+        "rounds": 2,
+        "checks": 780,
+        "fixed_vars": 0,
+        "surv_total": 388,
+        "time_s": 0.024514638993423432
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 330,
+        "rounds": 1,
+        "checks": 1004,
+        "time_s": 0.15412246598862112
+      }
+    },
+    {
+      "n": 14,
+      "seed": 5,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 10,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.0247077569947578
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "checks": 392,
+        "fixed_vars": 0,
+        "surv_total": 392,
+        "time_s": 0.012456141004804522
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 262,
+        "rounds": 1,
+        "checks": 1092,
+        "time_s": 0.07344939099857584
+      }
+    },
+    {
+      "n": 14,
+      "seed": 2,
+      "truth": "SAT",
+      "cdcl_conflicts": 1,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "time_s": 0.043176011997275054
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 11,
+        "rounds": 3,
+        "checks": 1156,
+        "fixed_vars": 0,
+        "surv_total": 381,
+        "time_s": 0.044766419974621385
+      },
+      "gd3": {
+        "status": "PASS",
+        "deletions": 826,
+        "rounds": 3,
+        "checks": 1484,
+        "fixed_vars": 14,
+        "surv_total": 469,
+        "time_s": 1.1190285860211588
+      }
+    },
+    {
+      "n": 14,
+      "seed": 4,
+      "truth": "SAT",
+      "cdcl_conflicts": 1,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.0232448439928703
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "checks": 782,
+        "fixed_vars": 0,
+        "surv_total": 390,
+        "time_s": 0.0260639030020684
+      },
+      "gd3": {
+        "status": "PASS",
+        "deletions": 2235,
+        "rounds": 3,
+        "checks": 3222,
+        "fixed_vars": 14,
+        "surv_total": 469,
+        "time_s": 1.1455299200024456
+      }
+    },
+    {
+      "n": 16,
+      "seed": 1,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 9,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 6,
+        "rounds": 2,
+        "time_s": 0.11261711898259819
+      },
+      "gd2": {
+        "status": "UNSAT",
+        "deletions": 71,
+        "rounds": 3,
+        "checks": 1162,
+        "time_s": 0.04835956502938643
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 128,
+        "rounds": 1,
+        "checks": 637,
+        "time_s": 0.09375997097231448
+      }
+    },
+    {
+      "n": 16,
+      "seed": 2,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 13,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "time_s": 0.07754272501915693
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "checks": 1022,
+        "fixed_vars": 0,
+        "surv_total": 510,
+        "time_s": 0.03545922297053039
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 211,
+        "rounds": 1,
+        "checks": 1443,
+        "time_s": 0.14125743403565139
+      }
+    },
+    {
+      "n": 16,
+      "seed": 4,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 13,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 17,
+        "rounds": 4,
+        "time_s": 0.12347967398818582
+      },
+      "gd2": {
+        "status": "UNSAT",
+        "deletions": 90,
+        "rounds": 2,
+        "checks": 679,
+        "time_s": 0.034560298023279756
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 60,
+        "rounds": 1,
+        "checks": 347,
+        "time_s": 0.07084120897343382
+      }
+    },
+    {
+      "n": 16,
+      "seed": 3,
+      "truth": "SAT",
+      "cdcl_conflicts": 11,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.03795209701638669
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "checks": 512,
+        "fixed_vars": 0,
+        "surv_total": 512,
+        "time_s": 0.01690326299285516
+      },
+      "gd3": {
+        "status": "PASS",
+        "deletions": 2810,
+        "rounds": 3,
+        "checks": 4976,
+        "fixed_vars": 16,
+        "surv_total": 696,
+        "time_s": 1.6598456429783255
+      }
+    },
+    {
+      "n": 16,
+      "seed": 7,
+      "truth": "SAT",
+      "cdcl_conflicts": 1,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.03320107900071889
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 202,
+        "rounds": 5,
+        "checks": 1247,
+        "fixed_vars": 16,
+        "surv_total": 136,
+        "time_s": 0.08835965604521334
+      },
+      "gd3": {
+        "status": "SKIP"
+      }
+    },
+    {
+      "n": 18,
+      "seed": 2,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 12,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.04805837804451585
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "checks": 1294,
+        "fixed_vars": 0,
+        "surv_total": 646,
+        "time_s": 0.04081860202131793,
+        "ghost_dissection": {
+          "verified_marginals": 852,
+          "clause_support_hist": {
+            "1": 65,
+            "7": 6
+          },
+          "ghost_clauses_gt1_weight": 6,
+          "private_cubic_clauses": 67,
+          "total_3clauses": 71,
+          "violated_by_singleton_rounding": 6
+        }
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 356,
+        "rounds": 1,
+        "checks": 1960,
+        "time_s": 0.2035430300165899
+      }
+    },
+    {
+      "n": 18,
+      "seed": 3,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 14,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.049224531976506114
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "checks": 648,
+        "fixed_vars": 0,
+        "surv_total": 648,
+        "time_s": 0.02122825401602313
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 588,
+        "rounds": 1,
+        "checks": 2721,
+        "time_s": 0.23116171901347116
+      }
+    },
+    {
+      "n": 18,
+      "seed": 4,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 14,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "time_s": 0.0896407010150142
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "checks": 1294,
+        "fixed_vars": 0,
+        "surv_total": 646,
+        "time_s": 0.03897382802097127
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 309,
+        "rounds": 1,
+        "checks": 1752,
+        "time_s": 0.16926022100960836
+      }
+    },
+    {
+      "n": 18,
+      "seed": 1,
+      "truth": "SAT",
+      "cdcl_conflicts": 4,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 216,
+        "rounds": 5,
+        "time_s": 0.15080800699070096
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 146,
+        "rounds": 4,
+        "checks": 769,
+        "fixed_vars": 18,
+        "surv_total": 171,
+        "time_s": 0.06820370501372963
+      },
+      "gd3": {
+        "status": "PASS",
+        "deletions": 2372,
+        "rounds": 3,
+        "checks": 3544,
+        "fixed_vars": 18,
+        "surv_total": 987,
+        "time_s": 4.183336941991001
+      }
+    },
+    {
+      "n": 18,
+      "seed": 5,
+      "truth": "SAT",
+      "cdcl_conflicts": 5,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "time_s": 0.09457733598537743
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "checks": 1295,
+        "fixed_vars": 0,
+        "surv_total": 647,
+        "time_s": 0.038632748008240014
+      },
+      "gd3": {
+        "status": "SKIP"
+      }
+    },
+    {
+      "n": 20,
+      "seed": 1,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 18,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "time_s": 0.12790658697485924
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 6,
+        "rounds": 3,
+        "checks": 2390,
+        "fixed_vars": 0,
+        "surv_total": 794,
+        "time_s": 0.08177376101957634,
+        "ghost_dissection": {
+          "verified_marginals": 936,
+          "clause_support_hist": {
+            "1": 60,
+            "3": 9,
+            "5": 1,
+            "7": 8
+          },
+          "ghost_clauses_gt1_weight": 18,
+          "private_cubic_clauses": 70,
+          "total_3clauses": 78,
+          "violated_by_singleton_rounding": 9
+        }
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 345,
+        "rounds": 1,
+        "checks": 1300,
+        "time_s": 0.36258353700395674
+      }
+    },
+    {
+      "n": 20,
+      "seed": 5,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 15,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "time_s": 0.13394463900476694
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 4,
+        "rounds": 3,
+        "checks": 2393,
+        "fixed_vars": 0,
+        "surv_total": 796,
+        "time_s": 0.07361480098916218
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 390,
+        "rounds": 1,
+        "checks": 2227,
+        "time_s": 0.28778440598398447
+      }
+    },
+    {
+      "n": 20,
+      "seed": 6,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 18,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.06736259098397568
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "checks": 1599,
+        "fixed_vars": 0,
+        "surv_total": 799,
+        "time_s": 0.048545859986916184
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 480,
+        "rounds": 1,
+        "checks": 3021,
+        "time_s": 0.3081799310166389
+      }
+    },
+    {
+      "n": 20,
+      "seed": 2,
+      "truth": "SAT",
+      "cdcl_conflicts": 13,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "time_s": 0.12584932101890445
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 3,
+        "rounds": 2,
+        "checks": 1597,
+        "fixed_vars": 0,
+        "surv_total": 797,
+        "time_s": 0.04969300300581381
+      },
+      "gd3": {
+        "status": "PASS",
+        "deletions": 6231,
+        "rounds": 3,
+        "checks": 9796,
+        "fixed_vars": 20,
+        "surv_total": 1350,
+        "time_s": 6.618856681976467
+      }
+    },
+    {
+      "n": 20,
+      "seed": 3,
+      "truth": "SAT",
+      "cdcl_conflicts": 16,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.06393225298961625
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "checks": 800,
+        "fixed_vars": 0,
+        "surv_total": 800,
+        "time_s": 0.02627806202508509
+      },
+      "gd3": {
+        "status": "SKIP"
+      }
+    },
+    {
+      "n": 24,
+      "seed": 1,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 20,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.11534232599660754
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "checks": 1152,
+        "fixed_vars": 0,
+        "surv_total": 1152,
+        "time_s": 0.04006680700695142,
+        "ghost_dissection": {
+          "verified_marginals": 1152,
+          "clause_support_hist": {
+            "1": 80,
+            "7": 16
+          },
+          "ghost_clauses_gt1_weight": 16,
+          "private_cubic_clauses": 96,
+          "total_3clauses": 96,
+          "violated_by_singleton_rounding": 16
+        }
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 1501,
+        "rounds": 1,
+        "checks": 6447,
+        "time_s": 1.0944347199983895
+      }
+    },
+    {
+      "n": 24,
+      "seed": 2,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 17,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "time_s": 0.20978685398586094
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 3,
+        "rounds": 2,
+        "checks": 2301,
+        "fixed_vars": 0,
+        "surv_total": 1149,
+        "time_s": 0.07058705104282126
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 1001,
+        "rounds": 1,
+        "checks": 6972,
+        "time_s": 0.9996154669788666
+      }
+    },
+    {
+      "n": 24,
+      "seed": 3,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 16,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.11318829405354336
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "checks": 1152,
+        "fixed_vars": 0,
+        "surv_total": 1152,
+        "time_s": 0.040876099024899304
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 1051,
+        "rounds": 1,
+        "checks": 12834,
+        "time_s": 1.2597845160053112
+      }
+    },
+    {
+      "n": 24,
+      "seed": 4,
+      "truth": "SAT",
+      "cdcl_conflicts": 14,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "time_s": 0.21454985003219917
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "checks": 2302,
+        "fixed_vars": 0,
+        "surv_total": 1150,
+        "time_s": 0.07026654301444069
+      },
+      "gd3": {
+        "status": "SKIP"
+      }
+    },
+    {
+      "n": 24,
+      "seed": 5,
+      "truth": "SAT",
+      "cdcl_conflicts": 6,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "time_s": 0.21577719802735373
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "checks": 2303,
+        "fixed_vars": 0,
+        "surv_total": 1151,
+        "time_s": 0.07164149003801867
+      },
+      "gd3": {
+        "status": "SKIP"
+      }
+    },
+    {
+      "n": 28,
+      "seed": 1,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 23,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "time_s": 0.3324931170209311
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "checks": 3135,
+        "fixed_vars": 0,
+        "surv_total": 1567,
+        "time_s": 0.09622008597943932
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 1957,
+        "rounds": 2,
+        "checks": 27662,
+        "time_s": 3.505929963022936
+      }
+    },
+    {
+      "n": 28,
+      "seed": 2,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 29,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "time_s": 0.3446343220421113
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "checks": 3135,
+        "fixed_vars": 0,
+        "surv_total": 1567,
+        "time_s": 0.09980599000118673
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 1066,
+        "rounds": 2,
+        "checks": 30947,
+        "time_s": 3.843231423990801
+      }
+    },
+    {
+      "n": 32,
+      "seed": 1,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 35,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.25244345801183954
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "checks": 2048,
+        "fixed_vars": 0,
+        "surv_total": 2048,
+        "time_s": 0.06968515797052532
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 1396,
+        "rounds": 3,
+        "checks": 85324,
+        "time_s": 8.793209752009716
+      }
+    },
+    {
+      "n": 32,
+      "seed": 2,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 39,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "time_s": 0.5175354410312138
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 1,
+        "rounds": 2,
+        "checks": 4095,
+        "fixed_vars": 0,
+        "surv_total": 2047,
+        "time_s": 0.1336101180058904
+      },
+      "gd3": {
+        "status": "TIMEOUT",
+        "deletions": 5630,
+        "rounds": 2,
+        "checks": 81879,
+        "time_s": 16.01030050701229
+      }
+    },
+    {
+      "n": 34,
+      "seed": 2,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 64,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.3178372150287032
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "checks": 2312,
+        "fixed_vars": 0,
+        "surv_total": 2312,
+        "time_s": 0.08064146002288908
+      },
+      "gd3": {
+        "status": "TIMEOUT",
+        "deletions": 186,
+        "rounds": 5,
+        "checks": 214024,
+        "time_s": 16.000393360038288
+      }
+    },
+    {
+      "n": 34,
+      "seed": 3,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 34,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.30287283699726686
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "checks": 2312,
+        "fixed_vars": 0,
+        "surv_total": 2312,
+        "time_s": 0.0788913699798286
+      },
+      "gd3": {
+        "status": "TIMEOUT",
+        "deletions": 7474,
+        "rounds": 2,
+        "checks": 93691,
+        "time_s": 16.00855407398194
+      }
+    },
+    {
+      "n": 36,
+      "seed": 1,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 47,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 3,
+        "rounds": 2,
+        "time_s": 0.7141080980072729
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 5,
+        "rounds": 3,
+        "checks": 7767,
+        "fixed_vars": 0,
+        "surv_total": 2587,
+        "time_s": 0.24841355299577117
+      },
+      "gd3": {
+        "status": "TIMEOUT",
+        "deletions": 6894,
+        "rounds": 1,
+        "checks": 49808,
+        "time_s": 16.01075984199997
+      }
+    },
+    {
+      "n": 36,
+      "seed": 3,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 52,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "time_s": 0.7016736210207455
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 2,
+        "rounds": 2,
+        "checks": 5182,
+        "fixed_vars": 0,
+        "surv_total": 2590,
+        "time_s": 0.169547650963068
+      },
+      "gd3": {
+        "status": "UNSAT",
+        "deletions": 2493,
+        "rounds": 2,
+        "checks": 59478,
+        "time_s": 10.536269410979003
+      }
+    },
+    {
+      "n": 40,
+      "seed": 1,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 70,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.5027766159619205
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "checks": 3200,
+        "fixed_vars": 0,
+        "surv_total": 3200,
+        "time_s": 0.1136704589589499
+      },
+      "gd3": {
+        "status": "TIMEOUT",
+        "deletions": 151,
+        "rounds": 4,
+        "checks": 268127,
+        "time_s": 16.00069247803185
+      }
+    },
+    {
+      "n": 40,
+      "seed": 2,
+      "truth": "UNSAT",
+      "cdcl_conflicts": 79,
+      "pk2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "time_s": 0.4983327690279111
+      },
+      "gd2": {
+        "status": "PASS",
+        "deletions": 0,
+        "rounds": 1,
+        "checks": 3200,
+        "fixed_vars": 0,
+        "surv_total": 3200,
+        "time_s": 0.10997929598670453
+      },
+      "gd3": {
+        "status": "TIMEOUT",
+        "deletions": 313,
+        "rounds": 3,
+        "checks": 196327,
+        "time_s": 16.00014844594989
+      }
+    }
+  ],
+  "audit": {
+    "total_sat_fp_checks": 38,
+    "false_positives": 0,
+    "total_time_s": 62.25
+  }
+}

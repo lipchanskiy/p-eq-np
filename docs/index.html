@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>p-eq-np — 54 Ways NOT to Prove P = NP (Interactive Atlas)</title>
+<title>p-eq-np — 57 Ways NOT to Prove P = NP (Interactive Atlas)</title>
 <style>
   :root {
     --bg: #0b0e15;
@@ -262,7 +262,7 @@
       <div class="brand-logo">P=NP?</div>
       <div>
         <div class="brand-title">p-eq-np</div>
-        <div class="brand-sub" id="ui-subtitle">54-Experiment Autopsy in Pure Python</div>
+        <div class="brand-sub" id="ui-subtitle">57-Experiment Autopsy in Pure Python</div>
       </div>
     </div>
 
@@ -271,7 +271,7 @@
       <button class="tab-btn" data-tab="labs" id="tab-labs">3 Live Mini-Labs</button>
       <button class="tab-btn" data-tab="autopsy" id="tab-autopsy">Wald's Autopsy</button>
       <button class="tab-btn" data-tab="bosses" id="tab-bosses">Battlefield</button>
-      <button class="tab-btn" data-tab="tracks" id="tab-tracks">All 54 Tracks</button>
+      <button class="tab-btn" data-tab="tracks" id="tab-tracks">All 57 Tracks</button>
     </nav>
 
     <div class="lang-switch" id="lang-switch">
@@ -523,17 +523,17 @@ if (!['en','ru','pl'].includes(LANG)) LANG = 'en';
 
 const UI = {
   en: {
-    subtitle: "54 Ways NOT to Prove P = NP · Pure Python Atlas",
-    tabs: { atlas: "Causal Atlas (7 Chapters)", labs: "3 Live Mini-Labs", autopsy: "Wald's Autopsy", bosses: "Battlefield", tracks: "All 54 Tracks" },
-    heroTitle: "54 Experiments, 7 Logical Chapters, 0% False UNSAT",
-    heroDesc: "Instead of a chronological diary, this interactive atlas organizes 54 pure-Python attacks on P vs NP as a causal chain of deductions: what worked, which exact minimal counterexample broke it, and why that wall forced the next chapter.",
+    subtitle: "57 Ways NOT to Prove P = NP · Pure Python Atlas",
+    tabs: { atlas: "Causal Atlas (8 Chapters)", labs: "3 Live Mini-Labs", autopsy: "Wald's Autopsy", bosses: "Battlefield", tracks: "All 57 Tracks" },
+    heroTitle: "57 Experiments, 8 Logical Chapters, 0% False UNSAT",
+    heroDesc: "Instead of a chronological diary, this interactive atlas organizes 57 pure-Python attacks on P vs NP as a causal chain of deductions: what worked, which exact minimal counterexample broke it, and why that wall forced the next chapter.",
     ctaLabs: "Play the 3 Live Browser Mini-Labs →",
     ctaAutopsy: "Abraham Wald's Failure Autopsy",
-    ctaTracks: "Explore All 54 Experiments",
+    ctaTracks: "Explore All 57 Experiments",
     kpis: [
-      { l: "Verified Experiments", v: "54 / 54", c: "c-green", s: "Pure Python 3 stdlib only · 0% false UNSAT across every sound certifier" },
+      { l: "Verified Experiments", v: "57 / 57", c: "c-green", s: "Pure Python 3 stdlib only · 0% false UNSAT across every sound certifier" },
       { l: "HybridSolver v2 Arena", v: "36 / 36", c: "c-blue", s: "6.87s total (11.7× faster than CDCL; 18/36 solved in 0 branches)" },
-      { l: "0-Branch Algebra Record", v: "n = 32", c: "c-amber", s: "CC-Proj (0 cubics, exact Fourier-Motzkin) crushes Diamond(32) & Grötzsch" },
+      { l: "0-Branch Algebra Record", v: "n = 36", c: "c-amber", s: "Unified Gauss-Deletion (k=3) crushes Lichter–Pago, M₅ & Diamond(36)!" },
       { l: "3 Great Meta-Barriers", v: "PROVEN", c: "c-red", s: "Live BGS (25/25), Razborov-Rudich (5/5 PRF trap) & Algebrization (10/10)" }
     ],
     causalHeading: "Interactive Causal Map — Click Any Chapter",
@@ -575,24 +575,24 @@ const UI = {
     chart1Sub: "% proved UNSAT with 0 branches as number of variables n grows",
     chart2Title: "Real Wall-Clock Speedups (HybridSolver v2 vs Pure CDCL)",
     chart2Sub: "Verified end-to-end runtime speedup factor",
-    sf: { all: "Any status", win: "Breakthroughs (25)", wall: "Walls & Laws (29)" },
+    sf: { all: "Any status", win: "Breakthroughs (27)", wall: "Walls & Laws (30)" },
     searchPh: "Search by method, theorem, counterexample...",
     shown: (a, b) => `Showing ${a} of ${b} experiments`,
     more: "Details →",
     modal: { idea: "Core Idea", result: "Verified Result", lesson: "Key Lesson", openRep: "Open Report (.md)", openCode: "Open Code (.py)" }
   },
   ru: {
-    subtitle: "54 способа НЕ доказать P = NP · Атлас на чистом Python",
-    tabs: { atlas: "Карта 7 глав", labs: "3 живые мини-лабы", autopsy: "Аутопсия Вальда", bosses: "Поле боя", tracks: "Все 54 трека" },
-    heroTitle: "54 эксперимента, 7 логических глав, 0% ложных UNSAT",
-    heroDesc: "Вместо хронологического дневника этот интерактивный атлас раскладывает 54 атаки на P vs NP в причинно-следственную цепь: что сработало, какой минимальный контрпример это сломал и почему именно эта стена заставила нас перейти к следующей главе.",
+    subtitle: "57 способов НЕ доказать P = NP · Атлас на чистом Python",
+    tabs: { atlas: "Карта 8 глав", labs: "3 живые мини-лабы", autopsy: "Аутопсия Вальда", bosses: "Поле боя", tracks: "Все 57 треков" },
+    heroTitle: "57 экспериментов, 8 логических глав, 0% ложных UNSAT",
+    heroDesc: "Вместо хронологического дневника этот интерактивный атлас раскладывает 57 атак на P vs NP в причинно-следственную цепь: что сработало, какой минимальный контрпример это сломал и почему именно эта стена заставила нас перейти к следующей главе.",
     ctaLabs: "Покликать 3 живые мини-лаборатории →",
     ctaAutopsy: "Аутопсия провалов по Вальду",
-    ctaTracks: "Каталог всех 54 треков",
+    ctaTracks: "Каталог всех 57 треков",
     kpis: [
-      { l: "Верифицировано треков", v: "54 / 54", c: "c-green", s: "Чистый Python 3 stdlib · 0% ложных UNSAT на всех сертификаторах" },
+      { l: "Верифицировано треков", v: "57 / 57", c: "c-green", s: "Чистый Python 3 stdlib · 0% ложных UNSAT на всех сертификаторах" },
       { l: "Рекорд HybridSolver v2", v: "36 / 36", c: "c-blue", s: "6.87 с суммарно (в 11.7× быстрее CDCL; 18/36 за 0 ветвлений)" },
-      { l: "Рекорд 0-шаговой алгебры", v: "n = 32", c: "c-amber", s: "CC-Proj (0 кубик, точная проекция Фурье–Моцкина) снёс Diamond(32) и Грёча" },
+      { l: "Рекорд 0-шаговой алгебры", v: "n = 36", c: "c-amber", s: "Единый Gauss-Deletion (k=3) снёс Лихтера–Паго, M₅ и Diamond(36)!" },
       { l: "3 великих мета-барьера", v: "ДОКАЗАНЫ", c: "c-red", s: "Живые BGS (25/25), Разборов–Рудич (5/5 на шифре PRF) и Алгебризация (10/10)" }
     ],
     causalHeading: "Интерактивная карта причинности — кликните по любой главе",
@@ -634,24 +634,24 @@ const UI = {
     chart1Sub: "Доля доказательств за 0 ветвлений (%) при росте числа переменных n",
     chart2Title: "Реальное ускорение по времени (HybridSolver v2 vs Pure CDCL)",
     chart2Sub: "Во сколько раз быстрее по реальному wall-clock времени",
-    sf: { all: "Любой статус", win: "Прорывы (25)", wall: "Стены и законы (29)" },
+    sf: { all: "Любой статус", win: "Прорывы (27)", wall: "Стены и законы (30)" },
     searchPh: "Поиск по методу, теореме, контрпримеру...",
     shown: (a, b) => `Показано: ${a} из ${b} экспериментов`,
     more: "Подробнее →",
     modal: { idea: "В чём была идея", result: "Верифицированный результат", lesson: "Главный урок", openRep: "Открыть отчёт (.md)", openCode: "Открыть код (.py)" }
   },
   pl: {
-    subtitle: "54 sposoby, jak NIE udowodnić P = NP · Atlas w czystym Pythonie",
-    tabs: { atlas: "Atlas 7 rozdziałów", labs: "3 Mini-Laboratoria", autopsy: "Autopsja Walda", bosses: "Pole bitwy", tracks: "Wszystkie 54 ścieżki" },
-    heroTitle: "54 eksperymenty, 7 logicznych rozdziałów, 0% fałszywych UNSAT",
-    heroDesc: "Zamiast chaotycznego dziennika ten atlas układa 54 ataki na P vs NP w przyczynowo-skutkowy łańcuch dedukcji: co zadziałało, jaki minimalny kontrprzykład to złamał i dlaczego każda ściana wymusiła kolejny rozdział.",
+    subtitle: "57 sposobów, jak NIE udowodnić P = NP · Atlas w czystym Pythonie",
+    tabs: { atlas: "Atlas 8 rozdziałów", labs: "3 Mini-Laboratoria", autopsy: "Autopsja Walda", bosses: "Pole bitwy", tracks: "Wszystkie 57 ścieżek" },
+    heroTitle: "57 eksperymentów, 8 logicznych rozdziałów, 0% fałszywych UNSAT",
+    heroDesc: "Zamiast chaotycznego dziennika ten atlas układa 57 ataków na P vs NP w przyczynowo-skutkowy łańcuch dedukcji: co zadziałało, jaki minimalny kontrprzykład to złamał i dlaczego każda ściana wymusiła kolejny rozdział.",
     ctaLabs: "Wypróbuj 3 żywe mini-laboratoria →",
     ctaAutopsy: "Autopsja porażek Abrahama Walda",
-    ctaTracks: "Przeglądaj wszystkie 54 eksperymenty",
+    ctaTracks: "Przeglądaj wszystkie 57 eksperymentów",
     kpis: [
-      { l: "Zweryfikowane ścieżki", v: "54 / 54", c: "c-green", s: "Czysty Python 3 stdlib · 0% fałszywych UNSAT na każdym certyfikatorze" },
+      { l: "Zweryfikowane ścieżki", v: "57 / 57", c: "c-green", s: "Czysty Python 3 stdlib · 0% fałszywych UNSAT na każdym certyfikatorze" },
       { l: "Rekord HybridSolver v2", v: "36 / 36", c: "c-blue", s: "6.87 s łącznie (11.7× szybciej niż CDCL; 18/36 w 0 rozgałęzień)" },
-      { l: "Rekord algebry 0-krok.", v: "n = 32", c: "c-amber", s: "CC-Proj (0 zmiennych sześciennych) łamie Diamond(32) i Grötzscha" },
+      { l: "Rekord algebry 0-krok.", v: "n = 36", c: "c-amber", s: "Uniwersalny Gauss-Deletion (k=3) łamie Lichtera–Pago, M₅ i Diamond(36)!" },
       { l: "3 Wielkie Meta-Bariery", v: "DOWIEDZIONE", c: "c-red", s: "Żywe BGS (25/25), Razborow–Rudich (5/5 pułapka PRF) i Algebryzacja (10/10)" }
     ],
     causalHeading: "Interaktywna mapa przyczynowości — kliknij dowolny rozdział",
@@ -693,7 +693,7 @@ const UI = {
     chart1Sub: "% dowodów bez rozgałęzień przy wzroście liczby zmiennych n",
     chart2Title: "Rzeczywiste przyspieszenie czasu (HybridSolver v2 vs Pure CDCL)",
     chart2Sub: "Ile razy szybciej w rzeczywistym czasie wall-clock",
-    sf: { all: "Dowolny status", win: "Przełomy (25)", wall: "Ściany i prawa (29)" },
+    sf: { all: "Dowolny status", win: "Przełomy (27)", wall: "Ściany i prawa (30)" },
     searchPh: "Szukaj metody, twierdzenia, kontrprzykładu...",
     shown: (a, b) => `Pokazano ${a} z ${b} eksperymentów`,
     more: "Szczegóły →",
@@ -756,7 +756,15 @@ const CHAPTERS = [
     q: { en: "Why does Babai crack GI? Why IS Tropical P≠NP provable? Do topological holes H₀/H₁/H₂ betray UNSAT? What if we DECREASE dimensions?", ru: "Почему Бабай пробил GI? Почему Тропическое P≠NP доказуемо? Выдают ли дыры H₀/H₁/H₂ UNSAT? Что если УМЕНЬШИТЬ число измерений?", pl: "Dlaczego Babai złamał GI? Dlaczego tropikalne P≠NP jest dowodliwe? Czy dziury H₀/H₁/H₂ zdradzają UNSAT? A gdyby ZMNIEJSZYĆ wymiary?" },
     wins: { en: "Babai Split-or-Johnson verified on 22 hard graphs (CFI, Chang, J(k,2)); Tropical 2DM gap 5.18×10¹⁰× + ONE '-1' sign annihilates 415× ghosts in Clow-DP; exact Tseitin Betti theorem (3998/3998 Euler checks); golden k∈{2,3} window on Tseitin-Prism.", ru: "Вилка Бабая проверена на 22 жёстких графах; тропический разрыв 5.18×10¹⁰× на 2DM + ОДИН знак «−1» аннигилирует 415× призраков в Clow-DP; точная теорема Бетти для Tseitin (3998/3998 Эйлер); золотое окно k∈{2,3} на призме.", pl: "Dychotomia Babaia sprawdzona na 22 trudnych grafach; tropikalna luka 5.18×10¹⁰× na 2DM + JEDEN znak «−1» anihiluje 415× duchów w Clow-DP; dokładne tw. Bettiego dla Tseitin (3998/3998); złote okno k∈{2,3} na pryzmie." },
     wall: { en: "Rigidity Paradox (2-WL 100% singletons = win on GI, defeat on Diamond); Diamond is 2.5–3× SMOOTHER topologically than polynomial 3-XOR; U-shaped Dimensional Conservation Law (1D tears 83% edges & costs 0.90·2ⁿ length; k≥3 leaks 100% false zeros).", ru: "Парадокс жёсткости (100% синглтонов = победа на GI, поражение на Diamond); Diamond в 2.5–3× ГЛАЖЕ полиномиального 3-XOR; U-образный закон размерности (1D рвёт 83% рёбер и стоит 0.90·2ⁿ; k≥3 даёт 100% фальш-нулей).", pl: "Paradoks sztywności (100% singletonów = wygrana w GI, porażka w Diamond); Diamond jest 2.5–3× GŁADSZY niż wielomianowy 3-XOR; U-kształtne prawo wymiarów (1D zrywa 83% krawędzi i kosztuje 0.90·2ⁿ; k≥3 daje 100% fałszywych zer)." },
-    arrow: { en: "End of Chapter 07 — Open Frontier! Have a wild new hypothesis? Fork p-eq-np and test it.", ru: "Конец Главы 07 — открытый фронтир! Есть безумная новая идея? Форкай p-eq-np и проверяй в коде.", pl: "Koniec Rozdziału 07 — otwarty front! Masz szalony nowy pomysł? Zforkuj p-eq-np i sprawdź go w kodzie." }
+    arrow: { en: "One '-1' sign annihilates ghosts → test crossing tensors (ETH), unified F_p deletion & rank-1 determinant PCP!", ru: "Один знак «−1» аннигилирует призраков → тестируем SWAP-синглеты (ETH), единый Гаусс-CSP и определительный PCP!", pl: "Jeden znak «−1» anihiluje duchy → testujemy tensory SWAP (ETH), jednolity Gauss-CSP i wyznacznikowy PCP!" }
+  },
+  {
+    id: "08_subexponential_and_new_frontiers", num: "08", count: 3,
+    title: { en: "Subexponential #3-SAT, Unified Gauss-CSP & Determinant-PCP", ru: "Субэкспоненциальный #3-SAT, Единый Гаусс-CSP и Определительный PCP", pl: "Podwykładnicze #3-SAT, Uniwersalny Gauss-CSP i Wyznacznikowy PCP" },
+    q: { en: "Can SWAP = I − 2·singlet break ETH, can one Gauss-deletion rule solve every tractable CSP, and can rank-1 determinant lines build a PCP?", ru: "Пробивает ли SWAP = I − 2·singlet гипотезу ETH, решает ли одно Гаусс-вычёркивание все лёгкие CSP и как линии ранга 1 дают PCP?", pl: "Czy SWAP = I − 2·singlet łamie ETH, czy jedno usuwanie Gaussa rozwiązuje każde łatwe CSP i jak linie rzędu 1 dają PCP?" },
+    wins: { en: "Exact SWAP = I − 2·singlet rank theorem (<12^λ, 20/20 #3-SAT!); Unified Gauss-Deletion crushes Lichter–Pago (2 ms), 14/14 P-CSPs, raw Grötzsch M₄, Mycielski M₅ (302 ms) & Diamond(36) in 0d! Determinant-PCP catches cheaters in 3 queries (85%).", ru: "Точная формула SWAP = I − 2·singlet (<12^λ, 20/20 #3-SAT!); Единый Gauss-Deletion снёс Лихтера–Паго (2 мс), 14/14 P-CSP, сырые M₄, M₅ (302 мс) и Diamond(36) за 0d! Определительный PCP ловит жулика за 3 запроса (85%).", pl: "Dokładny wzór SWAP = I − 2·singlet (<12^λ, 20/20 #3-SAT!); Uniwersalny Gauss-Deletion łamie Lichtera–Pago (2 ms), 14/14 P-CSP, surowe M₄, M₅ i Diamond(36) w 0d! Wyznacznikowy PCP łapie oszusta w 3 zapytania (85%)." },
+    wall: { en: "Galactic ETH threshold (n_cross ≈ 10⁷¹ at step 1, 10^(1.33×10⁹) for 2^(0.5n)); Gauss-Deletion(k=3) hits even ghost tables 7≡1 (mod 2) at n=34–38; IP₂ Walsh–Hadamard rigidity & 12×5 rectangle barrier.", ru: "Галактический порог ETH (n_cross ≈ 10⁷¹ на шаге 1, 10^(1.33×10⁹) для 2^(0.5n)); Gauss-Deletion(k=3) упирается в чётные призрачные таблицы 7≡1 (mod 2) при n=34–38; жёсткость IP₂ и прямоугольник 12×5.", pl: "Galaktyczny próg ETH (n_cross ≈ 10⁷¹ w kroku 1); Gauss-Deletion(k=3) zatrzymuje się na n=34–38 przez tabele 7≡1 (mod 2); sztywność IP₂ i prostokąt 12×5." },
+    arrow: { en: "Open Frontier (57 verified tracks) — fork p-eq-np to test your next wild idea!", ru: "Открытый фронтир (57 верифицированных треков) — форкай p-eq-np и проверяй следующую идею!", pl: "Otwarty front (57 zweryfikowanych ścieżek) — zforkuj p-eq-np i przetestuj kolejny pomysł!" }
   }
 ];
 
@@ -1066,7 +1074,21 @@ const TRACKS = [
   { id: 54, ch: "07_next_horizon", name: "Dimension Reduction (nD → kD → 1D U-Curve)", type: "wall", badge: "U-Law Dim", dir: "dimension_reduction_collapse", script: "experiment.py",
     idea: "Mirror of Track 26: collapse dimensions via Gray/Hilbert 1D curves, Kronecker torus winding, JL/PCA, Multigrid & Burer–Monteiro.",
     result: "1D curves tear 75–83% of cube edges (8.5× more traps, 0–21% vs 93% nD); Kronecker 1D trades n for 0.90·2ⁿ length; Signed-PCA cuts k* 2.4× (still 2^(0.75n) cells); Multigrid hits 75–100% false UNSAT. With T26: overlapping U-curve walls on Diamond!",
-    lesson: "Dimensional Conservation Law: shrinking creates traps, lifting creates false zeros." }
+    lesson: "Dimensional Conservation Law: shrinking creates traps, lifting creates false zeros." },
+
+  // Chapter 08
+  { id: 55, ch: "08_subexponential_and_new_frontiers", name: "Subexponential #3-SAT Crossing (SWAP = I − 2·singlet)", type: "wall", badge: "n_cross ≈ 10⁷¹", dir: "swap_singlet_eth_tensors", script: "experiment.py",
+    idea: "Verify the SWAP = I − 2·singlet tensor-crossing identity (<12^λ rank product) on K_4/K_6 #3-SAT and measure the exact galactic ETH crossover.",
+    result: "100% exact binomial rank formula F(λ,j)·F(λ,λ−j) < 12^λ (ρ→0.8962 < 1) & 20/20 exact #3-SAT matches (Diamond, PC3-MUS, Tseitin) with 36–288× sign cancellation! Yet tower K_{t+1}=9K_t¹⁶ pushes step-1 crossover to n ≈ 10⁷¹ (and 10^(1.33×10⁹) for 2^(0.5n)).",
+    lesson: "Asymptotic subexponential crossing works via the minus sign, but stays strictly galactic." },
+  { id: 56, ch: "08_subexponential_and_new_frontiers", name: "Unified Gauss-Deletion CSP (Cohomological F_p)", type: "win", badge: "Diamond-36 (0d!)", dir: "gauss_deletion_csp", script: "experiment.py",
+    idea: "Test one blind F_p Gaussian-deletion rule across Lichter–Pago (XOR₂∨Linear₃), all 6 P-CSP families, 3-COL & Diamond-3SAT.",
+    result: "0/38 FP! Crushed Lichter–Pago in 2 deletions / 2 ms (where global F_p, Z-AIP & BLP+AIP ALL failed!), 14/14 P-CSPs, raw Grötzsch M₄ (29 ms), Mycielski M₅ (302 ms), PC3-MUS (14.5 ms), AND set a new 0-branch algebra record on Diamond(36)! Cliff at n=34–38 via 7≡1 (mod 2) ghost tables.",
+    lesson: "One simple F_p-deletion rule unifies all tractable CSPs and pushes 0d algebra to n=36." },
+  { id: 57, ch: "08_subexponential_and_new_frontiers", name: "Determinant-PCP (Rank-1 Lines) & IP₂ Rigidity", type: "win", badge: "3-Query PCP 85%", dir: "determinant_pcp_and_ip_tc0", script: "experiment.py",
+    idea: "Test degree-1 mixing lines det(D+t·uv^T) in Hankel subspaces + Walsh–Hadamard rigidity & 12×5 rectangle geometry for IP₂ in TC⁰-d2.",
+    result: "Exact degree drop d→1 (100/100) for d≤10; Hankel rank-1 lines catch half-cut cheaters in 3 queries with 81.9–85.7% prob (5–7.2× better than axes, 99.99% coverage in 4 steps). Verified Alman–Williams rigidity on H₆, MAJ₁₆∘LTF drop (98.4%→72.1%), & 3-XOR=SWAP 12×5 length inequality (2600 > 2450, 2520).",
+    lesson: "Rank-1 determinants give constant-degree mixing; Walsh rigidity locks IP₂ out of shallow thresholds." }
 ];
 
 /* ===== STATE & NAVIGATION ===== */
@@ -1507,7 +1529,7 @@ document.querySelectorAll('#boss-filters .filter-chip').forEach(b => b.addEventL
 /* ===== TRACKS EXPLORER ===== */
 function renderChapterFilters() {
   const wrap = document.getElementById('ch-filters');
-  wrap.innerHTML = `<button class="filter-chip ${trackChFilter==='all'?'active':''}" onclick="trackChFilter='all';renderChapterFilters();renderTracks()">All 7 Chapters</button>`
+  wrap.innerHTML = `<button class="filter-chip ${trackChFilter==='all'?'active':''}" onclick="trackChFilter='all';renderChapterFilters();renderTracks()">All 8 Chapters</button>`
     + CHAPTERS.map(c => `<button class="filter-chip ${trackChFilter===c.id?'active':''}" onclick="trackChFilter='${c.id}';renderChapterFilters();renderTracks()">Ch.${c.num}</button>`).join('');
 }
 document.querySelectorAll('#status-filters .filter-chip').forEach(b => b.addEventListener('click', () => {

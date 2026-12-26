@@ -1,12 +1,12 @@
 <div align="center">
 
 # `p-eq-np`
-### 54 Ways **NOT** to Prove P = NP: An Interactive Autopsy in Pure Python
+### 57 Ways **NOT** to Prove P = NP: An Interactive Autopsy in Pure Python
 
 **English** · [Русский](README.ru.md) · [Polski](README.pl.md)
 
 [![Python 3 Stdlib Only](https://img.shields.io/badge/python-3%20stdlib%20only-3776AB?style=flat-square&logo=python&logoColor=white)](#quick-start)
-[![Experiments](https://img.shields.io/badge/verified%20experiments-54-2dd4a0?style=flat-square)](#the-7-chapter-causal-map)
+[![Experiments](https://img.shields.io/badge/verified%20experiments-57-2dd4a0?style=flat-square)](#the-8-chapter-causal-map)
 [![False UNSAT](https://img.shields.io/badge/false%20UNSAT-0%25-2dd4a0?style=flat-square)](#methodology-anti-mirage-discipline)
 [![License: MIT](https://img.shields.io/badge/license-MIT-58a6ff?style=flat-square)](LICENSE)
 
@@ -17,15 +17,15 @@
 ---
 
 > **Honest disclaimer up front:** No, this repository does **not** prove $P = NP$ (nor $P \neq NP$).
-> Instead, it is a **zero-dependency, 100% runnable experimental laboratory** of **54 independent attacks** across mathematics, theoretical computer science, physics, biology, and 100 cross-disciplinary concepts — organized not as a messy diary, but as a **causal map of where every approach succeeds, where it breaks, and why each wall forced the next idea**.
+> Instead, it is a **zero-dependency, 100% runnable experimental laboratory** of **57 independent attacks** across mathematics, theoretical computer science, physics, biology, and 100 cross-disciplinary concepts — organized not as a messy diary, but as a **causal map of where every approach succeeds, where it breaks, and why each wall forced the next idea**.
 
 Around $P$ vs $NP$ there is a massive gap: popular explanations stop at *"checking a Sudoku is easier than solving it"*, while academic papers are 60-page PDFs with zero runnable code. `p-eq-np` bridges that gap: every single barrier — from Macaulay linearization and LLL lattices to Valiant's `#_7` holographic miracle, Kikuchi matrices, Lovász matroid parity, Deutsch time loops, Ryan Williams' `MOD_6` collapse, exact `MCSP` on all 65,536 4-variable functions, `GCT` multiplicity obstructions, Babai's Graph Isomorphism split, Tropical `P ≠ NP`, and Razborov–Rudich's Natural Proofs cipher trap — can be **run on your laptop in seconds using nothing but standard Python 3**.
 
 ---
 
-## The 7-Chapter Causal Map
+## The 8-Chapter Causal Map
 
-Rather than listing 54 experiments in the order we happened to try them, the repository is structured as a **chain of deductions** — inspired by **Abraham Wald's failure autopsy** (focusing on where planes get hit, not just celebrating survivors):
+Rather than listing 57 experiments in the order we happened to try them, the repository is structured as a **chain of deductions** — inspired by **Abraham Wald's failure autopsy** (focusing on where planes get hit, not just celebrating survivors):
 
 ```mermaid
 flowchart TD
@@ -36,6 +36,7 @@ flowchart TD
     C5["05. Abraham Wald Autopsy & 3 Meta-Barriers<br/>Relativization (25/25) · Natural Proofs (5/5 PRF Trap) · Algebrization (10/10)"]
     C6["06. The ONLY Unblocked Frontier Corridor<br/>Williams Fast-SAT & TC0-d2 · Hardness Magnification (MCSP) · GCT Multiplicities"]
     C7["07. The Next Horizon<br/>Babai GI (2-WL) · Tropical P != NP · Persistent Homology · Dimension Reduction"]
+    C8["08. Subexponential #3-SAT & New Frontiers<br/>SWAP=I-2*singlet (ETH) · Unified Gauss-Deletion CSP · Determinant-PCP & IP2 Rigidity"]
 
     C1 -->|"Fixed-degree & non-Clifford walls"| C2
     C2 -->|"6-shield Diamond-3SAT Boss"| C3
@@ -43,6 +44,7 @@ flowchart TD
     C4 -->|"Conservation of Complexity (3820x energy)"| C5
     C5 -->|"19/20 hypotheses blocked -> 1 narrow corridor"| C6
     C6 -->|"Inner locks: Newman, Locality Vise, Padding 0/5"| C7
+    C7 -->|"One '-1' sign annihilates ghosts -> test crossing & F_p deletion!"| C8
 ```
 
 | Chapter | Core Question | Signature Breakthroughs | Fundamental Walls Exposed |
@@ -54,6 +56,7 @@ flowchart TD
 | **[`05_autopsy_and_metabarriers/`](05_autopsy_and_metabarriers/)** *(4 tracks)* | Why did **every** attack stall? Wald's Autopsy & the 3 Great Meta-Barriers | Live constructive proof of all 3 barriers: **Baker–Gill–Solovay (`25/25`)**, **Razborov–Rudich (`5/5` rulers blind on tiny `O(n)` PRF: `AUC≈0.50`)**, **Aaronson–Wigderson (`10/10`)** | 19 of 20 hypotheses structurally blocked by Relativization, Natural Proofs, or Algebrization — isolating the **single unblocked corridor** |
 | **[`06_unblocked_frontier/`](06_unblocked_frontier/)** *(6 tracks)* | What happens when we storm all 3 lanes of the unblocked corridor? | Williams `MOD_6` (**9.14×** collapse) & Four-Russians (**226×**); **exact `MCSP` for all 65,536 4-var functions** (100% match with Knuth TAOCP 4A) + `MKtP` breaks PRF (`AUC=1.000`); explicit `GCT` multiplicity obstructions at `D=33` (`a=3 > sk=1`) | `MAJ∘MAJ` Newman common denominator (`m=4`, `±1` weights **469×** harder than 3-SAT); MCSP Locality Barrier Double Vise (`K ↓6554×` vs `FPR=99%`); **GCT padding crash `0/5`** (`sk ×5009` at `D=44`) + `GapP` sign problem (`2^{0.916D}`) |
 | **[`07_next_horizon/`](07_next_horizon/)** *(4 tracks)* | What lies beyond — `GI`, Tropical `P ≠ NP`, Topology, & Decreasing Dimensions? | Babai's `Split-or-Johnson` verified on 22 hard graphs (`CFI`, `Chang`, `J(k,2)`); **Tropical `P ≠ NP`** (`5.18×10^{10}×` gap on `2DM` + **415× ghost annihilation by one `-1` sign**); exact `Tseitin` Betti theorem (`3998/3998` Euler checks) | **Rigidity Paradox** (`2-WL` 100% singletons = victory on `GI`, defeat on `Diamond-3SAT`); `Diamond` is `2.5–3×` *smoother* topologically than polynomial `3-XOR`; **U-shaped Dimensional Conservation Law** (`nD → 1D` tears `83%` of cube edges & trades $n$ for $0.90\cdot 2^n$ length) |
+| **[`08_subexponential_and_new_frontiers/`](08_subexponential_and_new_frontiers/)** *(3 tracks)* | Can `SWAP = I − 2·singlet` break `ETH`, can one Gauss-deletion rule solve all P-CSPs, and can rank-1 determinants power PCP? | Exact `SWAP = I − 2·singlet` rank theorem (`row·col < 12^λ`, `20/20` `#3-SAT` verified!); **Unified `Gauss-Deletion`** crushes Lichter–Pago (`2 ms`), all 6 P-CSPs, raw `Grötzsch M4`, `Mycielski M5` (`302 ms`), & **`Diamond(36)` in 0d!**; Determinant-PCP catches half-cut cheaters in **3 queries (`85%`)** | Galactic ETH crossover ($n_{\text{cross}} \approx 10^{71}$ at step 1, $10^{1.33\times 10^9}$ for $2^{0.5n}$); `Gauss-Deletion(k=3)` stalls at `n=34–38` via `7 ≡ 1 (mod 2)` ghost tables; `IP₂` Walsh–Hadamard rigidity & `3-XOR=SWAP` `12×5` rectangle barrier |
 
 ---
 
@@ -65,14 +68,15 @@ flowchart TD
 git clone https://github.com/lipchanskiy/p-eq-np.git
 cd p-eq-np
 
-# List all 54 experiments grouped by the 7 logical chapters
+# List all 57 experiments grouped by the 8 logical chapters
 python3 run_lab.py --list
 
-# Run 5 fast signature experiments (~25 seconds total)
+# Run 6 fast signature experiments (~35 seconds total)
 python3 run_lab.py --showcase
 
 # Run any individual experiment by ID or keyword
 python3 run_lab.py 31          # Valiant's #_7 holographic miracle (n=60 in 10ms)
+python3 run_lab.py swap-eth    # SWAP = I - 2*singlet #3-SAT crossing & galactic threshold
 python3 run_lab.py tropical    # Tropical P != NP & 415x ghost annihilation by one minus sign
 python3 run_lab.py metabarriers # Live BGS (25/25) + Razborov-Rudich PRF Trap + Algebrization
 ```
@@ -93,5 +97,5 @@ Every single experiment in this repository obeys four strict rules:
 
 ## Further Reading Inside the Repo
 - Interactive Trilingual Atlas (`EN / RU / PL`) + Live Mini-Labs: [`docs/index.html`](docs/index.html)
-- Complete Technical Research Log (54 tracks, 30 hypotheses Г1–Г30): [`RESEARCH_LOG.md`](RESEARCH_LOG.md)
+- Complete Technical Research Log (57 tracks, 33 hypotheses Г1–Г33): [`RESEARCH_LOG.md`](RESEARCH_LOG.md)
 - Russian README: [`README.ru.md`](README.ru.md) · Polish README: [`README.pl.md`](README.pl.md)

@@ -1,0 +1,2834 @@
+{
+  "track": 62,
+  "hypothesis": "G38",
+  "total_seconds": 46.19,
+  "verification": "100% verified (0% false UNSAT, all models checked, all backdoors verified, #SAT 100% brute-force matched)",
+  "part1": {
+    "families": [
+      {
+        "name": "2-SAT (n=24, SAT)",
+        "n": 24,
+        "m": 34,
+        "expected": "SAT",
+        "cdcl_status": "SAT",
+        "cdcl_decisions": 10,
+        "cdcl_conflicts": 1,
+        "cdcl_ms": 0.13,
+        "bd_2sat": {
+          "size": 0,
+          "ratio": 0.0,
+          "lb": 0,
+          "exact": true
+        },
+        "bd_horn": {
+          "size": 4,
+          "ratio": 0.1667,
+          "lb": 4,
+          "exact": true
+        },
+        "bd_rhorn": {
+          "size": 0,
+          "ratio": 0.0,
+          "lb": 0,
+          "exact": true
+        },
+        "bd_fvs": {
+          "size": 4,
+          "ratio": 0.1667,
+          "lb": 4,
+          "exact": true
+        },
+        "bd_xor": {
+          "size": 11,
+          "ratio": 0.4583,
+          "lb": 11,
+          "exact": true
+        },
+        "b_min": 0,
+        "b_min_ratio": 0.0
+      },
+      {
+        "name": "2-SAT (n=24, UNSAT)",
+        "n": 24,
+        "m": 52,
+        "expected": "UNSAT",
+        "cdcl_status": "UNSAT",
+        "cdcl_decisions": 1,
+        "cdcl_conflicts": 2,
+        "cdcl_ms": 0.07,
+        "bd_2sat": {
+          "size": 0,
+          "ratio": 0.0,
+          "lb": 0,
+          "exact": true
+        },
+        "bd_horn": {
+          "size": 7,
+          "ratio": 0.2917,
+          "lb": 7,
+          "exact": true
+        },
+        "bd_rhorn": {
+          "size": 1,
+          "ratio": 0.0417,
+          "lb": 1,
+          "exact": true
+        },
+        "bd_fvs": {
+          "size": 8,
+          "ratio": 0.3333,
+          "lb": 8,
+          "exact": true
+        },
+        "bd_xor": {
+          "size": 12,
+          "ratio": 0.5,
+          "lb": 12,
+          "exact": true
+        },
+        "b_min": 0,
+        "b_min_ratio": 0.0
+      },
+      {
+        "name": "Tseitin-Prism V=12",
+        "n": 18,
+        "m": 48,
+        "expected": "UNSAT",
+        "cdcl_status": "UNSAT",
+        "cdcl_decisions": 95,
+        "cdcl_conflicts": 96,
+        "cdcl_ms": 3.24,
+        "bd_2sat": {
+          "size": 6,
+          "ratio": 0.3333,
+          "lb": 6,
+          "exact": true
+        },
+        "bd_horn": {
+          "size": 12,
+          "ratio": 0.6667,
+          "lb": 12,
+          "exact": true
+        },
+        "bd_rhorn": {
+          "size": 12,
+          "ratio": 0.6667,
+          "lb": 12,
+          "exact": true
+        },
+        "bd_fvs": {
+          "size": 7,
+          "ratio": 0.3889,
+          "lb": 7,
+          "exact": true
+        },
+        "bd_xor": {
+          "size": 0,
+          "ratio": 0.0,
+          "lb": 0,
+          "exact": true
+        },
+        "b_min": 0,
+        "b_min_ratio": 0.0
+      },
+      {
+        "name": "Tseitin-Prism V=20",
+        "n": 30,
+        "m": 80,
+        "expected": "UNSAT",
+        "cdcl_status": "UNSAT",
+        "cdcl_decisions": 2958,
+        "cdcl_conflicts": 2003,
+        "cdcl_ms": 203.96,
+        "bd_2sat": {
+          "size": 10,
+          "ratio": 0.3333,
+          "lb": 10,
+          "exact": true
+        },
+        "bd_horn": {
+          "size": 20,
+          "ratio": 0.6667,
+          "lb": 20,
+          "exact": true
+        },
+        "bd_rhorn": {
+          "size": 20,
+          "ratio": 0.6667,
+          "lb": 0,
+          "exact": false
+        },
+        "bd_fvs": {
+          "size": 11,
+          "ratio": 0.3667,
+          "lb": 11,
+          "exact": true
+        },
+        "bd_xor": {
+          "size": 0,
+          "ratio": 0.0,
+          "lb": 0,
+          "exact": true
+        },
+        "b_min": 0,
+        "b_min_ratio": 0.0
+      },
+      {
+        "name": "Tseitin-Expander V=12",
+        "n": 18,
+        "m": 48,
+        "expected": "UNSAT",
+        "cdcl_status": "UNSAT",
+        "cdcl_decisions": 71,
+        "cdcl_conflicts": 58,
+        "cdcl_ms": 1.42,
+        "bd_2sat": {
+          "size": 6,
+          "ratio": 0.3333,
+          "lb": 6,
+          "exact": true
+        },
+        "bd_horn": {
+          "size": 12,
+          "ratio": 0.6667,
+          "lb": 12,
+          "exact": true
+        },
+        "bd_rhorn": {
+          "size": 12,
+          "ratio": 0.6667,
+          "lb": 12,
+          "exact": true
+        },
+        "bd_fvs": {
+          "size": 7,
+          "ratio": 0.3889,
+          "lb": 7,
+          "exact": true
+        },
+        "bd_xor": {
+          "size": 0,
+          "ratio": 0.0,
+          "lb": 0,
+          "exact": true
+        },
+        "b_min": 0,
+        "b_min_ratio": 0.0
+      },
+      {
+        "name": "Tseitin-Expander V=20",
+        "n": 30,
+        "m": 80,
+        "expected": "UNSAT",
+        "cdcl_status": "UNSAT",
+        "cdcl_decisions": 704,
+        "cdcl_conflicts": 621,
+        "cdcl_ms": 32.4,
+        "bd_2sat": {
+          "size": 10,
+          "ratio": 0.3333,
+          "lb": 10,
+          "exact": true
+        },
+        "bd_horn": {
+          "size": 20,
+          "ratio": 0.6667,
+          "lb": 20,
+          "exact": true
+        },
+        "bd_rhorn": {
+          "size": 20,
+          "ratio": 0.6667,
+          "lb": 0,
+          "exact": false
+        },
+        "bd_fvs": {
+          "size": 11,
+          "ratio": 0.3667,
+          "lb": 11,
+          "exact": true
+        },
+        "bd_xor": {
+          "size": 0,
+          "ratio": 0.0,
+          "lb": 0,
+          "exact": true
+        },
+        "b_min": 0,
+        "b_min_ratio": 0.0
+      },
+      {
+        "name": "Grotzsch M4 (3-COL)",
+        "n": 33,
+        "m": 104,
+        "expected": "UNSAT",
+        "cdcl_status": "UNSAT",
+        "cdcl_decisions": 25,
+        "cdcl_conflicts": 21,
+        "cdcl_ms": 0.91,
+        "bd_2sat": {
+          "size": 11,
+          "ratio": 0.3333,
+          "lb": 11,
+          "exact": true
+        },
+        "bd_horn": {
+          "size": 22,
+          "ratio": 0.6667,
+          "lb": 22,
+          "exact": true
+        },
+        "bd_rhorn": {
+          "size": 12,
+          "ratio": 0.3636,
+          "lb": 0,
+          "exact": false
+        },
+        "bd_fvs": {
+          "size": 15,
+          "ratio": 0.4545,
+          "lb": 12,
+          "exact": false
+        },
+        "bd_xor": {
+          "size": 23,
+          "ratio": 0.697,
+          "lb": 23,
+          "exact": true
+        },
+        "b_min": 11,
+        "b_min_ratio": 0.3333
+      },
+      {
+        "name": "Mycielski M5 (3-COL)",
+        "n": 69,
+        "m": 305,
+        "expected": "UNSAT",
+        "cdcl_status": "UNSAT",
+        "cdcl_decisions": 39,
+        "cdcl_conflicts": 34,
+        "cdcl_ms": 2.29,
+        "bd_2sat": {
+          "size": 23,
+          "ratio": 0.3333,
+          "lb": 23,
+          "exact": true
+        },
+        "bd_horn": {
+          "size": 46,
+          "ratio": 0.6667,
+          "lb": 46,
+          "exact": true
+        },
+        "bd_rhorn": {
+          "size": 27,
+          "ratio": 0.3913,
+          "lb": 0,
+          "exact": false
+        },
+        "bd_fvs": {
+          "size": 35,
+          "ratio": 0.5072,
+          "lb": 23,
+          "exact": false
+        },
+        "bd_xor": {
+          "size": 49,
+          "ratio": 0.7101,
+          "lb": 31,
+          "exact": false
+        },
+        "b_min": 23,
+        "b_min_ratio": 0.3333
+      },
+      {
+        "name": "Mini-SPN 8b 2R",
+        "n": 40,
+        "m": 176,
+        "expected": "SAT",
+        "cdcl_status": "SAT",
+        "cdcl_decisions": 26,
+        "cdcl_conflicts": 21,
+        "cdcl_ms": 1.43,
+        "bd_2sat": {
+          "size": 20,
+          "ratio": 0.5,
+          "lb": 13,
+          "exact": false
+        },
+        "bd_horn": {
+          "size": 28,
+          "ratio": 0.7,
+          "lb": 28,
+          "exact": true
+        },
+        "bd_rhorn": {
+          "size": 23,
+          "ratio": 0.575,
+          "lb": 0,
+          "exact": false
+        },
+        "bd_fvs": {
+          "size": 24,
+          "ratio": 0.6,
+          "lb": 15,
+          "exact": false
+        },
+        "bd_xor": {
+          "size": 28,
+          "ratio": 0.7,
+          "lb": 16,
+          "exact": false
+        },
+        "b_min": 20,
+        "b_min_ratio": 0.5
+      },
+      {
+        "name": "Mini-SPN 8b 3R",
+        "n": 56,
+        "m": 264,
+        "expected": "SAT",
+        "cdcl_status": "SAT",
+        "cdcl_decisions": 84,
+        "cdcl_conflicts": 76,
+        "cdcl_ms": 6.08,
+        "bd_2sat": {
+          "size": 30,
+          "ratio": 0.5357,
+          "lb": 20,
+          "exact": false
+        },
+        "bd_horn": {
+          "size": 43,
+          "ratio": 0.7679,
+          "lb": 25,
+          "exact": false
+        },
+        "bd_rhorn": {
+          "size": 38,
+          "ratio": 0.6786,
+          "lb": 0,
+          "exact": false
+        },
+        "bd_fvs": {
+          "size": 36,
+          "ratio": 0.6429,
+          "lb": 23,
+          "exact": false
+        },
+        "bd_xor": {
+          "size": 42,
+          "ratio": 0.75,
+          "lb": 24,
+          "exact": false
+        },
+        "b_min": 30,
+        "b_min_ratio": 0.5357
+      },
+      {
+        "name": "Multiplier 4x4 (143)",
+        "n": 38,
+        "m": 162,
+        "expected": "SAT",
+        "cdcl_status": "SAT",
+        "cdcl_decisions": 14,
+        "cdcl_conflicts": 7,
+        "cdcl_ms": 0.49,
+        "bd_2sat": {
+          "size": 17,
+          "ratio": 0.4474,
+          "lb": 9,
+          "exact": false
+        },
+        "bd_horn": {
+          "size": 26,
+          "ratio": 0.6842,
+          "lb": 15,
+          "exact": false
+        },
+        "bd_rhorn": {
+          "size": 24,
+          "ratio": 0.6316,
+          "lb": 0,
+          "exact": false
+        },
+        "bd_fvs": {
+          "size": 19,
+          "ratio": 0.5,
+          "lb": 11,
+          "exact": false
+        },
+        "bd_xor": {
+          "size": 26,
+          "ratio": 0.6842,
+          "lb": 26,
+          "exact": true
+        },
+        "b_min": 17,
+        "b_min_ratio": 0.4474
+      },
+      {
+        "name": "Multiplier 6x6 (3599)",
+        "n": 94,
+        "m": 444,
+        "expected": "SAT",
+        "cdcl_status": "SAT",
+        "cdcl_decisions": 76,
+        "cdcl_conflicts": 25,
+        "cdcl_ms": 3.05,
+        "bd_2sat": {
+          "size": 45,
+          "ratio": 0.4787,
+          "lb": 26,
+          "exact": false
+        },
+        "bd_horn": {
+          "size": 67,
+          "ratio": 0.7128,
+          "lb": 35,
+          "exact": false
+        },
+        "bd_rhorn": {
+          "size": 63,
+          "ratio": 0.6702,
+          "lb": 0,
+          "exact": false
+        },
+        "bd_fvs": {
+          "size": 49,
+          "ratio": 0.5213,
+          "lb": 26,
+          "exact": false
+        },
+        "bd_xor": {
+          "size": 65,
+          "ratio": 0.6915,
+          "lb": 47,
+          "exact": false
+        },
+        "b_min": 45,
+        "b_min_ratio": 0.4787
+      },
+      {
+        "name": "PHP_4 (5->4)",
+        "n": 20,
+        "m": 45,
+        "expected": "UNSAT",
+        "cdcl_status": "UNSAT",
+        "cdcl_decisions": 42,
+        "cdcl_conflicts": 33,
+        "cdcl_ms": 0.9,
+        "bd_2sat": {
+          "size": 10,
+          "ratio": 0.5,
+          "lb": 10,
+          "exact": true
+        },
+        "bd_horn": {
+          "size": 15,
+          "ratio": 0.75,
+          "lb": 15,
+          "exact": true
+        },
+        "bd_rhorn": {
+          "size": 11,
+          "ratio": 0.55,
+          "lb": 0,
+          "exact": false
+        },
+        "bd_fvs": {
+          "size": 12,
+          "ratio": 0.6,
+          "lb": 12,
+          "exact": true
+        },
+        "bd_xor": {
+          "size": 16,
+          "ratio": 0.8,
+          "lb": 16,
+          "exact": true
+        },
+        "b_min": 10,
+        "b_min_ratio": 0.5
+      },
+      {
+        "name": "PHP_5 (6->5)",
+        "n": 30,
+        "m": 81,
+        "expected": "UNSAT",
+        "cdcl_status": "UNSAT",
+        "cdcl_decisions": 166,
+        "cdcl_conflicts": 134,
+        "cdcl_ms": 6.11,
+        "bd_2sat": {
+          "size": 18,
+          "ratio": 0.6,
+          "lb": 18,
+          "exact": true
+        },
+        "bd_horn": {
+          "size": 24,
+          "ratio": 0.8,
+          "lb": 24,
+          "exact": true
+        },
+        "bd_rhorn": {
+          "size": 19,
+          "ratio": 0.6333,
+          "lb": 0,
+          "exact": false
+        },
+        "bd_fvs": {
+          "size": 20,
+          "ratio": 0.6667,
+          "lb": 14,
+          "exact": false
+        },
+        "bd_xor": {
+          "size": 25,
+          "ratio": 0.8333,
+          "lb": 25,
+          "exact": true
+        },
+        "b_min": 18,
+        "b_min_ratio": 0.6
+      }
+    ],
+    "diamond_scaling": [
+      {
+        "n": 12,
+        "bd_2sat_mean": 6,
+        "bd_2sat_ratio": 0.5,
+        "bd_2sat_exact": 4,
+        "bd_horn_mean": 8,
+        "bd_horn_ratio": 0.6667,
+        "bd_horn_exact": 4,
+        "bd_rhorn_mean": 7,
+        "bd_rhorn_ratio": 0.5833,
+        "bd_rhorn_exact": 4,
+        "bd_fvs_mean": 8.75,
+        "bd_fvs_ratio": 0.7292,
+        "bd_fvs_exact": 4,
+        "bd_xor_mean": 10,
+        "bd_xor_ratio": 0.8333,
+        "bd_xor_exact": 4,
+        "b_min_mean": 6,
+        "b_min_ratio": 0.5,
+        "cdcl_unsat_decisions": 6.33,
+        "cdcl_unsat_conflicts": 7.33
+      },
+      {
+        "n": 16,
+        "bd_2sat_mean": 8.75,
+        "bd_2sat_ratio": 0.5469,
+        "bd_2sat_exact": 4,
+        "bd_horn_mean": 10.25,
+        "bd_horn_ratio": 0.6406,
+        "bd_horn_exact": 4,
+        "bd_rhorn_mean": 9,
+        "bd_rhorn_ratio": 0.5625,
+        "bd_rhorn_exact": 4,
+        "bd_fvs_mean": 11.75,
+        "bd_fvs_ratio": 0.7344,
+        "bd_fvs_exact": 4,
+        "bd_xor_mean": 13.5,
+        "bd_xor_ratio": 0.8438,
+        "bd_xor_exact": 4,
+        "b_min_mean": 8.75,
+        "b_min_ratio": 0.5469,
+        "cdcl_unsat_decisions": 11.67,
+        "cdcl_unsat_conflicts": 10.33
+      },
+      {
+        "n": 20,
+        "bd_2sat_mean": 10.75,
+        "bd_2sat_ratio": 0.5375,
+        "bd_2sat_exact": 4,
+        "bd_horn_mean": 13.25,
+        "bd_horn_ratio": 0.6625,
+        "bd_horn_exact": 4,
+        "bd_rhorn_mean": 11.75,
+        "bd_rhorn_ratio": 0.5875,
+        "bd_rhorn_exact": 0,
+        "bd_fvs_mean": 14.75,
+        "bd_fvs_ratio": 0.7375,
+        "bd_fvs_exact": 4,
+        "bd_xor_mean": 17,
+        "bd_xor_ratio": 0.85,
+        "bd_xor_exact": 4,
+        "b_min_mean": 10.75,
+        "b_min_ratio": 0.5375,
+        "cdcl_unsat_decisions": 14.33,
+        "cdcl_unsat_conflicts": 15
+      },
+      {
+        "n": 24,
+        "bd_2sat_mean": 12.75,
+        "bd_2sat_ratio": 0.5312,
+        "bd_2sat_exact": 4,
+        "bd_horn_mean": 14.5,
+        "bd_horn_ratio": 0.6042,
+        "bd_horn_exact": 4,
+        "bd_rhorn_mean": 14,
+        "bd_rhorn_ratio": 0.5833,
+        "bd_rhorn_exact": 0,
+        "bd_fvs_mean": 17.5,
+        "bd_fvs_ratio": 0.7292,
+        "bd_fvs_exact": 4,
+        "bd_xor_mean": 20,
+        "bd_xor_ratio": 0.8333,
+        "bd_xor_exact": 4,
+        "b_min_mean": 12.75,
+        "b_min_ratio": 0.5312,
+        "cdcl_unsat_decisions": 22.67,
+        "cdcl_unsat_conflicts": 22.33
+      },
+      {
+        "n": 30,
+        "bd_2sat_mean": 15.5,
+        "bd_2sat_ratio": 0.5167,
+        "bd_2sat_exact": 4,
+        "bd_horn_mean": 20,
+        "bd_horn_ratio": 0.6667,
+        "bd_horn_exact": 4,
+        "bd_rhorn_mean": 17.25,
+        "bd_rhorn_ratio": 0.575,
+        "bd_rhorn_exact": 0,
+        "bd_fvs_mean": 22,
+        "bd_fvs_ratio": 0.7333,
+        "bd_fvs_exact": 0,
+        "bd_xor_mean": 25.25,
+        "bd_xor_ratio": 0.8417,
+        "bd_xor_exact": 4,
+        "b_min_mean": 15.5,
+        "b_min_ratio": 0.5167,
+        "cdcl_unsat_decisions": 32.33,
+        "cdcl_unsat_conflicts": 29.33
+      },
+      {
+        "n": 40,
+        "bd_2sat_mean": 20.75,
+        "bd_2sat_ratio": 0.5188,
+        "bd_2sat_exact": 1,
+        "bd_horn_mean": 25.25,
+        "bd_horn_ratio": 0.6312,
+        "bd_horn_exact": 4,
+        "bd_rhorn_mean": 23.5,
+        "bd_rhorn_ratio": 0.5875,
+        "bd_rhorn_exact": 0,
+        "bd_fvs_mean": 29.75,
+        "bd_fvs_ratio": 0.7438,
+        "bd_fvs_exact": 0,
+        "bd_xor_mean": 33.5,
+        "bd_xor_ratio": 0.8375,
+        "bd_xor_exact": 4,
+        "b_min_mean": 20.75,
+        "b_min_ratio": 0.5188,
+        "cdcl_unsat_decisions": 65.67,
+        "cdcl_unsat_conflicts": 59
+      }
+    ],
+    "fits": {
+      "bd_2sat_slope": {
+        "slope": 0.5139,
+        "intercept": 0.254,
+        "r2": 0.9974
+      },
+      "bd_horn_slope": {
+        "slope": 0.6276,
+        "intercept": 0.355,
+        "r2": 0.9917
+      },
+      "bd_rhorn_slope": {
+        "slope": 0.5899,
+        "intercept": -0.211,
+        "r2": 0.9991
+      },
+      "bd_fvs_slope": {
+        "slope": 0.7468,
+        "intercept": -0.257,
+        "r2": 0.9997
+      },
+      "bd_xor_slope": {
+        "slope": 0.8368,
+        "intercept": 0.07,
+        "r2": 0.9998
+      },
+      "cdcl_dec_beta": {
+        "beta": 0.1156,
+        "intercept": 1.532,
+        "r2": 0.9793
+      },
+      "cdcl_cfl_beta": {
+        "beta": 0.1063,
+        "intercept": 1.716,
+        "r2": 0.9874
+      }
+    }
+  },
+  "part2": {
+    "weak_instances": [
+      {
+        "n": 12,
+        "seed": 119,
+        "n_models": 1,
+        "models_complete": true,
+        "wbd_up": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            1,
+            12
+          ]
+        },
+        "wbd_2sat": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            1,
+            12
+          ]
+        },
+        "wbd_horn": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            1,
+            12
+          ]
+        },
+        "strong_2sat": {
+          "size": 6,
+          "ratio": 0.5,
+          "exact": true
+        },
+        "strong_horn": {
+          "size": 8,
+          "ratio": 0.6667,
+          "exact": true
+        },
+        "strong_rhorn": {
+          "size": 7,
+          "ratio": 0.5833,
+          "exact": true
+        }
+      },
+      {
+        "n": 12,
+        "seed": 121,
+        "n_models": 3,
+        "models_complete": true,
+        "wbd_up": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            2,
+            7
+          ]
+        },
+        "wbd_2sat": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            1,
+            9
+          ]
+        },
+        "wbd_horn": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            2,
+            7
+          ]
+        },
+        "strong_2sat": {
+          "size": 6,
+          "ratio": 0.5,
+          "exact": true
+        },
+        "strong_horn": {
+          "size": 7,
+          "ratio": 0.5833,
+          "exact": true
+        },
+        "strong_rhorn": {
+          "size": 7,
+          "ratio": 0.5833,
+          "exact": true
+        }
+      },
+      {
+        "n": 12,
+        "seed": 123,
+        "n_models": 1,
+        "models_complete": true,
+        "wbd_up": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            2,
+            4
+          ]
+        },
+        "wbd_2sat": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            2,
+            4
+          ]
+        },
+        "wbd_horn": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            2,
+            4
+          ]
+        },
+        "strong_2sat": {
+          "size": 6,
+          "ratio": 0.5,
+          "exact": true
+        },
+        "strong_horn": {
+          "size": 8,
+          "ratio": 0.6667,
+          "exact": true
+        },
+        "strong_rhorn": {
+          "size": 7,
+          "ratio": 0.5833,
+          "exact": true
+        }
+      },
+      {
+        "n": 16,
+        "seed": 116,
+        "n_models": 1,
+        "models_complete": true,
+        "wbd_up": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            3,
+            11
+          ]
+        },
+        "wbd_2sat": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            3,
+            11
+          ]
+        },
+        "wbd_horn": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            3,
+            11
+          ]
+        },
+        "strong_2sat": {
+          "size": 9,
+          "ratio": 0.5625,
+          "exact": true
+        },
+        "strong_horn": {
+          "size": 11,
+          "ratio": 0.6875,
+          "exact": true
+        },
+        "strong_rhorn": {
+          "size": 9,
+          "ratio": 0.5625,
+          "exact": true
+        }
+      },
+      {
+        "n": 16,
+        "seed": 123,
+        "n_models": 2,
+        "models_complete": true,
+        "wbd_up": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            1,
+            4
+          ]
+        },
+        "wbd_2sat": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            1,
+            4
+          ]
+        },
+        "wbd_horn": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            1,
+            4
+          ]
+        },
+        "strong_2sat": {
+          "size": 8,
+          "ratio": 0.5,
+          "exact": true
+        },
+        "strong_horn": {
+          "size": 12,
+          "ratio": 0.75,
+          "exact": true
+        },
+        "strong_rhorn": {
+          "size": 9,
+          "ratio": 0.5625,
+          "exact": true
+        }
+      },
+      {
+        "n": 16,
+        "seed": 127,
+        "n_models": 1,
+        "models_complete": true,
+        "wbd_up": {
+          "size": 3,
+          "exact": true,
+          "vars": [
+            1,
+            2,
+            3
+          ]
+        },
+        "wbd_2sat": {
+          "size": 3,
+          "exact": true,
+          "vars": [
+            1,
+            2,
+            3
+          ]
+        },
+        "wbd_horn": {
+          "size": 3,
+          "exact": true,
+          "vars": [
+            1,
+            2,
+            3
+          ]
+        },
+        "strong_2sat": {
+          "size": 8,
+          "ratio": 0.5,
+          "exact": true
+        },
+        "strong_horn": {
+          "size": 10,
+          "ratio": 0.625,
+          "exact": true
+        },
+        "strong_rhorn": {
+          "size": 9,
+          "ratio": 0.5625,
+          "exact": true
+        }
+      },
+      {
+        "n": 20,
+        "seed": 127,
+        "n_models": 1,
+        "models_complete": true,
+        "wbd_up": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            8,
+            12
+          ]
+        },
+        "wbd_2sat": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            8,
+            12
+          ]
+        },
+        "wbd_horn": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            8,
+            12
+          ]
+        },
+        "strong_2sat": {
+          "size": 11,
+          "ratio": 0.55,
+          "exact": true
+        },
+        "strong_horn": {
+          "size": 14,
+          "ratio": 0.7,
+          "exact": true
+        },
+        "strong_rhorn": {
+          "size": 11,
+          "ratio": 0.55,
+          "exact": true
+        }
+      },
+      {
+        "n": 20,
+        "seed": 130,
+        "n_models": 2,
+        "models_complete": true,
+        "wbd_up": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            2,
+            20
+          ]
+        },
+        "wbd_2sat": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            1,
+            18
+          ]
+        },
+        "wbd_horn": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            2,
+            20
+          ]
+        },
+        "strong_2sat": {
+          "size": 10,
+          "ratio": 0.5,
+          "exact": true
+        },
+        "strong_horn": {
+          "size": 13,
+          "ratio": 0.65,
+          "exact": true
+        },
+        "strong_rhorn": {
+          "size": 10,
+          "ratio": 0.5,
+          "exact": true
+        }
+      },
+      {
+        "n": 20,
+        "seed": 133,
+        "n_models": 3,
+        "models_complete": true,
+        "wbd_up": {
+          "size": 3,
+          "exact": true,
+          "vars": [
+            1,
+            10,
+            19
+          ]
+        },
+        "wbd_2sat": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            7,
+            11
+          ]
+        },
+        "wbd_horn": {
+          "size": 2,
+          "exact": true,
+          "vars": [
+            7,
+            11
+          ]
+        },
+        "strong_2sat": {
+          "size": 11,
+          "ratio": 0.55,
+          "exact": true
+        },
+        "strong_horn": {
+          "size": 14,
+          "ratio": 0.7,
+          "exact": true
+        },
+        "strong_rhorn": {
+          "size": 11,
+          "ratio": 0.55,
+          "exact": true
+        }
+      }
+    ],
+    "weak_summary": [
+      {
+        "n": 12,
+        "wbd_up_ratio": 0.1667,
+        "wbd_2sat_ratio": 0.1667,
+        "wbd_horn_ratio": 0.1667,
+        "str_2sat_ratio": 0.5,
+        "str_horn_ratio": 0.6389,
+        "str_rhorn_ratio": 0.5833
+      },
+      {
+        "n": 16,
+        "wbd_up_ratio": 0.1458,
+        "wbd_2sat_ratio": 0.1458,
+        "wbd_horn_ratio": 0.1458,
+        "str_2sat_ratio": 0.5208,
+        "str_horn_ratio": 0.6875,
+        "str_rhorn_ratio": 0.5625
+      },
+      {
+        "n": 20,
+        "wbd_up_ratio": 0.1167,
+        "wbd_2sat_ratio": 0.1,
+        "wbd_horn_ratio": 0.1,
+        "str_2sat_ratio": 0.5333,
+        "str_horn_ratio": 0.6833,
+        "str_rhorn_ratio": 0.5333
+      }
+    ],
+    "branching": [
+      {
+        "name": "Mini-SPN 8b 2R",
+        "n": 40,
+        "expected": "SAT",
+        "bd_2sat": 20,
+        "bd_horn": 28,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 26,
+          "conflicts": 21,
+          "ms": 1.41
+        },
+        "dpll_mom": {
+          "status": "SAT",
+          "decisions": 8,
+          "conflicts": 4,
+          "ms": 2.69
+        },
+        "bd_2sat_br": {
+          "status": "SAT",
+          "decisions": 14,
+          "conflicts": 8,
+          "ms": 3.24,
+          "poly_leaves": 0
+        },
+        "bd_horn_br": {
+          "status": "SAT",
+          "decisions": 10,
+          "conflicts": 6,
+          "ms": 2.92,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Mini-SPN 8b 3R",
+        "n": 56,
+        "expected": "SAT",
+        "bd_2sat": 30,
+        "bd_horn": 43,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 84,
+          "conflicts": 76,
+          "ms": 6.11
+        },
+        "dpll_mom": {
+          "status": "SAT",
+          "decisions": 11,
+          "conflicts": 6,
+          "ms": 4.14
+        },
+        "bd_2sat_br": {
+          "status": "SAT",
+          "decisions": 26,
+          "conflicts": 21,
+          "ms": 10.35,
+          "poly_leaves": 0
+        },
+        "bd_horn_br": {
+          "status": "SAT",
+          "decisions": 87,
+          "conflicts": 83,
+          "ms": 44.89,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Multiplier 4x4 SAT(143)",
+        "n": 38,
+        "expected": "SAT",
+        "bd_2sat": 17,
+        "bd_horn": 26,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 14,
+          "conflicts": 7,
+          "ms": 0.5
+        },
+        "dpll_mom": {
+          "status": "SAT",
+          "decisions": 16,
+          "conflicts": 14,
+          "ms": 5.5
+        },
+        "bd_2sat_br": {
+          "status": "SAT",
+          "decisions": 25,
+          "conflicts": 19,
+          "ms": 7.0,
+          "poly_leaves": 0
+        },
+        "bd_horn_br": {
+          "status": "SAT",
+          "decisions": 7,
+          "conflicts": 5,
+          "ms": 2.63,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Multiplier 4x4 UNSAT(223)",
+        "n": 38,
+        "expected": "UNSAT",
+        "bd_2sat": 17,
+        "bd_horn": 26,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 14,
+          "conflicts": 9,
+          "ms": 0.42
+        },
+        "dpll_mom": {
+          "status": "UNSAT",
+          "decisions": 17,
+          "conflicts": 18,
+          "ms": 5.25
+        },
+        "bd_2sat_br": {
+          "status": "UNSAT",
+          "decisions": 22,
+          "conflicts": 23,
+          "ms": 6.56,
+          "poly_leaves": 0
+        },
+        "bd_horn_br": {
+          "status": "UNSAT",
+          "decisions": 11,
+          "conflicts": 12,
+          "ms": 4.2,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Tseitin-Prism V=12",
+        "n": 18,
+        "expected": "UNSAT",
+        "bd_2sat": 6,
+        "bd_horn": 12,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 95,
+          "conflicts": 96,
+          "ms": 3.26
+        },
+        "dpll_mom": {
+          "status": "UNSAT",
+          "decisions": 127,
+          "conflicts": 128,
+          "ms": 5.21
+        },
+        "bd_2sat_br": {
+          "status": "UNSAT",
+          "decisions": 63,
+          "conflicts": 64,
+          "ms": 5.21,
+          "poly_leaves": 64
+        },
+        "bd_horn_br": {
+          "status": "UNSAT",
+          "decisions": 127,
+          "conflicts": 128,
+          "ms": 5.53,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Tseitin-Prism V=16",
+        "n": 24,
+        "expected": "UNSAT",
+        "bd_2sat": 8,
+        "bd_horn": 16,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 635,
+          "conflicts": 467,
+          "ms": 23.43
+        },
+        "dpll_mom": {
+          "status": "UNSAT",
+          "decisions": 511,
+          "conflicts": 512,
+          "ms": 26.19
+        },
+        "bd_2sat_br": {
+          "status": "UNSAT",
+          "decisions": 255,
+          "conflicts": 256,
+          "ms": 26.07,
+          "poly_leaves": 256
+        },
+        "bd_horn_br": {
+          "status": "UNSAT",
+          "decisions": 511,
+          "conflicts": 512,
+          "ms": 28.32,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Grotzsch M4 (3-COL)",
+        "n": 33,
+        "expected": "UNSAT",
+        "bd_2sat": 11,
+        "bd_horn": 22,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 25,
+          "conflicts": 21,
+          "ms": 0.9
+        },
+        "dpll_mom": {
+          "status": "UNSAT",
+          "decisions": 23,
+          "conflicts": 24,
+          "ms": 2.51
+        },
+        "bd_2sat_br": {
+          "status": "UNSAT",
+          "decisions": 102,
+          "conflicts": 103,
+          "ms": 14.07,
+          "poly_leaves": 103
+        },
+        "bd_horn_br": {
+          "status": "UNSAT",
+          "decisions": 19,
+          "conflicts": 20,
+          "ms": 2.62,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Grotzsch M4-e (SAT)",
+        "n": 33,
+        "expected": "SAT",
+        "bd_2sat": 11,
+        "bd_horn": 22,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 4,
+          "conflicts": 0,
+          "ms": 0.14
+        },
+        "dpll_mom": {
+          "status": "SAT",
+          "decisions": 9,
+          "conflicts": 2,
+          "ms": 0.71
+        },
+        "bd_2sat_br": {
+          "status": "SAT",
+          "decisions": 62,
+          "conflicts": 57,
+          "ms": 8.18,
+          "poly_leaves": 58
+        },
+        "bd_horn_br": {
+          "status": "SAT",
+          "decisions": 9,
+          "conflicts": 2,
+          "ms": 0.82,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Diamond(24) UNSAT",
+        "n": 24,
+        "expected": "UNSAT",
+        "bd_2sat": 12,
+        "bd_horn": 15,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 25,
+          "conflicts": 24,
+          "ms": 0.8
+        },
+        "dpll_mom": {
+          "status": "UNSAT",
+          "decisions": 14,
+          "conflicts": 15,
+          "ms": 2.5
+        },
+        "bd_2sat_br": {
+          "status": "UNSAT",
+          "decisions": 19,
+          "conflicts": 20,
+          "ms": 3.37,
+          "poly_leaves": 0
+        },
+        "bd_horn_br": {
+          "status": "UNSAT",
+          "decisions": 19,
+          "conflicts": 20,
+          "ms": 4.16,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Diamond(24) SAT",
+        "n": 24,
+        "expected": "SAT",
+        "bd_2sat": 13,
+        "bd_horn": 14,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 22,
+          "conflicts": 14,
+          "ms": 0.63
+        },
+        "dpll_mom": {
+          "status": "SAT",
+          "decisions": 19,
+          "conflicts": 13,
+          "ms": 2.58
+        },
+        "bd_2sat_br": {
+          "status": "SAT",
+          "decisions": 15,
+          "conflicts": 12,
+          "ms": 2.47,
+          "poly_leaves": 1
+        },
+        "bd_horn_br": {
+          "status": "SAT",
+          "decisions": 18,
+          "conflicts": 12,
+          "ms": 2.78,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Diamond(30) UNSAT",
+        "n": 30,
+        "expected": "UNSAT",
+        "bd_2sat": 15,
+        "bd_horn": 20,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 29,
+          "conflicts": 27,
+          "ms": 1.11
+        },
+        "dpll_mom": {
+          "status": "UNSAT",
+          "decisions": 15,
+          "conflicts": 16,
+          "ms": 3.73
+        },
+        "bd_2sat_br": {
+          "status": "UNSAT",
+          "decisions": 31,
+          "conflicts": 32,
+          "ms": 6.89,
+          "poly_leaves": 0
+        },
+        "bd_horn_br": {
+          "status": "UNSAT",
+          "decisions": 24,
+          "conflicts": 25,
+          "ms": 6.03,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Diamond(36) UNSAT",
+        "n": 36,
+        "expected": "UNSAT",
+        "bd_2sat": 19,
+        "bd_horn": 23,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 69,
+          "conflicts": 57,
+          "ms": 2.42
+        },
+        "dpll_mom": {
+          "status": "UNSAT",
+          "decisions": 30,
+          "conflicts": 31,
+          "ms": 10.57
+        },
+        "bd_2sat_br": {
+          "status": "UNSAT",
+          "decisions": 38,
+          "conflicts": 39,
+          "ms": 11.47,
+          "poly_leaves": 0
+        },
+        "bd_horn_br": {
+          "status": "UNSAT",
+          "decisions": 37,
+          "conflicts": 38,
+          "ms": 11.52,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Diamond(40) UNSAT",
+        "n": 40,
+        "expected": "UNSAT",
+        "bd_2sat": 21,
+        "bd_horn": 26,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 66,
+          "conflicts": 62,
+          "ms": 2.84
+        },
+        "dpll_mom": {
+          "status": "UNSAT",
+          "decisions": 35,
+          "conflicts": 36,
+          "ms": 13.06
+        },
+        "bd_2sat_br": {
+          "status": "UNSAT",
+          "decisions": 48,
+          "conflicts": 49,
+          "ms": 16.76,
+          "poly_leaves": 0
+        },
+        "bd_horn_br": {
+          "status": "UNSAT",
+          "decisions": 38,
+          "conflicts": 39,
+          "ms": 14.38,
+          "poly_leaves": 0
+        }
+      },
+      {
+        "name": "Diamond(40) SAT",
+        "n": 40,
+        "expected": "SAT",
+        "bd_2sat": 21,
+        "bd_horn": 25,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 71,
+          "conflicts": 57,
+          "ms": 2.74
+        },
+        "dpll_mom": {
+          "status": "SAT",
+          "decisions": 27,
+          "conflicts": 24,
+          "ms": 9.33
+        },
+        "bd_2sat_br": {
+          "status": "SAT",
+          "decisions": 60,
+          "conflicts": 57,
+          "ms": 17.46,
+          "poly_leaves": 0
+        },
+        "bd_horn_br": {
+          "status": "SAT",
+          "decisions": 28,
+          "conflicts": 25,
+          "ms": 9.83,
+          "poly_leaves": 0
+        }
+      }
+    ]
+  },
+  "part3": {
+    "sharpsat_verification": [
+      {
+        "name": "2-SAT (n=14, SAT)",
+        "n": 14,
+        "bruteforce_count": 112,
+        "compsplit_cutaware_count": 112,
+        "compsplit_vsids_count": 112,
+        "verified": true,
+        "cutaware_decisions": 3,
+        "vsids_decisions": 3,
+        "cutaware_cache_hits": 1,
+        "cutaware_shatters": 0
+      },
+      {
+        "name": "2-SAT (n=14, UNSAT)",
+        "n": 14,
+        "bruteforce_count": 0,
+        "compsplit_cutaware_count": 0,
+        "compsplit_vsids_count": 0,
+        "verified": true,
+        "cutaware_decisions": 1,
+        "vsids_decisions": 1,
+        "cutaware_cache_hits": 0,
+        "cutaware_shatters": 0
+      },
+      {
+        "name": "Tseitin-Prism V=8 SAT",
+        "n": 12,
+        "bruteforce_count": 32,
+        "compsplit_cutaware_count": 32,
+        "compsplit_vsids_count": 32,
+        "verified": true,
+        "cutaware_decisions": 39,
+        "vsids_decisions": 23,
+        "cutaware_cache_hits": 0,
+        "cutaware_shatters": 16
+      },
+      {
+        "name": "Tseitin-Prism V=8 UNSAT",
+        "n": 12,
+        "bruteforce_count": 0,
+        "compsplit_cutaware_count": 0,
+        "compsplit_vsids_count": 0,
+        "verified": true,
+        "cutaware_decisions": 39,
+        "vsids_decisions": 31,
+        "cutaware_cache_hits": 0,
+        "cutaware_shatters": 16
+      },
+      {
+        "name": "Tseitin-Prism V=10 SAT",
+        "n": 15,
+        "bruteforce_count": 64,
+        "compsplit_cutaware_count": 64,
+        "compsplit_vsids_count": 64,
+        "verified": true,
+        "cutaware_decisions": 55,
+        "vsids_decisions": 47,
+        "cutaware_cache_hits": 0,
+        "cutaware_shatters": 16
+      },
+      {
+        "name": "2D-Grid 3x4 SAT",
+        "n": 11,
+        "bruteforce_count": 4,
+        "compsplit_cutaware_count": 4,
+        "compsplit_vsids_count": 4,
+        "verified": true,
+        "cutaware_decisions": 3,
+        "vsids_decisions": 3,
+        "cutaware_cache_hits": 0,
+        "cutaware_shatters": 0
+      },
+      {
+        "name": "2D-Grid 3x4 UNSAT",
+        "n": 11,
+        "bruteforce_count": 0,
+        "compsplit_cutaware_count": 0,
+        "compsplit_vsids_count": 0,
+        "verified": true,
+        "cutaware_decisions": 3,
+        "vsids_decisions": 3,
+        "cutaware_cache_hits": 0,
+        "cutaware_shatters": 0
+      },
+      {
+        "name": "Diamond(12) SAT",
+        "n": 12,
+        "bruteforce_count": 1,
+        "compsplit_cutaware_count": 1,
+        "compsplit_vsids_count": 1,
+        "verified": true,
+        "cutaware_decisions": 6,
+        "vsids_decisions": 7,
+        "cutaware_cache_hits": 0,
+        "cutaware_shatters": 0
+      },
+      {
+        "name": "Diamond(14) SAT",
+        "n": 14,
+        "bruteforce_count": 1,
+        "compsplit_cutaware_count": 1,
+        "compsplit_vsids_count": 1,
+        "verified": true,
+        "cutaware_decisions": 9,
+        "vsids_decisions": 7,
+        "cutaware_cache_hits": 0,
+        "cutaware_shatters": 0
+      },
+      {
+        "name": "Diamond(16) SAT",
+        "n": 16,
+        "bruteforce_count": 1,
+        "compsplit_cutaware_count": 1,
+        "compsplit_vsids_count": 1,
+        "verified": true,
+        "cutaware_decisions": 15,
+        "vsids_decisions": 12,
+        "cutaware_cache_hits": 0,
+        "cutaware_shatters": 0
+      },
+      {
+        "name": "Diamond(16) UNSAT",
+        "n": 16,
+        "bruteforce_count": 0,
+        "compsplit_cutaware_count": 0,
+        "compsplit_vsids_count": 0,
+        "verified": true,
+        "cutaware_decisions": 15,
+        "vsids_decisions": 12,
+        "cutaware_cache_hits": 0,
+        "cutaware_shatters": 0
+      }
+    ],
+    "shattering_benchmark": [
+      {
+        "name": "Tseitin-Prism V=16 UNSAT",
+        "n": 24,
+        "m": 64,
+        "expected": "UNSAT",
+        "d_struct": 4,
+        "d_struct_ratio": 0.1667,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 635,
+          "conflicts": 467,
+          "ms": 22.95
+        },
+        "nosplit_vsids": {
+          "status": "UNSAT",
+          "decisions": 583,
+          "conflicts": 584,
+          "ms": 35.86
+        },
+        "cs_vsids": {
+          "status": "UNSAT",
+          "decisions": 301,
+          "conflicts": 144,
+          "ms": 34.62,
+          "cache_hits": 155,
+          "nontrivial_shatters": 30,
+          "min_shatter_depth": 6,
+          "min_shatter_ratio": 0.25,
+          "avg_first_shatter_ratio": 0.3
+        },
+        "cs_cutaware": {
+          "status": "UNSAT",
+          "decisions": 131,
+          "conflicts": 64,
+          "ms": 21.44,
+          "cache_hits": 64,
+          "nontrivial_shatters": 92,
+          "min_shatter_depth": 4,
+          "min_shatter_ratio": 0.1667,
+          "avg_first_shatter_ratio": 0.1667
+        }
+      },
+      {
+        "name": "Tseitin-Prism V=16 SAT",
+        "n": 24,
+        "m": 64,
+        "expected": "SAT",
+        "d_struct": 4,
+        "d_struct_ratio": 0.1667,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 9,
+          "conflicts": 0,
+          "ms": 0.13
+        },
+        "nosplit_vsids": {
+          "status": "SAT",
+          "decisions": 9,
+          "conflicts": 0,
+          "ms": 0.81
+        },
+        "cs_vsids": {
+          "status": "SAT",
+          "decisions": 9,
+          "conflicts": 0,
+          "ms": 1.04,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "SAT",
+          "decisions": 13,
+          "conflicts": 2,
+          "ms": 3.39,
+          "cache_hits": 0,
+          "nontrivial_shatters": 4,
+          "min_shatter_depth": 4,
+          "min_shatter_ratio": 0.1667,
+          "avg_first_shatter_ratio": 0.1667
+        }
+      },
+      {
+        "name": "Tseitin-Prism V=24 UNSAT",
+        "n": 36,
+        "m": 96,
+        "expected": "UNSAT",
+        "d_struct": 4,
+        "d_struct_ratio": 0.1111,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 12215,
+          "conflicts": 8154,
+          "ms": 2216.41
+        },
+        "nosplit_vsids": {
+          "status": "UNSAT",
+          "decisions": 8761,
+          "conflicts": 8762,
+          "ms": 789.86
+        },
+        "cs_vsids": {
+          "status": "UNSAT",
+          "decisions": 1773,
+          "conflicts": 144,
+          "ms": 457.69,
+          "cache_hits": 1618,
+          "nontrivial_shatters": 42,
+          "min_shatter_depth": 10,
+          "min_shatter_ratio": 0.2778,
+          "avg_first_shatter_ratio": 0.3148
+        },
+        "cs_cutaware": {
+          "status": "UNSAT",
+          "decisions": 215,
+          "conflicts": 128,
+          "ms": 49.62,
+          "cache_hits": 64,
+          "nontrivial_shatters": 92,
+          "min_shatter_depth": 4,
+          "min_shatter_ratio": 0.1111,
+          "avg_first_shatter_ratio": 0.1111
+        }
+      },
+      {
+        "name": "Tseitin-Prism V=32 UNSAT",
+        "n": 48,
+        "m": 128,
+        "expected": "UNSAT",
+        "d_struct": 4,
+        "d_struct_ratio": 0.0833,
+        "cdcl": {
+          "status": "TIMEOUT",
+          "decisions": 10777,
+          "conflicts": 7168,
+          "ms": 1846.7
+        },
+        "nosplit_vsids": {
+          "status": "TIMEOUT",
+          "decisions": 15616,
+          "conflicts": 15608,
+          "ms": 1511.71
+        },
+        "cs_vsids": {
+          "status": "TIMEOUT",
+          "decisions": 4096,
+          "conflicts": 148,
+          "ms": 1509.16,
+          "cache_hits": 3930,
+          "nontrivial_shatters": 18,
+          "min_shatter_depth": 15,
+          "min_shatter_ratio": 0.3125,
+          "avg_first_shatter_ratio": 0.3241
+        },
+        "cs_cutaware": {
+          "status": "UNSAT",
+          "decisions": 323,
+          "conflicts": 128,
+          "ms": 79.13,
+          "cache_hits": 198,
+          "nontrivial_shatters": 250,
+          "min_shatter_depth": 4,
+          "min_shatter_ratio": 0.0833,
+          "avg_first_shatter_ratio": 0.0833
+        }
+      },
+      {
+        "name": "Tseitin-Prism V=32 SAT",
+        "n": 48,
+        "m": 128,
+        "expected": "SAT",
+        "d_struct": 4,
+        "d_struct_ratio": 0.0833,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 17,
+          "conflicts": 0,
+          "ms": 0.26
+        },
+        "nosplit_vsids": {
+          "status": "SAT",
+          "decisions": 17,
+          "conflicts": 0,
+          "ms": 2.9
+        },
+        "cs_vsids": {
+          "status": "SAT",
+          "decisions": 17,
+          "conflicts": 0,
+          "ms": 3.72,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "SAT",
+          "decisions": 33,
+          "conflicts": 10,
+          "ms": 12.04,
+          "cache_hits": 2,
+          "nontrivial_shatters": 14,
+          "min_shatter_depth": 4,
+          "min_shatter_ratio": 0.0833,
+          "avg_first_shatter_ratio": 0.0833
+        }
+      },
+      {
+        "name": "2D-Grid 4x4 UNSAT",
+        "n": 16,
+        "m": 36,
+        "expected": "UNSAT",
+        "d_struct": 2,
+        "d_struct_ratio": 0.125,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 5,
+          "conflicts": 6,
+          "ms": 0.19
+        },
+        "nosplit_vsids": {
+          "status": "UNSAT",
+          "decisions": 7,
+          "conflicts": 8,
+          "ms": 0.58
+        },
+        "cs_vsids": {
+          "status": "UNSAT",
+          "decisions": 7,
+          "conflicts": 8,
+          "ms": 1.57,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "UNSAT",
+          "decisions": 9,
+          "conflicts": 8,
+          "ms": 1.38,
+          "cache_hits": 0,
+          "nontrivial_shatters": 4,
+          "min_shatter_depth": 2,
+          "min_shatter_ratio": 0.125,
+          "avg_first_shatter_ratio": 0.125
+        }
+      },
+      {
+        "name": "2D-Grid 4x4 SAT",
+        "n": 16,
+        "m": 36,
+        "expected": "SAT",
+        "d_struct": 2,
+        "d_struct_ratio": 0.125,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 3,
+          "conflicts": 0,
+          "ms": 0.08
+        },
+        "nosplit_vsids": {
+          "status": "SAT",
+          "decisions": 3,
+          "conflicts": 0,
+          "ms": 0.22
+        },
+        "cs_vsids": {
+          "status": "SAT",
+          "decisions": 3,
+          "conflicts": 0,
+          "ms": 0.27,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "SAT",
+          "decisions": 4,
+          "conflicts": 0,
+          "ms": 0.7,
+          "cache_hits": 0,
+          "nontrivial_shatters": 1,
+          "min_shatter_depth": 2,
+          "min_shatter_ratio": 0.125,
+          "avg_first_shatter_ratio": 0.125
+        }
+      },
+      {
+        "name": "2D-Grid 4x6 UNSAT",
+        "n": 27,
+        "m": 64,
+        "expected": "UNSAT",
+        "d_struct": 3,
+        "d_struct_ratio": 0.1111,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 41,
+          "conflicts": 41,
+          "ms": 1.48
+        },
+        "nosplit_vsids": {
+          "status": "UNSAT",
+          "decisions": 63,
+          "conflicts": 64,
+          "ms": 6.03
+        },
+        "cs_vsids": {
+          "status": "UNSAT",
+          "decisions": 53,
+          "conflicts": 44,
+          "ms": 7.47,
+          "cache_hits": 10,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "UNSAT",
+          "decisions": 39,
+          "conflicts": 32,
+          "ms": 9.99,
+          "cache_hits": 0,
+          "nontrivial_shatters": 8,
+          "min_shatter_depth": 3,
+          "min_shatter_ratio": 0.1111,
+          "avg_first_shatter_ratio": 0.1111
+        }
+      },
+      {
+        "name": "2D-Grid 5x6 UNSAT",
+        "n": 35,
+        "m": 84,
+        "expected": "UNSAT",
+        "d_struct": 3,
+        "d_struct_ratio": 0.0857,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 79,
+          "conflicts": 69,
+          "ms": 2.51
+        },
+        "nosplit_vsids": {
+          "status": "UNSAT",
+          "decisions": 261,
+          "conflicts": 262,
+          "ms": 26.24
+        },
+        "cs_vsids": {
+          "status": "UNSAT",
+          "decisions": 162,
+          "conflicts": 76,
+          "ms": 30.89,
+          "cache_hits": 86,
+          "nontrivial_shatters": 2,
+          "min_shatter_depth": 7,
+          "min_shatter_ratio": 0.2,
+          "avg_first_shatter_ratio": 0.2
+        },
+        "cs_cutaware": {
+          "status": "UNSAT",
+          "decisions": 63,
+          "conflicts": 40,
+          "ms": 19.09,
+          "cache_hits": 16,
+          "nontrivial_shatters": 24,
+          "min_shatter_depth": 3,
+          "min_shatter_ratio": 0.0857,
+          "avg_first_shatter_ratio": 0.0857
+        }
+      },
+      {
+        "name": "2D-Grid 5x6 SAT",
+        "n": 35,
+        "m": 84,
+        "expected": "SAT",
+        "d_struct": 3,
+        "d_struct_ratio": 0.0857,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 8,
+          "conflicts": 0,
+          "ms": 0.16
+        },
+        "nosplit_vsids": {
+          "status": "SAT",
+          "decisions": 8,
+          "conflicts": 0,
+          "ms": 1.06
+        },
+        "cs_vsids": {
+          "status": "SAT",
+          "decisions": 8,
+          "conflicts": 0,
+          "ms": 1.32,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "SAT",
+          "decisions": 14,
+          "conflicts": 6,
+          "ms": 5.41,
+          "cache_hits": 0,
+          "nontrivial_shatters": 4,
+          "min_shatter_depth": 3,
+          "min_shatter_ratio": 0.0857,
+          "avg_first_shatter_ratio": 0.0857
+        }
+      },
+      {
+        "name": "Multiplier 4x4 SAT(143)",
+        "n": 38,
+        "m": 162,
+        "expected": "SAT",
+        "d_struct": 8,
+        "d_struct_ratio": 0.2105,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 14,
+          "conflicts": 7,
+          "ms": 0.49
+        },
+        "nosplit_vsids": {
+          "status": "SAT",
+          "decisions": 21,
+          "conflicts": 18,
+          "ms": 7.46
+        },
+        "cs_vsids": {
+          "status": "SAT",
+          "decisions": 21,
+          "conflicts": 20,
+          "ms": 9.79,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "SAT",
+          "decisions": 3,
+          "conflicts": 0,
+          "ms": 5.63,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        }
+      },
+      {
+        "name": "Multiplier 4x4 UNSAT(223)",
+        "n": 38,
+        "m": 162,
+        "expected": "UNSAT",
+        "d_struct": 8,
+        "d_struct_ratio": 0.2105,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 14,
+          "conflicts": 9,
+          "ms": 0.43
+        },
+        "nosplit_vsids": {
+          "status": "UNSAT",
+          "decisions": 22,
+          "conflicts": 23,
+          "ms": 7.99
+        },
+        "cs_vsids": {
+          "status": "UNSAT",
+          "decisions": 22,
+          "conflicts": 23,
+          "ms": 10.49,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "UNSAT",
+          "decisions": 4,
+          "conflicts": 5,
+          "ms": 7.25,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        }
+      },
+      {
+        "name": "Multiplier 5x5 SAT(899)",
+        "n": 63,
+        "m": 286,
+        "expected": "SAT",
+        "d_struct": 8,
+        "d_struct_ratio": 0.127,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 21,
+          "conflicts": 1,
+          "ms": 0.51
+        },
+        "nosplit_vsids": {
+          "status": "SAT",
+          "decisions": 13,
+          "conflicts": 3,
+          "ms": 5.97
+        },
+        "cs_vsids": {
+          "status": "SAT",
+          "decisions": 13,
+          "conflicts": 3,
+          "ms": 7.63,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "SAT",
+          "decisions": 4,
+          "conflicts": 0,
+          "ms": 15.86,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        }
+      },
+      {
+        "name": "Multiplier 5x5 UNSAT(953)",
+        "n": 63,
+        "m": 286,
+        "expected": "UNSAT",
+        "d_struct": 8,
+        "d_struct_ratio": 0.127,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 35,
+          "conflicts": 24,
+          "ms": 1.84
+        },
+        "nosplit_vsids": {
+          "status": "UNSAT",
+          "decisions": 53,
+          "conflicts": 54,
+          "ms": 30.95
+        },
+        "cs_vsids": {
+          "status": "UNSAT",
+          "decisions": 47,
+          "conflicts": 48,
+          "ms": 36.94,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "UNSAT",
+          "decisions": 15,
+          "conflicts": 16,
+          "ms": 43.5,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        }
+      },
+      {
+        "name": "Mini-SPN 8b 2R",
+        "n": 40,
+        "m": 176,
+        "expected": "SAT",
+        "d_struct": 9,
+        "d_struct_ratio": 0.225,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 26,
+          "conflicts": 21,
+          "ms": 1.43
+        },
+        "nosplit_vsids": {
+          "status": "SAT",
+          "decisions": 42,
+          "conflicts": 37,
+          "ms": 15.19
+        },
+        "cs_vsids": {
+          "status": "SAT",
+          "decisions": 40,
+          "conflicts": 35,
+          "ms": 17.92,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "SAT",
+          "decisions": 95,
+          "conflicts": 91,
+          "ms": 147.99,
+          "cache_hits": 0,
+          "nontrivial_shatters": 1,
+          "min_shatter_depth": 9,
+          "min_shatter_ratio": 0.225,
+          "avg_first_shatter_ratio": 0.225
+        }
+      },
+      {
+        "name": "Mini-SPN 8b 3R",
+        "n": 56,
+        "m": 264,
+        "expected": "SAT",
+        "d_struct": 12,
+        "d_struct_ratio": 0.2143,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 84,
+          "conflicts": 76,
+          "ms": 7.68
+        },
+        "nosplit_vsids": {
+          "status": "SAT",
+          "decisions": 88,
+          "conflicts": 82,
+          "ms": 51.62
+        },
+        "cs_vsids": {
+          "status": "SAT",
+          "decisions": 118,
+          "conflicts": 113,
+          "ms": 86.38,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "SAT",
+          "decisions": 288,
+          "conflicts": 284,
+          "ms": 552.21,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        }
+      },
+      {
+        "name": "Diamond(16) UNSAT",
+        "n": 16,
+        "m": 64,
+        "expected": "UNSAT",
+        "d_struct": null,
+        "d_struct_ratio": null,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 11,
+          "conflicts": 9,
+          "ms": 0.33
+        },
+        "nosplit_vsids": {
+          "status": "UNSAT",
+          "decisions": 12,
+          "conflicts": 13,
+          "ms": 1.61
+        },
+        "cs_vsids": {
+          "status": "UNSAT",
+          "decisions": 12,
+          "conflicts": 13,
+          "ms": 2.02,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "UNSAT",
+          "decisions": 15,
+          "conflicts": 16,
+          "ms": 6.57,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        }
+      },
+      {
+        "name": "Diamond(24) UNSAT",
+        "n": 24,
+        "m": 96,
+        "expected": "UNSAT",
+        "d_struct": null,
+        "d_struct_ratio": null,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 25,
+          "conflicts": 24,
+          "ms": 0.8
+        },
+        "nosplit_vsids": {
+          "status": "UNSAT",
+          "decisions": 30,
+          "conflicts": 31,
+          "ms": 5.89
+        },
+        "cs_vsids": {
+          "status": "UNSAT",
+          "decisions": 30,
+          "conflicts": 31,
+          "ms": 7.3,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "UNSAT",
+          "decisions": 47,
+          "conflicts": 48,
+          "ms": 42.49,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        }
+      },
+      {
+        "name": "Diamond(32) UNSAT",
+        "n": 32,
+        "m": 128,
+        "expected": "UNSAT",
+        "d_struct": null,
+        "d_struct_ratio": null,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 50,
+          "conflicts": 44,
+          "ms": 1.87
+        },
+        "nosplit_vsids": {
+          "status": "UNSAT",
+          "decisions": 37,
+          "conflicts": 38,
+          "ms": 10.78
+        },
+        "cs_vsids": {
+          "status": "UNSAT",
+          "decisions": 63,
+          "conflicts": 64,
+          "ms": 21.27,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "UNSAT",
+          "decisions": 123,
+          "conflicts": 124,
+          "ms": 185.95,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        }
+      },
+      {
+        "name": "Diamond(32) SAT",
+        "n": 32,
+        "m": 128,
+        "expected": "SAT",
+        "d_struct": null,
+        "d_struct_ratio": null,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 19,
+          "conflicts": 14,
+          "ms": 0.72
+        },
+        "nosplit_vsids": {
+          "status": "SAT",
+          "decisions": 9,
+          "conflicts": 2,
+          "ms": 1.88
+        },
+        "cs_vsids": {
+          "status": "SAT",
+          "decisions": 9,
+          "conflicts": 2,
+          "ms": 2.46,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "SAT",
+          "decisions": 20,
+          "conflicts": 17,
+          "ms": 33.36,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        }
+      },
+      {
+        "name": "Diamond(40) UNSAT",
+        "n": 40,
+        "m": 160,
+        "expected": "UNSAT",
+        "d_struct": 26,
+        "d_struct_ratio": 0.65,
+        "cdcl": {
+          "status": "UNSAT",
+          "decisions": 66,
+          "conflicts": 62,
+          "ms": 2.84
+        },
+        "nosplit_vsids": {
+          "status": "UNSAT",
+          "decisions": 111,
+          "conflicts": 112,
+          "ms": 42.39
+        },
+        "cs_vsids": {
+          "status": "UNSAT",
+          "decisions": 128,
+          "conflicts": 129,
+          "ms": 60.75,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "UNSAT",
+          "decisions": 245,
+          "conflicts": 246,
+          "ms": 561.16,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        }
+      },
+      {
+        "name": "Diamond(40) SAT",
+        "n": 40,
+        "m": 160,
+        "expected": "SAT",
+        "d_struct": 29,
+        "d_struct_ratio": 0.725,
+        "cdcl": {
+          "status": "SAT",
+          "decisions": 71,
+          "conflicts": 57,
+          "ms": 2.75
+        },
+        "nosplit_vsids": {
+          "status": "SAT",
+          "decisions": 78,
+          "conflicts": 72,
+          "ms": 26.6
+        },
+        "cs_vsids": {
+          "status": "SAT",
+          "decisions": 81,
+          "conflicts": 71,
+          "ms": 34.5,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        },
+        "cs_cutaware": {
+          "status": "SAT",
+          "decisions": 213,
+          "conflicts": 208,
+          "ms": 475.18,
+          "cache_hits": 0,
+          "nontrivial_shatters": 0,
+          "min_shatter_depth": null,
+          "min_shatter_ratio": null,
+          "avg_first_shatter_ratio": null
+        }
+      }
+    ],
+    "prism_sharpsat_scaling": [
+      {
+        "V": 12,
+        "n": 18,
+        "exact_log2_count": 7,
+        "cutaware": {
+          "status": "SAT",
+          "decisions": 87,
+          "cache_hits": 0,
+          "min_shatter_depth": 4,
+          "ms": 12.43
+        },
+        "vsids": {
+          "status": "SAT",
+          "decisions": 95,
+          "cache_hits": 32,
+          "min_shatter_depth": null,
+          "ms": 7.37
+        }
+      },
+      {
+        "V": 16,
+        "n": 24,
+        "exact_log2_count": 9,
+        "cutaware": {
+          "status": "SAT",
+          "decisions": 143,
+          "cache_hits": 88,
+          "min_shatter_depth": 4,
+          "ms": 21.55
+        },
+        "vsids": {
+          "status": "SAT",
+          "decisions": 383,
+          "cache_hits": 128,
+          "min_shatter_depth": null,
+          "ms": 35.65
+        }
+      },
+      {
+        "V": 20,
+        "n": 30,
+        "exact_log2_count": 11,
+        "cutaware": {
+          "status": "SAT",
+          "decisions": 191,
+          "cache_hits": 88,
+          "min_shatter_depth": 4,
+          "ms": 35.84
+        },
+        "vsids": {
+          "status": "SAT",
+          "decisions": 1535,
+          "cache_hits": 512,
+          "min_shatter_depth": null,
+          "ms": 169.44
+        }
+      },
+      {
+        "V": 24,
+        "n": 36,
+        "exact_log2_count": 13,
+        "cutaware": {
+          "status": "SAT",
+          "decisions": 255,
+          "cache_hits": 88,
+          "min_shatter_depth": 4,
+          "ms": 53.25
+        },
+        "vsids": {
+          "status": "SAT",
+          "decisions": 6143,
+          "cache_hits": 2048,
+          "min_shatter_depth": null,
+          "ms": 807.48
+        }
+      },
+      {
+        "V": 32,
+        "n": 48,
+        "exact_log2_count": 17,
+        "cutaware": {
+          "status": "SAT",
+          "decisions": 375,
+          "cache_hits": 304,
+          "min_shatter_depth": 4,
+          "ms": 86.95
+        },
+        "vsids": {
+          "status": "TIMEOUT",
+          "decisions": 16640,
+          "cache_hits": 0,
+          "min_shatter_depth": null,
+          "ms": 2539.08
+        }
+      }
+    ]
+  }
+}

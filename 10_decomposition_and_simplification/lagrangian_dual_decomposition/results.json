@@ -1,0 +1,4126 @@
+{
+  "part1": {
+    "1A_tree_dd": [
+      {
+        "name": "Submod-2SAT(n=12,UNSAT)",
+        "n": 12,
+        "m": 21,
+        "exp": "UNSAT",
+        "E_star": 1,
+        "polyak": {
+          "status": "UNSAT",
+          "L_float": 0.996142,
+          "L_exact": 0.9961416666666667,
+          "L_frac": "119537/120000",
+          "K": 3,
+          "iters": 89,
+          "ms": 11.22
+        },
+        "mplp": {
+          "status": "UNSAT",
+          "L_float": 41781441855488.0,
+          "L_exact": 0.3333333333333333,
+          "L_frac": "1/3",
+          "K": 3,
+          "iters": 160,
+          "ms": 27.57
+        }
+      },
+      {
+        "name": "Submod-2SAT(n=12,SAT)",
+        "n": 12,
+        "m": 25,
+        "exp": "SAT",
+        "E_star": 0,
+        "polyak": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 3,
+          "iters": 12,
+          "ms": 1.75
+        },
+        "mplp": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 3,
+          "iters": 3,
+          "ms": 0.69
+        }
+      },
+      {
+        "name": "Submod-2SAT(n=20,UNSAT)",
+        "n": 20,
+        "m": 37,
+        "exp": "UNSAT",
+        "E_star": 1,
+        "polyak": {
+          "status": "UNSAT",
+          "L_float": 0.996965,
+          "L_exact": 0.9969653333333334,
+          "L_frac": "186931/187500",
+          "K": 3,
+          "iters": 102,
+          "ms": 22.06
+        },
+        "mplp": {
+          "status": "UNSAT",
+          "L_float": 139460613.106051,
+          "L_exact": 0.3333333333333333,
+          "L_frac": "1/3",
+          "K": 3,
+          "iters": 160,
+          "ms": 49.52
+        }
+      },
+      {
+        "name": "Submod-2SAT(n=20,SAT)",
+        "n": 20,
+        "m": 53,
+        "exp": "SAT",
+        "E_star": 0,
+        "polyak": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 3,
+          "iters": 13,
+          "ms": 3.62
+        },
+        "mplp": {
+          "status": "INCONCLUSIVE",
+          "L_float": 137438953472.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 3,
+          "iters": 160,
+          "ms": 120.39
+        }
+      },
+      {
+        "name": "Submod-2SAT(n=30,UNSAT)",
+        "n": 30,
+        "m": 58,
+        "exp": "UNSAT",
+        "E_star": 1,
+        "polyak": {
+          "status": "UNSAT",
+          "L_float": 0.996659,
+          "L_exact": 0.996659,
+          "L_frac": "996659/1000000",
+          "K": 3,
+          "iters": 103,
+          "ms": 35.5
+        },
+        "mplp": {
+          "status": "UNSAT",
+          "L_float": 21440476741632.0,
+          "L_exact": 0.3333333333333333,
+          "L_frac": "1/3",
+          "K": 3,
+          "iters": 160,
+          "ms": 77.67
+        }
+      },
+      {
+        "name": "Submod-2SAT(n=30,SAT)",
+        "n": 30,
+        "m": 81,
+        "exp": "SAT",
+        "E_star": 0,
+        "polyak": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 4,
+          "iters": 23,
+          "ms": 11.11
+        },
+        "mplp": {
+          "status": "INCONCLUSIVE",
+          "L_float": 41696025110824.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 4,
+          "iters": 160,
+          "ms": 201.43
+        }
+      }
+    ],
+    "1B_mechanics": {
+      "php4_cold": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 9,
+        "iters": 8,
+        "ms": 56.06
+      },
+      "php4_warm": {
+        "status": "UNSAT",
+        "L_float": 0.523993,
+        "L_exact": 0.5239925,
+        "L_frac": "209597/400000",
+        "K": 9,
+        "iters": 57,
+        "ms": 49.02
+      },
+      "pc3_node": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 8,
+        "iters": 68,
+        "ms": 40.42
+      },
+      "pc3_pair": {
+        "status": "UNSAT",
+        "L_float": 0.207416,
+        "L_exact": 0.207416,
+        "L_frac": "25927/125000",
+        "K": 8,
+        "iters": 40,
+        "ms": 32.67
+      }
+    },
+    "1C_mixed_hybrids": [
+      {
+        "name": "Tseitin(Prism,SAT)+3SAT[UNSAT]",
+        "n": 9,
+        "m": 37,
+        "exp": "UNSAT",
+        "tree_dd": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 12,
+          "iters": 8,
+          "ms": 5.09
+        },
+        "block_dd_w5": {
+          "status": "UNSAT",
+          "L_float": 0.432521,
+          "L_exact": 0.4325213333333333,
+          "L_frac": "324391/750000",
+          "K": 8,
+          "iters": 35,
+          "ms": 32.58
+        },
+        "mixed_xor_dd": {
+          "status": "UNSAT",
+          "L_float": 0.952777,
+          "L_exact": 0.9527770833333333,
+          "L_frac": "457333/480000",
+          "K": 11,
+          "xor_eqs": 6,
+          "nullity": 4,
+          "M_cert": 999938964843750069058341219566,
+          "iters": 14,
+          "ms": 18.87
+        }
+      },
+      {
+        "name": "Tseitin(Prism,SAT)+3SAT[SAT]",
+        "n": 9,
+        "m": 30,
+        "exp": "SAT",
+        "tree_dd": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 9,
+          "iters": 8,
+          "ms": 4.02
+        },
+        "block_dd_w5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 7,
+          "iters": 55,
+          "ms": 44.3
+        },
+        "mixed_xor_dd": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 7,
+          "xor_eqs": 6,
+          "nullity": 4,
+          "M_cert": 0,
+          "iters": 21,
+          "ms": 16.09
+        }
+      },
+      {
+        "name": "Tseitin(Petersen,SAT)+3SAT[UNSAT]",
+        "n": 15,
+        "m": 60,
+        "exp": "UNSAT",
+        "tree_dd": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 11,
+          "iters": 8,
+          "ms": 8.22
+        },
+        "block_dd_w5": {
+          "status": "UNSAT",
+          "L_float": 0.026115,
+          "L_exact": 0.026115,
+          "L_frac": "5223/200000",
+          "K": 15,
+          "iters": 55,
+          "ms": 111.44
+        },
+        "mixed_xor_dd": {
+          "status": "UNSAT",
+          "L_float": 0.950092,
+          "L_exact": 0.9500915,
+          "L_frac": "1900183/2000000",
+          "K": 15,
+          "xor_eqs": 10,
+          "nullity": 6,
+          "M_cert": 7,
+          "iters": 45,
+          "ms": 105.44
+        }
+      },
+      {
+        "name": "Tseitin(Petersen,SAT)+3SAT[SAT]",
+        "n": 15,
+        "m": 49,
+        "exp": "SAT",
+        "tree_dd": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 8,
+          "iters": 8,
+          "ms": 6.3
+        },
+        "block_dd_w5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 13,
+          "iters": 55,
+          "ms": 96.51
+        },
+        "mixed_xor_dd": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 11,
+          "xor_eqs": 10,
+          "nullity": 6,
+          "M_cert": 0,
+          "iters": 26,
+          "ms": 40.91
+        }
+      }
+    ]
+  },
+  "part2": [
+    {
+      "family": "2-SAT",
+      "name": "Submod-2SAT-20-U",
+      "n": 20,
+      "m": 37,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "UNSAT",
+        "L_float": 139460613.106051,
+        "L_exact": 0.3333333333333333,
+        "L_frac": "1/3",
+        "K": 3,
+        "iters": 100,
+        "ms": 30.7
+      },
+      "block_dd": {
+        "3": {
+          "status": "UNSAT",
+          "L_float": 0.888164,
+          "L_exact": 0.8881635444444445,
+          "L_frac": "79934719/90000000",
+          "K": 25,
+          "iters": 32,
+          "ms": 27.14
+        },
+        "4": {
+          "status": "UNSAT",
+          "L_float": 0.997215,
+          "L_exact": 0.9972152161616161,
+          "L_frac": "123405383/123750000",
+          "K": 22,
+          "iters": 32,
+          "ms": 45.24
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 1.0,
+          "L_exact": 0.9999999948412699,
+          "L_frac": "2519999987/2520000000",
+          "K": 21,
+          "iters": 32,
+          "ms": 76.25
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 1.0,
+          "L_exact": 0.9999999845238096,
+          "L_frac": "839999987/840000000",
+          "K": 17,
+          "iters": 32,
+          "ms": 116.5
+        }
+      }
+    },
+    {
+      "family": "2-SAT",
+      "name": "Submod-2SAT-20-S",
+      "n": 20,
+      "m": 53,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 137438953472.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 3,
+        "iters": 100,
+        "ms": 98.0
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 27,
+          "iters": 65,
+          "ms": 50.56
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 23,
+          "iters": 65,
+          "ms": 91.19
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 17,
+          "iters": 65,
+          "ms": 137.34
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 16,
+          "iters": 65,
+          "ms": 261.51
+        }
+      }
+    },
+    {
+      "family": "2-SAT",
+      "name": "FrustCycle-2SAT-C5",
+      "n": 5,
+      "m": 10,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 2,
+        "iters": 10,
+        "ms": 8.55
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 4,
+          "iters": 29,
+          "ms": 7.67
+        },
+        "4": {
+          "status": "UNSAT",
+          "L_float": 0.999996,
+          "L_exact": 0.9999961666666667,
+          "L_frac": "5999977/6000000",
+          "K": 3,
+          "iters": 32,
+          "ms": 3.73
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 1.0,
+          "L_exact": 1.0,
+          "L_frac": "1/1",
+          "K": 1,
+          "iters": 8,
+          "ms": 0.48
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 1.0,
+          "L_exact": 1.0,
+          "L_frac": "1/1",
+          "K": 1,
+          "iters": 8,
+          "ms": 0.45
+        }
+      }
+    },
+    {
+      "family": "2-SAT",
+      "name": "RandCrit-2SAT-U(s2)",
+      "n": 14,
+      "m": 22,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "UNSAT",
+        "L_float": 1.0,
+        "L_exact": 0.998912,
+        "L_frac": "15608/15625",
+        "K": 2,
+        "iters": 100,
+        "ms": 14.75
+      },
+      "block_dd": {
+        "3": {
+          "status": "UNSAT",
+          "L_float": 0.914207,
+          "L_exact": 0.91420725,
+          "L_frac": "3656829/4000000",
+          "K": 12,
+          "iters": 32,
+          "ms": 9.49
+        },
+        "4": {
+          "status": "UNSAT",
+          "L_float": 0.964668,
+          "L_exact": 0.9646675,
+          "L_frac": "385867/400000",
+          "K": 8,
+          "iters": 32,
+          "ms": 13.58
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.993296,
+          "L_exact": 0.9932958333333334,
+          "L_frac": "238391/240000",
+          "K": 7,
+          "iters": 32,
+          "ms": 22.19
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.998721,
+          "L_exact": 0.9987214166666667,
+          "L_frac": "11984657/12000000",
+          "K": 7,
+          "iters": 32,
+          "ms": 41.7
+        }
+      }
+    },
+    {
+      "family": "2-SAT",
+      "name": "RandCrit-2SAT-S(s1)",
+      "n": 14,
+      "m": 22,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "SAT-AGREE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 3,
+        "iters": 10,
+        "ms": 2.24
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 12,
+          "iters": 65,
+          "ms": 14.68
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 11,
+          "iters": 65,
+          "ms": 31.87
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 9,
+          "iters": 65,
+          "ms": 57.78
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 8,
+          "iters": 65,
+          "ms": 113.08
+        }
+      }
+    },
+    {
+      "family": "3-COL",
+      "name": "2-COL-C5 (OddCycle)",
+      "n": 5,
+      "m": 5,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 2,
+        "iters": 10,
+        "ms": 8.49
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 5,
+          "iters": 6,
+          "ms": 5.63
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 5,
+          "iters": 6,
+          "ms": 5.57
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.999985,
+          "L_exact": 0.9999846666666666,
+          "L_frac": "1499977/1500000",
+          "K": 6,
+          "iters": 15,
+          "ms": 3.9
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.999985,
+          "L_exact": 0.9999846666666666,
+          "L_frac": "1499977/1500000",
+          "K": 6,
+          "iters": 15,
+          "ms": 3.16
+        }
+      }
+    },
+    {
+      "family": "3-COL",
+      "name": "3-COL-C5 (OddCycle)",
+      "n": 5,
+      "m": 5,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "SAT-AGREE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 2,
+        "iters": 10,
+        "ms": 1.09
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 5,
+          "iters": 6,
+          "ms": 1.52
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 5,
+          "iters": 6,
+          "ms": 1.52
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 6,
+          "ms": 4.53
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 6,
+          "ms": 4.52
+        }
+      }
+    },
+    {
+      "family": "3-COL",
+      "name": "3-COL-C7 (OddCycle)",
+      "n": 7,
+      "m": 7,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "SAT-AGREE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 2,
+        "iters": 10,
+        "ms": 1.02
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 7,
+          "iters": 6,
+          "ms": 2.1
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 7,
+          "iters": 6,
+          "ms": 2.09
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 7,
+          "iters": 6,
+          "ms": 2.08
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 7,
+          "iters": 6,
+          "ms": 2.08
+        }
+      }
+    },
+    {
+      "family": "3-COL",
+      "name": "3-COL-K4",
+      "n": 4,
+      "m": 6,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 3,
+        "iters": 10,
+        "ms": 14.1
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 4,
+          "iters": 6,
+          "ms": 7.58
+        },
+        "4": {
+          "status": "UNSAT",
+          "L_float": 1.0,
+          "L_exact": 1.0,
+          "L_frac": "1/1",
+          "K": 1,
+          "iters": 6,
+          "ms": 0.22
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 1.0,
+          "L_exact": 1.0,
+          "L_frac": "1/1",
+          "K": 1,
+          "iters": 6,
+          "ms": 0.22
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 1.0,
+          "L_exact": 1.0,
+          "L_frac": "1/1",
+          "K": 1,
+          "iters": 6,
+          "ms": 0.2
+        }
+      }
+    },
+    {
+      "family": "3-COL",
+      "name": "3-COL-Grotzsch-M4",
+      "n": 11,
+      "m": 20,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 3,
+        "iters": 10,
+        "ms": 39.42
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 14,
+          "iters": 6,
+          "ms": 28.03
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 9,
+          "iters": 6,
+          "ms": 48.73
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 35,
+          "iters": 6,
+          "ms": 1285.47
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.661755,
+          "L_exact": 0.6617548219169719,
+          "L_frac": "10839543983/16380000000",
+          "K": 35,
+          "iters": 15,
+          "ms": 1293.4
+        }
+      }
+    },
+    {
+      "family": "3-COL",
+      "name": "3-COL-Grotzsch-e",
+      "n": 11,
+      "m": 19,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "SAT-AGREE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 3,
+        "iters": 10,
+        "ms": 24.1
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 17,
+          "iters": 6,
+          "ms": 5.83
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 9,
+          "iters": 6,
+          "ms": 7.42
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 34,
+          "iters": 6,
+          "ms": 196.53
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 34,
+          "iters": 30,
+          "ms": 2149.46
+        }
+      }
+    },
+    {
+      "family": "3-COL",
+      "name": "3-COL-Mycielski-M5",
+      "n": 23,
+      "m": 71,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 5,
+        "iters": 10,
+        "ms": 127.2
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 53,
+          "iters": 6,
+          "ms": 103.26
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 36,
+          "iters": 6,
+          "ms": 197.91
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 35,
+          "iters": 11,
+          "ms": 1124.38
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 1.087567,
+          "L_exact": 1.0875666976190477,
+          "L_frac": "456778013/420000000",
+          "K": 35,
+          "iters": 15,
+          "ms": 1283.86
+        }
+      }
+    },
+    {
+      "family": "PHP",
+      "name": "PHP_3-SAT (3p,3h)",
+      "n": 9,
+      "m": 12,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 2,
+        "iters": 8,
+        "ms": 1.33
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 56,
+          "ms": 4.81
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 67,
+          "ms": 9.51
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 5,
+          "iters": 59,
+          "ms": 14.76
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 5,
+          "iters": 65,
+          "ms": 28.21
+        }
+      }
+    },
+    {
+      "family": "PHP",
+      "name": "PHP_3 (4p,3h)",
+      "n": 12,
+      "m": 22,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 3,
+        "iters": 8,
+        "ms": 2.22
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 13,
+          "iters": 102,
+          "ms": 26.65
+        },
+        "4": {
+          "status": "UNSAT",
+          "L_float": 0.543131,
+          "L_exact": 0.5431303333333334,
+          "L_frac": "1629391/3000000",
+          "K": 7,
+          "iters": 70,
+          "ms": 13.73
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.527973,
+          "L_exact": 0.52797295,
+          "L_frac": "10559459/20000000",
+          "K": 7,
+          "iters": 79,
+          "ms": 25.5
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.741126,
+          "L_exact": 0.7411255833333333,
+          "L_frac": "8893507/12000000",
+          "K": 6,
+          "iters": 60,
+          "ms": 34.87
+        }
+      }
+    },
+    {
+      "family": "PHP",
+      "name": "PHP_4 (5p,4h)",
+      "n": 20,
+      "m": 45,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 4,
+        "iters": 8,
+        "ms": 4.23
+      },
+      "block_dd": {
+        "3": {
+          "status": "WIDTH_TOO_SMALL",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 0,
+          "iters": 0,
+          "ms": 0.01
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 17,
+          "iters": 76,
+          "ms": 72.61
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.524602,
+          "L_exact": 0.5246018333333333,
+          "L_frac": "3147611/6000000",
+          "K": 9,
+          "iters": 80,
+          "ms": 56.68
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.445623,
+          "L_exact": 0.445623,
+          "L_frac": "445623/1000000",
+          "K": 9,
+          "iters": 78,
+          "ms": 88.19
+        }
+      }
+    },
+    {
+      "family": "PHP",
+      "name": "PHP_5 (6p,5h)",
+      "n": 30,
+      "m": 81,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 5,
+        "iters": 8,
+        "ms": 7.31
+      },
+      "block_dd": {
+        "3": {
+          "status": "WIDTH_TOO_SMALL",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 0,
+          "iters": 0,
+          "ms": 0.01
+        },
+        "4": {
+          "status": "WIDTH_TOO_SMALL",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 0,
+          "iters": 0,
+          "ms": 0.0
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 21,
+          "iters": 79,
+          "ms": 244.28
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.508412,
+          "L_exact": 0.5084111666666666,
+          "L_frac": "3050467/6000000",
+          "K": 11,
+          "iters": 78,
+          "ms": 207.0
+        }
+      }
+    },
+    {
+      "family": "PC3-MUS",
+      "name": "PC3-MUS (10v,19cl)",
+      "n": 10,
+      "m": 19,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 5,
+        "iters": 8,
+        "ms": 2.57
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 18,
+          "iters": 75,
+          "ms": 52.43
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 12,
+          "iters": 75,
+          "ms": 83.14
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.207416,
+          "L_exact": 0.207416,
+          "L_frac": "25927/125000",
+          "K": 8,
+          "iters": 40,
+          "ms": 32.49
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.303722,
+          "L_exact": 0.30372198333333333,
+          "L_frac": "18223319/60000000",
+          "K": 7,
+          "iters": 40,
+          "ms": 63.19
+        }
+      }
+    },
+    {
+      "family": "PC3-MUS",
+      "name": "PC3-MUS-1cl (SAT)",
+      "n": 10,
+      "m": 18,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 5,
+        "iters": 8,
+        "ms": 2.47
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 17,
+          "iters": 75,
+          "ms": 48.03
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 11,
+          "iters": 75,
+          "ms": 38.41
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 7,
+          "iters": 75,
+          "ms": 54.8
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 7,
+          "iters": 75,
+          "ms": 127.7
+        }
+      }
+    },
+    {
+      "family": "Tseitin",
+      "name": "Tseitin-K4-U",
+      "n": 6,
+      "m": 16,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 8,
+        "iters": 8,
+        "ms": 2.37
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 4,
+          "iters": 13,
+          "ms": 4.83
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 4,
+          "iters": 13,
+          "ms": 16.54
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 3,
+          "iters": 13,
+          "ms": 33.96
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 1.0,
+          "L_exact": 1.0,
+          "L_frac": "1/1",
+          "K": 1,
+          "iters": 8,
+          "ms": 1.1
+        }
+      },
+      "mixed_xor_dd": {
+        "status": "UNSAT",
+        "L_float": 1.0,
+        "L_exact": 1.0,
+        "L_frac": "1/1",
+        "K": 1,
+        "xor_eqs": 4,
+        "nullity": 0,
+        "witness_len": 4,
+        "iters": 0,
+        "ms": 0.05
+      }
+    },
+    {
+      "family": "Tseitin",
+      "name": "Tseitin-K4-S",
+      "n": 6,
+      "m": 16,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 8,
+        "iters": 8,
+        "ms": 2.26
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 4,
+          "iters": 13,
+          "ms": 1.13
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 4,
+          "iters": 13,
+          "ms": 2.88
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 3,
+          "iters": 13,
+          "ms": 5.05
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 1,
+          "iters": 8,
+          "ms": 0.99
+        }
+      },
+      "mixed_xor_dd": {
+        "status": "SAT-AGREE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 1,
+        "xor_eqs": 4,
+        "nullity": 3,
+        "iters": 0,
+        "ms": 0.05
+      }
+    },
+    {
+      "family": "Tseitin",
+      "name": "Tseitin-Prism-U",
+      "n": 9,
+      "m": 24,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 6,
+        "iters": 8,
+        "ms": 3.29
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 13,
+          "ms": 7.83
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 13,
+          "ms": 23.31
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 4,
+          "iters": 13,
+          "ms": 41.32
+        },
+        "6": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 2,
+          "iters": 13,
+          "ms": 18.08
+        }
+      },
+      "mixed_xor_dd": {
+        "status": "UNSAT",
+        "L_float": 1.0,
+        "L_exact": 1.0,
+        "L_frac": "1/1",
+        "K": 1,
+        "xor_eqs": 6,
+        "nullity": 0,
+        "witness_len": 6,
+        "iters": 0,
+        "ms": 0.08
+      }
+    },
+    {
+      "family": "Tseitin",
+      "name": "Tseitin-Prism-S",
+      "n": 9,
+      "m": 24,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 6,
+        "iters": 8,
+        "ms": 3.1
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 13,
+          "ms": 2.44
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 13,
+          "ms": 5.37
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 4,
+          "iters": 13,
+          "ms": 8.03
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 2,
+          "iters": 13,
+          "ms": 5.42
+        }
+      },
+      "mixed_xor_dd": {
+        "status": "SAT-AGREE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 1,
+        "xor_eqs": 6,
+        "nullity": 4,
+        "iters": 0,
+        "ms": 0.07
+      }
+    },
+    {
+      "family": "Tseitin",
+      "name": "Tseitin-K3,3-U",
+      "n": 9,
+      "m": 24,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 8,
+        "iters": 8,
+        "ms": 3.21
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 13,
+          "ms": 7.82
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 13,
+          "ms": 24.37
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 5,
+          "iters": 13,
+          "ms": 40.55
+        },
+        "6": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 5,
+          "iters": 13,
+          "ms": 120.77
+        }
+      },
+      "mixed_xor_dd": {
+        "status": "UNSAT",
+        "L_float": 1.0,
+        "L_exact": 1.0,
+        "L_frac": "1/1",
+        "K": 1,
+        "xor_eqs": 6,
+        "nullity": 0,
+        "witness_len": 6,
+        "iters": 0,
+        "ms": 0.07
+      }
+    },
+    {
+      "family": "Tseitin",
+      "name": "Tseitin-K3,3-S",
+      "n": 9,
+      "m": 24,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 8,
+        "iters": 8,
+        "ms": 3.24
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 13,
+          "ms": 2.48
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 13,
+          "ms": 6.55
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 5,
+          "iters": 13,
+          "ms": 8.16
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 5,
+          "iters": 13,
+          "ms": 19.47
+        }
+      },
+      "mixed_xor_dd": {
+        "status": "SAT-AGREE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 1,
+        "xor_eqs": 6,
+        "nullity": 4,
+        "iters": 0,
+        "ms": 0.07
+      }
+    },
+    {
+      "family": "Tseitin",
+      "name": "Tseitin-Petersen-U",
+      "n": 15,
+      "m": 40,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 6,
+        "iters": 8,
+        "ms": 5.06
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 10,
+          "iters": 13,
+          "ms": 16.73
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 10,
+          "iters": 13,
+          "ms": 40.68
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 9,
+          "iters": 13,
+          "ms": 75.55
+        },
+        "6": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 9,
+          "iters": 13,
+          "ms": 196.6
+        }
+      },
+      "mixed_xor_dd": {
+        "status": "UNSAT",
+        "L_float": 1.0,
+        "L_exact": 1.0,
+        "L_frac": "1/1",
+        "K": 1,
+        "xor_eqs": 10,
+        "nullity": 0,
+        "witness_len": 10,
+        "iters": 0,
+        "ms": 0.12
+      }
+    },
+    {
+      "family": "Tseitin",
+      "name": "Tseitin-Petersen-S",
+      "n": 15,
+      "m": 40,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 6,
+        "iters": 8,
+        "ms": 5.19
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 10,
+          "iters": 13,
+          "ms": 8.15
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 10,
+          "iters": 13,
+          "ms": 16.75
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 9,
+          "iters": 13,
+          "ms": 24.09
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 9,
+          "iters": 13,
+          "ms": 44.77
+        }
+      },
+      "mixed_xor_dd": {
+        "status": "SAT-AGREE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 1,
+        "xor_eqs": 10,
+        "nullity": 6,
+        "iters": 0,
+        "ms": 0.13
+      }
+    },
+    {
+      "family": "Hybrid",
+      "name": "Hybrid-Prism-U",
+      "n": 9,
+      "m": 37,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 12,
+        "iters": 8,
+        "ms": 5.04
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 18,
+          "iters": 40,
+          "ms": 44.88
+        },
+        "4": {
+          "status": "UNSAT",
+          "L_float": 0.083757,
+          "L_exact": 0.08375716666666666,
+          "L_frac": "502543/6000000",
+          "K": 11,
+          "iters": 30,
+          "ms": 20.11
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.411172,
+          "L_exact": 0.4111715833333333,
+          "L_frac": "4934059/12000000",
+          "K": 8,
+          "iters": 30,
+          "ms": 31.82
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.740516,
+          "L_exact": 0.740516,
+          "L_frac": "185129/250000",
+          "K": 4,
+          "iters": 17,
+          "ms": 20.47
+        }
+      },
+      "mixed_xor_dd": {
+        "status": "UNSAT",
+        "L_float": 0.952777,
+        "L_exact": 0.9527770833333333,
+        "L_frac": "457333/480000",
+        "K": 11,
+        "xor_eqs": 6,
+        "nullity": 4,
+        "M_cert": 999938964843750069058341219566,
+        "iters": 14,
+        "ms": 18.89
+      }
+    },
+    {
+      "family": "Hybrid",
+      "name": "Hybrid-Prism-S",
+      "n": 9,
+      "m": 30,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 9,
+        "iters": 8,
+        "ms": 4.04
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 12,
+          "iters": 40,
+          "ms": 11.51
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 8,
+          "iters": 40,
+          "ms": 17.78
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 7,
+          "iters": 40,
+          "ms": 34.84
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 5,
+          "iters": 35,
+          "ms": 50.04
+        }
+      },
+      "mixed_xor_dd": {
+        "status": "SAT-AGREE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 7,
+        "xor_eqs": 6,
+        "nullity": 4,
+        "M_cert": 0,
+        "iters": 21,
+        "ms": 15.3
+      }
+    },
+    {
+      "family": "Hybrid",
+      "name": "Hybrid-Petersen-U",
+      "n": 15,
+      "m": 60,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 7.85
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 29,
+          "iters": 40,
+          "ms": 67.7
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 19,
+          "iters": 40,
+          "ms": 116.59
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 15,
+          "iters": 40,
+          "ms": 219.53
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.165298,
+          "L_exact": 0.16529841666666667,
+          "L_frac": "1983581/12000000",
+          "K": 14,
+          "iters": 30,
+          "ms": 139.17
+        }
+      },
+      "mixed_xor_dd": {
+        "status": "UNSAT",
+        "L_float": 0.950092,
+        "L_exact": 0.9500915,
+        "L_frac": "1900183/2000000",
+        "K": 15,
+        "xor_eqs": 10,
+        "nullity": 6,
+        "M_cert": 7,
+        "iters": 45,
+        "ms": 106.46
+      }
+    },
+    {
+      "family": "Hybrid",
+      "name": "Hybrid-Petersen-S",
+      "n": 15,
+      "m": 49,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 8,
+        "iters": 8,
+        "ms": 6.31
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 19,
+          "iters": 40,
+          "ms": 24.33
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 14,
+          "iters": 40,
+          "ms": 42.53
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 13,
+          "iters": 40,
+          "ms": 79.73
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 10,
+          "iters": 40,
+          "ms": 121.09
+        }
+      },
+      "mixed_xor_dd": {
+        "status": "SAT-AGREE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "xor_eqs": 10,
+        "nullity": 6,
+        "M_cert": 0,
+        "iters": 26,
+        "ms": 41.06
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(8,s=1)",
+      "n": 8,
+      "m": 32,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 12,
+        "iters": 8,
+        "ms": 4.45
+      },
+      "block_dd": {
+        "3": {
+          "status": "UNSAT",
+          "L_float": 0.308464,
+          "L_exact": 0.308465,
+          "L_frac": "61693/200000",
+          "K": 23,
+          "iters": 30,
+          "ms": 18.64
+        },
+        "4": {
+          "status": "UNSAT",
+          "L_float": 0.499883,
+          "L_exact": 0.499882,
+          "L_frac": "249941/500000",
+          "K": 10,
+          "iters": 30,
+          "ms": 19.34
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.93513,
+          "L_exact": 0.9351296666666666,
+          "L_frac": "2805389/3000000",
+          "K": 7,
+          "iters": 17,
+          "ms": 17.0
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.999998,
+          "L_exact": 0.9999983333333333,
+          "L_frac": "599999/600000",
+          "K": 5,
+          "iters": 17,
+          "ms": 26.04
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(8,s=2)",
+      "n": 8,
+      "m": 32,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 12,
+        "iters": 8,
+        "ms": 4.42
+      },
+      "block_dd": {
+        "3": {
+          "status": "UNSAT",
+          "L_float": 0.697915,
+          "L_exact": 0.697914,
+          "L_frac": "348957/500000",
+          "K": 26,
+          "iters": 17,
+          "ms": 11.52
+        },
+        "4": {
+          "status": "UNSAT",
+          "L_float": 0.935395,
+          "L_exact": 0.9353953333333334,
+          "L_frac": "1403093/1500000",
+          "K": 14,
+          "iters": 17,
+          "ms": 14.95
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.999599,
+          "L_exact": 0.9995986666666666,
+          "L_frac": "749699/750000",
+          "K": 6,
+          "iters": 17,
+          "ms": 14.36
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.999999,
+          "L_exact": 0.999998,
+          "L_frac": "499999/500000",
+          "K": 3,
+          "iters": 17,
+          "ms": 14.31
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(8,s=4)",
+      "n": 8,
+      "m": 32,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 12,
+        "iters": 8,
+        "ms": 4.33
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 29,
+          "iters": 50,
+          "ms": 37.92
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 14,
+          "iters": 50,
+          "ms": 41.45
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 8,
+          "iters": 50,
+          "ms": 53.23
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 6,
+          "iters": 50,
+          "ms": 89.56
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(10,s=3)",
+      "n": 10,
+      "m": 40,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 5.58
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 32,
+          "iters": 50,
+          "ms": 39.0
+        },
+        "4": {
+          "status": "UNSAT",
+          "L_float": 0.179588,
+          "L_exact": 0.1795885,
+          "L_frac": "359177/2000000",
+          "K": 19,
+          "iters": 30,
+          "ms": 36.38
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.583916,
+          "L_exact": 0.5839165,
+          "L_frac": "1167833/2000000",
+          "K": 13,
+          "iters": 17,
+          "ms": 32.94
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.782435,
+          "L_exact": 0.7824348333333333,
+          "L_frac": "4694609/6000000",
+          "K": 9,
+          "iters": 17,
+          "ms": 48.06
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(10,s=4)",
+      "n": 10,
+      "m": 40,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 5.34
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 36,
+          "iters": 50,
+          "ms": 43.71
+        },
+        "4": {
+          "status": "UNSAT",
+          "L_float": 0.226184,
+          "L_exact": 0.226184,
+          "L_frac": "28273/125000",
+          "K": 21,
+          "iters": 30,
+          "ms": 39.17
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.564798,
+          "L_exact": 0.5647973333333334,
+          "L_frac": "211799/375000",
+          "K": 13,
+          "iters": 17,
+          "ms": 32.1
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.787771,
+          "L_exact": 0.7877707166666666,
+          "L_frac": "47266243/60000000",
+          "K": 11,
+          "iters": 17,
+          "ms": 56.01
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(10,s=1)",
+      "n": 10,
+      "m": 40,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 5.4
+      },
+      "block_dd": {
+        "3": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 35,
+          "iters": 50,
+          "ms": 85.51
+        },
+        "4": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 19,
+          "iters": 50,
+          "ms": 64.51
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 15,
+          "iters": 50,
+          "ms": 95.98
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 11,
+          "iters": 50,
+          "ms": 158.41
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(12,s=2)",
+      "n": 12,
+      "m": 48,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 6.33
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 44,
+          "iters": 50,
+          "ms": 47.77
+        },
+        "4": {
+          "status": "UNSAT",
+          "L_float": 0.215353,
+          "L_exact": 0.215353,
+          "L_frac": "215353/1000000",
+          "K": 27,
+          "iters": 30,
+          "ms": 53.13
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.438423,
+          "L_exact": 0.4384226666666667,
+          "L_frac": "328817/750000",
+          "K": 19,
+          "iters": 30,
+          "ms": 81.13
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.724775,
+          "L_exact": 0.7247745,
+          "L_frac": "1449549/2000000",
+          "K": 14,
+          "iters": 17,
+          "ms": 74.7
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(12,s=3)",
+      "n": 12,
+      "m": 48,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 10,
+        "iters": 8,
+        "ms": 6.32
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 45,
+          "iters": 50,
+          "ms": 48.5
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 30,
+          "iters": 50,
+          "ms": 86.2
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.205846,
+          "L_exact": 0.20584666666666668,
+          "L_frac": "30877/150000",
+          "K": 21,
+          "iters": 30,
+          "ms": 89.11
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.492295,
+          "L_exact": 0.492295,
+          "L_frac": "98459/200000",
+          "K": 16,
+          "iters": 30,
+          "ms": 145.53
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(12,s=1)",
+      "n": 12,
+      "m": 48,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 6.39
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 42,
+          "iters": 50,
+          "ms": 122.67
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 25,
+          "iters": 50,
+          "ms": 176.04
+        },
+        "5": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 19,
+          "iters": 50,
+          "ms": 183.05
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 14,
+          "iters": 50,
+          "ms": 204.45
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(14,s=1)",
+      "n": 14,
+      "m": 56,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 10,
+        "iters": 8,
+        "ms": 7.41
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 53,
+          "iters": 50,
+          "ms": 57.11
+        },
+        "4": {
+          "status": "UNSAT",
+          "L_float": 0.085397,
+          "L_exact": 0.08539685,
+          "L_frac": "1707937/20000000",
+          "K": 35,
+          "iters": 30,
+          "ms": 73.17
+        },
+        "5": {
+          "status": "UNSAT",
+          "L_float": 0.254228,
+          "L_exact": 0.25422761666666666,
+          "L_frac": "15253657/60000000",
+          "K": 20,
+          "iters": 30,
+          "ms": 90.14
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.342113,
+          "L_exact": 0.3421133928571429,
+          "L_frac": "383167/1120000",
+          "K": 17,
+          "iters": 30,
+          "ms": 162.63
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(14,s=2)",
+      "n": 14,
+      "m": 56,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 7.39
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 51,
+          "iters": 50,
+          "ms": 53.27
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 35,
+          "iters": 50,
+          "ms": 106.63
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 26,
+          "iters": 50,
+          "ms": 176.8
+        },
+        "6": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 19,
+          "iters": 50,
+          "ms": 281.9
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(14,s=3)",
+      "n": 14,
+      "m": 56,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 7.26
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 53,
+          "iters": 50,
+          "ms": 146.11
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 35,
+          "iters": 50,
+          "ms": 249.1
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 25,
+          "iters": 50,
+          "ms": 409.89
+        },
+        "6": {
+          "status": "SAT-AGREE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 20,
+          "iters": 50,
+          "ms": 584.51
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(16,s=1)",
+      "n": 16,
+      "m": 64,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 10,
+        "iters": 8,
+        "ms": 8.15
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 62,
+          "iters": 50,
+          "ms": 61.71
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 44,
+          "iters": 50,
+          "ms": 130.75
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 29,
+          "iters": 50,
+          "ms": 204.77
+        },
+        "6": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 22,
+          "iters": 50,
+          "ms": 336.34
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(16,s=2)",
+      "n": 16,
+      "m": 64,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 8.55
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 59,
+          "iters": 50,
+          "ms": 62.77
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 40,
+          "iters": 50,
+          "ms": 129.95
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 32,
+          "iters": 50,
+          "ms": 226.22
+        },
+        "6": {
+          "status": "UNSAT",
+          "L_float": 0.029751,
+          "L_exact": 0.02975139166666667,
+          "L_frac": "3570167/120000000",
+          "K": 27,
+          "iters": 50,
+          "ms": 417.4
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(16,s=4)",
+      "n": 16,
+      "m": 64,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 8.95
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 63,
+          "iters": 50,
+          "ms": 66.15
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 39,
+          "iters": 50,
+          "ms": 120.15
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 29,
+          "iters": 50,
+          "ms": 199.04
+        },
+        "6": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 23,
+          "iters": 50,
+          "ms": 343.49
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(20,s=2)",
+      "n": 20,
+      "m": 80,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 10.18
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 76,
+          "iters": 50,
+          "ms": 73.57
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 52,
+          "iters": 50,
+          "ms": 148.07
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 44,
+          "iters": 50,
+          "ms": 314.88
+        },
+        "6": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 36,
+          "iters": 50,
+          "ms": 563.72
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(20,s=3)",
+      "n": 20,
+      "m": 80,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 10.19
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 77,
+          "iters": 50,
+          "ms": 74.1
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 49,
+          "iters": 50,
+          "ms": 138.63
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 43,
+          "iters": 50,
+          "ms": 318.77
+        },
+        "6": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 36,
+          "iters": 50,
+          "ms": 568.63
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(20,s=1)",
+      "n": 20,
+      "m": 80,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 10,
+        "iters": 8,
+        "ms": 10.14
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 78,
+          "iters": 50,
+          "ms": 78.0
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 51,
+          "iters": 50,
+          "ms": 144.32
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 39,
+          "iters": 50,
+          "ms": 290.14
+        },
+        "6": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 29,
+          "iters": 50,
+          "ms": 462.85
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(24,s=1)",
+      "n": 24,
+      "m": 96,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 10,
+        "iters": 8,
+        "ms": 12.01
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 95,
+          "iters": 50,
+          "ms": 93.0
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 64,
+          "iters": 50,
+          "ms": 201.72
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 53,
+          "iters": 50,
+          "ms": 374.68
+        },
+        "6": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 45,
+          "iters": 50,
+          "ms": 675.75
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(24,s=2)",
+      "n": 24,
+      "m": 96,
+      "exp": "UNSAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 9,
+        "iters": 8,
+        "ms": 11.78
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 94,
+          "iters": 50,
+          "ms": 89.26
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 65,
+          "iters": 50,
+          "ms": 198.64
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 50,
+          "iters": 50,
+          "ms": 344.49
+        },
+        "6": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 44,
+          "iters": 50,
+          "ms": 682.37
+        }
+      }
+    },
+    {
+      "family": "Diamond",
+      "name": "Diamond(24,s=4)",
+      "n": 24,
+      "m": 96,
+      "exp": "SAT",
+      "tree_dd": {
+        "status": "INCONCLUSIVE",
+        "L_float": 0.0,
+        "L_exact": 0.0,
+        "L_frac": "0",
+        "K": 11,
+        "iters": 8,
+        "ms": 12.19
+      },
+      "block_dd": {
+        "3": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 94,
+          "iters": 50,
+          "ms": 86.17
+        },
+        "4": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 65,
+          "iters": 50,
+          "ms": 196.89
+        },
+        "5": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 50,
+          "iters": 50,
+          "ms": 345.76
+        },
+        "6": {
+          "status": "INCONCLUSIVE",
+          "L_float": 0.0,
+          "L_exact": 0.0,
+          "L_frac": "0",
+          "K": 44,
+          "iters": 50,
+          "ms": 671.7
+        }
+      }
+    }
+  ],
+  "part3": {
+    "3A_wjw_nullification": [
+      {
+        "name": "PC3-MUS (10v,19cl)",
+        "n": 10,
+        "m": 19,
+        "K_trees": 5,
+        "min_clause_len": 3,
+        "clauses_checked": 19,
+        "zero_energy_center_exists": true,
+        "max_marginal_err": "0",
+        "tree_polyak_L": 0.0,
+        "tree_mplp_L": 0.0,
+        "node_w3_L": 0.0
+      },
+      {
+        "name": "Tseitin-K4 (6v,16cl)",
+        "n": 6,
+        "m": 16,
+        "K_trees": 8,
+        "min_clause_len": 3,
+        "clauses_checked": 16,
+        "zero_energy_center_exists": true,
+        "max_marginal_err": "0",
+        "tree_polyak_L": 0.0,
+        "tree_mplp_L": 0.0,
+        "node_w3_L": 0.0
+      },
+      {
+        "name": "Tseitin-Prism (9v,24cl)",
+        "n": 9,
+        "m": 24,
+        "K_trees": 6,
+        "min_clause_len": 3,
+        "clauses_checked": 24,
+        "zero_energy_center_exists": true,
+        "max_marginal_err": "0",
+        "tree_polyak_L": 0.0,
+        "tree_mplp_L": 0.0,
+        "node_w3_L": 0.0
+      },
+      {
+        "name": "Tseitin-Petersen (15v,40cl)",
+        "n": 15,
+        "m": 40,
+        "K_trees": 6,
+        "min_clause_len": 3,
+        "clauses_checked": 40,
+        "zero_energy_center_exists": true,
+        "max_marginal_err": "0",
+        "tree_polyak_L": 0.0,
+        "tree_mplp_L": 0.0,
+        "node_w3_L": 0.0
+      },
+      {
+        "name": "Diamond(8,s=1)",
+        "n": 8,
+        "m": 32,
+        "K_trees": 12,
+        "min_clause_len": 3,
+        "clauses_checked": 32,
+        "zero_energy_center_exists": true,
+        "max_marginal_err": "0",
+        "tree_polyak_L": 0.0,
+        "tree_mplp_L": 0.0,
+        "node_w3_L": 0.0
+      },
+      {
+        "name": "Diamond(12,s=2)",
+        "n": 12,
+        "m": 48,
+        "K_trees": 11,
+        "min_clause_len": 3,
+        "clauses_checked": 48,
+        "zero_energy_center_exists": true,
+        "max_marginal_err": "0",
+        "tree_polyak_L": 0.0,
+        "tree_mplp_L": 0.0,
+        "node_w3_L": 0.0
+      },
+      {
+        "name": "Diamond(16,s=1)",
+        "n": 16,
+        "m": 64,
+        "K_trees": 10,
+        "min_clause_len": 3,
+        "clauses_checked": 64,
+        "zero_energy_center_exists": true,
+        "max_marginal_err": "0",
+        "tree_polyak_L": 0.0,
+        "tree_mplp_L": 0.0,
+        "node_w3_L": 0.0
+      },
+      {
+        "name": "Diamond(24,s=1)",
+        "n": 24,
+        "m": 96,
+        "K_trees": 10,
+        "min_clause_len": 3,
+        "clauses_checked": 96,
+        "zero_energy_center_exists": true,
+        "max_marginal_err": "0",
+        "tree_polyak_L": 0.0,
+        "tree_mplp_L": 0.0,
+        "node_w3_L": 0.0
+      }
+    ],
+    "3B_width_sweep": [
+      {
+        "name": "PC3-MUS (10v)",
+        "n": 10,
+        "m": 19,
+        "w_star": 5,
+        "w_over_n": 0.5,
+        "by_w": {
+          "3": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 18,
+            "ms": 22.25,
+            "avg_cl_in_block": 1.06,
+            "density": 0.352
+          },
+          "4": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 12,
+            "ms": 36.7,
+            "avg_cl_in_block": 2.42,
+            "density": 0.604
+          },
+          "5": {
+            "L_exact": 0.240496,
+            "L_frac": "15031/62500",
+            "K": 8,
+            "ms": 31.05,
+            "avg_cl_in_block": 3.88,
+            "density": 0.775
+          },
+          "6": {
+            "L_exact": 0.23863685,
+            "L_frac": "4772737/20000000",
+            "K": 7,
+            "ms": 58.97,
+            "avg_cl_in_block": 6.29,
+            "density": 1.048
+          },
+          "7": {
+            "L_exact": 0.39119045,
+            "L_frac": "7823809/20000000",
+            "K": 6,
+            "ms": 119.67,
+            "avg_cl_in_block": 8.83,
+            "density": 1.262
+          }
+        }
+      },
+      {
+        "name": "PHP_3 (12v)",
+        "n": 12,
+        "m": 22,
+        "w_star": 4,
+        "w_over_n": 0.333,
+        "by_w": {
+          "3": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 13,
+            "ms": 16.2,
+            "avg_cl_in_block": 2.38,
+            "density": 0.795
+          },
+          "4": {
+            "L_exact": 0.5431303333333334,
+            "L_frac": "1629391/3000000",
+            "K": 7,
+            "ms": 13.84,
+            "avg_cl_in_block": 3.71,
+            "density": 0.929
+          },
+          "5": {
+            "L_exact": 0.52797295,
+            "L_frac": "10559459/20000000",
+            "K": 7,
+            "ms": 25.53,
+            "avg_cl_in_block": 4.86,
+            "density": 0.971
+          },
+          "6": {
+            "L_exact": 0.7411255833333333,
+            "L_frac": "8893507/12000000",
+            "K": 6,
+            "ms": 34.03,
+            "avg_cl_in_block": 7.0,
+            "density": 1.167
+          }
+        }
+      },
+      {
+        "name": "PHP_4 (20v)",
+        "n": 20,
+        "m": 45,
+        "w_star": 5,
+        "w_over_n": 0.25,
+        "by_w": {
+          "4": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 17,
+            "ms": 50.38,
+            "avg_cl_in_block": 4.53,
+            "density": 1.132
+          },
+          "5": {
+            "L_exact": 0.5246018333333333,
+            "L_frac": "3147611/6000000",
+            "K": 9,
+            "ms": 56.01,
+            "avg_cl_in_block": 5.56,
+            "density": 1.111
+          },
+          "6": {
+            "L_exact": 0.445623,
+            "L_frac": "445623/1000000",
+            "K": 9,
+            "ms": 88.48,
+            "avg_cl_in_block": 6.67,
+            "density": 1.111
+          }
+        }
+      },
+      {
+        "name": "PHP_5 (30v)",
+        "n": 30,
+        "m": 81,
+        "w_star": 6,
+        "w_over_n": 0.2,
+        "by_w": {
+          "5": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 21,
+            "ms": 193.63,
+            "avg_cl_in_block": 7.43,
+            "density": 1.486
+          },
+          "6": {
+            "L_exact": 0.5084111666666666,
+            "L_frac": "3050467/6000000",
+            "K": 11,
+            "ms": 206.82,
+            "avg_cl_in_block": 7.91,
+            "density": 1.318
+          }
+        }
+      },
+      {
+        "name": "Diamond(8,s=1)",
+        "n": 8,
+        "m": 32,
+        "w_star": 3,
+        "w_over_n": 0.375,
+        "by_w": {
+          "3": {
+            "L_exact": 0.313797,
+            "L_frac": "313797/1000000",
+            "K": 23,
+            "ms": 18.88,
+            "avg_cl_in_block": 1.39,
+            "density": 0.464
+          },
+          "4": {
+            "L_exact": 0.499843,
+            "L_frac": "499843/1000000",
+            "K": 10,
+            "ms": 20.04,
+            "avg_cl_in_block": 4.5,
+            "density": 1.125
+          },
+          "5": {
+            "L_exact": 0.921129,
+            "L_frac": "921129/1000000",
+            "K": 7,
+            "ms": 17.81,
+            "avg_cl_in_block": 8.29,
+            "density": 1.657
+          },
+          "6": {
+            "L_exact": 0.9955301666666667,
+            "L_frac": "5973181/6000000",
+            "K": 5,
+            "ms": 26.86,
+            "avg_cl_in_block": 13.2,
+            "density": 2.2
+          },
+          "7": {
+            "L_exact": 0.9999975,
+            "L_frac": "399999/400000",
+            "K": 3,
+            "ms": 34.7,
+            "avg_cl_in_block": 20.0,
+            "density": 2.857
+          }
+        }
+      },
+      {
+        "name": "Diamond(8,s=2)",
+        "n": 8,
+        "m": 32,
+        "w_star": 3,
+        "w_over_n": 0.375,
+        "by_w": {
+          "3": {
+            "L_exact": 0.688752,
+            "L_frac": "43047/62500",
+            "K": 26,
+            "ms": 12.19,
+            "avg_cl_in_block": 1.23,
+            "density": 0.41
+          },
+          "4": {
+            "L_exact": 0.9712740833333333,
+            "L_frac": "11655289/12000000",
+            "K": 14,
+            "ms": 15.67,
+            "avg_cl_in_block": 3.93,
+            "density": 0.982
+          },
+          "5": {
+            "L_exact": 0.999787,
+            "L_frac": "999787/1000000",
+            "K": 6,
+            "ms": 15.07,
+            "avg_cl_in_block": 8.5,
+            "density": 1.7
+          },
+          "6": {
+            "L_exact": 0.9999985,
+            "L_frac": "1999997/2000000",
+            "K": 3,
+            "ms": 15.88,
+            "avg_cl_in_block": 14.0,
+            "density": 2.333
+          },
+          "7": {
+            "L_exact": 1.0,
+            "L_frac": "1/1",
+            "K": 3,
+            "ms": 34.24,
+            "avg_cl_in_block": 20.0,
+            "density": 2.857
+          }
+        }
+      },
+      {
+        "name": "Diamond(10,s=3)",
+        "n": 10,
+        "m": 40,
+        "w_star": 4,
+        "w_over_n": 0.4,
+        "by_w": {
+          "3": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 32,
+            "ms": 47.29,
+            "avg_cl_in_block": 1.25,
+            "density": 0.417
+          },
+          "4": {
+            "L_exact": 0.13537566666666667,
+            "L_frac": "406127/3000000",
+            "K": 19,
+            "ms": 38.12,
+            "avg_cl_in_block": 3.26,
+            "density": 0.816
+          },
+          "5": {
+            "L_exact": 0.53928475,
+            "L_frac": "2157139/4000000",
+            "K": 13,
+            "ms": 33.62,
+            "avg_cl_in_block": 6.54,
+            "density": 1.308
+          },
+          "6": {
+            "L_exact": 0.7417071666666667,
+            "L_frac": "4450243/6000000",
+            "K": 9,
+            "ms": 49.57,
+            "avg_cl_in_block": 10.44,
+            "density": 1.741
+          },
+          "7": {
+            "L_exact": 0.8322173333333334,
+            "L_frac": "624163/750000",
+            "K": 6,
+            "ms": 71.32,
+            "avg_cl_in_block": 14.83,
+            "density": 2.119
+          }
+        }
+      },
+      {
+        "name": "Diamond(10,s=4)",
+        "n": 10,
+        "m": 40,
+        "w_star": 4,
+        "w_over_n": 0.4,
+        "by_w": {
+          "3": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 36,
+            "ms": 52.28,
+            "avg_cl_in_block": 1.11,
+            "density": 0.37
+          },
+          "4": {
+            "L_exact": 0.33967725,
+            "L_frac": "1358709/4000000",
+            "K": 21,
+            "ms": 40.3,
+            "avg_cl_in_block": 3.0,
+            "density": 0.75
+          },
+          "5": {
+            "L_exact": 0.5102614166666667,
+            "L_frac": "6123137/12000000",
+            "K": 13,
+            "ms": 46.13,
+            "avg_cl_in_block": 6.08,
+            "density": 1.215
+          },
+          "6": {
+            "L_exact": 0.7700208166666667,
+            "L_frac": "46201249/60000000",
+            "K": 11,
+            "ms": 58.54,
+            "avg_cl_in_block": 10.0,
+            "density": 1.667
+          },
+          "7": {
+            "L_exact": 0.9999991666666667,
+            "L_frac": "1199999/1200000",
+            "K": 7,
+            "ms": 81.8,
+            "avg_cl_in_block": 15.0,
+            "density": 2.143
+          }
+        }
+      },
+      {
+        "name": "Diamond(12,s=2)",
+        "n": 12,
+        "m": 48,
+        "w_star": 4,
+        "w_over_n": 0.333,
+        "by_w": {
+          "3": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 44,
+            "ms": 58.11,
+            "avg_cl_in_block": 1.09,
+            "density": 0.364
+          },
+          "4": {
+            "L_exact": 0.2089785,
+            "L_frac": "417957/2000000",
+            "K": 27,
+            "ms": 53.79,
+            "avg_cl_in_block": 2.85,
+            "density": 0.713
+          },
+          "5": {
+            "L_exact": 0.3332313333333333,
+            "L_frac": "499847/1500000",
+            "K": 19,
+            "ms": 82.28,
+            "avg_cl_in_block": 5.42,
+            "density": 1.084
+          },
+          "6": {
+            "L_exact": 0.63273575,
+            "L_frac": "2530943/4000000",
+            "K": 14,
+            "ms": 77.8,
+            "avg_cl_in_block": 8.36,
+            "density": 1.393
+          },
+          "7": {
+            "L_exact": 0.7900837166666667,
+            "L_frac": "47405023/60000000",
+            "K": 9,
+            "ms": 106.54,
+            "avg_cl_in_block": 12.22,
+            "density": 1.746
+          }
+        }
+      },
+      {
+        "name": "Diamond(12,s=3)",
+        "n": 12,
+        "m": 48,
+        "w_star": 5,
+        "w_over_n": 0.417,
+        "by_w": {
+          "3": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 45,
+            "ms": 60.75,
+            "avg_cl_in_block": 1.07,
+            "density": 0.356
+          },
+          "4": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 30,
+            "ms": 104.32,
+            "avg_cl_in_block": 2.43,
+            "density": 0.608
+          },
+          "5": {
+            "L_exact": 0.13786166666666666,
+            "L_frac": "82717/600000",
+            "K": 21,
+            "ms": 92.63,
+            "avg_cl_in_block": 4.62,
+            "density": 0.924
+          },
+          "6": {
+            "L_exact": 0.5004296666666667,
+            "L_frac": "1501289/3000000",
+            "K": 16,
+            "ms": 135.12,
+            "avg_cl_in_block": 7.44,
+            "density": 1.24
+          },
+          "7": {
+            "L_exact": 0.5452664666666667,
+            "L_frac": "8178997/15000000",
+            "K": 12,
+            "ms": 140.82,
+            "avg_cl_in_block": 11.17,
+            "density": 1.595
+          }
+        }
+      },
+      {
+        "name": "Diamond(14,s=1)",
+        "n": 14,
+        "m": 56,
+        "w_star": 4,
+        "w_over_n": 0.286,
+        "by_w": {
+          "3": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 53,
+            "ms": 70.85,
+            "avg_cl_in_block": 1.06,
+            "density": 0.352
+          },
+          "4": {
+            "L_exact": 0.09203306666666666,
+            "L_frac": "86281/937500",
+            "K": 35,
+            "ms": 130.67,
+            "avg_cl_in_block": 2.34,
+            "density": 0.586
+          },
+          "5": {
+            "L_exact": 0.20677043333333334,
+            "L_frac": "6203113/30000000",
+            "K": 20,
+            "ms": 92.48,
+            "avg_cl_in_block": 4.75,
+            "density": 0.95
+          },
+          "6": {
+            "L_exact": 0.32412035714285714,
+            "L_frac": "907537/2800000",
+            "K": 17,
+            "ms": 165.66,
+            "avg_cl_in_block": 7.24,
+            "density": 1.206
+          },
+          "7": {
+            "L_exact": 0.5312742,
+            "L_frac": "2656371/5000000",
+            "K": 11,
+            "ms": 136.95,
+            "avg_cl_in_block": 10.55,
+            "density": 1.506
+          }
+        }
+      },
+      {
+        "name": "Diamond(14,s=2)",
+        "n": 14,
+        "m": 56,
+        "w_star": 6,
+        "w_over_n": 0.429,
+        "by_w": {
+          "3": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 51,
+            "ms": 64.75,
+            "avg_cl_in_block": 1.1,
+            "density": 0.366
+          },
+          "4": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 35,
+            "ms": 127.9,
+            "avg_cl_in_block": 2.4,
+            "density": 0.6
+          },
+          "5": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 26,
+            "ms": 210.62,
+            "avg_cl_in_block": 4.38,
+            "density": 0.877
+          },
+          "6": {
+            "L_exact": 0.13164125,
+            "L_frac": "105313/800000",
+            "K": 19,
+            "ms": 185.17,
+            "avg_cl_in_block": 6.84,
+            "density": 1.14
+          },
+          "7": {
+            "L_exact": 0.34831615,
+            "L_frac": "6966323/20000000",
+            "K": 15,
+            "ms": 319.85,
+            "avg_cl_in_block": 10.0,
+            "density": 1.429
+          }
+        }
+      },
+      {
+        "name": "Diamond(16,s=1)",
+        "n": 16,
+        "m": 64,
+        "w_star": 8,
+        "w_over_n": 0.5,
+        "by_w": {
+          "3": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 62,
+            "ms": 75.97,
+            "avg_cl_in_block": 1.03,
+            "density": 0.344
+          },
+          "4": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 42,
+            "ms": 146.22,
+            "avg_cl_in_block": 2.27,
+            "density": 0.568
+          },
+          "5": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 29,
+            "ms": 240.41,
+            "avg_cl_in_block": 4.0,
+            "density": 0.8
+          },
+          "6": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 22,
+            "ms": 405.3,
+            "avg_cl_in_block": 6.14,
+            "density": 1.023
+          },
+          "7": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 19,
+            "ms": 784.98,
+            "avg_cl_in_block": 8.58,
+            "density": 1.226
+          },
+          "8": {
+            "L_exact": 0.07225658333333333,
+            "L_frac": "867079/12000000",
+            "K": 17,
+            "ms": 1662.12,
+            "avg_cl_in_block": 11.88,
+            "density": 1.485
+          }
+        }
+      },
+      {
+        "name": "Diamond(16,s=2)",
+        "n": 16,
+        "m": 64,
+        "w_star": 7,
+        "w_over_n": 0.438,
+        "by_w": {
+          "3": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 59,
+            "ms": 78.25,
+            "avg_cl_in_block": 1.08,
+            "density": 0.362
+          },
+          "4": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 40,
+            "ms": 151.22,
+            "avg_cl_in_block": 2.5,
+            "density": 0.625
+          },
+          "5": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 32,
+            "ms": 267.64,
+            "avg_cl_in_block": 4.28,
+            "density": 0.856
+          },
+          "6": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 27,
+            "ms": 493.35,
+            "avg_cl_in_block": 6.41,
+            "density": 1.068
+          },
+          "7": {
+            "L_exact": 0.12103167976190476,
+            "L_frac": "101666611/840000000",
+            "K": 21,
+            "ms": 482.0,
+            "avg_cl_in_block": 9.24,
+            "density": 1.32
+          },
+          "8": {
+            "L_exact": 0.1572278380952381,
+            "L_frac": "16508923/105000000",
+            "K": 17,
+            "ms": 829.17,
+            "avg_cl_in_block": 12.76,
+            "density": 1.596
+          }
+        }
+      },
+      {
+        "name": "Diamond(20,s=2)",
+        "n": 20,
+        "m": 80,
+        "w_star": null,
+        "w_over_n": null,
+        "by_w": {
+          "3": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 76,
+            "ms": 89.09,
+            "avg_cl_in_block": 1.05,
+            "density": 0.351
+          },
+          "4": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 52,
+            "ms": 178.7,
+            "avg_cl_in_block": 2.27,
+            "density": 0.567
+          },
+          "5": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 42,
+            "ms": 339.04,
+            "avg_cl_in_block": 3.98,
+            "density": 0.795
+          },
+          "6": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 36,
+            "ms": 677.9,
+            "avg_cl_in_block": 6.0,
+            "density": 1.0
+          },
+          "7": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 31,
+            "ms": 1314.72,
+            "avg_cl_in_block": 8.32,
+            "density": 1.189
+          }
+        }
+      },
+      {
+        "name": "Diamond(24,s=1)",
+        "n": 24,
+        "m": 96,
+        "w_star": null,
+        "w_over_n": null,
+        "by_w": {
+          "3": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 95,
+            "ms": 114.16,
+            "avg_cl_in_block": 1.01,
+            "density": 0.337
+          },
+          "4": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 64,
+            "ms": 237.82,
+            "avg_cl_in_block": 2.02,
+            "density": 0.504
+          },
+          "5": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 53,
+            "ms": 443.47,
+            "avg_cl_in_block": 3.32,
+            "density": 0.664
+          },
+          "6": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 45,
+            "ms": 812.83,
+            "avg_cl_in_block": 4.9,
+            "density": 0.816
+          },
+          "7": {
+            "L_exact": 0.0,
+            "L_frac": "0",
+            "K": 39,
+            "ms": 1674.82,
+            "avg_cl_in_block": 6.85,
+            "density": 0.978
+          }
+        }
+      }
+    ],
+    "3B_3col_w_star": [
+      {
+        "name": "3-COL K_4 (4v)",
+        "n": 4,
+        "w_star": 4,
+        "note": "w=3: 0.000 -> w=4: 1.000"
+      },
+      {
+        "name": "3-COL Grotzsch M_4 (11v)",
+        "n": 11,
+        "w_star": 6,
+        "note": "w=3..5: 0.000 -> w=6: >0 (C5+apex)"
+      },
+      {
+        "name": "3-COL Mycielski M_5 (23v)",
+        "n": 23,
+        "w_star": 6,
+        "note": "w=3..5: 0.000 -> w=6: >1.0 (embedded M_4)"
+      }
+    ]
+  },
+  "audit": {
+    "exact_unsat_certs_verified": 117,
+    "sat_control_runs_audited": 116,
+    "false_positives": 0,
+    "fp_rate_pct": 0.0,
+    "zero_branch_sat_agreements": 80,
+    "total_runtime_sec": 46.68
+  }
+}

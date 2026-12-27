@@ -3,9 +3,9 @@
 p-eq-np — Interactive Experiment Runner (Pure Python 3, zero external dependencies).
 
 Usage:
-  python3 run_lab.py --list                List all 7 chapters and 54 experiments
+  python3 run_lab.py --list                List all 10 chapters and 64 experiments
   python3 run_lab.py --chapter 01          List experiments in a specific chapter
-  python3 run_lab.py --showcase            Run 5 fast signature experiments (~25s total)
+  python3 run_lab.py --showcase            Run 8 fast signature experiments (~55s total)
   python3 run_lab.py <id_or_slug>          Run any single experiment (e.g., 31, 52, valiant)
 """
 
@@ -27,6 +27,7 @@ CHAPTERS = [
     ("07_next_horizon", "07. The Next Horizon: Babai GI, Tropical P != NP, TDA & Dimension Reduction"),
     ("08_subexponential_and_new_frontiers", "08. Subexponential #3-SAT, Unified Gauss-CSP & Determinant-PCP"),
     ("09_cross_track_hybrids", "09. Surgical Cross-Track Cocktails (Superadditive Synergies & Traps)"),
+    ("10_decomposition_and_simplification", "10. Decomposition & Simplification (Backdoors, Lagrangian Dual & Kernelization)"),
 ]
 
 # (id, chapter, slug, script_relpath, title, is_showcase)
@@ -109,11 +110,16 @@ EXPERIMENTS = [
     (59, "09_cross_track_hybrids", "fl2-gd-m08",   "09_cross_track_hybrids/fl2_gauss_martensite_cdcl/experiment.py", "Cocktail 2: FL2* <-> Gauss-Deletion x M08 Martensite (-63% CDCL & D48 0d!)", False),
     (60, "09_cross_track_hybrids", "zx-sdd-swap",  "09_cross_track_hybrids/swap_sdd_magic_zh/experiment.py", "Cocktail 3: ZX-Peel + SDD/SWAP-Cut (12-21x beats all 3 parents on mixed Clifford+Magic)", True),
     (61, "09_cross_track_hybrids", "pca-m04-quat", "09_cross_track_hybrids/signed_pca_m04_quat/experiment.py", "Cocktail 4: Signed-PCA -> M04 / 4D Quat-Div (3.17x steps on 4D & Warm-Start Trap)", False),
+
+    # Chapter 10
+    (62, "10_decomposition_and_simplification", "backdoors",   "10_decomposition_and_simplification/backdoors_and_shattering/experiment.py", "Backdoors & Component Shattering (CS-Cut Linear #SAT on Prism vs 0 Shatters on Diamond)", False),
+    (63, "10_decomposition_and_simplification", "lagrangian",  "10_decomposition_and_simplification/lagrangian_dual_decomposition/experiment.py", "Lagrangian Dual Decomposition (117/117 Exact 0d Certs: M4/M5/PHP5/Mixed XOR vs WJW Gap)", False),
+    (64, "10_decomposition_and_simplification", "kernel-zoo",  "10_decomposition_and_simplification/kernelization_simplification_zoo/experiment.py", "Kernelization & Industrial SAT Simplification Zoo (10.1x SPN, 100% Prism vs 0.00% Diamond)", True),
 ]
 
 
 def list_experiments(chapter_filter=None):
-    print("\n=== p-eq-np: 61 Experiments Organized into 9 Logical Chapters ===\n")
+    print("\n=== p-eq-np: 64 Experiments Organized into 10 Logical Chapters ===\n")
     for ch_dir, ch_title in CHAPTERS:
         if chapter_filter and not ch_dir.startswith(chapter_filter):
             continue
@@ -144,9 +150,9 @@ def run_single(exp):
 def main():
     parser = argparse.ArgumentParser(description="p-eq-np zero-dependency experiment runner")
     parser.add_argument("target", nargs="?", help="Experiment ID (e.g. 31) or slug (e.g. tropical)")
-    parser.add_argument("--list", action="store_true", help="List all 61 experiments by 9 logical chapters")
-    parser.add_argument("--chapter", help="Filter list by chapter prefix (e.g. 01, 06, 09)")
-    parser.add_argument("--showcase", action="store_true", help="Run 7 fast signature experiments (~45s total)")
+    parser.add_argument("--list", action="store_true", help="List all 64 experiments by 10 logical chapters")
+    parser.add_argument("--chapter", help="Filter list by chapter prefix (e.g. 01, 06, 10)")
+    parser.add_argument("--showcase", action="store_true", help="Run 8 fast signature experiments (~55s total)")
     args = parser.parse_args()
 
     if args.list or args.chapter or (not args.target and not args.showcase):

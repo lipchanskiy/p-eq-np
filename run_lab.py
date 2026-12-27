@@ -26,6 +26,7 @@ CHAPTERS = [
     ("06_unblocked_frontier", "06. Assaulting the ONLY Unblocked Corridor in Complexity Theory"),
     ("07_next_horizon", "07. The Next Horizon: Babai GI, Tropical P != NP, TDA & Dimension Reduction"),
     ("08_subexponential_and_new_frontiers", "08. Subexponential #3-SAT, Unified Gauss-CSP & Determinant-PCP"),
+    ("09_cross_track_hybrids", "09. Surgical Cross-Track Cocktails (Superadditive Synergies & Traps)"),
 ]
 
 # (id, chapter, slug, script_relpath, title, is_showcase)
@@ -102,11 +103,17 @@ EXPERIMENTS = [
     (55, "08_subexponential_and_new_frontiers", "swap-eth",    "08_subexponential_and_new_frontiers/swap_singlet_eth_tensors/experiment.py", "Subexponential #3-SAT Tensor Crossing (SWAP = I - 2*singlet & Galactic n ~ 10^71)", True),
     (56, "08_subexponential_and_new_frontiers", "gauss-csp",   "08_subexponential_and_new_frontiers/gauss_deletion_csp/experiment.py", "Unified Gauss-Deletion CSP (Lichter-Pago 2ms, Grötzsch/M_5 0d, Diamond-36 0d!)", False),
     (57, "08_subexponential_and_new_frontiers", "det-pcp",     "08_subexponential_and_new_frontiers/determinant_pcp_and_ip_tc0/experiment.py", "Determinant-PCP (Rank-1 Mixing Lines, 85% catch in 3 queries) & IP_2 Rigidity", False),
+
+    # Chapter 09
+    (58, "09_cross_track_hybrids", "cc-gd-pp",     "09_cross_track_hybrids/cc_proj_gauss_pingpong/experiment.py", "Cocktail 1: CC-Proj (R>=0) <-> Gauss-Deletion (F2/F3) Ping-Pong (5/5 blind & D36 0d)", False),
+    (59, "09_cross_track_hybrids", "fl2-gd-m08",   "09_cross_track_hybrids/fl2_gauss_martensite_cdcl/experiment.py", "Cocktail 2: FL2* <-> Gauss-Deletion x M08 Martensite (-63% CDCL & D48 0d!)", False),
+    (60, "09_cross_track_hybrids", "zx-sdd-swap",  "09_cross_track_hybrids/swap_sdd_magic_zh/experiment.py", "Cocktail 3: ZX-Peel + SDD/SWAP-Cut (12-21x beats all 3 parents on mixed Clifford+Magic)", True),
+    (61, "09_cross_track_hybrids", "pca-m04-quat", "09_cross_track_hybrids/signed_pca_m04_quat/experiment.py", "Cocktail 4: Signed-PCA -> M04 / 4D Quat-Div (3.17x steps on 4D & Warm-Start Trap)", False),
 ]
 
 
 def list_experiments(chapter_filter=None):
-    print("\n=== p-eq-np: 57 Experiments Organized into 8 Logical Chapters ===\n")
+    print("\n=== p-eq-np: 61 Experiments Organized into 9 Logical Chapters ===\n")
     for ch_dir, ch_title in CHAPTERS:
         if chapter_filter and not ch_dir.startswith(chapter_filter):
             continue
@@ -137,9 +144,9 @@ def run_single(exp):
 def main():
     parser = argparse.ArgumentParser(description="p-eq-np zero-dependency experiment runner")
     parser.add_argument("target", nargs="?", help="Experiment ID (e.g. 31) or slug (e.g. tropical)")
-    parser.add_argument("--list", action="store_true", help="List all 57 experiments by 8 logical chapters")
-    parser.add_argument("--chapter", help="Filter list by chapter prefix (e.g. 01, 06, 08)")
-    parser.add_argument("--showcase", action="store_true", help="Run 6 fast signature experiments (~35s total)")
+    parser.add_argument("--list", action="store_true", help="List all 61 experiments by 9 logical chapters")
+    parser.add_argument("--chapter", help="Filter list by chapter prefix (e.g. 01, 06, 09)")
+    parser.add_argument("--showcase", action="store_true", help="Run 7 fast signature experiments (~45s total)")
     args = parser.parse_args()
 
     if args.list or args.chapter or (not args.target and not args.showcase):

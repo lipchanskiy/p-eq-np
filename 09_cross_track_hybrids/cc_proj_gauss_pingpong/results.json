@@ -1,0 +1,2354 @@
+{
+  "track": 58,
+  "hypothesis": "G34 (Cocktail 1: CC-Proj <-> Gauss-Deletion Ping-Pong)",
+  "total_wall_s": 153.55,
+  "workers": 10,
+  "sat_controls_verified": 26,
+  "false_positives": 0,
+  "part1a_classical": [
+    {
+      "name": "PC3-MUS (10v, 19cl)",
+      "n": 10,
+      "m": 19,
+      "exp": "UNSAT",
+      "kind": "CNF",
+      "cc": "SLAB-UNSAT",
+      "cc_s": 0.232,
+      "gd2": "PASS",
+      "gd2_s": 0.012,
+      "gd3": "UNSAT",
+      "gd3_s": 0.015,
+      "pp": "UNSAT",
+      "pp_s": 0.093,
+      "pp_detail": "GD->CC:10 CC->GD:0u+0p"
+    },
+    {
+      "name": "PC3-MUS - 1cl (SAT)",
+      "n": 10,
+      "m": 18,
+      "exp": "SAT",
+      "kind": "CNF",
+      "cc": "FEASIBLE",
+      "cc_s": 0.11,
+      "gd2": "PASS",
+      "gd2_s": 0.03,
+      "gd3": "PASS",
+      "gd3_s": 0.209,
+      "pp": "OPEN",
+      "pp_s": 0.601,
+      "pp_detail": "GD->CC:13 CC->GD:4u+0p"
+    },
+    {
+      "name": "Tseitin(K3,3)",
+      "n": 9,
+      "m": 24,
+      "exp": "UNSAT",
+      "kind": "CNF",
+      "cc": "FEASIBLE",
+      "cc_s": 0.068,
+      "gd2": "UNSAT",
+      "gd2_s": 0.001,
+      "gd3": "UNSAT",
+      "gd3_s": 0.001,
+      "pp": "UNSAT",
+      "pp_s": 0.001,
+      "pp_detail": "GD->CC:0 CC->GD:0u+0p"
+    },
+    {
+      "name": "Tseitin(K3,3) (SAT)",
+      "n": 9,
+      "m": 24,
+      "exp": "SAT",
+      "kind": "CNF",
+      "cc": "FEASIBLE",
+      "cc_s": 0.042,
+      "gd2": "PASS",
+      "gd2_s": 0.003,
+      "gd3": "PASS",
+      "gd3_s": 0.011,
+      "pp": "OPEN",
+      "pp_s": 0.077,
+      "pp_detail": "GD->CC:0 CC->GD:0u+0p"
+    },
+    {
+      "name": "Tseitin(Petersen)",
+      "n": 15,
+      "m": 40,
+      "exp": "UNSAT",
+      "kind": "CNF",
+      "cc": "FEASIBLE",
+      "cc_s": 1.801,
+      "gd2": "UNSAT",
+      "gd2_s": 0.001,
+      "gd3": "UNSAT",
+      "gd3_s": 0.007,
+      "pp": "UNSAT",
+      "pp_s": 0.001,
+      "pp_detail": "GD->CC:0 CC->GD:0u+0p"
+    },
+    {
+      "name": "Tseitin(Pet) (SAT)",
+      "n": 15,
+      "m": 40,
+      "exp": "SAT",
+      "kind": "CNF",
+      "cc": "FEASIBLE",
+      "cc_s": 0.536,
+      "gd2": "PASS",
+      "gd2_s": 0.007,
+      "gd3": "PASS",
+      "gd3_s": 0.072,
+      "pp": "OPEN",
+      "pp_s": 0.766,
+      "pp_detail": "GD->CC:0 CC->GD:0u+0p"
+    },
+    {
+      "name": "PHP_4 (20v, 45cl)",
+      "n": 20,
+      "m": 45,
+      "exp": "UNSAT",
+      "kind": "CNF",
+      "cc": "SLAB-UNSAT",
+      "cc_s": 2.054,
+      "gd2": "PASS",
+      "gd2_s": 0.022,
+      "gd3": "TIMEOUT",
+      "gd3_s": 6.004,
+      "pp": "UNSAT",
+      "pp_s": 2.053,
+      "pp_detail": "GD->CC:0 CC->GD:0u+0p"
+    },
+    {
+      "name": "PHP_4 - 1pig (SAT)",
+      "n": 20,
+      "m": 44,
+      "exp": "SAT",
+      "kind": "CNF",
+      "cc": "FEASIBLE",
+      "cc_s": 1.285,
+      "gd2": "PASS",
+      "gd2_s": 0.02,
+      "gd3": "TIMEOUT",
+      "gd3_s": 6.001,
+      "pp": "OPEN",
+      "pp_s": 4.573,
+      "pp_detail": "GD->CC:0 CC->GD:0u+0p"
+    },
+    {
+      "name": "PHP_5 (30v, 81cl)",
+      "n": 30,
+      "m": 81,
+      "exp": "UNSAT",
+      "kind": "CNF",
+      "cc": "FEASIBLE",
+      "cc_s": 0.127,
+      "gd2": "PASS",
+      "gd2_s": 0.106,
+      "gd3": "TIMEOUT",
+      "gd3_s": 6.002,
+      "pp": "OPEN",
+      "pp_s": 0.487,
+      "pp_detail": "GD->CC:0 CC->GD:0u+0p"
+    },
+    {
+      "name": "PHP_5 - 1pig (SAT)",
+      "n": 30,
+      "m": 80,
+      "exp": "SAT",
+      "kind": "CNF",
+      "cc": "FEASIBLE",
+      "cc_s": 0.163,
+      "gd2": "PASS",
+      "gd2_s": 0.081,
+      "gd3": "TIMEOUT",
+      "gd3_s": 6.007,
+      "pp": "OPEN",
+      "pp_s": 0.429,
+      "pp_detail": "GD->CC:0 CC->GD:0u+0p"
+    },
+    {
+      "name": "Grotzsch M4 (11v,20e)",
+      "n": 11,
+      "m": 20,
+      "exp": "UNSAT",
+      "kind": "3-COL(D=3)",
+      "cc": "SLAB-UNSAT(WLOG)",
+      "cc_s": 9.157,
+      "gd2": "PASS",
+      "gd2_s": 0.017,
+      "gd3": "UNSAT",
+      "gd3_s": 0.043,
+      "pp": "UNSAT",
+      "pp_s": 0.043,
+      "pp_detail": "GD3(p=2)"
+    },
+    {
+      "name": "Grotzsch M4-e (SAT)",
+      "n": 11,
+      "m": 19,
+      "exp": "SAT",
+      "kind": "3-COL(D=3)",
+      "cc": "FEASIBLE(WLOG)",
+      "cc_s": 6.765,
+      "gd2": "PASS",
+      "gd2_s": 0.011,
+      "gd3": "TIMEOUT",
+      "gd3_s": 6.072,
+      "pp": "OPEN",
+      "pp_s": 6.072,
+      "pp_detail": "GD3(p=0)"
+    },
+    {
+      "name": "Mycielski M5 (23v,71e)",
+      "n": 23,
+      "m": 71,
+      "exp": "UNSAT",
+      "kind": "3-COL(D=3)",
+      "cc": "N/A(3-COL)",
+      "cc_s": 0.0,
+      "gd2": "PASS",
+      "gd2_s": 0.112,
+      "gd3": "UNSAT",
+      "gd3_s": 0.303,
+      "pp": "UNSAT",
+      "pp_s": 0.303,
+      "pp_detail": "GD3(p=2)"
+    },
+    {
+      "name": "Mycielski M5-sub (SAT)",
+      "n": 23,
+      "m": 45,
+      "exp": "SAT",
+      "kind": "3-COL(D=3)",
+      "cc": "N/A(3-COL)",
+      "cc_s": 0.0,
+      "gd2": "PASS",
+      "gd2_s": 0.075,
+      "gd3": "TIMEOUT",
+      "gd3_s": 6.011,
+      "pp": "OPEN",
+      "pp_s": 6.011,
+      "pp_detail": "GD3(p=0)"
+    },
+    {
+      "name": "Lichter-Pago (13v,D=3)",
+      "n": 13,
+      "m": 15,
+      "exp": "UNSAT",
+      "kind": "CSP(D=3)",
+      "cc": "FEASIBLE(blind)",
+      "cc_s": 0.0,
+      "gd2": "UNSAT",
+      "gd2_s": 0.011,
+      "gd3": "UNSAT(k=2)",
+      "gd3_s": 0.011,
+      "pp": "UNSAT",
+      "pp_s": 0.011,
+      "pp_detail": "GD2(p2:1,p3:1)"
+    },
+    {
+      "name": "Lichter-Pago SAT-mod2",
+      "n": 13,
+      "m": 15,
+      "exp": "SAT",
+      "kind": "CSP(D=3)",
+      "cc": "FEASIBLE(blind)",
+      "cc_s": 0.0,
+      "gd2": "PASS",
+      "gd2_s": 1.229,
+      "gd3": "PASS",
+      "gd3_s": 1.229,
+      "pp": "OPEN",
+      "pp_s": 1.229,
+      "pp_detail": "GD2(p2:12,p3:1)"
+    },
+    {
+      "name": "Lichter-Pago SAT-mod3",
+      "n": 13,
+      "m": 15,
+      "exp": "SAT",
+      "kind": "CSP(D=3)",
+      "cc": "FEASIBLE(blind)",
+      "cc_s": 0.0,
+      "gd2": "PASS",
+      "gd2_s": 2.772,
+      "gd3": "PASS",
+      "gd3_s": 2.772,
+      "pp": "OPEN",
+      "pp_s": 2.772,
+      "pp_detail": "GD2(p2:7,p3:0)"
+    }
+  ],
+  "part1b_hybrids": [
+    {
+      "name": "H1: Tseitin(K3,3)<->D(14,s=1)",
+      "n": 26,
+      "m": 85,
+      "exp": "UNSAT",
+      "cc": "FEASIBLE",
+      "cc_s": 5.3,
+      "gd2": "PASS",
+      "gd2_del": 5,
+      "gd2_s": 0.082,
+      "gd3": "SKIP",
+      "pp": "UNSAT",
+      "pp_rounds": 1,
+      "pp_s": 2.14,
+      "gd_to_cc": 5,
+      "cc_to_gd_u": 0,
+      "cc_to_gd_p": 0,
+      "trace": "R1:GD(k=2)->PASS(del=5,bridge+=5) | R1:CC-Proj->SLAB-UNSAT(var=1)",
+      "cc_first_trace": "R1:CC-Proj->FEAS(u+=8,p+=0) | R1:GD(k=2)->UNSAT(del=0)"
+    },
+    {
+      "name": "H1-SAT twin",
+      "n": 26,
+      "m": 85,
+      "exp": "SAT",
+      "cc": "FEASIBLE",
+      "cc_s": 4.79,
+      "gd2": "PASS",
+      "gd2_del": 4,
+      "gd2_s": 0.09,
+      "gd3": "SKIP",
+      "pp": "OPEN",
+      "pp_rounds": 3,
+      "pp_s": 8.79,
+      "gd_to_cc": 11,
+      "cc_to_gd_u": 8,
+      "cc_to_gd_p": 0,
+      "trace": "R1:GD(k=2)->PASS(del=4,bridge+=4) | R1:CC-Proj->FEAS(u+=8,p+=0) | R2:GD(k=2)->PASS(del=7,bridge+=7) | R2:CC-Proj->FEAS(u+=0,p+=0) | R3:GD(k=2)->PASS(del=0,bridge+=0) | R3:CC-Proj->FEAS(u+=0,p+=0)",
+      "cc_first_trace": null
+    },
+    {
+      "name": "H2: Tseitin(Pet)<->D(14,s=1)",
+      "n": 32,
+      "m": 101,
+      "exp": "UNSAT",
+      "cc": "FEASIBLE",
+      "cc_s": 12.24,
+      "gd2": "PASS",
+      "gd2_del": 5,
+      "gd2_s": 0.133,
+      "gd3": "SKIP",
+      "pp": "UNSAT",
+      "pp_rounds": 1,
+      "pp_s": 2.18,
+      "gd_to_cc": 5,
+      "cc_to_gd_u": 0,
+      "cc_to_gd_p": 0,
+      "trace": "R1:GD(k=2)->PASS(del=5,bridge+=5) | R1:CC-Proj->SLAB-UNSAT(var=1)",
+      "cc_first_trace": null
+    },
+    {
+      "name": "H2-SAT twin",
+      "n": 32,
+      "m": 101,
+      "exp": "SAT",
+      "cc": "FEASIBLE",
+      "cc_s": 7.56,
+      "gd2": "PASS",
+      "gd2_del": 4,
+      "gd2_s": 0.127,
+      "gd3": "SKIP",
+      "pp": "OPEN",
+      "pp_rounds": 3,
+      "pp_s": 11.53,
+      "gd_to_cc": 11,
+      "cc_to_gd_u": 8,
+      "cc_to_gd_p": 0,
+      "trace": "R1:GD(k=2)->PASS(del=4,bridge+=4) | R1:CC-Proj->FEAS(u+=8,p+=0) | R2:GD(k=2)->PASS(del=7,bridge+=7) | R2:CC-Proj->FEAS(u+=0,p+=0) | R3:GD(k=2)->PASS(del=0,bridge+=0) | R3:CC-Proj->FEAS(u+=0,p+=0)",
+      "cc_first_trace": null
+    },
+    {
+      "name": "H3: PHP_4<->Tseitin(K3,3)",
+      "n": 31,
+      "m": 73,
+      "exp": "UNSAT",
+      "cc": "FEASIBLE",
+      "cc_s": 6.09,
+      "gd2": "PASS",
+      "gd2_del": 4,
+      "gd2_s": 0.134,
+      "gd3": "TIMEOUT",
+      "pp": "UNSAT",
+      "pp_rounds": 1,
+      "pp_s": 2.21,
+      "gd_to_cc": 4,
+      "cc_to_gd_u": 0,
+      "cc_to_gd_p": 0,
+      "trace": "R1:GD(k=2)->PASS(del=4,bridge+=4) | R1:CC-Proj->SLAB-UNSAT(var=1)",
+      "cc_first_trace": "R1:CC-Proj->FEAS(u+=0,p+=0) | R1:GD(k=2)->PASS(del=4,bridge+=4) | R2:CC-Proj->SLAB-UNSAT(var=1)"
+    },
+    {
+      "name": "H3-SAT twin",
+      "n": 31,
+      "m": 73,
+      "exp": "SAT",
+      "cc": "FEASIBLE",
+      "cc_s": 3.82,
+      "gd2": "PASS",
+      "gd2_del": 3,
+      "gd2_s": 0.134,
+      "gd3": "SKIP",
+      "pp": "OPEN",
+      "pp_rounds": 2,
+      "pp_s": 15.45,
+      "gd_to_cc": 3,
+      "cc_to_gd_u": 0,
+      "cc_to_gd_p": 0,
+      "trace": "R1:GD(k=2)->PASS(del=3,bridge+=3) | R1:CC-Proj->FEAS(u+=0,p+=0) | R2:GD(k=2)->PASS(del=0,bridge+=0) | R2:CC-Proj->FEAS(u+=0,p+=0)",
+      "cc_first_trace": null
+    },
+    {
+      "name": "H4: LichterPago<->D(14,s=1)",
+      "n": 29,
+      "m": 73,
+      "exp": "UNSAT",
+      "cc": "FEASIBLE",
+      "cc_s": 4.31,
+      "gd2": "PASS",
+      "gd2_del": 16,
+      "gd2_s": 1.626,
+      "gd3": "N/A",
+      "pp": "UNSAT",
+      "pp_rounds": 1,
+      "pp_s": 3.66,
+      "gd_to_cc": 1,
+      "cc_to_gd_u": 2,
+      "cc_to_gd_p": 0,
+      "trace": "R1:GD(p=2,3)->z_surv=[0](bridge+=1) | R1:CC-Proj->SLAB-UNSAT",
+      "cc_first_trace": null
+    },
+    {
+      "name": "H4-SAT twin",
+      "n": 29,
+      "m": 73,
+      "exp": "SAT",
+      "cc": "FEASIBLE",
+      "cc_s": 4.26,
+      "gd2": "PASS",
+      "gd2_del": 14,
+      "gd2_s": 1.73,
+      "gd3": "N/A",
+      "pp": "OPEN",
+      "pp_rounds": 1,
+      "pp_s": 3.45,
+      "gd_to_cc": 0,
+      "cc_to_gd_u": 2,
+      "cc_to_gd_p": 0,
+      "trace": "R1:GD(p=2,3)->z_surv=[0, 1](bridge+=0) | R1:CC-Proj->FEASIBLE",
+      "cc_first_trace": null
+    },
+    {
+      "name": "H5: Multi-Rnd Chain (D10,s=8)",
+      "n": 65,
+      "m": 174,
+      "exp": "UNSAT",
+      "cc": "FEASIBLE",
+      "cc_s": 19.06,
+      "gd2": "PASS",
+      "gd2_del": 30,
+      "gd2_s": 1.419,
+      "gd3": "SKIP",
+      "pp": "UNSAT",
+      "pp_rounds": 3,
+      "pp_s": 19.73,
+      "gd_to_cc": 857,
+      "cc_to_gd_u": 15,
+      "cc_to_gd_p": 0,
+      "trace": "R1:GD(k=2)->PASS(del=30,bridge+=30) | R1:CC-Proj->FEAS(u+=7,p+=0) | R2:GD(k=2)->PASS(del=823,bridge+=823) | R2:CC-Proj->FEAS(u+=8,p+=0) | R3:GD(k=2)->PASS(del=4,bridge+=4) | R3:CC-Proj->SLAB-UNSAT(var=48)",
+      "cc_first_trace": null
+    },
+    {
+      "name": "H5-SAT twin",
+      "n": 65,
+      "m": 174,
+      "exp": "SAT",
+      "cc": "FEASIBLE",
+      "cc_s": 18.76,
+      "gd2": "PASS",
+      "gd2_del": 30,
+      "gd2_s": 1.423,
+      "gd3": "SKIP",
+      "pp": "OPEN",
+      "pp_rounds": 4,
+      "pp_s": 19.08,
+      "gd_to_cc": 69,
+      "cc_to_gd_u": 16,
+      "cc_to_gd_p": 0,
+      "trace": "R1:GD(k=2)->PASS(del=30,bridge+=30) | R1:CC-Proj->FEAS(u+=8,p+=0) | R2:GD(k=2)->PASS(del=35,bridge+=35) | R2:CC-Proj->FEAS(u+=8,p+=0) | R3:GD(k=2)->PASS(del=4,bridge+=4) | R3:CC-Proj->FEAS(u+=0,p+=0) | R4:GD(k=2)->PASS(del=0,bridge+=0) | R4:CC-Proj->FEAS(u+=0,p+=0)",
+      "cc_first_trace": null
+    }
+  ],
+  "part2a_ghost_lab": [
+    {
+      "n": 14,
+      "seed": 1,
+      "exp": "UNSAT",
+      "gd2_before": "PASS",
+      "gd2_del": 1,
+      "ghost_before": {
+        "clause_support_hist": {
+          "1": 47,
+          "3": 2,
+          "7": 4
+        },
+        "ghost_7_count": 4,
+        "total_3clauses": 53,
+        "verified_marginals": 636
+      },
+      "pp2_status": "UNSAT",
+      "pp2_rounds": 1,
+      "cc_to_gd_u": 0,
+      "cc_to_gd_p": 0,
+      "cc_pairs_sample": [],
+      "pp2_gd_del": 0,
+      "pp2_s": 0.85,
+      "trace": "R1:CC-Proj->LP-UNSAT(Farkas)"
+    },
+    {
+      "n": 14,
+      "seed": 3,
+      "exp": "UNSAT",
+      "gd2_before": "PASS",
+      "gd2_del": 4,
+      "ghost_before": {
+        "clause_support_hist": {
+          "1": 46,
+          "7": 6
+        },
+        "ghost_7_count": 6,
+        "total_3clauses": 52,
+        "verified_marginals": 624
+      },
+      "pp2_status": "UNSAT",
+      "pp2_rounds": 1,
+      "cc_to_gd_u": 0,
+      "cc_to_gd_p": 0,
+      "cc_pairs_sample": [],
+      "pp2_gd_del": 0,
+      "pp2_s": 1.31,
+      "trace": "R1:CC-Proj->SLAB-UNSAT(var=1)"
+    },
+    {
+      "n": 14,
+      "seed": 2,
+      "exp": "SAT",
+      "gd2_before": "PASS",
+      "gd2_del": 11,
+      "ghost_before": {},
+      "pp2_status": "OPEN",
+      "pp2_rounds": 2,
+      "cc_to_gd_u": 4,
+      "cc_to_gd_p": 14,
+      "cc_pairs_sample": [
+        [
+          [
+            -1,
+            -11
+          ],
+          0.4701
+        ],
+        [
+          [
+            -1,
+            11
+          ],
+          0.2127
+        ],
+        [
+          [
+            1,
+            -11
+          ],
+          0.5138
+        ],
+        [
+          [
+            -2,
+            -10
+          ],
+          0.4375
+        ],
+        [
+          [
+            -2,
+            10
+          ],
+          0.314
+        ]
+      ],
+      "pp2_gd_del": 10,
+      "pp2_s": 9.3,
+      "trace": "R1:CC-Proj->FEAS(u+=4,p+=14) | R1:GD(k=2)->PASS(del=10,bridge+=10) | R2:CC-Proj->FEAS(u+=0,p+=0) | R2:GD(k=2)->PASS(del=0,bridge+=0)"
+    },
+    {
+      "n": 18,
+      "seed": 2,
+      "exp": "UNSAT",
+      "gd2_before": "PASS",
+      "gd2_del": 2,
+      "ghost_before": {
+        "clause_support_hist": {
+          "1": 65,
+          "7": 6
+        },
+        "ghost_7_count": 6,
+        "total_3clauses": 71,
+        "verified_marginals": 852
+      },
+      "pp2_status": "UNSAT",
+      "pp2_rounds": 1,
+      "cc_to_gd_u": 0,
+      "cc_to_gd_p": 0,
+      "cc_pairs_sample": [],
+      "pp2_gd_del": 0,
+      "pp2_s": 4.98,
+      "trace": "R1:CC-Proj->SLAB-UNSAT(var=3)"
+    },
+    {
+      "n": 18,
+      "seed": 3,
+      "exp": "UNSAT",
+      "gd2_before": "PASS",
+      "gd2_del": 0,
+      "ghost_before": {
+        "clause_support_hist": {
+          "1": 65,
+          "7": 7
+        },
+        "ghost_7_count": 7,
+        "total_3clauses": 72,
+        "verified_marginals": 864
+      },
+      "pp2_status": "UNSAT",
+      "pp2_rounds": 1,
+      "cc_to_gd_u": 1,
+      "cc_to_gd_p": 9,
+      "cc_pairs_sample": [
+        [
+          [
+            -8,
+            -15
+          ],
+          0.9626
+        ],
+        [
+          [
+            -8,
+            15
+          ],
+          0.8435
+        ],
+        [
+          [
+            8,
+            -15
+          ],
+          0.9215
+        ],
+        [
+          [
+            8,
+            15
+          ],
+          0.8608
+        ],
+        [
+          [
+            -2,
+            -6
+          ],
+          0.7821
+        ]
+      ],
+      "pp2_gd_del": 0,
+      "pp2_s": 9.1,
+      "trace": "R1:CC-Proj->FEAS(u+=1,p+=9) | R1:GD(k=2)->UNSAT(del=0)"
+    },
+    {
+      "n": 18,
+      "seed": 1,
+      "exp": "SAT",
+      "gd2_before": "PASS",
+      "gd2_del": 347,
+      "ghost_before": {},
+      "pp2_status": "OPEN",
+      "pp2_rounds": 2,
+      "cc_to_gd_u": 4,
+      "cc_to_gd_p": 6,
+      "cc_pairs_sample": [
+        [
+          [
+            -1,
+            -10
+          ],
+          0.75
+        ],
+        [
+          [
+            -1,
+            10
+          ],
+          0.5736
+        ],
+        [
+          [
+            1,
+            10
+          ],
+          0.928
+        ],
+        [
+          [
+            -2,
+            -6
+          ],
+          0.8041
+        ],
+        [
+          [
+            2,
+            -6
+          ],
+          0.0
+        ]
+      ],
+      "pp2_gd_del": 44,
+      "pp2_s": 9.44,
+      "trace": "R1:CC-Proj->FEAS(u+=4,p+=6) | R1:GD(k=2)->PASS(del=44,bridge+=44) | R2:CC-Proj->FEAS(u+=0,p+=0) | R2:GD(k=2)->PASS(del=0,bridge+=0)"
+    },
+    {
+      "n": 20,
+      "seed": 1,
+      "exp": "UNSAT",
+      "gd2_before": "PASS",
+      "gd2_del": 6,
+      "ghost_before": {
+        "clause_support_hist": {
+          "1": 60,
+          "3": 9,
+          "5": 1,
+          "7": 8
+        },
+        "ghost_7_count": 8,
+        "total_3clauses": 78,
+        "verified_marginals": 936
+      },
+      "pp2_status": "UNSAT",
+      "pp2_rounds": 1,
+      "cc_to_gd_u": 1,
+      "cc_to_gd_p": 3,
+      "cc_pairs_sample": [
+        [
+          [
+            -2,
+            14
+          ],
+          0.8584
+        ],
+        [
+          [
+            2,
+            -14
+          ],
+          0.963
+        ],
+        [
+          [
+            2,
+            14
+          ],
+          0.8889
+        ]
+      ],
+      "pp2_gd_del": 33,
+      "pp2_s": 9.04,
+      "trace": "R1:CC-Proj->FEAS(u+=1,p+=3) | R1:GD(k=2)->UNSAT(del=33)"
+    },
+    {
+      "n": 20,
+      "seed": 5,
+      "exp": "UNSAT",
+      "gd2_before": "PASS",
+      "gd2_del": 4,
+      "ghost_before": {
+        "clause_support_hist": {
+          "1": 63,
+          "3": 3,
+          "7": 10
+        },
+        "ghost_7_count": 10,
+        "total_3clauses": 76,
+        "verified_marginals": 912
+      },
+      "pp2_status": "UNSAT",
+      "pp2_rounds": 1,
+      "cc_to_gd_u": 0,
+      "cc_to_gd_p": 8,
+      "cc_pairs_sample": [
+        [
+          [
+            -5,
+            -20
+          ],
+          0.7143
+        ],
+        [
+          [
+            5,
+            -20
+          ],
+          0.941
+        ],
+        [
+          [
+            5,
+            20
+          ],
+          0.8847
+        ],
+        [
+          [
+            -1,
+            -5
+          ],
+          0.8571
+        ],
+        [
+          [
+            -1,
+            5
+          ],
+          0.9482
+        ]
+      ],
+      "pp2_gd_del": 0,
+      "pp2_s": 9.15,
+      "trace": "R1:CC-Proj->FEAS(u+=0,p+=8) | R1:GD(k=2)->UNSAT(del=0)"
+    },
+    {
+      "n": 20,
+      "seed": 2,
+      "exp": "SAT",
+      "gd2_before": "PASS",
+      "gd2_del": 3,
+      "ghost_before": {},
+      "pp2_status": "OPEN",
+      "pp2_rounds": 2,
+      "cc_to_gd_u": 1,
+      "cc_to_gd_p": 13,
+      "cc_pairs_sample": [
+        [
+          [
+            -1,
+            17
+          ],
+          0.982
+        ],
+        [
+          [
+            1,
+            -17
+          ],
+          0.9333
+        ],
+        [
+          [
+            1,
+            17
+          ],
+          0.8454
+        ],
+        [
+          [
+            -2,
+            18
+          ],
+          0.0
+        ],
+        [
+          [
+            2,
+            18
+          ],
+          0.8993
+        ]
+      ],
+      "pp2_gd_del": 22,
+      "pp2_s": 9.38,
+      "trace": "R1:CC-Proj->FEAS(u+=1,p+=13) | R1:GD(k=2)->PASS(del=22,bridge+=22) | R2:CC-Proj->FEAS(u+=0,p+=0) | R2:GD(k=2)->PASS(del=0,bridge+=0)"
+    },
+    {
+      "n": 24,
+      "seed": 1,
+      "exp": "UNSAT",
+      "gd2_before": "PASS",
+      "gd2_del": 0,
+      "ghost_before": {
+        "clause_support_hist": {
+          "1": 80,
+          "7": 16
+        },
+        "ghost_7_count": 16,
+        "total_3clauses": 96,
+        "verified_marginals": 1152
+      },
+      "pp2_status": "UNSAT",
+      "pp2_rounds": 1,
+      "cc_to_gd_u": 1,
+      "cc_to_gd_p": 3,
+      "cc_pairs_sample": [
+        [
+          [
+            2,
+            -16
+          ],
+          0.9765
+        ],
+        [
+          [
+            2,
+            16
+          ],
+          0.9091
+        ],
+        [
+          [
+            -1,
+            -11
+          ],
+          0.9894
+        ]
+      ],
+      "pp2_gd_del": 111,
+      "pp2_s": 9.37,
+      "trace": "R1:CC-Proj->FEAS(u+=1,p+=3) | R1:GD(k=2)->UNSAT(del=111)"
+    },
+    {
+      "n": 24,
+      "seed": 2,
+      "exp": "UNSAT",
+      "gd2_before": "PASS",
+      "gd2_del": 3,
+      "ghost_before": {
+        "clause_support_hist": {
+          "1": 83,
+          "7": 12
+        },
+        "ghost_7_count": 12,
+        "total_3clauses": 95,
+        "verified_marginals": 1140
+      },
+      "pp2_status": "UNSAT",
+      "pp2_rounds": 2,
+      "cc_to_gd_u": 2,
+      "cc_to_gd_p": 5,
+      "cc_pairs_sample": [
+        [
+          [
+            -19,
+            -23
+          ],
+          0.8975
+        ],
+        [
+          [
+            19,
+            23
+          ],
+          0.8835
+        ],
+        [
+          [
+            -9,
+            -11
+          ],
+          0.9543
+        ],
+        [
+          [
+            -19,
+            23
+          ],
+          0.9924
+        ],
+        [
+          [
+            -9,
+            11
+          ],
+          0.8182
+        ]
+      ],
+      "pp2_gd_del": 58,
+      "pp2_s": 19.08,
+      "trace": "R1:CC-Proj->FEAS(u+=0,p+=3) | R1:GD(k=2)->PASS(del=7,bridge+=7) | R2:CC-Proj->FEAS(u+=2,p+=2) | R2:GD(k=2)->UNSAT(del=51)"
+    },
+    {
+      "n": 24,
+      "seed": 4,
+      "exp": "SAT",
+      "gd2_before": "PASS",
+      "gd2_del": 2,
+      "ghost_before": {},
+      "pp2_status": "OPEN",
+      "pp2_rounds": 3,
+      "cc_to_gd_u": 2,
+      "cc_to_gd_p": 6,
+      "cc_pairs_sample": [
+        [
+          [
+            10,
+            23
+          ],
+          0.9643
+        ],
+        [
+          [
+            -23,
+            -24
+          ],
+          0.9091
+        ],
+        [
+          [
+            -23,
+            24
+          ],
+          0.961
+        ],
+        [
+          [
+            -10,
+            -23
+          ],
+          0.9276
+        ],
+        [
+          [
+            10,
+            -23
+          ],
+          0.9579
+        ]
+      ],
+      "pp2_gd_del": 400,
+      "pp2_s": 18.86,
+      "trace": "R1:CC-Proj->FEAS(u+=0,p+=2) | R1:GD(k=2)->PASS(del=13,bridge+=13) | R2:CC-Proj->FEAS(u+=2,p+=4) | R2:GD(k=2)->PASS(del=387,bridge+=387) | R3:CC-Proj->FEAS(u+=0,p+=0) | R3:GD(k=2)->PASS(del=0,bridge+=0)"
+    }
+  ],
+  "part2b_storm_summary": [
+    {
+      "n": 28,
+      "k_unsat": 3,
+      "k_sat": 1,
+      "cc_full_t45_ref": "SLAB-UNSAT(1-w=0.078)",
+      "cc_local_unsat": 0,
+      "gd2_unsat": 0,
+      "gd3_unsat": 3,
+      "pp2_unsat": 0,
+      "pp3_unsat": 3,
+      "sat_fp": 0,
+      "avg_cc_forb_pairs": 1.0,
+      "min_max_chi": 0.9,
+      "avg_gd3_del_density_pct": 3.7482,
+      "avg_gd3_to_cc": 0.0,
+      "avg_gd3_s": 2.48,
+      "avg_pp3_s": 12.31,
+      "gd2_ghost_sample": {
+        "clause_support_hist": {
+          "1": 97,
+          "3": 1,
+          "7": 13
+        },
+        "ghost_7_count": 13,
+        "total_3clauses": 111,
+        "verified_marginals": 1332
+      }
+    },
+    {
+      "n": 30,
+      "k_unsat": 3,
+      "k_sat": 1,
+      "cc_full_t45_ref": "SLAB-UNSAT(1-w=0.107)",
+      "cc_local_unsat": 0,
+      "gd2_unsat": 0,
+      "gd3_unsat": 3,
+      "pp2_unsat": 0,
+      "pp3_unsat": 3,
+      "sat_fp": 0,
+      "avg_cc_forb_pairs": 1.67,
+      "min_max_chi": 0.913,
+      "avg_gd3_del_density_pct": 7.069,
+      "avg_gd3_to_cc": 0.0,
+      "avg_gd3_s": 3.74,
+      "avg_pp3_s": 12.42,
+      "gd2_ghost_sample": {
+        "clause_support_hist": {
+          "1": 105,
+          "7": 15
+        },
+        "ghost_7_count": 15,
+        "total_3clauses": 120,
+        "verified_marginals": 1440
+      }
+    },
+    {
+      "n": 32,
+      "k_unsat": 3,
+      "k_sat": 1,
+      "cc_full_t45_ref": "SLAB-UNSAT(1-w=0.023)",
+      "cc_local_unsat": 0,
+      "gd2_unsat": 0,
+      "gd3_unsat": 3,
+      "pp2_unsat": 0,
+      "pp3_unsat": 3,
+      "sat_fp": 0,
+      "avg_cc_forb_pairs": 0.0,
+      "min_max_chi": 1.0,
+      "avg_gd3_del_density_pct": 6.1828,
+      "avg_gd3_to_cc": 0.0,
+      "avg_gd3_s": 8.6,
+      "avg_pp3_s": 17.92,
+      "gd2_ghost_sample": {
+        "clause_support_hist": {
+          "1": 114,
+          "7": 13
+        },
+        "ghost_7_count": 13,
+        "total_3clauses": 127,
+        "verified_marginals": 1524
+      }
+    },
+    {
+      "n": 34,
+      "k_unsat": 3,
+      "k_sat": 1,
+      "cc_full_t45_ref": "FEASIBLE(1-w=0.000)",
+      "cc_local_unsat": 0,
+      "gd2_unsat": 0,
+      "gd3_unsat": 1,
+      "pp2_unsat": 0,
+      "pp3_unsat": 1,
+      "sat_fp": 0,
+      "avg_cc_forb_pairs": 0.33,
+      "min_max_chi": 0.9286,
+      "avg_gd3_del_density_pct": 1.8535,
+      "avg_gd3_to_cc": 7.7,
+      "avg_gd3_s": 9.47,
+      "avg_pp3_s": 20.71,
+      "gd2_ghost_sample": {
+        "clause_support_hist": {
+          "1": 121,
+          "7": 15
+        },
+        "ghost_7_count": 15,
+        "total_3clauses": 136,
+        "verified_marginals": 1632
+      }
+    },
+    {
+      "n": 36,
+      "k_unsat": 3,
+      "k_sat": 1,
+      "cc_full_t45_ref": "FEASIBLE(n>=34)",
+      "cc_local_unsat": 0,
+      "gd2_unsat": 0,
+      "gd3_unsat": 2,
+      "pp2_unsat": 0,
+      "pp3_unsat": 3,
+      "sat_fp": 0,
+      "avg_cc_forb_pairs": 1.0,
+      "min_max_chi": 0.9167,
+      "avg_gd3_del_density_pct": 2.4416,
+      "avg_gd3_to_cc": 0.0,
+      "avg_gd3_s": 9.4,
+      "avg_pp3_s": 19.78,
+      "gd2_ghost_sample": {
+        "clause_support_hist": {
+          "1": 127,
+          "3": 1,
+          "7": 13
+        },
+        "ghost_7_count": 13,
+        "total_3clauses": 141,
+        "verified_marginals": 1692
+      }
+    },
+    {
+      "n": 38,
+      "k_unsat": 3,
+      "k_sat": 1,
+      "cc_full_t45_ref": "FEASIBLE(n>=34)",
+      "cc_local_unsat": 0,
+      "gd2_unsat": 0,
+      "gd3_unsat": 0,
+      "pp2_unsat": 0,
+      "pp3_unsat": 0,
+      "sat_fp": 0,
+      "avg_cc_forb_pairs": 0.0,
+      "min_max_chi": 1.0,
+      "avg_gd3_del_density_pct": 0.6006,
+      "avg_gd3_to_cc": 3.3,
+      "avg_gd3_s": 11.0,
+      "avg_pp3_s": 25.25,
+      "gd2_ghost_sample": {
+        "clause_support_hist": {
+          "1": 130,
+          "7": 21
+        },
+        "ghost_7_count": 21,
+        "total_3clauses": 151,
+        "verified_marginals": 1812
+      }
+    },
+    {
+      "n": 40,
+      "k_unsat": 3,
+      "k_sat": 1,
+      "cc_full_t45_ref": "FEASIBLE(n>=34)",
+      "cc_local_unsat": 0,
+      "gd2_unsat": 0,
+      "gd3_unsat": 0,
+      "pp2_unsat": 0,
+      "pp3_unsat": 0,
+      "sat_fp": 0,
+      "avg_cc_forb_pairs": 0.0,
+      "min_max_chi": 1.0,
+      "avg_gd3_del_density_pct": 0.3458,
+      "avg_gd3_to_cc": 2.3,
+      "avg_gd3_s": 11.0,
+      "avg_pp3_s": 24.6,
+      "gd2_ghost_sample": {
+        "clause_support_hist": {
+          "1": 137,
+          "7": 22
+        },
+        "ghost_7_count": 22,
+        "total_3clauses": 159,
+        "verified_marginals": 1908
+      }
+    },
+    {
+      "n": 42,
+      "k_unsat": 3,
+      "k_sat": 1,
+      "cc_full_t45_ref": "FEASIBLE(n>=34)",
+      "cc_local_unsat": 0,
+      "gd2_unsat": 0,
+      "gd3_unsat": 0,
+      "pp2_unsat": 0,
+      "pp3_unsat": 0,
+      "sat_fp": 0,
+      "avg_cc_forb_pairs": 0.0,
+      "min_max_chi": 1.0,
+      "avg_gd3_del_density_pct": 0.155,
+      "avg_gd3_to_cc": 0.0,
+      "avg_gd3_s": 11.0,
+      "avg_pp3_s": 21.28,
+      "gd2_ghost_sample": {
+        "clause_support_hist": {
+          "1": 140,
+          "7": 23
+        },
+        "ghost_7_count": 23,
+        "total_3clauses": 163,
+        "verified_marginals": 1956
+      }
+    }
+  ],
+  "part2b_storm_detail": [
+    {
+      "n": 28,
+      "seed": 1,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 8.9,
+      "cc_forb_pairs": 2,
+      "cc_atoms_tested": 8,
+      "cc_min_max_chi": 0.9,
+      "gd2": "PASS",
+      "gd2_del": 1,
+      "gd2_ms": 97.5,
+      "gd2_ghost": {
+        "clause_support_hist": {
+          "1": 97,
+          "3": 1,
+          "7": 13
+        },
+        "ghost_7_count": 13,
+        "total_3clauses": 111,
+        "verified_marginals": 1332
+      },
+      "gd3": "UNSAT",
+      "gd3_del": 715,
+      "gd3_u": 0,
+      "gd3_p": 1,
+      "gd3_t": 714,
+      "gd3_s": 1.91,
+      "gd3_del_density_pct": 2.7282,
+      "pp2": "OPEN",
+      "pp2_del": 4,
+      "pp2_s": 9.01,
+      "pp3": "UNSAT",
+      "pp3_del": 792,
+      "pp3_s": 10.54,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 28,
+      "seed": 2,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 8.74,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 9,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 1,
+      "gd2_ms": 96.0,
+      "gd2_ghost": {},
+      "gd3": "UNSAT",
+      "gd3_del": 1264,
+      "gd3_u": 0,
+      "gd3_p": 1,
+      "gd3_t": 1263,
+      "gd3_s": 2.48,
+      "gd3_del_density_pct": 4.823,
+      "pp2": "OPEN",
+      "pp2_del": 1,
+      "pp2_s": 8.84,
+      "pp3": "UNSAT",
+      "pp3_del": 1264,
+      "pp3_s": 11.22,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 28,
+      "seed": 3,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 9.93,
+      "cc_forb_pairs": 1,
+      "cc_atoms_tested": 7,
+      "cc_min_max_chi": 0.9167,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 55.5,
+      "gd2_ghost": {},
+      "gd3": "UNSAT",
+      "gd3_del": 968,
+      "gd3_u": 0,
+      "gd3_p": 0,
+      "gd3_t": 968,
+      "gd3_s": 3.05,
+      "gd3_del_density_pct": 3.6935,
+      "pp2": "OPEN",
+      "pp2_del": 2,
+      "pp2_s": 10.03,
+      "pp3": "UNSAT",
+      "pp3_del": 2496,
+      "pp3_s": 15.16,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 28,
+      "seed": 4,
+      "exp": "SAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 8.68,
+      "cc_forb_pairs": 2,
+      "cc_atoms_tested": 11,
+      "cc_min_max_chi": 0.9091,
+      "gd2": "PASS",
+      "gd2_del": 1,
+      "gd2_ms": 98.8,
+      "gd2_ghost": {},
+      "gd3": "PASS",
+      "gd3_del": 6501,
+      "gd3_u": 28,
+      "gd3_p": 1,
+      "gd3_t": 6472,
+      "gd3_s": 8.38,
+      "gd3_del_density_pct": 24.8054,
+      "pp2": "OPEN",
+      "pp2_del": 1,
+      "pp2_s": 8.79,
+      "pp3": "OPEN",
+      "pp3_del": 8374,
+      "pp3_s": 21.04,
+      "gd3_to_cc": 9
+    },
+    {
+      "n": 30,
+      "seed": 1,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 9.29,
+      "cc_forb_pairs": 1,
+      "cc_atoms_tested": 10,
+      "cc_min_max_chi": 0.98,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 62.2,
+      "gd2_ghost": {
+        "clause_support_hist": {
+          "1": 105,
+          "7": 15
+        },
+        "ghost_7_count": 15,
+        "total_3clauses": 120,
+        "verified_marginals": 1440
+      },
+      "gd3": "UNSAT",
+      "gd3_del": 2027,
+      "gd3_u": 0,
+      "gd3_p": 0,
+      "gd3_t": 2027,
+      "gd3_s": 2.25,
+      "gd3_del_density_pct": 6.2408,
+      "pp2": "OPEN",
+      "pp2_del": 3,
+      "pp2_s": 9.41,
+      "pp3": "UNSAT",
+      "pp3_del": 1037,
+      "pp3_s": 11.01,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 30,
+      "seed": 2,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 8.84,
+      "cc_forb_pairs": 2,
+      "cc_atoms_tested": 9,
+      "cc_min_max_chi": 0.9444,
+      "gd2": "PASS",
+      "gd2_del": 1,
+      "gd2_ms": 113.9,
+      "gd2_ghost": {},
+      "gd3": "UNSAT",
+      "gd3_del": 2587,
+      "gd3_u": 0,
+      "gd3_p": 3,
+      "gd3_t": 2584,
+      "gd3_s": 7.05,
+      "gd3_del_density_pct": 7.9649,
+      "pp2": "OPEN",
+      "pp2_del": 1,
+      "pp2_s": 8.96,
+      "pp3": "UNSAT",
+      "pp3_del": 2493,
+      "pp3_s": 15.33,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 30,
+      "seed": 3,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 9.41,
+      "cc_forb_pairs": 2,
+      "cc_atoms_tested": 8,
+      "cc_min_max_chi": 0.913,
+      "gd2": "PASS",
+      "gd2_del": 1,
+      "gd2_ms": 110.6,
+      "gd2_ghost": {},
+      "gd3": "UNSAT",
+      "gd3_del": 2274,
+      "gd3_u": 0,
+      "gd3_p": 1,
+      "gd3_t": 2273,
+      "gd3_s": 1.93,
+      "gd3_del_density_pct": 7.0012,
+      "pp2": "OPEN",
+      "pp2_del": 3,
+      "pp2_s": 9.55,
+      "pp3": "UNSAT",
+      "pp3_del": 1057,
+      "pp3_s": 10.92,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 30,
+      "seed": 10,
+      "exp": "SAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 9.56,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 9,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 1,
+      "gd2_ms": 109.8,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 6133,
+      "gd3_u": 0,
+      "gd3_p": 1,
+      "gd3_t": 6132,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 18.8824,
+      "pp2": "OPEN",
+      "pp2_del": 1,
+      "pp2_s": 9.67,
+      "pp3": "OPEN",
+      "pp3_del": 6133,
+      "pp3_s": 22.93,
+      "gd3_to_cc": 2
+    },
+    {
+      "n": 32,
+      "seed": 1,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 8.6,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 7,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 71.3,
+      "gd2_ghost": {
+        "clause_support_hist": {
+          "1": 114,
+          "7": 13
+        },
+        "ghost_7_count": 13,
+        "total_3clauses": 127,
+        "verified_marginals": 1524
+      },
+      "gd3": "UNSAT",
+      "gd3_del": 2578,
+      "gd3_u": 0,
+      "gd3_p": 1,
+      "gd3_t": 2577,
+      "gd3_s": 8.92,
+      "gd3_del_density_pct": 6.497,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 8.67,
+      "pp3": "UNSAT",
+      "pp3_del": 2578,
+      "pp3_s": 17.52,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 32,
+      "seed": 2,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 10.16,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 6,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 1,
+      "gd2_ms": 127.1,
+      "gd2_ghost": {},
+      "gd3": "UNSAT",
+      "gd3_del": 2527,
+      "gd3_u": 0,
+      "gd3_p": 5,
+      "gd3_t": 2522,
+      "gd3_s": 10.31,
+      "gd3_del_density_pct": 6.3684,
+      "pp2": "OPEN",
+      "pp2_del": 1,
+      "pp2_s": 10.29,
+      "pp3": "UNSAT",
+      "pp3_del": 2527,
+      "pp3_s": 20.47,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 32,
+      "seed": 3,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 9.22,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 7,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 70.7,
+      "gd2_ghost": {},
+      "gd3": "UNSAT",
+      "gd3_del": 2255,
+      "gd3_u": 0,
+      "gd3_p": 6,
+      "gd3_t": 2249,
+      "gd3_s": 6.56,
+      "gd3_del_density_pct": 5.683,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 9.29,
+      "pp3": "UNSAT",
+      "pp3_del": 2255,
+      "pp3_s": 15.78,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 32,
+      "seed": 14,
+      "exp": "SAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 8.71,
+      "cc_forb_pairs": 1,
+      "cc_atoms_tested": 8,
+      "cc_min_max_chi": 0.9565,
+      "gd2": "PASS",
+      "gd2_del": 3,
+      "gd2_ms": 132.7,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 3496,
+      "gd3_u": 0,
+      "gd3_p": 3,
+      "gd3_t": 3493,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 8.8105,
+      "pp2": "OPEN",
+      "pp2_del": 8,
+      "pp2_s": 8.85,
+      "pp3": "OPEN",
+      "pp3_del": 6870,
+      "pp3_s": 21.91,
+      "gd3_to_cc": 22
+    },
+    {
+      "n": 34,
+      "seed": 2,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 8.88,
+      "cc_forb_pairs": 1,
+      "cc_atoms_tested": 7,
+      "cc_min_max_chi": 0.9286,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 80.0,
+      "gd2_ghost": {
+        "clause_support_hist": {
+          "1": 121,
+          "7": 15
+        },
+        "ghost_7_count": 15,
+        "total_3clauses": 136,
+        "verified_marginals": 1632
+      },
+      "gd3": "TIMEOUT",
+      "gd3_del": 203,
+      "gd3_u": 0,
+      "gd3_p": 1,
+      "gd3_t": 202,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.424,
+      "pp2": "OPEN",
+      "pp2_del": 2,
+      "pp2_s": 9.03,
+      "pp3": "OPEN",
+      "pp3_del": 577,
+      "pp3_s": 22.06,
+      "gd3_to_cc": 11
+    },
+    {
+      "n": 34,
+      "seed": 3,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 9.18,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 6,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 79.4,
+      "gd2_ghost": {},
+      "gd3": "UNSAT",
+      "gd3_del": 1475,
+      "gd3_u": 0,
+      "gd3_p": 0,
+      "gd3_t": 1475,
+      "gd3_s": 6.4,
+      "gd3_del_density_pct": 3.0811,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 9.26,
+      "pp3": "UNSAT",
+      "pp3_del": 1475,
+      "pp3_s": 15.58,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 34,
+      "seed": 4,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 10.26,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 7,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 81.1,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 984,
+      "gd3_u": 0,
+      "gd3_p": 5,
+      "gd3_t": 979,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 2.0555,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 10.34,
+      "pp3": "OPEN",
+      "pp3_del": 984,
+      "pp3_s": 24.48,
+      "gd3_to_cc": 12
+    },
+    {
+      "n": 34,
+      "seed": 1,
+      "exp": "SAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 9.89,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 7,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 80.3,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 515,
+      "gd3_u": 0,
+      "gd3_p": 1,
+      "gd3_t": 514,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 1.0758,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 9.97,
+      "pp3": "OPEN",
+      "pp3_del": 515,
+      "pp3_s": 23.59,
+      "gd3_to_cc": 3
+    },
+    {
+      "n": 36,
+      "seed": 1,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 10.23,
+      "cc_forb_pairs": 2,
+      "cc_atoms_tested": 7,
+      "cc_min_max_chi": 0.9532,
+      "gd2": "PASS",
+      "gd2_del": 5,
+      "gd2_ms": 176.0,
+      "gd2_ghost": {
+        "clause_support_hist": {
+          "1": 127,
+          "3": 1,
+          "7": 13
+        },
+        "ghost_7_count": 13,
+        "total_3clauses": 141,
+        "verified_marginals": 1692
+      },
+      "gd3": "UNSAT",
+      "gd3_del": 2645,
+      "gd3_u": 0,
+      "gd3_p": 5,
+      "gd3_t": 2640,
+      "gd3_s": 6.82,
+      "gd3_del_density_pct": 4.6306,
+      "pp2": "OPEN",
+      "pp2_del": 28,
+      "pp2_s": 10.74,
+      "pp3": "UNSAT",
+      "pp3_del": 1371,
+      "pp3_s": 16.97,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 36,
+      "seed": 3,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 11.39,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 7,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 2,
+      "gd2_ms": 162.8,
+      "gd2_ghost": {},
+      "gd3": "UNSAT",
+      "gd3_del": 1115,
+      "gd3_u": 0,
+      "gd3_p": 70,
+      "gd3_t": 1045,
+      "gd3_s": 10.37,
+      "gd3_del_density_pct": 1.952,
+      "pp2": "OPEN",
+      "pp2_del": 2,
+      "pp2_s": 11.55,
+      "pp3": "UNSAT",
+      "pp3_del": 1115,
+      "pp3_s": 21.76,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 36,
+      "seed": 4,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 10.46,
+      "cc_forb_pairs": 1,
+      "cc_atoms_tested": 6,
+      "cc_min_max_chi": 0.9167,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 88.7,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 424,
+      "gd3_u": 0,
+      "gd3_p": 2,
+      "gd3_t": 422,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.7423,
+      "pp2": "OPEN",
+      "pp2_del": 1,
+      "pp2_s": 10.62,
+      "pp3": "UNSAT",
+      "pp3_del": 1297,
+      "pp3_s": 20.61,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 36,
+      "seed": 2,
+      "exp": "SAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 9.33,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 6,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 89.0,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 445,
+      "gd3_u": 0,
+      "gd3_p": 3,
+      "gd3_t": 442,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.7791,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 9.42,
+      "pp3": "OPEN",
+      "pp3_del": 445,
+      "pp3_s": 23.2,
+      "gd3_to_cc": 7
+    },
+    {
+      "n": 38,
+      "seed": 1,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 10.77,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 5,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 1,
+      "gd2_ms": 181.9,
+      "gd2_ghost": {
+        "clause_support_hist": {
+          "1": 130,
+          "7": 21
+        },
+        "ghost_7_count": 21,
+        "total_3clauses": 151,
+        "verified_marginals": 1812
+      },
+      "gd3": "TIMEOUT",
+      "gd3_del": 581,
+      "gd3_u": 0,
+      "gd3_p": 3,
+      "gd3_t": 578,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.8609,
+      "pp2": "OPEN",
+      "pp2_del": 1,
+      "pp2_s": 10.96,
+      "pp3": "OPEN",
+      "pp3_del": 581,
+      "pp3_s": 26.18,
+      "gd3_to_cc": 7
+    },
+    {
+      "n": 38,
+      "seed": 3,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 10.63,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 6,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 1,
+      "gd2_ms": 179.8,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 324,
+      "gd3_u": 0,
+      "gd3_p": 1,
+      "gd3_t": 323,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.4801,
+      "pp2": "OPEN",
+      "pp2_del": 1,
+      "pp2_s": 10.81,
+      "pp3": "OPEN",
+      "pp3_del": 324,
+      "pp3_s": 25.04,
+      "gd3_to_cc": 1
+    },
+    {
+      "n": 38,
+      "seed": 4,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 10.55,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 6,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 121.3,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 311,
+      "gd3_u": 0,
+      "gd3_p": 2,
+      "gd3_t": 309,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.4608,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 10.67,
+      "pp3": "OPEN",
+      "pp3_del": 311,
+      "pp3_s": 24.52,
+      "gd3_to_cc": 2
+    },
+    {
+      "n": 38,
+      "seed": 2,
+      "exp": "SAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 9.79,
+      "cc_forb_pairs": 1,
+      "cc_atoms_tested": 6,
+      "cc_min_max_chi": 0.8571,
+      "gd2": "PASS",
+      "gd2_del": 1,
+      "gd2_ms": 180.6,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 219,
+      "gd3_u": 0,
+      "gd3_p": 1,
+      "gd3_t": 218,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.3245,
+      "pp2": "OPEN",
+      "pp2_del": 2,
+      "pp2_s": 9.98,
+      "pp3": "OPEN",
+      "pp3_del": 220,
+      "pp3_s": 23.67,
+      "gd3_to_cc": 2
+    },
+    {
+      "n": 40,
+      "seed": 1,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 11.15,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 5,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 125.2,
+      "gd2_ghost": {
+        "clause_support_hist": {
+          "1": 137,
+          "7": 22
+        },
+        "ghost_7_count": 22,
+        "total_3clauses": 159,
+        "verified_marginals": 1908
+      },
+      "gd3": "TIMEOUT",
+      "gd3_del": 147,
+      "gd3_u": 0,
+      "gd3_p": 0,
+      "gd3_t": 147,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.186,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 11.27,
+      "pp3": "OPEN",
+      "pp3_del": 147,
+      "pp3_s": 26.03,
+      "gd3_to_cc": 2
+    },
+    {
+      "n": 40,
+      "seed": 2,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 10.91,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 5,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 111.8,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 341,
+      "gd3_u": 0,
+      "gd3_p": 2,
+      "gd3_t": 339,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.4314,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 11.02,
+      "pp3": "OPEN",
+      "pp3_del": 341,
+      "pp3_s": 26.15,
+      "gd3_to_cc": 5
+    },
+    {
+      "n": 40,
+      "seed": 3,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 10.63,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 5,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 115.3,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 332,
+      "gd3_u": 0,
+      "gd3_p": 0,
+      "gd3_t": 332,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.42,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 10.75,
+      "pp3": "OPEN",
+      "pp3_del": 332,
+      "pp3_s": 21.63,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 40,
+      "seed": 6,
+      "exp": "SAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 9.46,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 5,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 110.6,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 124,
+      "gd3_u": 0,
+      "gd3_p": 0,
+      "gd3_t": 124,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.1569,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 9.57,
+      "pp3": "OPEN",
+      "pp3_del": 124,
+      "pp3_s": 20.46,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 42,
+      "seed": 1,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 9.36,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 5,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 126.5,
+      "gd2_ghost": {
+        "clause_support_hist": {
+          "1": 140,
+          "7": 23
+        },
+        "ghost_7_count": 23,
+        "total_3clauses": 163,
+        "verified_marginals": 1956
+      },
+      "gd3": "TIMEOUT",
+      "gd3_del": 102,
+      "gd3_u": 0,
+      "gd3_p": 0,
+      "gd3_t": 102,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.1111,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 9.49,
+      "pp3": "OPEN",
+      "pp3_del": 102,
+      "pp3_s": 20.36,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 42,
+      "seed": 3,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 10.67,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 5,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 123.3,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 103,
+      "gd3_u": 0,
+      "gd3_p": 0,
+      "gd3_t": 103,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.1122,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 10.8,
+      "pp3": "OPEN",
+      "pp3_del": 103,
+      "pp3_s": 21.67,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 42,
+      "seed": 4,
+      "exp": "UNSAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 10.81,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 5,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 127.1,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 222,
+      "gd3_u": 0,
+      "gd3_p": 0,
+      "gd3_t": 222,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.2417,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 10.94,
+      "pp3": "OPEN",
+      "pp3_del": 222,
+      "pp3_s": 21.81,
+      "gd3_to_cc": 0
+    },
+    {
+      "n": 42,
+      "seed": 2,
+      "exp": "SAT",
+      "cc_local": "FEASIBLE",
+      "cc_slab": [
+        0.0,
+        1.0
+      ],
+      "cc_s": 11.25,
+      "cc_forb_pairs": 0,
+      "cc_atoms_tested": 6,
+      "cc_min_max_chi": 1.0,
+      "gd2": "PASS",
+      "gd2_del": 0,
+      "gd2_ms": 124.0,
+      "gd2_ghost": {},
+      "gd3": "TIMEOUT",
+      "gd3_del": 254,
+      "gd3_u": 0,
+      "gd3_p": 0,
+      "gd3_t": 254,
+      "gd3_s": 11.0,
+      "gd3_del_density_pct": 0.2766,
+      "pp2": "OPEN",
+      "pp2_del": 0,
+      "pp2_s": 11.37,
+      "pp3": "OPEN",
+      "pp3_del": 254,
+      "pp3_s": 22.25,
+      "gd3_to_cc": 0
+    }
+  ]
+}

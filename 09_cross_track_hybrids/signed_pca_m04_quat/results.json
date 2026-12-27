@@ -1,0 +1,1911 @@
+{
+  "meta": {
+    "track": 61,
+    "hypothesis": "G37",
+    "elapsed_sec": 75.43420130497543,
+    "workers": 8
+  },
+  "unit_tests": {
+    "jacobi_orth_err": 2.6645352591003757e-15,
+    "jacobi_rec_err": 3.186628738660602e-11,
+    "grad_4d_err": 6.542953956412134e-10,
+    "grad_kd_err": 5.300559990928377e-10,
+    "tseitin_fallback": true,
+    "unsat_false_sat": 0,
+    "unsat_total_checks": 108
+  },
+  "part1_summary": {
+    "Diamond-24": {
+      "count": 16,
+      "n_unique": 6,
+      "n_multi": 10,
+      "cap_sig": 0.796952291775328,
+      "cap_lap": 0.25795526669893665,
+      "top1_overlap": 0.6528053277513294,
+      "corr_rand": 0.01770223963210843,
+      "corr_sig": 0.0689874001657729,
+      "ms_jac": 21.034706489444943,
+      "ms_bp": 5.951734750851756,
+      "fb_pct": 0.0,
+      "budgets": {
+        "50": {
+          "Random": {
+            "mean_V": 7.0,
+            "mean_dH": 0.5078125,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 6.625,
+            "mean_dH": 0.4869791666666667,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 1.6875,
+            "mean_dH": 0.2708333333333333,
+            "hit_pct": 6.25
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 1.875,
+            "mean_dH": 0.3229166666666667,
+            "hit_pct": 6.25
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 2.125,
+            "mean_dH": 0.3255208333333333,
+            "hit_pct": 6.25
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 0.75,
+            "mean_dH": 0.2265625,
+            "hit_pct": 56.25
+          },
+          "sig25_vs_rand_V": {
+            "w": 16,
+            "l": 0,
+            "p": 3.0517578125e-05
+          },
+          "sig25_vs_rand_dH": {
+            "w": 11,
+            "l": 4,
+            "p": 0.11846923828125
+          }
+        },
+        "200": {
+          "Random": {
+            "mean_V": 6.0,
+            "mean_dH": 0.4973958333333333,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 5.875,
+            "mean_dH": 0.4244791666666667,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 1.125,
+            "mean_dH": 0.3307291666666667,
+            "hit_pct": 18.75
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 1.5,
+            "mean_dH": 0.203125,
+            "hit_pct": 12.5
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 1.4375,
+            "mean_dH": 0.2630208333333333,
+            "hit_pct": 6.25
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 0.25,
+            "mean_dH": 0.09114583333333333,
+            "hit_pct": 75.0
+          },
+          "sig25_vs_rand_V": {
+            "w": 16,
+            "l": 0,
+            "p": 3.0517578125e-05
+          },
+          "sig25_vs_rand_dH": {
+            "w": 13,
+            "l": 3,
+            "p": 0.021270751953125
+          }
+        }
+      }
+    },
+    "Diamond-32": {
+      "count": 18,
+      "n_unique": 6,
+      "n_multi": 12,
+      "cap_sig": 0.7898583681285308,
+      "cap_lap": 0.28347464043968895,
+      "top1_overlap": 0.5607934043832721,
+      "corr_rand": -6.276262631720687e-05,
+      "corr_sig": 0.052314062363275196,
+      "ms_jac": 54.90012333676633,
+      "ms_bp": 11.501977601761205,
+      "fb_pct": 0.0,
+      "budgets": {
+        "50": {
+          "Random": {
+            "mean_V": 9.777777777777779,
+            "mean_dH": 0.5347222222222222,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 9.833333333333334,
+            "mean_dH": 0.4253472222222222,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 2.7222222222222223,
+            "mean_dH": 0.4010416666666667,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 3.111111111111111,
+            "mean_dH": 0.4184027777777778,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 3.6666666666666665,
+            "mean_dH": 0.4201388888888889,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 1.1666666666666667,
+            "mean_dH": 0.2847222222222222,
+            "hit_pct": 38.88888888888889
+          },
+          "sig25_vs_rand_V": {
+            "w": 18,
+            "l": 0,
+            "p": 7.62939453125e-06
+          },
+          "sig25_vs_rand_dH": {
+            "w": 10,
+            "l": 5,
+            "p": 0.3017578125
+          }
+        },
+        "200": {
+          "Random": {
+            "mean_V": 8.166666666666666,
+            "mean_dH": 0.4548611111111111,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 8.944444444444445,
+            "mean_dH": 0.4774305555555556,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 2.3333333333333335,
+            "mean_dH": 0.3194444444444444,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 2.888888888888889,
+            "mean_dH": 0.34375,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 3.388888888888889,
+            "mean_dH": 0.4236111111111111,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 0.7777777777777778,
+            "mean_dH": 0.16145833333333334,
+            "hit_pct": 55.55555555555556
+          },
+          "sig25_vs_rand_V": {
+            "w": 18,
+            "l": 0,
+            "p": 7.62939453125e-06
+          },
+          "sig25_vs_rand_dH": {
+            "w": 13,
+            "l": 4,
+            "p": 0.049041748046875
+          }
+        }
+      }
+    },
+    "Diamond-40": {
+      "count": 18,
+      "n_unique": 4,
+      "n_multi": 14,
+      "cap_sig": 0.7872592948258362,
+      "cap_lap": 0.3304051094591135,
+      "top1_overlap": 0.5882060471497157,
+      "corr_rand": 0.02144573938112628,
+      "corr_sig": 0.032170024957086214,
+      "ms_jac": 77.03400805540797,
+      "ms_bp": 17.521813220810145,
+      "fb_pct": 0.0,
+      "budgets": {
+        "50": {
+          "Random": {
+            "mean_V": 12.0,
+            "mean_dH": 0.49027777777777776,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 12.444444444444445,
+            "mean_dH": 0.4263888888888889,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 4.0,
+            "mean_dH": 0.3416666666666667,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 4.166666666666667,
+            "mean_dH": 0.4027777777777778,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 4.388888888888889,
+            "mean_dH": 0.3388888888888889,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 1.5,
+            "mean_dH": 0.29305555555555557,
+            "hit_pct": 33.33333333333333
+          },
+          "sig25_vs_rand_V": {
+            "w": 18,
+            "l": 0,
+            "p": 7.62939453125e-06
+          },
+          "sig25_vs_rand_dH": {
+            "w": 10,
+            "l": 8,
+            "p": 0.8145294189453125
+          }
+        },
+        "200": {
+          "Random": {
+            "mean_V": 11.722222222222221,
+            "mean_dH": 0.4736111111111111,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 11.055555555555555,
+            "mean_dH": 0.43333333333333335,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 3.3333333333333335,
+            "mean_dH": 0.34444444444444444,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 3.388888888888889,
+            "mean_dH": 0.3625,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 4.0,
+            "mean_dH": 0.3819444444444445,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 0.8333333333333334,
+            "mean_dH": 0.225,
+            "hit_pct": 44.44444444444444
+          },
+          "sig25_vs_rand_V": {
+            "w": 18,
+            "l": 0,
+            "p": 7.62939453125e-06
+          },
+          "sig25_vs_rand_dH": {
+            "w": 13,
+            "l": 5,
+            "p": 0.09625244140625
+          }
+        }
+      }
+    },
+    "Diamond-48": {
+      "count": 18,
+      "n_unique": 2,
+      "n_multi": 16,
+      "cap_sig": 0.7918190757255609,
+      "cap_lap": 0.2738376043027798,
+      "top1_overlap": 0.6401326821854555,
+      "corr_rand": -0.014642240447369429,
+      "corr_sig": 0.05307546940929889,
+      "ms_jac": 143.76750143451824,
+      "ms_bp": 31.525999440216562,
+      "fb_pct": 0.0,
+      "budgets": {
+        "50": {
+          "Random": {
+            "mean_V": 15.5,
+            "mean_dH": 0.5011574074074074,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 16.666666666666668,
+            "mean_dH": 0.5,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 4.777777777777778,
+            "mean_dH": 0.28125,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 4.944444444444445,
+            "mean_dH": 0.2962962962962963,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 5.166666666666667,
+            "mean_dH": 0.2951388888888889,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 1.8333333333333333,
+            "mean_dH": 0.2835648148148148,
+            "hit_pct": 11.11111111111111
+          },
+          "sig25_vs_rand_V": {
+            "w": 18,
+            "l": 0,
+            "p": 7.62939453125e-06
+          },
+          "sig25_vs_rand_dH": {
+            "w": 15,
+            "l": 3,
+            "p": 0.007537841796875
+          }
+        },
+        "200": {
+          "Random": {
+            "mean_V": 14.777777777777779,
+            "mean_dH": 0.48842592592592593,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 15.11111111111111,
+            "mean_dH": 0.4305555555555556,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 4.444444444444445,
+            "mean_dH": 0.2743055555555556,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 4.777777777777778,
+            "mean_dH": 0.28587962962962965,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 5.055555555555555,
+            "mean_dH": 0.3159722222222222,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 1.5555555555555556,
+            "mean_dH": 0.3263888888888889,
+            "hit_pct": 22.22222222222222
+          },
+          "sig25_vs_rand_V": {
+            "w": 18,
+            "l": 0,
+            "p": 7.62939453125e-06
+          },
+          "sig25_vs_rand_dH": {
+            "w": 13,
+            "l": 5,
+            "p": 0.09625244140625
+          }
+        }
+      }
+    },
+    "Diamond-56": {
+      "count": 16,
+      "n_unique": 2,
+      "n_multi": 14,
+      "cap_sig": 0.8140135697309658,
+      "cap_lap": 0.3324756335858591,
+      "top1_overlap": 0.6059910880848912,
+      "corr_rand": 0.020915377000374276,
+      "corr_sig": -0.0018314793575232497,
+      "ms_jac": 254.44803274513106,
+      "ms_bp": 40.42841480986681,
+      "fb_pct": 0.0,
+      "budgets": {
+        "50": {
+          "Random": {
+            "mean_V": 19.9375,
+            "mean_dH": 0.47767857142857145,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 20.6875,
+            "mean_dH": 0.47767857142857145,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 5.9375,
+            "mean_dH": 0.3482142857142857,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 6.125,
+            "mean_dH": 0.3671875,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 6.125,
+            "mean_dH": 0.3671875,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 2.5625,
+            "mean_dH": 0.5290178571428571,
+            "hit_pct": 6.25
+          },
+          "sig25_vs_rand_V": {
+            "w": 16,
+            "l": 0,
+            "p": 3.0517578125e-05
+          },
+          "sig25_vs_rand_dH": {
+            "w": 11,
+            "l": 5,
+            "p": 0.210113525390625
+          }
+        },
+        "200": {
+          "Random": {
+            "mean_V": 18.1875,
+            "mean_dH": 0.4877232142857143,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 18.0,
+            "mean_dH": 0.4654017857142857,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 5.375,
+            "mean_dH": 0.3560267857142857,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 5.75,
+            "mean_dH": 0.36160714285714285,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 6.0,
+            "mean_dH": 0.3671875,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 1.3125,
+            "mean_dH": 0.234375,
+            "hit_pct": 37.5
+          },
+          "sig25_vs_rand_V": {
+            "w": 16,
+            "l": 0,
+            "p": 3.0517578125e-05
+          },
+          "sig25_vs_rand_dH": {
+            "w": 10,
+            "l": 6,
+            "p": 0.454498291015625
+          }
+        }
+      }
+    },
+    "Grotzsch-e": {
+      "count": 6,
+      "n_unique": 0,
+      "n_multi": 6,
+      "cap_sig": 0.6810898698133958,
+      "cap_lap": 7.032493650038074e-23,
+      "top1_overlap": 0.5543019001344037,
+      "corr_rand": 0.5558502479422052,
+      "corr_sig": 0.21433316370393826,
+      "ms_jac": 45.82018881531743,
+      "ms_bp": 7.227097337211792,
+      "fb_pct": 0.0,
+      "budgets": {
+        "50": {
+          "Random": {
+            "mean_V": 10.5,
+            "mean_dH": 0.3484848484848485,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 21.666666666666668,
+            "mean_dH": 0.43434343434343436,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 5.0,
+            "mean_dH": 0.35353535353535354,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 5.0,
+            "mean_dH": 0.2828282828282828,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 7.0,
+            "mean_dH": 0.35353535353535354,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 1.1666666666666667,
+            "mean_dH": 0.20707070707070707,
+            "hit_pct": 0.0
+          },
+          "sig25_vs_rand_V": {
+            "w": 6,
+            "l": 0,
+            "p": 0.03125
+          },
+          "sig25_vs_rand_dH": {
+            "w": 4,
+            "l": 1,
+            "p": 0.375
+          }
+        },
+        "200": {
+          "Random": {
+            "mean_V": 8.666666666666666,
+            "mean_dH": 0.297979797979798,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 18.0,
+            "mean_dH": 0.4393939393939394,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 3.8333333333333335,
+            "mean_dH": 0.3181818181818182,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 4.5,
+            "mean_dH": 0.24242424242424243,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 4.833333333333333,
+            "mean_dH": 0.2676767676767677,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 1.3333333333333333,
+            "mean_dH": 0.1717171717171717,
+            "hit_pct": 0.0
+          },
+          "sig25_vs_rand_V": {
+            "w": 6,
+            "l": 0,
+            "p": 0.03125
+          },
+          "sig25_vs_rand_dH": {
+            "w": 2,
+            "l": 1,
+            "p": 1.0
+          }
+        }
+      }
+    },
+    "Tseitin-Prism-24": {
+      "count": 6,
+      "n_unique": 0,
+      "n_multi": 6,
+      "cap_sig": 0.0,
+      "cap_lap": 0.0,
+      "top1_overlap": 0.0,
+      "corr_rand": 0.006165141737291821,
+      "corr_sig": 0.006165141737291821,
+      "ms_jac": 0.20157184917479753,
+      "ms_bp": 0.6901988429793467,
+      "fb_pct": 100.0,
+      "budgets": {
+        "50": {
+          "Random": {
+            "mean_V": 4.0,
+            "mean_dH": 0.4166666666666667,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 4.0,
+            "mean_dH": 0.3402777777777778,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 3.6666666666666665,
+            "mean_dH": 0.41666666666666663,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 4.0,
+            "mean_dH": 0.3541666666666667,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 3.6666666666666665,
+            "mean_dH": 0.375,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 4.0,
+            "mean_dH": 0.3819444444444444,
+            "hit_pct": 0.0
+          },
+          "sig25_vs_rand_V": {
+            "w": 0,
+            "l": 0,
+            "p": 1.0
+          },
+          "sig25_vs_rand_dH": {
+            "w": 3,
+            "l": 2,
+            "p": 1.0
+          }
+        },
+        "200": {
+          "Random": {
+            "mean_V": 3.0,
+            "mean_dH": 0.3402777777777778,
+            "hit_pct": 0.0
+          },
+          "Lap-PCA(0.25n)": {
+            "mean_V": 3.3333333333333335,
+            "mean_dH": 0.3055555555555556,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.20n)": {
+            "mean_V": 2.6666666666666665,
+            "mean_dH": 0.3819444444444444,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA(0.25n)": {
+            "mean_V": 3.3333333333333335,
+            "mean_dH": 0.375,
+            "hit_pct": 16.666666666666664
+          },
+          "Signed-PCA(0.35n)": {
+            "mean_V": 2.3333333333333335,
+            "mean_dH": 0.3402777777777778,
+            "hit_pct": 0.0
+          },
+          "Signed-PCA-Grad(0.25n)": {
+            "mean_V": 3.3333333333333335,
+            "mean_dH": 0.3680555555555556,
+            "hit_pct": 0.0
+          },
+          "sig25_vs_rand_V": {
+            "w": 1,
+            "l": 2,
+            "p": 1.0
+          },
+          "sig25_vs_rand_dH": {
+            "w": 2,
+            "l": 4,
+            "p": 0.6875
+          }
+        }
+      }
+    }
+  },
+  "part1_unique_multi_split": {
+    "Unique-SAT": {
+      "count": 20,
+      "50": {
+        "Rand": [
+          11.0,
+          0.5480059523809524
+        ],
+        "Lap25": [
+          10.9,
+          0.5061755952380952
+        ],
+        "Sig25": [
+          3.65,
+          0.41464285714285715
+        ],
+        "SigGrad25": [
+          1.65,
+          0.41105654761904764
+        ],
+        "V_wl": [
+          20,
+          0,
+          1.9073486328125e-06
+        ],
+        "dH_wl": [
+          12,
+          7,
+          0.359283447265625
+        ]
+      },
+      "200": {
+        "Rand": [
+          10.1,
+          0.5020833333333333
+        ],
+        "Lap25": [
+          10.25,
+          0.5314285714285715
+        ],
+        "Sig25": [
+          3.25,
+          0.3594345238095238
+        ],
+        "SigGrad25": [
+          0.8,
+          0.19845238095238094
+        ],
+        "V_wl": [
+          20,
+          0,
+          1.9073486328125e-06
+        ],
+        "dH_wl": [
+          12,
+          7,
+          0.359283447265625
+        ]
+      }
+    },
+    "Multi-SAT": {
+      "count": 66,
+      "50": {
+        "Rand": [
+          13.363636363636363,
+          0.4890692640692641
+        ],
+        "Lap25": [
+          13.93939393939394,
+          0.4491251803751804
+        ],
+        "Sig25": [
+          4.166666666666667,
+          0.3464150432900433
+        ],
+        "SigGrad25": [
+          1.5303030303030303,
+          0.29352002164502167
+        ],
+        "V_wl": [
+          66,
+          0,
+          2.710505431213761e-20
+        ],
+        "dH_wl": [
+          45,
+          18,
+          0.0008980471786680215
+        ]
+      },
+      "200": {
+        "Rand": [
+          12.257575757575758,
+          0.4730970418470419
+        ],
+        "Lap25": [
+          12.257575757575758,
+          0.42050414862914864
+        ],
+        "Sig25": [
+          3.787878787878788,
+          0.29856601731601734
+        ],
+        "SigGrad25": [
+          1.0,
+          0.21318993506493505
+        ],
+        "V_wl": [
+          66,
+          0,
+          2.710505431213761e-20
+        ],
+        "dH_wl": [
+          50,
+          16,
+          3.328235017032062e-05
+        ]
+      }
+    },
+    "All-Diamond": {
+      "count": 86,
+      "50": {
+        "Rand": [
+          12.813953488372093,
+          0.5027754706533777
+        ],
+        "Lap25": [
+          13.232558139534884,
+          0.4623927187153931
+        ],
+        "Sig25": [
+          4.046511627906977,
+          0.36228197674418605
+        ],
+        "SigGrad25": [
+          1.558139534883721,
+          0.32085409745293464
+        ],
+        "V_wl": [
+          86,
+          0,
+          2.5849394142282115e-26
+        ],
+        "dH_wl": [
+          57,
+          25,
+          0.0005347214913281791
+        ]
+      },
+      "200": {
+        "Rand": [
+          11.755813953488373,
+          0.47983803986710966
+        ],
+        "Lap25": [
+          11.790697674418604,
+          0.4463005260243632
+        ],
+        "Sig25": [
+          3.6627906976744184,
+          0.31272148394241417
+        ],
+        "SigGrad25": [
+          0.9534883720930233,
+          0.2097625968992248
+        ],
+        "V_wl": [
+          86,
+          0,
+          2.5849394142282115e-26
+        ],
+        "dH_wl": [
+          62,
+          23,
+          2.7713609491245692e-05
+        ]
+      }
+    }
+  },
+  "part2_summary": {
+    "eq_work": {
+      "Diamond-32": {
+        "WalkSAT(Rand)": {
+          "solved": 15,
+          "total": 18,
+          "pct": 83.33333333333333,
+          "med_flips_all": 500.0,
+          "med_flips_solved": 299,
+          "mean_ms_tot": 4.90771438085681,
+          "mean_ms_no_jac": 4.90771438085681
+        },
+        "SignedPCA->WalkSAT": {
+          "solved": 15,
+          "total": 18,
+          "pct": 83.33333333333333,
+          "med_flips_all": 932.5,
+          "med_flips_solved": 746,
+          "mean_ms_tot": 51.527952280594036,
+          "mean_ms_no_jac": 5.417468782979995
+        },
+        "M04(Rand)": {
+          "solved": 18,
+          "total": 18,
+          "pct": 100.0,
+          "med_flips_all": 278.5,
+          "med_flips_solved": 278.5,
+          "mean_ms_tot": 3.5114375576894314,
+          "mean_ms_no_jac": 3.5114375576894314
+        },
+        "SignedPCA->M04": {
+          "solved": 18,
+          "total": 18,
+          "pct": 100.0,
+          "med_flips_all": 623.0,
+          "med_flips_solved": 623.0,
+          "mean_ms_tot": 50.28331310798725,
+          "mean_ms_no_jac": 4.172829610373204
+        },
+        "SignedPCA-Rst->M04": {
+          "solved": 17,
+          "total": 18,
+          "pct": 94.44444444444444,
+          "med_flips_all": 390.5,
+          "med_flips_solved": 383,
+          "mean_ms_tot": 49.90293704839941,
+          "mean_ms_no_jac": 3.792453550785366
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 13,
+          "total": 18,
+          "pct": 72.22222222222223,
+          "med_steps_all": 124.0,
+          "mean_ms_tot": 71.95883833790302,
+          "mean_ms_no_jac": 71.95883833790302
+        },
+        "SignedPCA->4D-QuatDiv": {
+          "solved": 17,
+          "total": 18,
+          "pct": 94.44444444444444,
+          "med_steps_all": 127.0,
+          "mean_ms_tot": 128.89781563232341,
+          "mean_ms_no_jac": 82.78733213470939
+        },
+        "kD-QuatDiv(Pure)": {
+          "solved": 5,
+          "total": 18,
+          "pct": 27.77777777777778,
+          "med_steps_all": 300.0,
+          "mean_ms_tot": 152.25172477787257,
+          "mean_ms_no_jac": 106.14124128025853
+        },
+        "kD-QuatDiv->4D-QuatDiv": {
+          "solved": 12,
+          "total": 18,
+          "pct": 66.66666666666667,
+          "med_steps_all": 150.0,
+          "mean_ms_tot": 137.03285471355127,
+          "mean_ms_no_jac": 90.92237121593725
+        }
+      },
+      "Diamond-40": {
+        "WalkSAT(Rand)": {
+          "solved": 11,
+          "total": 18,
+          "pct": 61.111111111111114,
+          "med_flips_all": 1290.5,
+          "med_flips_solved": 820,
+          "mean_ms_tot": 16.74208299502627,
+          "mean_ms_no_jac": 16.74208299502627
+        },
+        "SignedPCA->WalkSAT": {
+          "solved": 14,
+          "total": 18,
+          "pct": 77.77777777777777,
+          "med_flips_all": 773.0,
+          "med_flips_solved": 711.5,
+          "mean_ms_tot": 140.9821988781914,
+          "mean_ms_no_jac": 14.732383996791517
+        },
+        "M04(Rand)": {
+          "solved": 18,
+          "total": 18,
+          "pct": 100.0,
+          "med_flips_all": 382.0,
+          "med_flips_solved": 382.0,
+          "mean_ms_tot": 8.541368999026922,
+          "mean_ms_no_jac": 8.541368999026922
+        },
+        "SignedPCA->M04": {
+          "solved": 17,
+          "total": 18,
+          "pct": 94.44444444444444,
+          "med_flips_all": 1133.0,
+          "med_flips_solved": 1094,
+          "mean_ms_tot": 138.55093359921335,
+          "mean_ms_no_jac": 12.30111871781345
+        },
+        "SignedPCA-Rst->M04": {
+          "solved": 17,
+          "total": 18,
+          "pct": 94.44444444444444,
+          "med_flips_all": 500.5,
+          "med_flips_solved": 493,
+          "mean_ms_tot": 134.99402915800198,
+          "mean_ms_no_jac": 8.744214276602078
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 10,
+          "total": 18,
+          "pct": 55.55555555555556,
+          "med_steps_all": 252.0,
+          "mean_ms_tot": 233.70344439172186,
+          "mean_ms_no_jac": 233.70344439172186
+        },
+        "SignedPCA->4D-QuatDiv": {
+          "solved": 14,
+          "total": 18,
+          "pct": 77.77777777777777,
+          "med_steps_all": 101.0,
+          "mean_ms_tot": 242.78829776772506,
+          "mean_ms_no_jac": 116.53848288632516
+        },
+        "kD-QuatDiv(Pure)": {
+          "solved": 1,
+          "total": 18,
+          "pct": 5.555555555555555,
+          "med_steps_all": 360.0,
+          "mean_ms_tot": 558.8371069881962,
+          "mean_ms_no_jac": 432.58729210679627
+        },
+        "kD-QuatDiv->4D-QuatDiv": {
+          "solved": 15,
+          "total": 18,
+          "pct": 83.33333333333333,
+          "med_steps_all": 226.5,
+          "mean_ms_tot": 341.9220109386111,
+          "mean_ms_no_jac": 215.67219605721118
+        }
+      },
+      "Diamond-48": {
+        "WalkSAT(Rand)": {
+          "solved": 15,
+          "total": 18,
+          "pct": 83.33333333333333,
+          "med_flips_all": 1566.5,
+          "med_flips_solved": 892,
+          "mean_ms_tot": 15.304872830812302,
+          "mean_ms_no_jac": 15.304872830812302
+        },
+        "SignedPCA->WalkSAT": {
+          "solved": 16,
+          "total": 18,
+          "pct": 88.88888888888889,
+          "med_flips_all": 957.5,
+          "med_flips_solved": 886.0,
+          "mean_ms_tot": 219.29675421819815,
+          "mean_ms_no_jac": 13.378243560307762
+        },
+        "M04(Rand)": {
+          "solved": 16,
+          "total": 18,
+          "pct": 88.88888888888889,
+          "med_flips_all": 773.0,
+          "med_flips_solved": 695.0,
+          "mean_ms_tot": 14.03058789178936,
+          "mean_ms_no_jac": 14.03058789178936
+        },
+        "SignedPCA->M04": {
+          "solved": 16,
+          "total": 18,
+          "pct": 88.88888888888889,
+          "med_flips_all": 1368.0,
+          "med_flips_solved": 1222.0,
+          "mean_ms_tot": 224.75365971008108,
+          "mean_ms_no_jac": 18.835149052190697
+        },
+        "SignedPCA-Rst->M04": {
+          "solved": 16,
+          "total": 18,
+          "pct": 88.88888888888889,
+          "med_flips_all": 854.0,
+          "med_flips_solved": 712.0,
+          "mean_ms_tot": 216.87025166142524,
+          "mean_ms_no_jac": 10.95174100353486
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 13,
+          "total": 18,
+          "pct": 72.22222222222223,
+          "med_steps_all": 150.0,
+          "mean_ms_tot": 168.31779571495846,
+          "mean_ms_no_jac": 168.31779571495846
+        },
+        "SignedPCA->4D-QuatDiv": {
+          "solved": 16,
+          "total": 18,
+          "pct": 88.88888888888889,
+          "med_steps_all": 44.0,
+          "mean_ms_tot": 306.15187115229975,
+          "mean_ms_no_jac": 100.23336049440938
+        },
+        "kD-QuatDiv(Pure)": {
+          "solved": 0,
+          "total": 18,
+          "pct": 0.0,
+          "med_steps_all": 420.0,
+          "mean_ms_tot": 586.8157822147218,
+          "mean_ms_no_jac": 380.89727155683147
+        },
+        "kD-QuatDiv->4D-QuatDiv": {
+          "solved": 12,
+          "total": 18,
+          "pct": 66.66666666666667,
+          "med_steps_all": 178.0,
+          "mean_ms_tot": 466.21211826439117,
+          "mean_ms_no_jac": 260.2936076065008
+        }
+      },
+      "Diamond-56": {
+        "WalkSAT(Rand)": {
+          "solved": 13,
+          "total": 16,
+          "pct": 81.25,
+          "med_flips_all": 2005.0,
+          "med_flips_solved": 1180,
+          "mean_ms_tot": 25.79169661839842,
+          "mean_ms_no_jac": 25.79169661839842
+        },
+        "SignedPCA->WalkSAT": {
+          "solved": 12,
+          "total": 16,
+          "pct": 75.0,
+          "med_flips_all": 1196.5,
+          "med_flips_solved": 996.5,
+          "mean_ms_tot": 455.6931906263344,
+          "mean_ms_no_jac": 29.633392325195018
+        },
+        "M04(Rand)": {
+          "solved": 11,
+          "total": 16,
+          "pct": 68.75,
+          "med_flips_all": 3310.0,
+          "med_flips_solved": 1777,
+          "mean_ms_tot": 32.79389118324616,
+          "mean_ms_no_jac": 32.79389118324616
+        },
+        "SignedPCA->M04": {
+          "solved": 14,
+          "total": 16,
+          "pct": 87.5,
+          "med_flips_all": 1911.0,
+          "med_flips_solved": 1609.0,
+          "mean_ms_tot": 458.2027024262061,
+          "mean_ms_no_jac": 32.14290412506671
+        },
+        "SignedPCA-Rst->M04": {
+          "solved": 13,
+          "total": 16,
+          "pct": 81.25,
+          "med_flips_all": 2524.5,
+          "med_flips_solved": 2182,
+          "mean_ms_tot": 471.8054339282389,
+          "mean_ms_no_jac": 45.745635627099546
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 12,
+          "total": 16,
+          "pct": 75.0,
+          "med_steps_all": 352.0,
+          "mean_ms_tot": 492.3324749979656,
+          "mean_ms_no_jac": 492.3324749979656
+        },
+        "SignedPCA->4D-QuatDiv": {
+          "solved": 13,
+          "total": 16,
+          "pct": 81.25,
+          "med_steps_all": 64.0,
+          "mean_ms_tot": 717.0506336769904,
+          "mean_ms_no_jac": 290.990835375851
+        },
+        "kD-QuatDiv(Pure)": {
+          "solved": 2,
+          "total": 16,
+          "pct": 12.5,
+          "med_steps_all": 480.0,
+          "mean_ms_tot": 1050.3271334855526,
+          "mean_ms_no_jac": 624.2673351844132
+        },
+        "kD-QuatDiv->4D-QuatDiv": {
+          "solved": 8,
+          "total": 16,
+          "pct": 50.0,
+          "med_steps_all": 416.0,
+          "mean_ms_tot": 870.5382183616166,
+          "mean_ms_no_jac": 444.4784200604772
+        }
+      },
+      "Grotzsch-e": {
+        "WalkSAT(Rand)": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_flips_all": 139.5,
+          "med_flips_solved": 139.5,
+          "mean_ms_tot": 1.0575681109912694,
+          "mean_ms_no_jac": 1.0575681109912694
+        },
+        "SignedPCA->WalkSAT": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_flips_all": 529.0,
+          "med_flips_solved": 529.0,
+          "mean_ms_tot": 50.52857269765809,
+          "mean_ms_no_jac": 4.166806396096945
+        },
+        "M04(Rand)": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_flips_all": 37.5,
+          "med_flips_solved": 37.5,
+          "mean_ms_tot": 0.2407562977168709,
+          "mean_ms_no_jac": 0.2407562977168709
+        },
+        "SignedPCA->M04": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_flips_all": 410.0,
+          "med_flips_solved": 410.0,
+          "mean_ms_tot": 48.931681690737605,
+          "mean_ms_no_jac": 2.569915389176458
+        },
+        "SignedPCA-Rst->M04": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_flips_all": 230.0,
+          "med_flips_solved": 230.0,
+          "mean_ms_tot": 47.66401780070737,
+          "mean_ms_no_jac": 1.302251499146223
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_steps_all": 40.0,
+          "mean_ms_tot": 18.97027640370652,
+          "mean_ms_no_jac": 18.97027640370652
+        },
+        "SignedPCA->4D-QuatDiv": {
+          "solved": 8,
+          "total": 10,
+          "pct": 80.0,
+          "med_steps_all": 68.0,
+          "mean_ms_tot": 87.85530068562366,
+          "mean_ms_no_jac": 41.493534384062514
+        },
+        "kD-QuatDiv(Pure)": {
+          "solved": 0,
+          "total": 10,
+          "pct": 0.0,
+          "med_steps_all": 240.0,
+          "mean_ms_tot": 130.69332850864157,
+          "mean_ms_no_jac": 84.33156220708042
+        },
+        "kD-QuatDiv->4D-QuatDiv": {
+          "solved": 5,
+          "total": 10,
+          "pct": 50.0,
+          "med_steps_all": 230.0,
+          "mean_ms_tot": 128.07719049742445,
+          "mean_ms_no_jac": 81.7154241958633
+        }
+      },
+      "2-SAT-36": {
+        "WalkSAT(Rand)": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_flips_all": 19.0,
+          "med_flips_solved": 19.0,
+          "mean_ms_tot": 0.45349259744398296,
+          "mean_ms_no_jac": 0.45349259744398296
+        },
+        "SignedPCA->WalkSAT": {
+          "solved": 9,
+          "total": 10,
+          "pct": 90.0,
+          "med_flips_all": 212.0,
+          "med_flips_solved": 212,
+          "mean_ms_tot": 81.36454860214144,
+          "mean_ms_no_jac": 6.371902802493423
+        },
+        "M04(Rand)": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_flips_all": 13.5,
+          "med_flips_solved": 13.5,
+          "mean_ms_tot": 0.10669899638742208,
+          "mean_ms_no_jac": 0.10669899638742208
+        },
+        "SignedPCA->M04": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_flips_all": 205.5,
+          "med_flips_solved": 205.5,
+          "mean_ms_tot": 77.33391919755377,
+          "mean_ms_no_jac": 2.341273397905752
+        },
+        "SignedPCA-Rst->M04": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_flips_all": 107.0,
+          "med_flips_solved": 107.0,
+          "mean_ms_tot": 76.01135090808384,
+          "mean_ms_no_jac": 1.0187051084358245
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_steps_all": 12.0,
+          "mean_ms_tot": 5.623192206257954,
+          "mean_ms_no_jac": 5.623192206257954
+        },
+        "SignedPCA->4D-QuatDiv": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_steps_all": 28.0,
+          "mean_ms_tot": 85.70756120607257,
+          "mean_ms_no_jac": 10.714915406424552
+        },
+        "kD-QuatDiv(Pure)": {
+          "solved": 6,
+          "total": 10,
+          "pct": 60.0,
+          "med_steps_all": 147.5,
+          "mean_ms_tot": 114.29874940076843,
+          "mean_ms_no_jac": 39.30610360112041
+        },
+        "kD-QuatDiv->4D-QuatDiv": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_steps_all": 57.0,
+          "mean_ms_tot": 90.31679349718615,
+          "mean_ms_no_jac": 15.324147697538137
+        }
+      },
+      "3-COL-45": {
+        "WalkSAT(Rand)": {
+          "solved": 7,
+          "total": 10,
+          "pct": 70.0,
+          "med_flips_all": 327.5,
+          "med_flips_solved": 122,
+          "mean_ms_tot": 2.0756378828082234,
+          "mean_ms_no_jac": 2.0756378828082234
+        },
+        "SignedPCA->WalkSAT": {
+          "solved": 8,
+          "total": 10,
+          "pct": 80.0,
+          "med_flips_all": 999.0,
+          "med_flips_solved": 856.0,
+          "mean_ms_tot": 181.15840349928476,
+          "mean_ms_no_jac": 5.1224414084572345
+        },
+        "M04(Rand)": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_flips_all": 57.0,
+          "med_flips_solved": 57.0,
+          "mean_ms_tot": 0.4332643933594227,
+          "mean_ms_no_jac": 0.4332643933594227
+        },
+        "SignedPCA->M04": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_flips_all": 695.0,
+          "med_flips_solved": 695.0,
+          "mean_ms_tot": 179.85081349033862,
+          "mean_ms_no_jac": 3.814851399511099
+        },
+        "SignedPCA-Rst->M04": {
+          "solved": 10,
+          "total": 10,
+          "pct": 100.0,
+          "med_flips_all": 384.0,
+          "med_flips_solved": 384.0,
+          "mean_ms_tot": 177.97891779337078,
+          "mean_ms_no_jac": 1.9429557025432587
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 8,
+          "total": 10,
+          "pct": 80.0,
+          "med_steps_all": 134.0,
+          "mean_ms_tot": 67.31779840774834,
+          "mean_ms_no_jac": 67.31779840774834
+        },
+        "SignedPCA->4D-QuatDiv": {
+          "solved": 8,
+          "total": 10,
+          "pct": 80.0,
+          "med_steps_all": 99.0,
+          "mean_ms_tot": 247.30719468789175,
+          "mean_ms_no_jac": 71.27123259706423
+        },
+        "kD-QuatDiv(Pure)": {
+          "solved": 3,
+          "total": 10,
+          "pct": 30.0,
+          "med_steps_all": 300.0,
+          "mean_ms_tot": 298.582060582703,
+          "mean_ms_no_jac": 122.54609849187545
+        },
+        "kD-QuatDiv->4D-QuatDiv": {
+          "solved": 9,
+          "total": 10,
+          "pct": 90.0,
+          "med_steps_all": 178.5,
+          "mean_ms_tot": 316.9688857917208,
+          "mean_ms_no_jac": 140.9329237008933
+        }
+      },
+      "Tseitin-24": {
+        "WalkSAT(Rand)": {
+          "solved": 6,
+          "total": 6,
+          "pct": 100.0,
+          "med_flips_all": 10.0,
+          "med_flips_solved": 10.0,
+          "mean_ms_tot": 0.13069801692230007,
+          "mean_ms_no_jac": 0.13069801692230007
+        },
+        "SignedPCA->WalkSAT": {
+          "solved": 6,
+          "total": 6,
+          "pct": 100.0,
+          "med_flips_all": 258.0,
+          "med_flips_solved": 258.0,
+          "mean_ms_tot": 2.33511765448687,
+          "mean_ms_no_jac": 2.1446909910688796
+        },
+        "M04(Rand)": {
+          "solved": 6,
+          "total": 6,
+          "pct": 100.0,
+          "med_flips_all": 9.0,
+          "med_flips_solved": 9.0,
+          "mean_ms_tot": 1.6358303255401552,
+          "mean_ms_no_jac": 1.6358303255401552
+        },
+        "SignedPCA->M04": {
+          "solved": 6,
+          "total": 6,
+          "pct": 100.0,
+          "med_flips_all": 255.5,
+          "med_flips_solved": 255.5,
+          "mean_ms_tot": 4.669757356168702,
+          "mean_ms_no_jac": 4.479330692750712
+        },
+        "SignedPCA-Rst->M04": {
+          "solved": 6,
+          "total": 6,
+          "pct": 100.0,
+          "med_flips_all": 129.0,
+          "med_flips_solved": 129.0,
+          "mean_ms_tot": 2.351314149564132,
+          "mean_ms_no_jac": 2.1608874861461422
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 6,
+          "total": 6,
+          "pct": 100.0,
+          "med_steps_all": 28.0,
+          "mean_ms_tot": 24.100944322223466,
+          "mean_ms_no_jac": 24.100944322223466
+        },
+        "SignedPCA->4D-QuatDiv": {
+          "solved": 6,
+          "total": 6,
+          "pct": 100.0,
+          "med_steps_all": 40.0,
+          "mean_ms_tot": 21.5827608287024,
+          "mean_ms_no_jac": 21.39233416528441
+        },
+        "kD-QuatDiv(Pure)": {
+          "solved": 6,
+          "total": 6,
+          "pct": 100.0,
+          "med_steps_all": 24.0,
+          "mean_ms_tot": 14.692769308264056,
+          "mean_ms_no_jac": 14.502342644846067
+        },
+        "kD-QuatDiv->4D-QuatDiv": {
+          "solved": 6,
+          "total": 6,
+          "pct": 100.0,
+          "med_steps_all": 72.0,
+          "mean_ms_tot": 60.561354495196916,
+          "mean_ms_no_jac": 60.37092783177892
+        }
+      }
+    },
+    "eq_wall": {
+      "Diamond-32": {
+        "budget_ms": 65.0,
+        "WalkSAT(Rand)": {
+          "solved": 14,
+          "total": 18,
+          "pct": 77.77777777777777,
+          "med_ms": 2.1135640272405
+        },
+        "M04(Rand)": {
+          "solved": 18,
+          "total": 18,
+          "pct": 100.0,
+          "med_ms": 0.7588769949506968
+        },
+        "SignedPCA(Jac)->M04": {
+          "solved": 15,
+          "total": 18,
+          "pct": 83.33333333333333,
+          "med_ms": 44.42288100835867
+        },
+        "SignedPCA(BP)->M04": {
+          "solved": 17,
+          "total": 18,
+          "pct": 94.44444444444444,
+          "med_ms": 14.945511997211725
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 7,
+          "total": 18,
+          "pct": 38.888888888888886,
+          "med_ms": 65.68864150904119
+        },
+        "SignedPCA(Jac)->4D-Quat": {
+          "solved": 7,
+          "total": 18,
+          "pct": 38.888888888888886,
+          "med_ms": 66.34200198459439
+        },
+        "SignedPCA(BP)->4D-Quat": {
+          "solved": 5,
+          "total": 18,
+          "pct": 27.77777777777778,
+          "med_ms": 66.19969048188068
+        }
+      },
+      "Diamond-40": {
+        "budget_ms": 110.0,
+        "WalkSAT(Rand)": {
+          "solved": 14,
+          "total": 18,
+          "pct": 77.77777777777777,
+          "med_ms": 3.8276379636954516
+        },
+        "M04(Rand)": {
+          "solved": 18,
+          "total": 18,
+          "pct": 100.0,
+          "med_ms": 6.394360476406291
+        },
+        "SignedPCA(Jac)->M04": {
+          "solved": 11,
+          "total": 18,
+          "pct": 61.111111111111114,
+          "med_ms": 97.09718503290787
+        },
+        "SignedPCA(BP)->M04": {
+          "solved": 16,
+          "total": 18,
+          "pct": 88.88888888888889,
+          "med_ms": 29.42557301139459
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 7,
+          "total": 18,
+          "pct": 38.888888888888886,
+          "med_ms": 111.69393200543709
+        },
+        "SignedPCA(Jac)->4D-Quat": {
+          "solved": 3,
+          "total": 18,
+          "pct": 16.666666666666668,
+          "med_ms": 115.6423740030732
+        },
+        "SignedPCA(BP)->4D-Quat": {
+          "solved": 9,
+          "total": 18,
+          "pct": 50.0,
+          "med_ms": 111.26059250091203
+        }
+      },
+      "Diamond-48": {
+        "budget_ms": 180.0,
+        "WalkSAT(Rand)": {
+          "solved": 11,
+          "total": 18,
+          "pct": 61.111111111111114,
+          "med_ms": 9.538768994389102
+        },
+        "M04(Rand)": {
+          "solved": 17,
+          "total": 18,
+          "pct": 94.44444444444444,
+          "med_ms": 7.045871490845457
+        },
+        "SignedPCA(Jac)->M04": {
+          "solved": 8,
+          "total": 18,
+          "pct": 44.44444444444444,
+          "med_ms": 187.96265698620118
+        },
+        "SignedPCA(BP)->M04": {
+          "solved": 17,
+          "total": 18,
+          "pct": 94.44444444444444,
+          "med_ms": 47.28050300036557
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 9,
+          "total": 18,
+          "pct": 50.0,
+          "med_ms": 133.8004149729386
+        },
+        "SignedPCA(Jac)->4D-Quat": {
+          "solved": 10,
+          "total": 18,
+          "pct": 55.55555555555556,
+          "med_ms": 181.3067679759115
+        },
+        "SignedPCA(BP)->4D-Quat": {
+          "solved": 8,
+          "total": 18,
+          "pct": 44.44444444444444,
+          "med_ms": 182.77217602008022
+        }
+      },
+      "Diamond-56": {
+        "budget_ms": 270.0,
+        "WalkSAT(Rand)": {
+          "solved": 8,
+          "total": 16,
+          "pct": 50.0,
+          "med_ms": 144.03904497157782
+        },
+        "M04(Rand)": {
+          "solved": 15,
+          "total": 16,
+          "pct": 93.75,
+          "med_ms": 16.757393488660455
+        },
+        "SignedPCA(Jac)->M04": {
+          "solved": 6,
+          "total": 16,
+          "pct": 37.5,
+          "med_ms": 270.37390603800304
+        },
+        "SignedPCA(BP)->M04": {
+          "solved": 14,
+          "total": 16,
+          "pct": 87.5,
+          "med_ms": 83.63382300012745
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 6,
+          "total": 16,
+          "pct": 37.5,
+          "med_ms": 270.71092449477874
+        },
+        "SignedPCA(Jac)->4D-Quat": {
+          "solved": 2,
+          "total": 16,
+          "pct": 12.5,
+          "med_ms": 385.967010515742
+        },
+        "SignedPCA(BP)->4D-Quat": {
+          "solved": 10,
+          "total": 16,
+          "pct": 62.5,
+          "med_ms": 175.44217151589692
+        }
+      },
+      "Pooled_Diamond": {
+        "WalkSAT(Rand)": {
+          "solved": 47,
+          "total": 70,
+          "pct": 67.14285714285714,
+          "med_ms": 5.069178034318611
+        },
+        "M04(Rand)": {
+          "solved": 68,
+          "total": 70,
+          "pct": 97.14285714285714,
+          "med_ms": 5.584860511589795
+        },
+        "SignedPCA(Jac)->M04": {
+          "solved": 40,
+          "total": 70,
+          "pct": 57.142857142857146,
+          "med_ms": 144.57400649553165
+        },
+        "SignedPCA(BP)->M04": {
+          "solved": 64,
+          "total": 70,
+          "pct": 91.42857142857143,
+          "med_ms": 37.04806347377598
+        },
+        "4D-QuatDiv(Rand)": {
+          "solved": 29,
+          "total": 70,
+          "pct": 41.42857142857143,
+          "med_ms": 84.44650497403927
+        },
+        "SignedPCA(Jac)->4D-Quat": {
+          "solved": 22,
+          "total": 70,
+          "pct": 31.428571428571427,
+          "med_ms": 160.26307849097066
+        },
+        "SignedPCA(BP)->4D-Quat": {
+          "solved": 32,
+          "total": 70,
+          "pct": 45.714285714285715,
+          "med_ms": 111.30972602404654
+        }
+      },
+      "McNemar_SignedPCA(Jac)->M04_vs_M04(Rand)": {
+        "w": 0,
+        "l": 28,
+        "p": 7.450580596923828e-09,
+        "med_ms_a": 144.57400649553165,
+        "med_ms_b": 5.584860511589795
+      },
+      "McNemar_SignedPCA(BP)->M04_vs_M04(Rand)": {
+        "w": 1,
+        "l": 5,
+        "p": 0.21875,
+        "med_ms_a": 37.04806347377598,
+        "med_ms_b": 5.584860511589795
+      },
+      "McNemar_SignedPCA(Jac)->4D-Quat_vs_4D-QuatDiv(Rand)": {
+        "w": 6,
+        "l": 13,
+        "p": 0.1670684814453125,
+        "med_ms_a": 160.26307849097066,
+        "med_ms_b": 84.44650497403927
+      },
+      "McNemar_SignedPCA(BP)->4D-Quat_vs_4D-QuatDiv(Rand)": {
+        "w": 13,
+        "l": 10,
+        "p": 0.6776394844055176,
+        "med_ms_a": 111.30972602404654,
+        "med_ms_b": 84.44650497403927
+      }
+    },
+    "paired_tests": {
+      "SignedPCA->WalkSAT_vs_WalkSAT(Rand)": {
+        "sol_a": 57,
+        "sol_b": 54,
+        "total": 70,
+        "mcnemar_w": 9,
+        "mcnemar_l": 6,
+        "p_mcnemar": 0.60723876953125,
+        "sign_w": 28,
+        "sign_l": 35,
+        "p_sign": 0.4499625362902225,
+        "med_a": 970.0,
+        "med_b": 1077.5,
+        "ms_a": 210.05164781152936,
+        "ms_b": 15.39787442306988
+      },
+      "SignedPCA->M04_vs_M04(Rand)": {
+        "sol_a": 65,
+        "sol_b": 63,
+        "total": 70,
+        "mcnemar_w": 5,
+        "mcnemar_l": 3,
+        "p_mcnemar": 0.7265625,
+        "sign_w": 18,
+        "sign_l": 50,
+        "p_sign": 0.00013083876154198454,
+        "med_a": 1007.0,
+        "med_b": 538.0,
+        "ms_a": 211.08322220471953,
+        "ms_b": 14.20290512864345
+      },
+      "SignedPCA-Rst->M04_vs_M04(Rand)": {
+        "sol_a": 63,
+        "sol_b": 63,
+        "total": 70,
+        "mcnemar_w": 5,
+        "mcnemar_l": 5,
+        "p_mcnemar": 1.0,
+        "sign_w": 25,
+        "sign_l": 43,
+        "p_sign": 0.038460053348927506,
+        "med_a": 790.5,
+        "med_b": 538.0,
+        "ms_a": 211.15281234961003,
+        "ms_b": 14.20290512864345
+      },
+      "SignedPCA->4D-QuatDiv_vs_4D-QuatDiv(Rand)": {
+        "sol_a": 60,
+        "sol_b": 48,
+        "total": 70,
+        "mcnemar_w": 18,
+        "mcnemar_l": 6,
+        "p_mcnemar": 0.022655844688415527,
+        "sign_w": 43,
+        "sign_l": 20,
+        "p_sign": 0.005152397042092063,
+        "med_a": 72.0,
+        "med_b": 228.0,
+        "ms_a": 338.1984837253445,
+        "ms_b": 234.41372874242785
+      },
+      "kD-QuatDiv(Pure)_vs_4D-QuatDiv(Rand)": {
+        "sol_a": 8,
+        "sol_b": 48,
+        "total": 70,
+        "mcnemar_w": 4,
+        "mcnemar_l": 44,
+        "p_mcnemar": 1.5138326148189662e-09,
+        "sign_w": 7,
+        "sign_l": 45,
+        "p_sign": 6.973810151578164e-08,
+        "med_a": 360.0,
+        "med_b": 228.0,
+        "ms_a": 573.8216741060439,
+        "ms_b": 234.41372874242785
+      },
+      "kD-QuatDiv->4D-QuatDiv_vs_4D-QuatDiv(Rand)": {
+        "sol_a": 47,
+        "sol_b": 48,
+        "total": 70,
+        "mcnemar_w": 13,
+        "mcnemar_l": 14,
+        "p_mcnemar": 1.0,
+        "sign_w": 24,
+        "sign_l": 37,
+        "p_sign": 0.12373144253809217,
+        "med_a": 210.0,
+        "med_b": 228.0,
+        "ms_a": 442.02310291834044,
+        "ms_b": 234.41372874242785
+      }
+    },
+    "part3_trap": {
+      "WalkSAT(Rand)": {
+        "mean_v0": 21.314285714285713,
+        "mean_barrier_all": 0.17142857142857143,
+        "mean_barrier_solved": 0.2037037037037037,
+        "mean_init_dh_norm": 0.493843537414966,
+        "mean_dh_moved_norm": 0.48171847442680776,
+        "local_basin_hit_frac": 0.0,
+        "n_solved": 54
+      },
+      "SignedPCA->WalkSAT": {
+        "mean_v0": 4.557142857142857,
+        "mean_barrier_all": 5.114285714285714,
+        "mean_barrier_solved": 4.157894736842105,
+        "mean_init_dh_norm": 0.38871598639455784,
+        "mean_dh_moved_norm": 0.31839494569757726,
+        "local_basin_hit_frac": 0.49122807017543857,
+        "n_solved": 57
+      },
+      "M04(Rand)": {
+        "mean_v0": 21.557142857142857,
+        "mean_barrier_all": 0.2,
+        "mean_barrier_solved": 0.19047619047619047,
+        "mean_init_dh_norm": 0.5153826530612244,
+        "mean_dh_moved_norm": 0.5213529856386999,
+        "local_basin_hit_frac": 0.0,
+        "n_solved": 63
+      },
+      "SignedPCA->M04": {
+        "mean_v0": 4.5285714285714285,
+        "mean_barrier_all": 9.114285714285714,
+        "mean_barrier_solved": 8.6,
+        "mean_init_dh_norm": 0.3941071428571429,
+        "mean_dh_moved_norm": 0.37920787545787543,
+        "local_basin_hit_frac": 0.4,
+        "n_solved": 65
+      }
+    }
+  }
+}

@@ -1,0 +1,2652 @@
+{
+  "track": 70,
+  "chapter": "11_prime_projections",
+  "hypothesis": "G46",
+  "title": "Adelic Flow-Resonator (Ideles x Lagrangian Dual) vs Quantum Shor (QFT)",
+  "total_runtime_sec": 24.124,
+  "self_tests": {
+    "total": 15,
+    "passed": 15,
+    "errors": 0,
+    "checks": [
+      {
+        "name": "P1_local_uniformity_KL_zero",
+        "passed": true,
+        "detail": "max_kl=0.0 across 76 coprime layers"
+      },
+      {
+        "name": "P1_pairwise_MI_zero",
+        "passed": true,
+        "detail": "max_mi=0.0 across 161 coprime pairs"
+      },
+      {
+        "name": "P1_torus_zero_dual_gradient",
+        "passed": true,
+        "detail": "max_grad=0.0"
+      },
+      {
+        "name": "P1_dual_stuck_at_zero_on_all_semiprimes",
+        "passed": true,
+        "detail": "L* == 0 on all 9 semiprimes"
+      },
+      {
+        "name": "P1_dual_blind_on_unsat_primes",
+        "passed": true,
+        "detail": "0/5 prime UNSAT instances certified by local Lagrangian Dual (L* == 0)"
+      },
+      {
+        "name": "P1_bp_fails_in_local_regime",
+        "passed": true,
+        "detail": "0/6 factored for N>=77, all mid-bit H > 0.98"
+      },
+      {
+        "name": "P2_fft_matches_naive_dft",
+        "passed": true,
+        "detail": "Cooley-Tukey FFT matches O(Q^2) DFT to < 1e-11"
+      },
+      {
+        "name": "P2_shor_12_of_12_exact_factoring",
+        "passed": true,
+        "detail": "12/12 semiprimes factored via QFT + continued fractions with sum(P)=1 and P_1shot >= 40%"
+      },
+      {
+        "name": "P2_classical_power_laws",
+        "passed": true,
+        "detail": "alpha_phase=1.0135, alpha_coll=0.4686"
+      },
+      {
+        "name": "P3_sinc2_law_N143_r60",
+        "passed": true,
+        "detail": "max |C_emp - sinc^2(eta)| = 0.0107"
+      },
+      {
+        "name": "P3_collapse_to_random_baseline_at_eta_1_N143_r60",
+        "passed": true,
+        "detail": "SNR: 10301.8 -> 0.91; P_fac(1.0)=0.0975 vs random_baseline=0.0958 (strict 0.0057 vs 0.0062)"
+      },
+      {
+        "name": "P3_sinc2_law_N143_r20",
+        "passed": true,
+        "detail": "max |C_emp - sinc^2(eta)| = 0.0090"
+      },
+      {
+        "name": "P3_collapse_to_random_baseline_at_eta_1_N143_r20",
+        "passed": true,
+        "detail": "SNR: 31226.18 -> 0.45; P_fac(1.0)=0.4529 vs random_baseline=0.4541 (strict 0.0418 vs 0.0427)"
+      },
+      {
+        "name": "P3_sinc2_law_N221_r48",
+        "passed": true,
+        "detail": "max |C_emp - sinc^2(eta)| = 0.0076"
+      },
+      {
+        "name": "P3_collapse_to_random_baseline_at_eta_1_N221_r48",
+        "passed": true,
+        "detail": "SNR: 26418.84 -> 1.4; P_fac(1.0)=0.1338 vs random_baseline=0.1333 (strict 0.0131 vs 0.0128)"
+      }
+    ]
+  },
+  "part1_adelic_dual_resonator": {
+    "runtime_sec": 3.175,
+    "semiprimes": [
+      15,
+      21,
+      35,
+      77,
+      143,
+      221,
+      323,
+      667,
+      1147
+    ],
+    "all_moduli": [
+      4,
+      8,
+      16,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19
+    ],
+    "total_coprime_layers_checked": 76,
+    "max_kl_observed": 0.0,
+    "total_mi_pairs_checked": 161,
+    "max_mi_observed": 0.0,
+    "max_torus_dual_grad_at_zero": 0.0,
+    "per_N": [
+      {
+        "N": 15,
+        "factors": [
+          3,
+          5
+        ],
+        "bits": 4,
+        "active_layers": [
+          8,
+          7,
+          11,
+          13
+        ],
+        "M_product": 8008,
+        "M_gt_N2": true,
+        "global_box_solutions": 2,
+        "mean_local_layer_box_solutions": 14.5,
+        "torus_zero_gradient": {
+          "two_adic_mod": 16,
+          "num_layers": 6,
+          "bit_marginals_layer0": [
+            1.0,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "max_dual_gradient_at_zero": 0.0
+        },
+        "lagrangian_dual": {
+          "best_dual_L": 0.0,
+          "consensus_factored": false,
+          "consensus_pair": null
+        },
+        "belief_propagation": {
+          "bit_beliefs_P": [
+            1.0,
+            0.4903,
+            0.5059,
+            0.2417
+          ],
+          "p_map": 5,
+          "factored": true,
+          "avg_mid_bit_entropy": 0.999816,
+          "max_adelic_msg_dev": 0.315122
+        },
+        "local_layers": [
+          {
+            "ell": 4,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 8,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 16,
+            "coprime_to_N": true,
+            "phi_ell": 8,
+            "num_pairs": 8,
+            "entropy_bits": 3.0,
+            "max_entropy_units_bits": 3.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 3,
+            "coprime_to_N": false,
+            "phi_ell": 2,
+            "num_pairs": 5,
+            "entropy_bits": 1.3709505945,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 5,
+            "coprime_to_N": false,
+            "phi_ell": 4,
+            "num_pairs": 9,
+            "entropy_bits": 1.8799649487,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 7,
+            "coprime_to_N": true,
+            "phi_ell": 6,
+            "num_pairs": 6,
+            "entropy_bits": 2.5849625007,
+            "max_entropy_units_bits": 2.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 11,
+            "coprime_to_N": true,
+            "phi_ell": 10,
+            "num_pairs": 10,
+            "entropy_bits": 3.3219280949,
+            "max_entropy_units_bits": 3.3219280949,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 13,
+            "coprime_to_N": true,
+            "phi_ell": 12,
+            "num_pairs": 12,
+            "entropy_bits": 3.5849625007,
+            "max_entropy_units_bits": 3.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 17,
+            "coprime_to_N": true,
+            "phi_ell": 16,
+            "num_pairs": 16,
+            "entropy_bits": 4.0,
+            "max_entropy_units_bits": 4.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 19,
+            "coprime_to_N": true,
+            "phi_ell": 18,
+            "num_pairs": 18,
+            "entropy_bits": 4.1699250014,
+            "max_entropy_units_bits": 4.1699250014,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          }
+        ],
+        "max_pairwise_mi_bits": 0.0,
+        "num_mi_pairs": 15
+      },
+      {
+        "N": 21,
+        "factors": [
+          3,
+          7
+        ],
+        "bits": 5,
+        "active_layers": [
+          16,
+          5,
+          11,
+          13,
+          17,
+          19
+        ],
+        "M_product": 3695120,
+        "M_gt_N2": true,
+        "global_box_solutions": 2,
+        "mean_local_layer_box_solutions": 28.0,
+        "torus_zero_gradient": {
+          "two_adic_mod": 16,
+          "num_layers": 6,
+          "bit_marginals_layer0": [
+            1.0,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "max_dual_gradient_at_zero": 0.0
+        },
+        "lagrangian_dual": {
+          "best_dual_L": 0.0,
+          "consensus_factored": false,
+          "consensus_pair": null
+        },
+        "belief_propagation": {
+          "bit_beliefs_P": [
+            1.0,
+            1.0,
+            0.0001,
+            0.0,
+            0.0
+          ],
+          "p_map": 3,
+          "factored": true,
+          "avg_mid_bit_entropy": 0.000311,
+          "max_adelic_msg_dev": 0.499998
+        },
+        "local_layers": [
+          {
+            "ell": 4,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 8,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 16,
+            "coprime_to_N": true,
+            "phi_ell": 8,
+            "num_pairs": 8,
+            "entropy_bits": 3.0,
+            "max_entropy_units_bits": 3.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 3,
+            "coprime_to_N": false,
+            "phi_ell": 2,
+            "num_pairs": 5,
+            "entropy_bits": 1.3709505945,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 5,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 7,
+            "coprime_to_N": false,
+            "phi_ell": 6,
+            "num_pairs": 13,
+            "entropy_bits": 2.1887870678,
+            "max_entropy_units_bits": 2.5849625007,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 11,
+            "coprime_to_N": true,
+            "phi_ell": 10,
+            "num_pairs": 10,
+            "entropy_bits": 3.3219280949,
+            "max_entropy_units_bits": 3.3219280949,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 13,
+            "coprime_to_N": true,
+            "phi_ell": 12,
+            "num_pairs": 12,
+            "entropy_bits": 3.5849625007,
+            "max_entropy_units_bits": 3.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 17,
+            "coprime_to_N": true,
+            "phi_ell": 16,
+            "num_pairs": 16,
+            "entropy_bits": 4.0,
+            "max_entropy_units_bits": 4.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 19,
+            "coprime_to_N": true,
+            "phi_ell": 18,
+            "num_pairs": 18,
+            "entropy_bits": 4.1699250014,
+            "max_entropy_units_bits": 4.1699250014,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          }
+        ],
+        "max_pairwise_mi_bits": 0.0,
+        "num_mi_pairs": 15
+      },
+      {
+        "N": 35,
+        "factors": [
+          5,
+          7
+        ],
+        "bits": 6,
+        "active_layers": [
+          16,
+          3,
+          11,
+          13,
+          17,
+          19
+        ],
+        "M_product": 2217072,
+        "M_gt_N2": true,
+        "global_box_solutions": 2,
+        "mean_local_layer_box_solutions": 94.0,
+        "torus_zero_gradient": {
+          "two_adic_mod": 16,
+          "num_layers": 6,
+          "bit_marginals_layer0": [
+            1.0,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "max_dual_gradient_at_zero": 0.0
+        },
+        "lagrangian_dual": {
+          "best_dual_L": 0.0,
+          "consensus_factored": false,
+          "consensus_pair": null
+        },
+        "belief_propagation": {
+          "bit_beliefs_P": [
+            1.0,
+            0.3779,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "p_map": 5,
+          "factored": true,
+          "avg_mid_bit_entropy": 0.23913,
+          "max_adelic_msg_dev": 0.499994
+        },
+        "local_layers": [
+          {
+            "ell": 4,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 8,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 16,
+            "coprime_to_N": true,
+            "phi_ell": 8,
+            "num_pairs": 8,
+            "entropy_bits": 3.0,
+            "max_entropy_units_bits": 3.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 3,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 5,
+            "coprime_to_N": false,
+            "phi_ell": 4,
+            "num_pairs": 9,
+            "entropy_bits": 1.8799649487,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 7,
+            "coprime_to_N": false,
+            "phi_ell": 6,
+            "num_pairs": 13,
+            "entropy_bits": 2.1887870678,
+            "max_entropy_units_bits": 2.5849625007,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 11,
+            "coprime_to_N": true,
+            "phi_ell": 10,
+            "num_pairs": 10,
+            "entropy_bits": 3.3219280949,
+            "max_entropy_units_bits": 3.3219280949,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 13,
+            "coprime_to_N": true,
+            "phi_ell": 12,
+            "num_pairs": 12,
+            "entropy_bits": 3.5849625007,
+            "max_entropy_units_bits": 3.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 17,
+            "coprime_to_N": true,
+            "phi_ell": 16,
+            "num_pairs": 16,
+            "entropy_bits": 4.0,
+            "max_entropy_units_bits": 4.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 19,
+            "coprime_to_N": true,
+            "phi_ell": 18,
+            "num_pairs": 18,
+            "entropy_bits": 4.1699250014,
+            "max_entropy_units_bits": 4.1699250014,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          }
+        ],
+        "max_pairwise_mi_bits": 0.0,
+        "num_mi_pairs": 15
+      },
+      {
+        "N": 77,
+        "factors": [
+          7,
+          11
+        ],
+        "bits": 7,
+        "active_layers": [
+          16,
+          3,
+          5,
+          13,
+          17,
+          19
+        ],
+        "M_product": 1007760,
+        "M_gt_N2": true,
+        "global_box_solutions": 2,
+        "mean_local_layer_box_solutions": 554.3,
+        "torus_zero_gradient": {
+          "two_adic_mod": 16,
+          "num_layers": 6,
+          "bit_marginals_layer0": [
+            1.0,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "max_dual_gradient_at_zero": 0.0
+        },
+        "lagrangian_dual": {
+          "best_dual_L": 0.0,
+          "consensus_factored": false,
+          "consensus_pair": null
+        },
+        "belief_propagation": {
+          "bit_beliefs_P": [
+            1.0,
+            0.5252,
+            0.4998,
+            0.4996,
+            0.4026,
+            0.4348,
+            0.173
+          ],
+          "p_map": 3,
+          "factored": false,
+          "avg_mid_bit_entropy": 0.991661,
+          "max_adelic_msg_dev": 0.066074
+        },
+        "local_layers": [
+          {
+            "ell": 4,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 8,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 16,
+            "coprime_to_N": true,
+            "phi_ell": 8,
+            "num_pairs": 8,
+            "entropy_bits": 3.0,
+            "max_entropy_units_bits": 3.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 3,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 5,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 7,
+            "coprime_to_N": false,
+            "phi_ell": 6,
+            "num_pairs": 13,
+            "entropy_bits": 2.1887870678,
+            "max_entropy_units_bits": 2.5849625007,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 11,
+            "coprime_to_N": false,
+            "phi_ell": 10,
+            "num_pairs": 21,
+            "entropy_bits": 2.580234194,
+            "max_entropy_units_bits": 3.3219280949,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 13,
+            "coprime_to_N": true,
+            "phi_ell": 12,
+            "num_pairs": 12,
+            "entropy_bits": 3.5849625007,
+            "max_entropy_units_bits": 3.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 17,
+            "coprime_to_N": true,
+            "phi_ell": 16,
+            "num_pairs": 16,
+            "entropy_bits": 4.0,
+            "max_entropy_units_bits": 4.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 19,
+            "coprime_to_N": true,
+            "phi_ell": 18,
+            "num_pairs": 18,
+            "entropy_bits": 4.1699250014,
+            "max_entropy_units_bits": 4.1699250014,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          }
+        ],
+        "max_pairwise_mi_bits": 0.0,
+        "num_mi_pairs": 15
+      },
+      {
+        "N": 143,
+        "factors": [
+          11,
+          13
+        ],
+        "bits": 8,
+        "active_layers": [
+          16,
+          3,
+          5,
+          7,
+          17,
+          19
+        ],
+        "M_product": 542640,
+        "M_gt_N2": true,
+        "global_box_solutions": 2,
+        "mean_local_layer_box_solutions": 2128.0,
+        "torus_zero_gradient": {
+          "two_adic_mod": 16,
+          "num_layers": 6,
+          "bit_marginals_layer0": [
+            1.0,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "max_dual_gradient_at_zero": 0.0
+        },
+        "lagrangian_dual": {
+          "best_dual_L": 0.0,
+          "consensus_factored": false,
+          "consensus_pair": null
+        },
+        "belief_propagation": {
+          "bit_beliefs_P": [
+            1.0,
+            0.5,
+            0.5,
+            0.5187,
+            0.4143,
+            0.4503,
+            0.4733,
+            0.1028
+          ],
+          "p_map": 9,
+          "factored": false,
+          "avg_mid_bit_entropy": 0.99475,
+          "max_adelic_msg_dev": 0.040507
+        },
+        "local_layers": [
+          {
+            "ell": 4,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 8,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 16,
+            "coprime_to_N": true,
+            "phi_ell": 8,
+            "num_pairs": 8,
+            "entropy_bits": 3.0,
+            "max_entropy_units_bits": 3.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 3,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 5,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 7,
+            "coprime_to_N": true,
+            "phi_ell": 6,
+            "num_pairs": 6,
+            "entropy_bits": 2.5849625007,
+            "max_entropy_units_bits": 2.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 11,
+            "coprime_to_N": false,
+            "phi_ell": 10,
+            "num_pairs": 21,
+            "entropy_bits": 2.580234194,
+            "max_entropy_units_bits": 3.3219280949,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 13,
+            "coprime_to_N": false,
+            "phi_ell": 12,
+            "num_pairs": 25,
+            "entropy_bits": 2.7196275363,
+            "max_entropy_units_bits": 3.5849625007,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 17,
+            "coprime_to_N": true,
+            "phi_ell": 16,
+            "num_pairs": 16,
+            "entropy_bits": 4.0,
+            "max_entropy_units_bits": 4.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 19,
+            "coprime_to_N": true,
+            "phi_ell": 18,
+            "num_pairs": 18,
+            "entropy_bits": 4.1699250014,
+            "max_entropy_units_bits": 4.1699250014,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          }
+        ],
+        "max_pairwise_mi_bits": 0.0,
+        "num_mi_pairs": 15
+      },
+      {
+        "N": 221,
+        "factors": [
+          13,
+          17
+        ],
+        "bits": 8,
+        "active_layers": [
+          16,
+          3,
+          5,
+          7,
+          11,
+          19
+        ],
+        "M_product": 351120,
+        "M_gt_N2": true,
+        "global_box_solutions": 2,
+        "mean_local_layer_box_solutions": 5343.2,
+        "torus_zero_gradient": {
+          "two_adic_mod": 16,
+          "num_layers": 6,
+          "bit_marginals_layer0": [
+            1.0,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "max_dual_gradient_at_zero": 0.0
+        },
+        "lagrangian_dual": {
+          "best_dual_L": 0.0,
+          "consensus_factored": false,
+          "consensus_pair": null
+        },
+        "belief_propagation": {
+          "bit_beliefs_P": [
+            1.0,
+            0.479,
+            0.5,
+            0.5,
+            0.5146,
+            0.4148,
+            0.4349,
+            0.4183
+          ],
+          "p_map": 25,
+          "factored": false,
+          "avg_mid_bit_entropy": 0.994136,
+          "max_adelic_msg_dev": 0.016539
+        },
+        "local_layers": [
+          {
+            "ell": 4,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 8,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 16,
+            "coprime_to_N": true,
+            "phi_ell": 8,
+            "num_pairs": 8,
+            "entropy_bits": 3.0,
+            "max_entropy_units_bits": 3.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 3,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 5,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 7,
+            "coprime_to_N": true,
+            "phi_ell": 6,
+            "num_pairs": 6,
+            "entropy_bits": 2.5849625007,
+            "max_entropy_units_bits": 2.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 11,
+            "coprime_to_N": true,
+            "phi_ell": 10,
+            "num_pairs": 10,
+            "entropy_bits": 3.3219280949,
+            "max_entropy_units_bits": 3.3219280949,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 13,
+            "coprime_to_N": false,
+            "phi_ell": 12,
+            "num_pairs": 25,
+            "entropy_bits": 2.7196275363,
+            "max_entropy_units_bits": 3.5849625007,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 17,
+            "coprime_to_N": false,
+            "phi_ell": 16,
+            "num_pairs": 33,
+            "entropy_bits": 2.9387314436,
+            "max_entropy_units_bits": 4.0,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 19,
+            "coprime_to_N": true,
+            "phi_ell": 18,
+            "num_pairs": 18,
+            "entropy_bits": 4.1699250014,
+            "max_entropy_units_bits": 4.1699250014,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          }
+        ],
+        "max_pairwise_mi_bits": 0.0,
+        "num_mi_pairs": 15
+      },
+      {
+        "N": 323,
+        "factors": [
+          17,
+          19
+        ],
+        "bits": 9,
+        "active_layers": [
+          16,
+          3,
+          5,
+          7,
+          11,
+          13
+        ],
+        "M_product": 240240,
+        "M_gt_N2": true,
+        "global_box_solutions": 2,
+        "mean_local_layer_box_solutions": 11849.0,
+        "torus_zero_gradient": {
+          "two_adic_mod": 16,
+          "num_layers": 6,
+          "bit_marginals_layer0": [
+            1.0,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "max_dual_gradient_at_zero": 0.0
+        },
+        "lagrangian_dual": {
+          "best_dual_L": 0.0,
+          "consensus_factored": false,
+          "consensus_pair": null
+        },
+        "belief_propagation": {
+          "bit_beliefs_P": [
+            1.0,
+            0.5,
+            0.4776,
+            0.5039,
+            0.5287,
+            0.4833,
+            0.4021,
+            0.3931,
+            0.2112
+          ],
+          "p_map": 25,
+          "factored": false,
+          "avg_mid_bit_entropy": 0.990609,
+          "max_adelic_msg_dev": 0.0138
+        },
+        "local_layers": [
+          {
+            "ell": 4,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 8,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 16,
+            "coprime_to_N": true,
+            "phi_ell": 8,
+            "num_pairs": 8,
+            "entropy_bits": 3.0,
+            "max_entropy_units_bits": 3.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 3,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 5,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 7,
+            "coprime_to_N": true,
+            "phi_ell": 6,
+            "num_pairs": 6,
+            "entropy_bits": 2.5849625007,
+            "max_entropy_units_bits": 2.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 11,
+            "coprime_to_N": true,
+            "phi_ell": 10,
+            "num_pairs": 10,
+            "entropy_bits": 3.3219280949,
+            "max_entropy_units_bits": 3.3219280949,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 13,
+            "coprime_to_N": true,
+            "phi_ell": 12,
+            "num_pairs": 12,
+            "entropy_bits": 3.5849625007,
+            "max_entropy_units_bits": 3.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 17,
+            "coprime_to_N": false,
+            "phi_ell": 16,
+            "num_pairs": 33,
+            "entropy_bits": 2.9387314436,
+            "max_entropy_units_bits": 4.0,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          },
+          {
+            "ell": 19,
+            "coprime_to_N": false,
+            "phi_ell": 18,
+            "num_pairs": 37,
+            "entropy_bits": 3.028085183,
+            "max_entropy_units_bits": 4.1699250014,
+            "kl_vs_uniform_units": null,
+            "max_marginal_dev": null
+          }
+        ],
+        "max_pairwise_mi_bits": 0.0,
+        "num_mi_pairs": 15
+      },
+      {
+        "N": 667,
+        "factors": [
+          23,
+          29
+        ],
+        "bits": 10,
+        "active_layers": [
+          16,
+          3,
+          5,
+          7,
+          11,
+          13,
+          17,
+          19
+        ],
+        "M_product": 77597520,
+        "M_gt_N2": true,
+        "global_box_solutions": 2,
+        "mean_local_layer_box_solutions": 43921.4,
+        "torus_zero_gradient": {
+          "two_adic_mod": 16,
+          "num_layers": 8,
+          "bit_marginals_layer0": [
+            1.0,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "max_dual_gradient_at_zero": 0.0
+        },
+        "lagrangian_dual": {
+          "best_dual_L": 0.0,
+          "consensus_factored": false,
+          "consensus_pair": null
+        },
+        "belief_propagation": {
+          "bit_beliefs_P": [
+            1.0,
+            0.5,
+            0.5029,
+            0.5,
+            0.4957,
+            0.4775,
+            0.4804,
+            0.4178,
+            0.3938,
+            0.2301
+          ],
+          "p_map": 13,
+          "factored": false,
+          "avg_mid_bit_entropy": 0.993126,
+          "max_adelic_msg_dev": 0.008695
+        },
+        "local_layers": [
+          {
+            "ell": 4,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 8,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 16,
+            "coprime_to_N": true,
+            "phi_ell": 8,
+            "num_pairs": 8,
+            "entropy_bits": 3.0,
+            "max_entropy_units_bits": 3.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 3,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 5,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 7,
+            "coprime_to_N": true,
+            "phi_ell": 6,
+            "num_pairs": 6,
+            "entropy_bits": 2.5849625007,
+            "max_entropy_units_bits": 2.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 11,
+            "coprime_to_N": true,
+            "phi_ell": 10,
+            "num_pairs": 10,
+            "entropy_bits": 3.3219280949,
+            "max_entropy_units_bits": 3.3219280949,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 13,
+            "coprime_to_N": true,
+            "phi_ell": 12,
+            "num_pairs": 12,
+            "entropy_bits": 3.5849625007,
+            "max_entropy_units_bits": 3.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 17,
+            "coprime_to_N": true,
+            "phi_ell": 16,
+            "num_pairs": 16,
+            "entropy_bits": 4.0,
+            "max_entropy_units_bits": 4.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 19,
+            "coprime_to_N": true,
+            "phi_ell": 18,
+            "num_pairs": 18,
+            "entropy_bits": 4.1699250014,
+            "max_entropy_units_bits": 4.1699250014,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          }
+        ],
+        "max_pairwise_mi_bits": 0.0,
+        "num_mi_pairs": 28
+      },
+      {
+        "N": 1147,
+        "factors": [
+          31,
+          37
+        ],
+        "bits": 11,
+        "active_layers": [
+          16,
+          3,
+          5,
+          7,
+          11,
+          13,
+          17,
+          19
+        ],
+        "M_product": 77597520,
+        "M_gt_N2": true,
+        "global_box_solutions": 2,
+        "mean_local_layer_box_solutions": 130246.8,
+        "torus_zero_gradient": {
+          "two_adic_mod": 16,
+          "num_layers": 8,
+          "bit_marginals_layer0": [
+            1.0,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "max_dual_gradient_at_zero": 0.0
+        },
+        "lagrangian_dual": {
+          "best_dual_L": 0.0,
+          "consensus_factored": false,
+          "consensus_pair": null
+        },
+        "belief_propagation": {
+          "bit_beliefs_P": [
+            1.0,
+            0.5,
+            0.5016,
+            0.5,
+            0.4984,
+            0.4941,
+            0.4946,
+            0.4427,
+            0.4546,
+            0.4461,
+            0.1066
+          ],
+          "p_map": 13,
+          "factored": false,
+          "avg_mid_bit_entropy": 0.997326,
+          "max_adelic_msg_dev": 0.004995
+        },
+        "local_layers": [
+          {
+            "ell": 4,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 8,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 16,
+            "coprime_to_N": true,
+            "phi_ell": 8,
+            "num_pairs": 8,
+            "entropy_bits": 3.0,
+            "max_entropy_units_bits": 3.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 3,
+            "coprime_to_N": true,
+            "phi_ell": 2,
+            "num_pairs": 2,
+            "entropy_bits": 1.0,
+            "max_entropy_units_bits": 1.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 5,
+            "coprime_to_N": true,
+            "phi_ell": 4,
+            "num_pairs": 4,
+            "entropy_bits": 2.0,
+            "max_entropy_units_bits": 2.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 7,
+            "coprime_to_N": true,
+            "phi_ell": 6,
+            "num_pairs": 6,
+            "entropy_bits": 2.5849625007,
+            "max_entropy_units_bits": 2.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 11,
+            "coprime_to_N": true,
+            "phi_ell": 10,
+            "num_pairs": 10,
+            "entropy_bits": 3.3219280949,
+            "max_entropy_units_bits": 3.3219280949,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 13,
+            "coprime_to_N": true,
+            "phi_ell": 12,
+            "num_pairs": 12,
+            "entropy_bits": 3.5849625007,
+            "max_entropy_units_bits": 3.5849625007,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 17,
+            "coprime_to_N": true,
+            "phi_ell": 16,
+            "num_pairs": 16,
+            "entropy_bits": 4.0,
+            "max_entropy_units_bits": 4.0,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          },
+          {
+            "ell": 19,
+            "coprime_to_N": true,
+            "phi_ell": 18,
+            "num_pairs": 18,
+            "entropy_bits": 4.1699250014,
+            "max_entropy_units_bits": 4.1699250014,
+            "kl_vs_uniform_units": 0.0,
+            "max_marginal_dev": 0.0
+          }
+        ],
+        "max_pairwise_mi_bits": 0.0,
+        "num_mi_pairs": 28
+      }
+    ],
+    "prime_unsat_controls": [
+      {
+        "N_prime": 101,
+        "M_product": 77597520,
+        "true_E_star_ge_1": true,
+        "global_box_solutions": 0,
+        "best_dual_L": 0.0,
+        "certified_unsat": false
+      },
+      {
+        "N_prime": 149,
+        "M_product": 77597520,
+        "true_E_star_ge_1": true,
+        "global_box_solutions": 0,
+        "best_dual_L": 0.0,
+        "certified_unsat": false
+      },
+      {
+        "N_prime": 331,
+        "M_product": 77597520,
+        "true_E_star_ge_1": true,
+        "global_box_solutions": 0,
+        "best_dual_L": 0.0,
+        "certified_unsat": false
+      },
+      {
+        "N_prime": 673,
+        "M_product": 77597520,
+        "true_E_star_ge_1": true,
+        "global_box_solutions": 0,
+        "best_dual_L": 0.0,
+        "certified_unsat": false
+      },
+      {
+        "N_prime": 1151,
+        "M_product": 77597520,
+        "true_E_star_ge_1": true,
+        "global_box_solutions": 0,
+        "best_dual_L": 0.0,
+        "certified_unsat": false
+      }
+    ]
+  },
+  "part2_shor_qft_vs_classical": {
+    "runtime_sec": 3.034,
+    "fft_verification": {
+      "64": {
+        "max_err_vs_naive_dft": 3.691303732415739e-14,
+        "max_roundtrip_err": 1.878377932716794e-15
+      },
+      "256": {
+        "max_err_vs_naive_dft": 1.2631293808287354e-13,
+        "max_roundtrip_err": 6.106226635438361e-15
+      }
+    },
+    "semiprimes_12_all_factored": true,
+    "shor_12": [
+      {
+        "N": 15,
+        "bits": 4,
+        "factors": [
+          3,
+          5
+        ],
+        "a": 2,
+        "r": 4,
+        "phi_r_over_r": 0.5,
+        "Q": 256,
+        "M0_comb_points": 64,
+        "prob_sum": 1.0,
+        "P_factor_1shot_strict": 0.5,
+        "P_factor_1shot_post": 0.75,
+        "expected_shor_runs": 1.3333,
+        "top_non_dc_bin": 64,
+        "top_peak_prob": 0.25,
+        "peak_bins_total_prob": 1.0,
+        "extracted_factors": [
+          3,
+          5
+        ],
+        "top_bin_factors": [
+          3,
+          5
+        ],
+        "classical": {
+          "M_phase_2hits_mean": 7.965,
+          "M_phase_recover_mean": 12.17,
+          "M_collision_first_mean": 3.185,
+          "M_collision_factor_mean": 4.715
+        },
+        "speedup_phase_vs_shor": 9.13,
+        "speedup_collision_vs_shor": 3.54
+      },
+      {
+        "N": 21,
+        "bits": 5,
+        "factors": [
+          3,
+          7
+        ],
+        "a": 2,
+        "r": 6,
+        "phi_r_over_r": 0.333333,
+        "Q": 512,
+        "M0_comb_points": 86,
+        "prob_sum": 1.0,
+        "P_factor_1shot_strict": 0.32734,
+        "P_factor_1shot_post": 0.82779,
+        "expected_shor_runs": 1.208,
+        "top_non_dc_bin": 256,
+        "top_peak_prob": 0.167969,
+        "peak_bins_total_prob": 0.792625,
+        "extracted_factors": [
+          3,
+          7
+        ],
+        "top_bin_factors": [
+          3,
+          7
+        ],
+        "classical": {
+          "M_phase_2hits_mean": 11.63,
+          "M_phase_recover_mean": 17.51,
+          "M_collision_first_mean": 3.855,
+          "M_collision_factor_mean": 5.495
+        },
+        "speedup_phase_vs_shor": 14.49,
+        "speedup_collision_vs_shor": 4.55
+      },
+      {
+        "N": 33,
+        "bits": 6,
+        "factors": [
+          3,
+          11
+        ],
+        "a": 5,
+        "r": 10,
+        "phi_r_over_r": 0.4,
+        "Q": 2048,
+        "M0_comb_points": 205,
+        "prob_sum": 1.0,
+        "P_factor_1shot_strict": 0.396236,
+        "P_factor_1shot_post": 0.795548,
+        "expected_shor_runs": 1.257,
+        "top_non_dc_bin": 1024,
+        "top_peak_prob": 0.100098,
+        "peak_bins_total_prob": 0.779578,
+        "extracted_factors": [
+          3,
+          11
+        ],
+        "top_bin_factors": null,
+        "classical": {
+          "M_phase_2hits_mean": 18.545,
+          "M_phase_recover_mean": 27.49,
+          "M_collision_first_mean": 4.415,
+          "M_collision_factor_mean": 6.31
+        },
+        "speedup_phase_vs_shor": 21.87,
+        "speedup_collision_vs_shor": 5.02
+      },
+      {
+        "N": 35,
+        "bits": 6,
+        "factors": [
+          5,
+          7
+        ],
+        "a": 2,
+        "r": 12,
+        "phi_r_over_r": 0.333333,
+        "Q": 2048,
+        "M0_comb_points": 171,
+        "prob_sum": 1.0,
+        "P_factor_1shot_strict": 0.327779,
+        "P_factor_1shot_post": 0.82777,
+        "expected_shor_runs": 1.2081,
+        "top_non_dc_bin": 512,
+        "top_peak_prob": 0.083496,
+        "peak_bins_total_prob": 0.79012,
+        "extracted_factors": [
+          5,
+          7
+        ],
+        "top_bin_factors": [
+          5,
+          7
+        ],
+        "classical": {
+          "M_phase_2hits_mean": 22.57,
+          "M_phase_recover_mean": 31.335,
+          "M_collision_first_mean": 5.095,
+          "M_collision_factor_mean": 7.31
+        },
+        "speedup_phase_vs_shor": 25.94,
+        "speedup_collision_vs_shor": 6.05
+      },
+      {
+        "N": 39,
+        "bits": 6,
+        "factors": [
+          3,
+          13
+        ],
+        "a": 2,
+        "r": 12,
+        "phi_r_over_r": 0.333333,
+        "Q": 2048,
+        "M0_comb_points": 171,
+        "prob_sum": 1.0,
+        "P_factor_1shot_strict": 0.327825,
+        "P_factor_1shot_post": 0.828252,
+        "expected_shor_runs": 1.2074,
+        "top_non_dc_bin": 512,
+        "top_peak_prob": 0.083496,
+        "peak_bins_total_prob": 0.79012,
+        "extracted_factors": [
+          3,
+          13
+        ],
+        "top_bin_factors": [
+          3,
+          13
+        ],
+        "classical": {
+          "M_phase_2hits_mean": 24.235,
+          "M_phase_recover_mean": 37.545,
+          "M_collision_first_mean": 4.94,
+          "M_collision_factor_mean": 7.065
+        },
+        "speedup_phase_vs_shor": 31.1,
+        "speedup_collision_vs_shor": 5.85
+      },
+      {
+        "N": 51,
+        "bits": 6,
+        "factors": [
+          3,
+          17
+        ],
+        "a": 5,
+        "r": 16,
+        "phi_r_over_r": 0.5,
+        "Q": 4096,
+        "M0_comb_points": 256,
+        "prob_sum": 1.0,
+        "P_factor_1shot_strict": 0.5,
+        "P_factor_1shot_post": 0.875,
+        "expected_shor_runs": 1.1429,
+        "top_non_dc_bin": 256,
+        "top_peak_prob": 0.0625,
+        "peak_bins_total_prob": 1.0,
+        "extracted_factors": [
+          3,
+          17
+        ],
+        "top_bin_factors": [
+          3,
+          17
+        ],
+        "classical": {
+          "M_phase_2hits_mean": 29.98,
+          "M_phase_recover_mean": 45.105,
+          "M_collision_first_mean": 5.785,
+          "M_collision_factor_mean": 8.035
+        },
+        "speedup_phase_vs_shor": 39.47,
+        "speedup_collision_vs_shor": 7.03
+      },
+      {
+        "N": 55,
+        "bits": 6,
+        "factors": [
+          5,
+          11
+        ],
+        "a": 2,
+        "r": 20,
+        "phi_r_over_r": 0.4,
+        "Q": 4096,
+        "M0_comb_points": 205,
+        "prob_sum": 1.0,
+        "P_factor_1shot_strict": 0.392643,
+        "P_factor_1shot_post": 0.791749,
+        "expected_shor_runs": 1.263,
+        "top_non_dc_bin": 1024,
+        "top_peak_prob": 0.050049,
+        "peak_bins_total_prob": 0.779578,
+        "extracted_factors": [
+          5,
+          11
+        ],
+        "top_bin_factors": null,
+        "classical": {
+          "M_phase_2hits_mean": 38.555,
+          "M_phase_recover_mean": 57.735,
+          "M_collision_first_mean": 6.315,
+          "M_collision_factor_mean": 8.57
+        },
+        "speedup_phase_vs_shor": 45.71,
+        "speedup_collision_vs_shor": 6.79
+      },
+      {
+        "N": 77,
+        "bits": 7,
+        "factors": [
+          7,
+          11
+        ],
+        "a": 2,
+        "r": 30,
+        "phi_r_over_r": 0.266667,
+        "Q": 8192,
+        "M0_comb_points": 274,
+        "prob_sum": 1.0,
+        "P_factor_1shot_strict": 0.262892,
+        "P_factor_1shot_post": 0.661746,
+        "expected_shor_runs": 1.5112,
+        "top_non_dc_bin": 4096,
+        "top_peak_prob": 0.033447,
+        "peak_bins_total_prob": 0.775682,
+        "extracted_factors": [
+          7,
+          11
+        ],
+        "top_bin_factors": null,
+        "classical": {
+          "M_phase_2hits_mean": 57.505,
+          "M_phase_recover_mean": 90.065,
+          "M_collision_first_mean": 7.525,
+          "M_collision_factor_mean": 10.54
+        },
+        "speedup_phase_vs_shor": 59.6,
+        "speedup_collision_vs_shor": 6.97
+      },
+      {
+        "N": 91,
+        "bits": 7,
+        "factors": [
+          7,
+          13
+        ],
+        "a": 2,
+        "r": 12,
+        "phi_r_over_r": 0.333333,
+        "Q": 16384,
+        "M0_comb_points": 1366,
+        "prob_sum": 1.0,
+        "P_factor_1shot_strict": 0.332609,
+        "P_factor_1shot_post": 0.832683,
+        "expected_shor_runs": 1.2009,
+        "top_non_dc_bin": 4096,
+        "top_peak_prob": 0.083374,
+        "peak_bins_total_prob": 0.789488,
+        "extracted_factors": [
+          7,
+          13
+        ],
+        "top_bin_factors": [
+          7,
+          13
+        ],
+        "classical": {
+          "M_phase_2hits_mean": 23.385,
+          "M_phase_recover_mean": 36.38,
+          "M_collision_first_mean": 4.78,
+          "M_collision_factor_mean": 6.72
+        },
+        "speedup_phase_vs_shor": 30.29,
+        "speedup_collision_vs_shor": 5.6
+      },
+      {
+        "N": 119,
+        "bits": 7,
+        "factors": [
+          7,
+          17
+        ],
+        "a": 3,
+        "r": 48,
+        "phi_r_over_r": 0.333333,
+        "Q": 16384,
+        "M0_comb_points": 342,
+        "prob_sum": 1.0,
+        "P_factor_1shot_strict": 0.322214,
+        "P_factor_1shot_post": 0.737537,
+        "expected_shor_runs": 1.3559,
+        "top_non_dc_bin": 1024,
+        "top_peak_prob": 0.020874,
+        "peak_bins_total_prob": 0.790116,
+        "extracted_factors": [
+          7,
+          17
+        ],
+        "top_bin_factors": [
+          7,
+          17
+        ],
+        "classical": {
+          "M_phase_2hits_mean": 96.535,
+          "M_phase_recover_mean": 145.915,
+          "M_collision_first_mean": 9.035,
+          "M_collision_factor_mean": 13.15
+        },
+        "speedup_phase_vs_shor": 107.62,
+        "speedup_collision_vs_shor": 9.7
+      },
+      {
+        "N": 143,
+        "bits": 8,
+        "factors": [
+          11,
+          13
+        ],
+        "a": 2,
+        "r": 60,
+        "phi_r_over_r": 0.266667,
+        "Q": 32768,
+        "M0_comb_points": 547,
+        "prob_sum": 1.0,
+        "P_factor_1shot_strict": 0.26279,
+        "P_factor_1shot_post": 0.661923,
+        "expected_shor_runs": 1.5107,
+        "top_non_dc_bin": 8192,
+        "top_peak_prob": 0.016693,
+        "peak_bins_total_prob": 0.77494,
+        "extracted_factors": [
+          11,
+          13
+        ],
+        "top_bin_factors": null,
+        "classical": {
+          "M_phase_2hits_mean": 120.575,
+          "M_phase_recover_mean": 172.335,
+          "M_collision_first_mean": 10.69,
+          "M_collision_factor_mean": 14.46
+        },
+        "speedup_phase_vs_shor": 114.07,
+        "speedup_collision_vs_shor": 9.57
+      },
+      {
+        "N": 221,
+        "bits": 8,
+        "factors": [
+          13,
+          17
+        ],
+        "a": 3,
+        "r": 48,
+        "phi_r_over_r": 0.333333,
+        "Q": 65536,
+        "M0_comb_points": 1366,
+        "prob_sum": 1.0,
+        "P_factor_1shot_strict": 0.330582,
+        "P_factor_1shot_post": 0.746918,
+        "expected_shor_runs": 1.3388,
+        "top_non_dc_bin": 4096,
+        "top_peak_prob": 0.020844,
+        "peak_bins_total_prob": 0.789488,
+        "extracted_factors": [
+          13,
+          17
+        ],
+        "top_bin_factors": [
+          13,
+          17
+        ],
+        "classical": {
+          "M_phase_2hits_mean": 93.86,
+          "M_phase_recover_mean": 145.485,
+          "M_collision_first_mean": 9.445,
+          "M_collision_factor_mean": 14.075
+        },
+        "speedup_phase_vs_shor": 108.67,
+        "speedup_collision_vs_shor": 10.51
+      }
+    ],
+    "extended_classical": [
+      {
+        "N": 323,
+        "factors": [
+          17,
+          19
+        ],
+        "a": 3,
+        "r": 144,
+        "Q": 131072,
+        "classical": {
+          "M_phase_2hits_mean": 301.333,
+          "M_phase_recover_mean": 460.533,
+          "M_collision_first_mean": 14.583,
+          "M_collision_factor_mean": 21.425
+        }
+      },
+      {
+        "N": 667,
+        "factors": [
+          23,
+          29
+        ],
+        "a": 2,
+        "r": 308,
+        "Q": 524288,
+        "classical": {
+          "M_phase_2hits_mean": 658.908,
+          "M_phase_recover_mean": 998.033,
+          "M_collision_first_mean": 24.183,
+          "M_collision_factor_mean": 33.042
+        }
+      },
+      {
+        "N": 1147,
+        "factors": [
+          31,
+          37
+        ],
+        "a": 2,
+        "r": 180,
+        "Q": 2097152,
+        "classical": {
+          "M_phase_2hits_mean": 346.933,
+          "M_phase_recover_mean": 533.917,
+          "M_collision_first_mean": 19.458,
+          "M_collision_factor_mean": 27.2
+        }
+      },
+      {
+        "N": 2021,
+        "factors": [
+          43,
+          47
+        ],
+        "a": 3,
+        "r": 966,
+        "Q": 4194304,
+        "classical": {
+          "M_phase_2hits_mean": 1892.125,
+          "M_phase_recover_mean": 2728.208,
+          "M_collision_first_mean": 39.492,
+          "M_collision_factor_mean": 53.817
+        }
+      },
+      {
+        "N": 3599,
+        "factors": [
+          59,
+          61
+        ],
+        "a": 2,
+        "r": 1740,
+        "Q": 16777216,
+        "classical": {
+          "M_phase_2hits_mean": 3675.45,
+          "M_phase_recover_mean": 5781.042,
+          "M_collision_first_mean": 51.842,
+          "M_collision_factor_mean": 73.65
+        }
+      }
+    ],
+    "power_law_fits": {
+      "on_12_shor_semiprimes": {
+        "shor_runs_vs_r": {
+          "alpha": 0.0617,
+          "C": 1.0835,
+          "R2": 0.339
+        },
+        "phase_2hits_vs_r": {
+          "alpha": 1.0084,
+          "C": 1.8975,
+          "R2": 0.9989
+        },
+        "phase_recover_vs_r": {
+          "alpha": 1.0064,
+          "C": 2.8717,
+          "R2": 0.9964
+        },
+        "collision_first_vs_r": {
+          "alpha": 0.4426,
+          "C": 1.6756,
+          "R2": 0.9929
+        },
+        "collision_factor_vs_r": {
+          "alpha": 0.4338,
+          "C": 2.4398,
+          "R2": 0.9873
+        }
+      },
+      "on_17_semiprimes_r_4_to_1740": {
+        "phase_2hits_vs_r": {
+          "alpha": 1.0135,
+          "C": 1.8743,
+          "R2": 0.9996
+        },
+        "phase_recover_vs_r": {
+          "alpha": 1.0151,
+          "C": 2.8112,
+          "R2": 0.999
+        },
+        "collision_first_vs_r": {
+          "alpha": 0.4686,
+          "C": 1.5638,
+          "R2": 0.9966
+        },
+        "collision_factor_vs_r": {
+          "alpha": 0.4635,
+          "C": 2.2567,
+          "R2": 0.9964
+        }
+      }
+    },
+    "sparse_phase_spectrum_N143": [
+      {
+        "M_queries": 30,
+        "mean_hits_on_y": 0.5,
+        "mean_sparse_SNR": 1.042
+      },
+      {
+        "M_queries": 120,
+        "mean_hits_on_y": 1.4,
+        "mean_sparse_SNR": 1.591
+      },
+      {
+        "M_queries": 300,
+        "mean_hits_on_y": 5.17,
+        "mean_sparse_SNR": 4.17
+      },
+      {
+        "M_queries": 600,
+        "mean_hits_on_y": 9.5,
+        "mean_sparse_SNR": 7.594
+      },
+      {
+        "M_queries": 1200,
+        "mean_hits_on_y": 21.0,
+        "mean_sparse_SNR": 17.017
+      }
+    ]
+  },
+  "part3_quantum_decoherence": {
+    "runtime_sec": 17.91,
+    "etas": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.35,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "N143_r60": {
+      "N": 143,
+      "factors": [
+        11,
+        13
+      ],
+      "a": 2,
+      "r": 60,
+      "Q": 32768,
+      "M0_comb_points": 547,
+      "Q_over_r": 546.13,
+      "uniform_floor_1_over_Q": 3.0517578125e-05,
+      "n_peak_bins": 60,
+      "n_bg_bins": 32468,
+      "signless_baseline": {
+        "P_uniform": 3.0517578125e-05,
+        "SNR": 1.0,
+        "P_factor_1shot_strict": 0.006165,
+        "P_factor_1shot_post": 0.095764
+      },
+      "sweep": [
+        {
+          "eta": 0.0,
+          "trials": 1,
+          "P_peak_emp": 0.0129157,
+          "P_peak_theory": 0.0129157,
+          "P_bg_emp": 1.254e-06,
+          "off_peak_mass": 0.040706,
+          "coherence_emp": 1.0,
+          "coherence_theory_sinc2": 1.0,
+          "coherence_abs_err": 0.0,
+          "SNR_emp": 10301.8,
+          "peak_gain_over_uniform": 423.22,
+          "cancel_ratio_off_peak": 13314.8,
+          "P_factor_1shot_strict": 0.26279,
+          "P_factor_1shot_post": 0.661923,
+          "P_factor_1shot_post_theory": 0.661923
+        },
+        {
+          "eta": 0.05,
+          "trials": 6,
+          "P_peak_emp": 0.0128104,
+          "P_peak_theory": 0.01281,
+          "P_bg_emp": 1.492e-06,
+          "off_peak_mass": 0.048454,
+          "coherence_emp": 0.99183,
+          "coherence_theory_sinc2": 0.9918,
+          "coherence_abs_err": 3e-05,
+          "SNR_emp": 8584.15,
+          "peak_gain_over_uniform": 419.77,
+          "cancel_ratio_off_peak": 11185.9,
+          "P_factor_1shot_strict": 0.260702,
+          "P_factor_1shot_post": 0.657352,
+          "P_factor_1shot_post_theory": 0.657282
+        },
+        {
+          "eta": 0.1,
+          "trials": 6,
+          "P_peak_emp": 0.0124951,
+          "P_peak_theory": 0.0124973,
+          "P_bg_emp": 2.21e-06,
+          "off_peak_mass": 0.071748,
+          "coherence_emp": 0.96736,
+          "coherence_theory_sinc2": 0.96753,
+          "coherence_abs_err": 0.00017,
+          "SNR_emp": 5655.42,
+          "peak_gain_over_uniform": 409.44,
+          "cancel_ratio_off_peak": 7555.4,
+          "P_factor_1shot_strict": 0.254426,
+          "P_factor_1shot_post": 0.643365,
+          "P_factor_1shot_post_theory": 0.643541
+        },
+        {
+          "eta": 0.2,
+          "trials": 6,
+          "P_peak_emp": 0.0113402,
+          "P_peak_theory": 0.0113068,
+          "P_bg_emp": 4.838e-06,
+          "off_peak_mass": 0.157086,
+          "coherence_emp": 0.87773,
+          "coherence_theory_sinc2": 0.87514,
+          "coherence_abs_err": 0.00259,
+          "SNR_emp": 2345.03,
+          "peak_gain_over_uniform": 371.59,
+          "cancel_ratio_off_peak": 3451.7,
+          "P_factor_1shot_strict": 0.23128,
+          "P_factor_1shot_post": 0.593262,
+          "P_factor_1shot_post_theory": 0.591233
+        },
+        {
+          "eta": 0.35,
+          "trials": 6,
+          "P_peak_emp": 0.008445,
+          "P_peak_theory": 0.0084914,
+          "P_bg_emp": 1.1402e-05,
+          "off_peak_mass": 0.370206,
+          "coherence_emp": 0.65304,
+          "coherence_theory_sinc2": 0.65664,
+          "coherence_abs_err": 0.0036,
+          "SNR_emp": 742.66,
+          "peak_gain_over_uniform": 276.73,
+          "cancel_ratio_off_peak": 1466.5,
+          "P_factor_1shot_strict": 0.173559,
+          "P_factor_1shot_post": 0.463885,
+          "P_factor_1shot_post_theory": 0.467526
+        },
+        {
+          "eta": 0.5,
+          "trials": 6,
+          "P_peak_emp": 0.0051147,
+          "P_peak_theory": 0.0052527,
+          "P_bg_emp": 1.8942e-05,
+          "off_peak_mass": 0.615009,
+          "coherence_emp": 0.39457,
+          "coherence_theory_sinc2": 0.40528,
+          "coherence_abs_err": 0.01071,
+          "SNR_emp": 270.53,
+          "peak_gain_over_uniform": 167.6,
+          "cancel_ratio_off_peak": 881.9,
+          "P_factor_1shot_strict": 0.107111,
+          "P_factor_1shot_post": 0.318517,
+          "P_factor_1shot_post_theory": 0.32522
+        },
+        {
+          "eta": 0.75,
+          "trials": 6,
+          "P_peak_emp": 0.001237,
+          "P_peak_theory": 0.001191,
+          "P_bg_emp": 2.7854e-05,
+          "off_peak_mass": 0.904377,
+          "coherence_emp": 0.09364,
+          "coherence_theory_sinc2": 0.09006,
+          "coherence_abs_err": 0.00357,
+          "SNR_emp": 44.42,
+          "peak_gain_over_uniform": 40.53,
+          "cancel_ratio_off_peak": 599.3,
+          "P_factor_1shot_strict": 0.030024,
+          "P_factor_1shot_post": 0.146534,
+          "P_factor_1shot_post_theory": 0.146754
+        },
+        {
+          "eta": 1.0,
+          "trials": 12,
+          "P_peak_emp": 2.78e-05,
+          "P_peak_theory": 3.05e-05,
+          "P_bg_emp": 3.0588e-05,
+          "off_peak_mass": 0.993127,
+          "coherence_emp": -0.00021,
+          "coherence_theory_sinc2": 0.0,
+          "coherence_abs_err": 0.00021,
+          "SNR_emp": 0.91,
+          "peak_gain_over_uniform": 0.91,
+          "cancel_ratio_off_peak": 545.7,
+          "P_factor_1shot_strict": 0.005677,
+          "P_factor_1shot_post": 0.097547,
+          "P_factor_1shot_post_theory": 0.095764
+        }
+      ]
+    },
+    "N143_r20": {
+      "N": 143,
+      "factors": [
+        11,
+        13
+      ],
+      "a": 5,
+      "r": 20,
+      "Q": 32768,
+      "M0_comb_points": 1639,
+      "Q_over_r": 1638.4,
+      "uniform_floor_1_over_Q": 3.0517578125e-05,
+      "n_peak_bins": 20,
+      "n_bg_bins": 32668,
+      "signless_baseline": {
+        "P_uniform": 3.0517578125e-05,
+        "SNR": 1.0,
+        "P_factor_1shot_strict": 0.042725,
+        "P_factor_1shot_post": 0.454102
+      },
+      "sweep": [
+        {
+          "eta": 0.0,
+          "trials": 1,
+          "P_peak_emp": 0.0389661,
+          "P_peak_theory": 0.0389661,
+          "P_bg_emp": 1.248e-06,
+          "off_peak_mass": 0.040765,
+          "coherence_emp": 1.0,
+          "coherence_theory_sinc2": 1.0,
+          "coherence_abs_err": 0.0,
+          "SNR_emp": 31226.18,
+          "peak_gain_over_uniform": 1276.84,
+          "cancel_ratio_off_peak": 40083.1,
+          "P_factor_1shot_strict": 0.399048,
+          "P_factor_1shot_post": 0.798961,
+          "P_factor_1shot_post_theory": 0.798961
+        },
+        {
+          "eta": 0.05,
+          "trials": 5,
+          "P_peak_emp": 0.0386465,
+          "P_peak_theory": 0.0386469,
+          "P_bg_emp": 1.488e-06,
+          "off_peak_mass": 0.048618,
+          "coherence_emp": 0.99179,
+          "coherence_theory_sinc2": 0.9918,
+          "coherence_abs_err": 1e-05,
+          "SNR_emp": 25968.11,
+          "peak_gain_over_uniform": 1266.37,
+          "cancel_ratio_off_peak": 33609.3,
+          "P_factor_1shot_strict": 0.39612,
+          "P_factor_1shot_post": 0.796124,
+          "P_factor_1shot_post_theory": 0.796134
+        },
+        {
+          "eta": 0.1,
+          "trials": 5,
+          "P_peak_emp": 0.0377068,
+          "P_peak_theory": 0.0377019,
+          "P_bg_emp": 2.195e-06,
+          "off_peak_mass": 0.071711,
+          "coherence_emp": 0.96766,
+          "coherence_theory_sinc2": 0.96753,
+          "coherence_abs_err": 0.00013,
+          "SNR_emp": 17177.72,
+          "peak_gain_over_uniform": 1235.58,
+          "cancel_ratio_off_peak": 22786.3,
+          "P_factor_1shot_strict": 0.38749,
+          "P_factor_1shot_post": 0.787876,
+          "P_factor_1shot_post_theory": 0.787764
+        },
+        {
+          "eta": 0.2,
+          "trials": 5,
+          "P_peak_emp": 0.034141,
+          "P_peak_theory": 0.0341046,
+          "P_bg_emp": 4.88e-06,
+          "off_peak_mass": 0.159423,
+          "coherence_emp": 0.87608,
+          "coherence_theory_sinc2": 0.87514,
+          "coherence_abs_err": 0.00094,
+          "SNR_emp": 7000.91,
+          "peak_gain_over_uniform": 1118.73,
+          "cancel_ratio_off_peak": 10255.6,
+          "P_factor_1shot_strict": 0.354812,
+          "P_factor_1shot_post": 0.756036,
+          "P_factor_1shot_post_theory": 0.755902
+        },
+        {
+          "eta": 0.35,
+          "trials": 5,
+          "P_peak_emp": 0.0256582,
+          "P_peak_theory": 0.0255971,
+          "P_bg_emp": 1.1248e-05,
+          "off_peak_mass": 0.367459,
+          "coherence_emp": 0.65821,
+          "coherence_theory_sinc2": 0.65664,
+          "coherence_abs_err": 0.00157,
+          "SNR_emp": 2281.35,
+          "peak_gain_over_uniform": 840.77,
+          "cancel_ratio_off_peak": 4447.1,
+          "P_factor_1shot_strict": 0.27694,
+          "P_factor_1shot_post": 0.680215,
+          "P_factor_1shot_post_theory": 0.68055
+        },
+        {
+          "eta": 0.5,
+          "trials": 5,
+          "P_peak_emp": 0.0154586,
+          "P_peak_theory": 0.0158105,
+          "P_bg_emp": 1.8911e-05,
+          "off_peak_mass": 0.617781,
+          "coherence_emp": 0.39625,
+          "coherence_theory_sinc2": 0.40528,
+          "coherence_abs_err": 0.00904,
+          "SNR_emp": 818.1,
+          "peak_gain_over_uniform": 506.55,
+          "cancel_ratio_off_peak": 2645.7,
+          "P_factor_1shot_strict": 0.184723,
+          "P_factor_1shot_post": 0.592137,
+          "P_factor_1shot_post_theory": 0.593868
+        },
+        {
+          "eta": 0.75,
+          "trials": 5,
+          "P_peak_emp": 0.0034781,
+          "P_peak_theory": 0.0035372,
+          "P_bg_emp": 2.7962e-05,
+          "off_peak_mass": 0.913474,
+          "coherence_emp": 0.08855,
+          "coherence_theory_sinc2": 0.09006,
+          "coherence_abs_err": 0.00152,
+          "SNR_emp": 124.39,
+          "peak_gain_over_uniform": 113.97,
+          "cancel_ratio_off_peak": 1788.8,
+          "P_factor_1shot_strict": 0.076221,
+          "P_factor_1shot_post": 0.48724,
+          "P_factor_1shot_post_theory": 0.485161
+        },
+        {
+          "eta": 1.0,
+          "trials": 12,
+          "P_peak_emp": 1.39e-05,
+          "P_peak_theory": 3.05e-05,
+          "P_bg_emp": 3.0532e-05,
+          "off_peak_mass": 0.997428,
+          "coherence_emp": -0.00043,
+          "coherence_theory_sinc2": 0.0,
+          "coherence_abs_err": 0.00043,
+          "SNR_emp": 0.45,
+          "peak_gain_over_uniform": 0.45,
+          "cancel_ratio_off_peak": 1638.2,
+          "P_factor_1shot_strict": 0.041789,
+          "P_factor_1shot_post": 0.452901,
+          "P_factor_1shot_post_theory": 0.454102
+        }
+      ]
+    },
+    "N221_r48": {
+      "N": 221,
+      "factors": [
+        13,
+        17
+      ],
+      "a": 6,
+      "r": 48,
+      "Q": 65536,
+      "M0_comb_points": 1366,
+      "Q_over_r": 1365.33,
+      "uniform_floor_1_over_Q": 1.52587890625e-05,
+      "n_peak_bins": 48,
+      "n_bg_bins": 65296,
+      "signless_baseline": {
+        "P_uniform": 1.52587890625e-05,
+        "SNR": 1.0,
+        "P_factor_1shot_strict": 0.012848,
+        "P_factor_1shot_post": 0.13327
+      },
+      "sweep": [
+        {
+          "eta": 0.0,
+          "trials": 1,
+          "P_peak_emp": 0.0164477,
+          "P_peak_theory": 0.0164477,
+          "P_bg_emp": 6.23e-07,
+          "off_peak_mass": 0.040652,
+          "coherence_emp": 1.0,
+          "coherence_theory_sinc2": 1.0,
+          "coherence_abs_err": 0.0,
+          "SNR_emp": 26418.84,
+          "peak_gain_over_uniform": 1077.91,
+          "cancel_ratio_off_peak": 33479.6,
+          "P_factor_1shot_strict": 0.330582,
+          "P_factor_1shot_post": 0.746918,
+          "P_factor_1shot_post_theory": 0.746918
+        },
+        {
+          "eta": 0.05,
+          "trials": 6,
+          "P_peak_emp": 0.0163109,
+          "P_peak_theory": 0.016313,
+          "P_bg_emp": 7.45e-07,
+          "off_peak_mass": 0.04862,
+          "coherence_emp": 0.99167,
+          "coherence_theory_sinc2": 0.9918,
+          "coherence_abs_err": 0.00013,
+          "SNR_emp": 21905.8,
+          "peak_gain_over_uniform": 1068.95,
+          "cancel_ratio_off_peak": 27993.2,
+          "P_factor_1shot_strict": 0.327926,
+          "P_factor_1shot_post": 0.741803,
+          "P_factor_1shot_post_theory": 0.741887
+        },
+        {
+          "eta": 0.1,
+          "trials": 6,
+          "P_peak_emp": 0.0159171,
+          "P_peak_theory": 0.0159141,
+          "P_bg_emp": 1.096e-06,
+          "off_peak_mass": 0.071565,
+          "coherence_emp": 0.96771,
+          "coherence_theory_sinc2": 0.96753,
+          "coherence_abs_err": 0.00018,
+          "SNR_emp": 14526.5,
+          "peak_gain_over_uniform": 1043.14,
+          "cancel_ratio_off_peak": 19022.1,
+          "P_factor_1shot_strict": 0.320336,
+          "P_factor_1shot_post": 0.727061,
+          "P_factor_1shot_post_theory": 0.726994
+        },
+        {
+          "eta": 0.2,
+          "trials": 6,
+          "P_peak_emp": 0.0143761,
+          "P_peak_theory": 0.0143959,
+          "P_bg_emp": 2.469e-06,
+          "off_peak_mass": 0.161245,
+          "coherence_emp": 0.87393,
+          "coherence_theory_sinc2": 0.87514,
+          "coherence_abs_err": 0.00121,
+          "SNR_emp": 5823.44,
+          "peak_gain_over_uniform": 942.15,
+          "cancel_ratio_off_peak": 8442.8,
+          "P_factor_1shot_strict": 0.290433,
+          "P_factor_1shot_post": 0.669373,
+          "P_factor_1shot_post_theory": 0.670298
+        },
+        {
+          "eta": 0.35,
+          "trials": 6,
+          "P_peak_emp": 0.0107254,
+          "P_peak_theory": 0.0108054,
+          "P_bg_emp": 5.723e-06,
+          "off_peak_mass": 0.373657,
+          "coherence_emp": 0.65177,
+          "coherence_theory_sinc2": 0.65664,
+          "coherence_abs_err": 0.00487,
+          "SNR_emp": 1875.0,
+          "peak_gain_over_uniform": 702.9,
+          "cancel_ratio_off_peak": 3643.3,
+          "P_factor_1shot_strict": 0.219957,
+          "P_factor_1shot_post": 0.533828,
+          "P_factor_1shot_post_theory": 0.536215
+        },
+        {
+          "eta": 0.5,
+          "trials": 6,
+          "P_peak_emp": 0.0065505,
+          "P_peak_theory": 0.0066751,
+          "P_bg_emp": 9.416e-06,
+          "off_peak_mass": 0.614837,
+          "coherence_emp": 0.39771,
+          "coherence_theory_sinc2": 0.40528,
+          "coherence_abs_err": 0.00758,
+          "SNR_emp": 695.92,
+          "peak_gain_over_uniform": 429.3,
+          "cancel_ratio_off_peak": 2213.9,
+          "P_factor_1shot_strict": 0.140268,
+          "P_factor_1shot_post": 0.380244,
+          "P_factor_1shot_post_theory": 0.381972
+        },
+        {
+          "eta": 0.75,
+          "trials": 6,
+          "P_peak_emp": 0.0015507,
+          "P_peak_theory": 0.0014952,
+          "P_bg_emp": 1.3896e-05,
+          "off_peak_mass": 0.907321,
+          "coherence_emp": 0.09344,
+          "coherence_theory_sinc2": 0.09006,
+          "coherence_abs_err": 0.00337,
+          "SNR_emp": 111.66,
+          "peak_gain_over_uniform": 101.62,
+          "cancel_ratio_off_peak": 1500.1,
+          "P_factor_1shot_strict": 0.04136,
+          "P_factor_1shot_post": 0.188067,
+          "P_factor_1shot_post_theory": 0.188537
+        },
+        {
+          "eta": 1.0,
+          "trials": 12,
+          "P_peak_emp": 2.14e-05,
+          "P_peak_theory": 1.53e-05,
+          "P_bg_emp": 1.5255e-05,
+          "off_peak_mass": 0.996093,
+          "coherence_emp": 0.00037,
+          "coherence_theory_sinc2": 0.0,
+          "coherence_abs_err": 0.00037,
+          "SNR_emp": 1.4,
+          "peak_gain_over_uniform": 1.4,
+          "cancel_ratio_off_peak": 1366.3,
+          "P_factor_1shot_strict": 0.013148,
+          "P_factor_1shot_post": 0.13379,
+          "P_factor_1shot_post_theory": 0.13327
+        }
+      ]
+    }
+  }
+}

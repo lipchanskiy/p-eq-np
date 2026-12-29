@@ -3,9 +3,9 @@
 p-eq-np — Interactive Experiment Runner (Pure Python 3, zero external dependencies).
 
 Usage:
-  python3 run_lab.py --list                List all 11 chapters and 67 experiments
+  python3 run_lab.py --list                List all 11 chapters and 70 experiments
   python3 run_lab.py --chapter 01          List experiments in a specific chapter
-  python3 run_lab.py --showcase            Run 9 fast signature experiments (~60s total)
+  python3 run_lab.py --showcase            Run 10 fast signature experiments (~65s total)
   python3 run_lab.py <id_or_slug>          Run any single experiment (e.g., 31, 52, valiant)
 """
 
@@ -121,11 +121,14 @@ EXPERIMENTS = [
     (65, "11_prime_projections", "riemann-weil", "11_prime_projections/riemann_weil_spectral_projection/experiment.py", "Riemann-Weil Spectral Projection (500 Zeros 2.2e-13, GUE 37x & Fourier Law 0.515 N ln N)", True),
     (66, "11_prime_projections", "quasicrystal", "11_prime_projections/adelic_torus_quasicrystal/experiment.py", "Adelic Torus & Dyson-Torquato Quasicrystal (Bragg Peaks = Wheel, LOS -62.4 sigma)", False),
     (67, "11_prime_projections", "langlands",    "11_prime_projections/diophantine_knots_langlands/experiment.py", "26-Var Prime Polynomial (2^^4 Tower), Mazur Borromean Knots & GL_2 Langlands (95/95 100%)", False),
+    (68, "11_prime_projections", "theta-codes",  "11_prime_projections/theta_code_macwilliams_duality/experiment.py", "Theta-Code MacWilliams & Duursma Zeta (RH for Codes, E_8/Leech 200/200 vs Hardy-Littlewood)", True),
+    (69, "11_prime_projections", "swap-factor",  "11_prime_projections/charged_bit_swap_factoring/experiment.py", "Charged-Bit Factoring + SWAP-Cut (ZX-Peel, 32.5x MITM Memory vs 2^(b-1) Carry-Chain Wall)", False),
+    (70, "11_prime_projections", "adelic-shor",  "11_prime_projections/adelic_flow_dual_resonator/experiment.py", "Adelic Flow Dual Resonator vs Exact Shor QFT (KL=MI=0 Blindness & sinc^2 Decoherence Law)", False),
 ]
 
 
 def list_experiments(chapter_filter=None):
-    print("\n=== p-eq-np: 67 Experiments Organized into 11 Logical Chapters ===\n")
+    print("\n=== p-eq-np: 70 Experiments Organized into 11 Logical Chapters ===\n")
     for ch_dir, ch_title in CHAPTERS:
         if chapter_filter and not ch_dir.startswith(chapter_filter):
             continue
@@ -156,9 +159,9 @@ def run_single(exp):
 def main():
     parser = argparse.ArgumentParser(description="p-eq-np zero-dependency experiment runner")
     parser.add_argument("target", nargs="?", help="Experiment ID (e.g. 31) or slug (e.g. tropical)")
-    parser.add_argument("--list", action="store_true", help="List all 67 experiments by 11 logical chapters")
+    parser.add_argument("--list", action="store_true", help="List all 70 experiments by 11 logical chapters")
     parser.add_argument("--chapter", help="Filter list by chapter prefix (e.g. 01, 06, 11)")
-    parser.add_argument("--showcase", action="store_true", help="Run 9 fast signature experiments (~60s total)")
+    parser.add_argument("--showcase", action="store_true", help="Run 10 fast signature experiments (~65s total)")
     args = parser.parse_args()
 
     if args.list or args.chapter or (not args.target and not args.showcase):

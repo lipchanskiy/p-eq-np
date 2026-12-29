@@ -262,7 +262,7 @@
       <div class="brand-logo">P=NP?</div>
       <div>
         <div class="brand-title">p-eq-np</div>
-        <div class="brand-sub" id="ui-subtitle">67-Experiment Autopsy in Pure Python</div>
+        <div class="brand-sub" id="ui-subtitle">70-Experiment Autopsy in Pure Python</div>
       </div>
     </div>
 
@@ -271,7 +271,7 @@
       <button class="tab-btn" data-tab="labs" id="tab-labs">3 Live Mini-Labs</button>
       <button class="tab-btn" data-tab="autopsy" id="tab-autopsy">Wald's Autopsy</button>
       <button class="tab-btn" data-tab="bosses" id="tab-bosses">Battlefield</button>
-      <button class="tab-btn" data-tab="tracks" id="tab-tracks">All 67 Tracks</button>
+      <button class="tab-btn" data-tab="tracks" id="tab-tracks">All 70 Tracks</button>
     </nav>
 
     <div class="lang-switch" id="lang-switch">
@@ -523,15 +523,15 @@ if (!['en','ru','pl'].includes(LANG)) LANG = 'en';
 
 const UI = {
   en: {
-    subtitle: "67 Ways NOT to Prove P = NP · Pure Python Atlas",
-    tabs: { atlas: "Causal Atlas (11 Chapters)", labs: "3 Live Mini-Labs", autopsy: "Wald's Autopsy", bosses: "Battlefield", tracks: "All 67 Tracks" },
-    heroTitle: "67 Experiments, 11 Logical Chapters, 0% False UNSAT",
-    heroDesc: "Instead of a chronological diary, this interactive atlas organizes 67 pure-Python attacks on P vs NP & prime projections as a causal chain of deductions: what worked, which exact minimal counterexample broke it, and why that wall forced the next chapter.",
+    subtitle: "70 Ways NOT to Prove P = NP · Pure Python Atlas",
+    tabs: { atlas: "Causal Atlas (11 Chapters)", labs: "3 Live Mini-Labs", autopsy: "Wald's Autopsy", bosses: "Battlefield", tracks: "All 70 Tracks" },
+    heroTitle: "70 Experiments, 11 Logical Chapters, 0% False UNSAT",
+    heroDesc: "Instead of a chronological diary, this interactive atlas organizes 70 pure-Python attacks on P vs NP & prime projections as a causal chain of deductions: what worked, which exact minimal counterexample broke it, and why that wall forced the next chapter.",
     ctaLabs: "Play the 3 Live Browser Mini-Labs →",
     ctaAutopsy: "Abraham Wald's Failure Autopsy",
-    ctaTracks: "Explore All 67 Experiments",
+    ctaTracks: "Explore All 70 Experiments",
     kpis: [
-      { l: "Verified Experiments", v: "67 / 67", c: "c-green", s: "Pure Python 3 stdlib only · 0% false UNSAT across every sound certifier" },
+      { l: "Verified Experiments", v: "70 / 70", c: "c-green", s: "Pure Python 3 stdlib only · 0% false UNSAT across every sound certifier" },
       { l: "CDCL All-Time Record", v: "−63%", c: "c-blue", s: "FL2*↔GD⊗M08 cuts Diamond(56..72) conflicts −63% & 90% on D(42..48) in 0d!" },
       { l: "HybridSolver v2 Arena", v: "36 / 36", c: "c-amber", s: "6.87s total (11.7× faster than CDCL; 18/36 solved in 0 branches)" },
       { l: "3 Great Meta-Barriers", v: "PROVEN", c: "c-red", s: "Live BGS (25/25), Razborov-Rudich (5/5 PRF trap) & Algebrization (10/10)" }
@@ -575,22 +575,22 @@ const UI = {
     chart1Sub: "% proved UNSAT with 0 branches as number of variables n grows",
     chart2Title: "Real Wall-Clock Speedups (HybridSolver v2 vs Pure CDCL)",
     chart2Sub: "Verified end-to-end runtime speedup factor",
-    sf: { all: "Any status", win: "Breakthroughs (34)", wall: "Walls & Laws (33)" },
+    sf: { all: "Any status", win: "Breakthroughs (35)", wall: "Walls & Laws (35)" },
     searchPh: "Search by method, theorem, counterexample...",
     shown: (a, b) => `Showing ${a} of ${b} experiments`,
     more: "Details →",
     modal: { idea: "Core Idea", result: "Verified Result", lesson: "Key Lesson", openRep: "Open Report (.md)", openCode: "Open Code (.py)" }
   },
   ru: {
-    subtitle: "67 способов НЕ доказать P = NP · Атлас на чистом Python",
-    tabs: { atlas: "Карта 11 глав", labs: "3 живые мини-лабы", autopsy: "Аутопсия Вальда", bosses: "Поле боя", tracks: "Все 67 треков" },
-    heroTitle: "67 экспериментов, 11 логических глав, 0% ложных UNSAT",
-    heroDesc: "Вместо хронологического дневника этот интерактивный атлас раскладывает 67 атак на P vs NP и проекции простых чисел в причинно-следственную цепь: что сработало, какой минимальный контрпример это сломал и почему именно эта стена заставила нас перейти к следующей главе.",
+    subtitle: "70 способов НЕ доказать P = NP · Атлас на чистом Python",
+    tabs: { atlas: "Карта 11 глав", labs: "3 живые мини-лабы", autopsy: "Аутопсия Вальда", bosses: "Поле боя", tracks: "Все 70 треков" },
+    heroTitle: "70 экспериментов, 11 логических глав, 0% ложных UNSAT",
+    heroDesc: "Вместо хронологического дневника этот интерактивный атлас раскладывает 70 атак на P vs NP и проекции простых чисел в причинно-следственную цепь: что сработало, какой минимальный контрпример это сломал и почему именно эта стена заставила нас перейти к следующей главе.",
     ctaLabs: "Покликать 3 живые мини-лаборатории →",
     ctaAutopsy: "Аутопсия провалов по Вальду",
-    ctaTracks: "Каталог всех 67 треков",
+    ctaTracks: "Каталог всех 70 треков",
     kpis: [
-      { l: "Верифицировано треков", v: "67 / 67", c: "c-green", s: "Чистый Python 3 stdlib · 0% ложных UNSAT на всех сертификаторах" },
+      { l: "Верифицировано треков", v: "70 / 70", c: "c-green", s: "Чистый Python 3 stdlib · 0% ложных UNSAT на всех сертификаторах" },
       { l: "Рекорд CDCL (Коктейль 2)", v: "−63%", c: "c-blue", s: "FL2*↔GD⊗M08 режет Diamond(56..72) на −63% и берёт 90% D(42..48) в 0d!" },
       { l: "Рекорд HybridSolver v2", v: "36 / 36", c: "c-amber", s: "6.87 с суммарно (в 11.7× быстрее CDCL; 18/36 за 0 ветвлений)" },
       { l: "3 великих мета-барьера", v: "ДОКАЗАНЫ", c: "c-red", s: "Живые BGS (25/25), Разборов–Рудич (5/5 на шифре PRF) и Алгебризация (10/10)" }
@@ -634,22 +634,22 @@ const UI = {
     chart1Sub: "Доля доказательств за 0 ветвлений (%) при росте числа переменных n",
     chart2Title: "Реальное ускорение по времени (HybridSolver v2 vs Pure CDCL)",
     chart2Sub: "Во сколько раз быстрее по реальному wall-clock времени",
-    sf: { all: "Любой статус", win: "Прорывы (34)", wall: "Стены и законы (33)" },
+    sf: { all: "Любой статус", win: "Прорывы (35)", wall: "Стены и законы (35)" },
     searchPh: "Поиск по методу, теореме, контрпримеру...",
     shown: (a, b) => `Показано: ${a} из ${b} экспериментов`,
     more: "Подробнее →",
     modal: { idea: "В чём была идея", result: "Верифицированный результат", lesson: "Главный урок", openRep: "Открыть отчёт (.md)", openCode: "Открыть код (.py)" }
   },
   pl: {
-    subtitle: "67 sposobów, jak NIE udowodnić P = NP · Atlas w czystym Pythonie",
-    tabs: { atlas: "Atlas 11 rozdziałów", labs: "3 Mini-Laboratoria", autopsy: "Autopsja Walda", bosses: "Pole bitwy", tracks: "Wszystkie 67 ścieżek" },
-    heroTitle: "67 eksperymentów, 11 logicznych rozdziałów, 0% fałszywych UNSAT",
-    heroDesc: "Zamiast chaotycznego dziennika ten atlas układa 67 ataków na P vs NP i projekcje liczb pierwszych w przyczynowo-skutkowy łańcuch dedukcji: co zadziałało, jaki minimalny kontrprzykład to złamał i dlaczego każda ściana wymusiła kolejny rozdział.",
+    subtitle: "70 sposobów, jak NIE udowodnić P = NP · Atlas w czystym Pythonie",
+    tabs: { atlas: "Atlas 11 rozdziałów", labs: "3 Mini-Laboratoria", autopsy: "Autopsja Walda", bosses: "Pole bitwy", tracks: "Wszystkie 70 ścieżek" },
+    heroTitle: "70 eksperymentów, 11 logicznych rozdziałów, 0% fałszywych UNSAT",
+    heroDesc: "Zamiast chaotycznego dziennika ten atlas układa 70 ataków na P vs NP i projekcje liczb pierwszych w przyczynowo-skutkowy łańcuch dedukcji: co zadziałało, jaki minimalny kontrprzykład to złamał i dlaczego każda ściana wymusiła kolejny rozdział.",
     ctaLabs: "Wypróbuj 3 żywe mini-laboratoria →",
     ctaAutopsy: "Autopsja porażek Abrahama Walda",
-    ctaTracks: "Przeglądaj wszystkie 67 eksperymentów",
+    ctaTracks: "Przeglądaj wszystkie 70 eksperymentów",
     kpis: [
-      { l: "Zweryfikowane ścieżki", v: "67 / 67", c: "c-green", s: "Czysty Python 3 stdlib · 0% fałszywych UNSAT na każdym certyfikatorze" },
+      { l: "Zweryfikowane ścieżki", v: "70 / 70", c: "c-green", s: "Czysty Python 3 stdlib · 0% fałszywych UNSAT na każdym certyfikatorze" },
       { l: "Rekord CDCL (Koktajl 2)", v: "−63%", c: "c-blue", s: "FL2*↔GD⊗M08 tnie Diamond(56..72) o −63% i bierze 90% D(42..48) w 0d!" },
       { l: "Rekord HybridSolver v2", v: "36 / 36", c: "c-amber", s: "6.87 s łącznie (11.7× szybciej niż CDCL; 18/36 w 0 rozgałęzień)" },
       { l: "3 Wielkie Meta-Bariery", v: "DOWIEDZIONE", c: "c-red", s: "Żywe BGS (25/25), Razborow–Rudich (5/5 pułapka PRF) i Algebryzacja (10/10)" }
@@ -693,7 +693,7 @@ const UI = {
     chart1Sub: "% dowodów bez rozgałęzień przy wzroście liczby zmiennych n",
     chart2Title: "Rzeczywiste przyspieszenie czasu (HybridSolver v2 vs Pure CDCL)",
     chart2Sub: "Ile razy szybciej w rzeczywistym czasie wall-clock",
-    sf: { all: "Dowolny status", win: "Przełomy (34)", wall: "Ściany i prawa (33)" },
+    sf: { all: "Dowolny status", win: "Przełomy (35)", wall: "Ściany i prawa (35)" },
     searchPh: "Szukaj metody, twierdzenia, kontrprzykładu...",
     shown: (a, b) => `Pokazano ${a} z ${b} eksperymentów`,
     more: "Szczegóły →",
@@ -783,12 +783,12 @@ const CHAPTERS = [
     arrow: { en: "What if prime numbers themselves are a shadow of a simpler higher object — waves, crystals, knots, or GL₂?", ru: "А что если сами простые числа — это проекция более простой высшей абстракции (волн, кристалла, узлов или GL₂)?", pl: "A gdyby same liczby pierwsze były cieniem prostszego obiektu — fal, kryształu, węzłów lub GL₂?" }
   },
   {
-    id: "11_prime_projections", num: "11", count: 3,
-    title: { en: "Primes as Higher Projections (Riemann, Quasicrystals, Knots & Langlands GL₂)", ru: "Простые числа как проекции (Риман, Квазикристаллы, Узлы и Ленглендс GL₂)", pl: "Liczby pierwsze jako projekcje (Riemann, Kwazikryształy, Węzły i Langlands GL₂)" },
-    q: { en: "Are prime numbers a projection of a higher abstraction, and can discovering that object let us compute primes almost instantaneously?", ru: "Являются ли простые числа проекцией более общей абстракции и позволяет ли она находить простые числа почти мгновенно?", pl: "Czy liczby pierwsze są projekcją ogólniejszej abstrakcji i czy pozwala ona znajdować je niemal natychmiast?" },
-    wins: { en: "500 Riemann zeros from scratch (2.2e-13, 0 missed, GUE 37× repulsion, 10/10 blind recovery from just 16 prime powers!); Torquato Bragg peaks (2905.00) + 4D torus reproduces Lemke Oliver–Soundararajan (−62.4σ) to 0.63 pp; 100% (95/95) bit-exact GL₂ Langlands reciprocity (f₁₁ ↔ E₁₁), 669/669 Ramanujan–Hasse, Sato–Tate (18.6× L₁) & 121 Rédei Borromean rings!", ru: "500 нулей Римана с нуля (2.2e-13, 0 пропущенных, GUE 37×, 10/10 слепое восстановление по 16 степеням простых!); пики Торквато (2905.00) + 4D-тор воспроизводит ЛОС (−62.4σ) до 0.63 п.п.; 100% (95/95) побитовая взаимность Ленглендса GL₂ (f₁₁ ↔ E₁₁), 669/669 Рамануджан–Хассе, Сато–Тейт (18.6× L₁) и 121 кольцо Борромео Редеи!", pl: "500 zer Riemanna od zera (2.2e-13, GUE 37×, 10/10 ślepy odzysk z 16 potęg!); piki Bragga Torquato (2905.00) + torus 4D odtwarza LOS (−62.4σ) do 0.63 pp; 100% (95/95) wzajemność Langlandsa GL₂ (f₁₁ ↔ E₁₁), Sato–Tate (18.6× L₁) i 121 pierścieni Boromeusza Rédeia!" },
-    wall: { en: "Projection Conservation Law: Fourier uncertainty forces K_min(N)=0.515·N ln N harmonics (R²=0.986); Bragg spectral predictor is algebraically identical to a wheel (<1e-12, Goldston–Montgomery 1.02%); 26-var prime polynomial witnesses grow as a 2↑↑4 tower (log₂ u = 2.3×10⁵⁸ bits for p=2, 0/100k blind hits); Mazur knot graph is a strict Ramanujan expander.", ru: "Закон сохранения проекции: неопределённость Фурье требует K_min(N)=0.515·N ln N гармоник (R²=0.986); спектральный предиктор тождественен колесу (<1e-12, Голдстон–Монтгомери 1.02%); свидетели 26-пер. полинома растут как башня 2↑↑4 (log₂ u = 2.3×10⁵⁸ бит для p=2, 0/100k попаданий); граф узлов Мазура — строгий экспандер Рамануджана.", pl: "Prawo zachowania projekcji: nieoznaczoność Fouriera wymaga K_min(N)=0.515·N ln N harmonicznych; predyktor Bragga jest tożsamy z kołem (<1e-12); świadkowie wielomianu 26 zm. rosną jak wieża 2↑↑4 (log₂ u = 2.3×10⁵⁸ bitów dla p=2); graf węzłów Mazura to ekspander Ramanujana." },
-    arrow: { en: "Open Frontier (67 verified tracks across 11 chapters) — fork p-eq-np to test your next idea!", ru: "Открытый фронтир (67 верифицированных треков в 11 главах) — форкай p-eq-np и проверяй следующую идею!", pl: "Otwarty front (67 zweryfikowanych ścieżek w 11 rozdziałach) — zforkuj p-eq-np i przetestuj kolejny pomysł!" }
+    id: "11_prime_projections", num: "11", count: 6,
+    title: { en: "Primes as Higher Projections & Hybrid Syntheses (Riemann, GL₂, E₈, SWAP & Shor)", ru: "Простые числа как проекции и 3 гибрида (Риман, GL₂, E₈, SWAP и Шор QFT)", pl: "Liczby pierwsze jako projekcje i 3 hybrydy (Riemann, GL₂, E₈, SWAP i Shor QFT)" },
+    q: { en: "Are primes a shadow of a higher object (waves, crystals, knots, GL₂, theta-codes, charged SWAP circuits, adelic flows) — and can hybrids crack primes or factoring?", ru: "Являются ли простые числа тенью высшей абстракции (волны, кристаллы, узлы, GL₂, тэта-коды, заряженные SWAP-сети, адельные потоки) — и ломают ли их гибриды барьер простых?", pl: "Czy liczby pierwsze są cieniem wyższej abstrakcji (fale, kryształy, węzły, GL₂, theta-kody, sieci SWAP, potoki adelowe) — i czy hybrydy łamią barierę faktoryzacji?" },
+    wins: { en: "500 Riemann zeros (2.2e-13); Torquato Bragg peaks (2905.00) + 4D torus (0.63 pp on LOS); 95/95 (100%) GL₂ Langlands & 121 Borromean rings; RH for 4/4 extremal codes (10⁻¹⁶) + 200/200 E₈ & 100/100 Leech τ(n); exact pure-Python Shor QFT (12/12 in 1.14–1.51 runs!) & 32.5× MITM memory shrink.", ru: "500 нулей Римана (2.2e-13); пики Торквато (2905.00) + 4D-тор (0.63 п.п. на ЛОС); 95/95 (100%) Ленглендс GL₂ и 121 кольцо Борромео; ГР на 4/4 кодах (10⁻¹⁶) + 200/200 E₈ и 100/100 Лич τ(n); точный Шор QFT (12/12 за 1.14–1.51 прогона!) и 32.5× сжатие памяти MITM.", pl: "500 zer Riemanna (2.2e-13); piki Torquato (2905.00) + torus 4D; 95/95 (100%) Langlands GL₂ i 121 pierścieni Boromeusza; RH dla 4/4 kodów + 200/200 E₈ i 100/100 Leech τ(n); dokładny Shor QFT (12/12 w 1.14–1.51 próby!) i 32.5× kompresja pamięci MITM." },
+    wall: { en: "Projection & Carry Conservation Laws: Fourier 0.515·N ln N; Bragg ≡ wheel; 2↑↑4 witness tower & Ramanujan knot expander; Cauchy 0.839·N ln N & Hardy–Littlewood blindness for Q<lpf(N); Carry-Chain Wall χ_max=2^(b−1) (SWAP 1058× worse); Adelic Blindness (KL=MI=L*=0) & Shor decoherence sinc²(η).", ru: "Законы сохранения проекций и переносов: Фурье 0.515·N ln N; Брэгг ≡ колесо; башня 2↑↑4 и экспандер Рамануджана; Коши 0.839·N ln N и слепота Харди–Литтлвуда при Q<lpf(N); Переносной Барьер χ_max=2^(b−1) (SWAP хуже в 1058×); Адельная слепота (KL=MI=L*=0) и декогеренция Шора sinc²(η).", pl: "Prawa zachowania projekcji i przeniesień: Fourier 0.515·N ln N; Bragg ≡ koło; wieża 2↑↑4; Cauchy 0.839·N ln N i ślepota Hardy'ego–Littlewooda dla Q<lpf(N); Bariera Przeniesień χ_max=2^(b−1) (SWAP 1058× gorzej); Ślepota Adelowa (KL=MI=L*=0) i dekoherencja sinc²(η)." },
+    arrow: { en: "Open Frontier (70 verified tracks across 11 chapters) — fork p-eq-np to test your next idea!", ru: "Открытый фронтир (70 верифицированных треков в 11 главах) — форкай p-eq-np и проверяй следующую идею!", pl: "Otwarty front (70 zweryfikowanych ścieżek w 11 rozdziałach) — zforkuj p-eq-np i przetestuj kolejny pomysł!" }
   }
 ];
 
@@ -1158,7 +1158,19 @@ const TRACKS = [
   { id: 67, ch: "11_prime_projections", name: "26-Var Prime Polynomial, Mazur Knots & GL₂ Langlands", type: "win", badge: "GL₂ 95/95 & 2↑↑4", dir: "diophantine_knots_langlands", script: "experiment.py",
     idea: "Verify the exact 26-var Jones–Sato–Wada–Wiens prime polynomial, Mazur's arithmetic knot linking graph & Rédei Borromean rings, and live GL₂ Langlands reciprocity (f₁₁ ↔ E₁₁).",
     result: "100% verified! Verified 14/14 Jones polynomial equations for p=2 across 10 60-bit primes (>10¹⁸⁰), exposing a 4-story 2↑↑4 witness tower (log₂ u = 2.318×10⁵⁸ bits for p=2; 0/100k blind hits). Mazur's knot graph is a strict Ramanujan expander with 121 Rédei Borromean rings (1386/1386 6-fold symmetry). Verified 95/95 (100%) bit-exact GL₂ reciprocity (f₁₁ ↔ E₁₁), 669/669 Ramanujan–Hasse & Sato–Tate (18.6× L₁), while q-series extraction still costs Ω(p).",
-    lesson: "Symmetry without a shortcut: Diophantine, topological & automorphic dualities reveal deep law without breaking Ω(p)/√x barriers." }
+    lesson: "Symmetry without a shortcut: Diophantine, topological & automorphic dualities reveal deep law without breaking Ω(p)/√x barriers." },
+  { id: 68, ch: "11_prime_projections", name: "Theta-Code MacWilliams, Duursma Zeta & E₈/Leech Duality", type: "win", badge: "E₈ 200/200 & RH Codes", dir: "theta_code_macwilliams_duality", script: "experiment.py",
+    idea: "Fuse rescaled self-dual codes & Duursma zeta functions with GL₂ holographic MacWilliams rotation and Construction-A lattices (E₈, Leech Λ₂₄) to test fast prime extraction.",
+    result: "100% verified in 0.73s! Exact RH holds on 4/4 extremal codes (H₈, G₂₄, G₁₂, QR₁₇ to 10⁻¹⁶; broken on H₈⊕I₂ by 0.206 despite exact functional eq!). Construction A yields 200/200 exact r_{E₈}(2n)=240σ₃(n) (199/199 primality criterion!) & 100/100 Ramanujan τ(n) from Leech Λ₂₄ (25/25 Deligne bound). Yet extracting r_{E₈}(2N) hits Cauchy aliasing M_min=0.839·N ln N (R²=0.9997) & Hardy–Littlewood blindness: diff=0.0 for all Q<lpf(N), jumping 93–344× only at Q=lpf(N)≈√N!",
+    lesson: "Code-lattice duality proves global Riemann/Ramanujan laws, but local prime extraction still hits the √N divisor wall." },
+  { id: 69, ch: "11_prime_projections", name: "Charged-Bit Reversible Factoring & SWAP-Crossing Cut", type: "wall", badge: "Carry Wall 2^(b−1)", dir: "charged_bit_swap_factoring", script: "experiment.py",
+    idea: "Encode P·Q=N as a reversible charged-bit gate graph (CNOT + Toffoli/MAJ₃), peel Clifford layers via ZX-Peel, and cut planar crossings with SWAP = I − 2·singlet.",
+    result: "2,344/2,344 reversible gate checks & 189/189 exact #SOL(N) up to 24-bit! Non-Clifford Toffoli gates (58–64%, cr_LNN ~ b^3.05) force a bell-shaped Carry-Chain Entanglement Wall at column k=b (χ_max=2^(b−1), H=b−1 bits). ZX-Peel trims only 3–4 edge columns (1.5–2.2×); Bidirectional MITM shrinks memory 32.5× (2^(0.49b)) while join stays 2^(0.99b); SWAP=I−2·singlet destroys Boolean zero-pruning (2^(1.67b) ops, 1,058× worse, 24× sign cancellation!).",
+    lesson: "Reversible bit circuits & SWAP cuts cannot compress factoring below 2^b due to mid-column carry entanglement." },
+  { id: 70, ch: "11_prime_projections", name: "Adelic Flow Dual Resonator vs Exact Shor QFT", type: "wall", badge: "Adelic Blindness & sinc²", dir: "adelic_flow_dual_resonator", script: "experiment.py",
+    idea: "Coordinate local adelic layers Z_ℓ via Lagrangian Dual / Bethe BP & classical phase sampling, head-to-head against a pure-Python Cooley–Tukey Shor QFT simulator with tunable decoherence η.",
+    result: "15/15 self-tests! Proved Adelic Blindness on 76/76 coprime layers & 161/161 pairs (KL=0, MI=0, ∇L(0)=0, L*=0 — exact arithmetic twin of Track 63 WJW trap!). Pure-Python Shor QFT factors 12/12 semiprimes in 1.14–1.51 runs (66–87.5% 1-shot, SNR=26,419) vs classical r^1.01 (phase) & r^0.47 (collision). Turning on decoherence η∈[0,1] dissolves Shor's peak strictly as sinc²(η) (SNR: 26,419 → 1.4), pinpointing coherent sign cancellation as the sole source of speedup.",
+    lesson: "Local adelic layers carry zero mutual information; Shor's speedup lives purely in coherent sinc²(η) sign annihilation." }
 ];
 
 /* ===== STATE & NAVIGATION ===== */

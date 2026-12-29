@@ -1,12 +1,12 @@
 <div align="center">
 
 # `p-eq-np`
-### 64 Ways **NOT** to Prove P = NP: An Interactive Autopsy in Pure Python
+### 67 Ways **NOT** to Prove P = NP: An Interactive Autopsy in Pure Python
 
 **English** · [Русский](README.ru.md) · [Polski](README.pl.md)
 
 [![Python 3 Stdlib Only](https://img.shields.io/badge/python-3%20stdlib%20only-3776AB?style=flat-square&logo=python&logoColor=white)](#quick-start)
-[![Experiments](https://img.shields.io/badge/verified%20experiments-64-2dd4a0?style=flat-square)](#the-10-chapter-causal-map)
+[![Experiments](https://img.shields.io/badge/verified%20experiments-67-2dd4a0?style=flat-square)](#the-11-chapter-causal-map)
 [![False UNSAT](https://img.shields.io/badge/false%20UNSAT-0%25-2dd4a0?style=flat-square)](#methodology-anti-mirage-discipline)
 [![License: MIT](https://img.shields.io/badge/license-MIT-58a6ff?style=flat-square)](LICENSE)
 
@@ -17,15 +17,15 @@
 ---
 
 > **Honest disclaimer up front:** No, this repository does **not** prove $P = NP$ (nor $P \neq NP$).
-> Instead, it is a **zero-dependency, 100% runnable experimental laboratory** of **64 independent attacks** across mathematics, theoretical computer science, physics, biology, and 100 cross-disciplinary concepts — organized not as a messy diary, but as a **causal map of where every approach succeeds, where it breaks, and why each wall forced the next idea**.
+> Instead, it is a **zero-dependency, 100% runnable experimental laboratory** of **67 independent attacks** across mathematics, theoretical computer science, physics, biology, number theory, and 100 cross-disciplinary concepts — organized not as a messy diary, but as a **causal map of where every approach succeeds, where it breaks, and why each wall forced the next idea**.
 
 Around $P$ vs $NP$ there is a massive gap: popular explanations stop at *"checking a Sudoku is easier than solving it"*, while academic papers are 60-page PDFs with zero runnable code. `p-eq-np` bridges that gap: every single barrier — from Macaulay linearization and LLL lattices to Valiant's `#_7` holographic miracle, Kikuchi matrices, Lovász matroid parity, Deutsch time loops, Ryan Williams' `MOD_6` collapse, exact `MCSP` on all 65,536 4-variable functions, `GCT` multiplicity obstructions, Babai's Graph Isomorphism split, Tropical `P ≠ NP`, and Razborov–Rudich's Natural Proofs cipher trap — can be **run on your laptop in seconds using nothing but standard Python 3**.
 
 ---
 
-## The 10-Chapter Causal Map
+## The 11-Chapter Causal Map
 
-Rather than listing 64 experiments in the order we happened to try them, the repository is structured as a **chain of deductions** — inspired by **Abraham Wald's failure autopsy** (focusing on where planes get hit, not just celebrating survivors):
+Rather than listing 67 experiments in the order we happened to try them, the repository is structured as a **chain of deductions** — inspired by **Abraham Wald's failure autopsy** (focusing on where planes get hit, not just celebrating survivors):
 
 ```mermaid
 flowchart TD
@@ -39,6 +39,7 @@ flowchart TD
     C8["08. Subexponential #3-SAT & New Frontiers<br/>SWAP=I-2*singlet (ETH) · Unified Gauss-Deletion CSP · Determinant-PCP & IP2 Rigidity"]
     C9["09. Surgical Cross-Track Cocktails<br/>CC-Proj <-> GD · FL2* <-> GD x M08 (-63%!) · ZX+SDD+SWAP · Signed-PCA -> M04/4D"]
     C10["10. Decomposition & Simplification<br/>Backdoors & Component Shattering · Lagrangian Dual (117/117 0d) · Kernelization Zoo"]
+    C11["11. Primes as Higher Projections<br/>Riemann-Weil (500 zeros) · Adelic Quasicrystal · 26-Var Poly, Knots & Langlands GL2"]
 
     C1 -->|"Fixed-degree & non-Clifford walls"| C2
     C2 -->|"6-shield Diamond-3SAT Boss"| C3
@@ -49,6 +50,7 @@ flowchart TD
     C7 -->|"One '-1' sign annihilates ghosts -> test crossing & F_p deletion!"| C8
     C8 -->|"Orthogonal blind spots -> fuse complementary engines!"| C9
     C9 -->|"Can we shatter or simplify the formula into independent pieces first?"| C10
+    C10 -->|"What if primes themselves are a projection of a simpler higher object?"| C11
 ```
 
 | Chapter | Core Question | Signature Breakthroughs | Fundamental Walls Exposed |
@@ -63,6 +65,7 @@ flowchart TD
 | **[`08_subexponential_and_new_frontiers/`](08_subexponential_and_new_frontiers/)** *(3 tracks)* | Can `SWAP = I − 2·singlet` break `ETH`, can one Gauss-deletion rule solve all P-CSPs, and can rank-1 determinants power PCP? | Exact `SWAP = I − 2·singlet` rank theorem (`row·col < 12^λ`, `20/20` `#3-SAT` verified!); **Unified `Gauss-Deletion`** crushes Lichter–Pago (`2 ms`), all 6 P-CSPs, raw `Grötzsch M4`, `Mycielski M5` (`302 ms`), & **`Diamond(36)` in 0d!**; Determinant-PCP catches half-cut cheaters in **3 queries (`85%`)** | Galactic ETH crossover ($n_{\text{cross}} \approx 10^{71}$ at step 1, $10^{1.33\times 10^9}$ for $2^{0.5n}$); `Gauss-Deletion(k=3)` stalls at `n=34–38` via `7 ≡ 1 (mod 2)` ghost tables; `IP₂` Walsh–Hadamard rigidity & `3-XOR=SWAP` `12×5` rectangle barrier |
 | **[`09_cross_track_hybrids/`](09_cross_track_hybrids/)** *(4 tracks)* | What happens when we surgically fuse engines whose blind spots cancel each other? | **Superadditive `1+1>2` synergies!** `FL2* ↔ GD(k=3)` jumps to **`90%` (18/20) on `Diamond(42..48)` in 0d** & `FL2*+GD+M08` sets an **all-time CDCL record (`−61..−63%` conflicts, `3725×` on XOR hybrids!)**; `CC-Proj ↔ GD` crushes **`5/5` mutually-blind hybrids** & `Diamond(36) 3/3`; `ZX+SDD/SWAP` beats all 3 parents `12–21×` on mixed Clifford+Magic; `Signed-PCA` cuts `4D Quat-Div` steps `3.17×` | Synchronous bridge drying at `n≥38` (expander girth); invariant $\beta \approx 0.080$ on pure `Diamond`; `SWAP` breaks `d-DNNF` zero-pruning on pure 3-SAT; **Warm-Start Trap** on discrete `M04` (`+9.11` 1-RSB barrier vs `+0.20` ridge) |
 | **[`10_decomposition_and_simplification/`](10_decomposition_and_simplification/)** *(3 tracks)* | Can we shatter a large NP problem into independent pieces or shrink it to a tiny kernel? | `CS-Cut` shatters `Tseitin-Prism V=32` at depth `4` (`323d` vs `CDCL TIMEOUT`) with **strictly linear `#SAT` without Gauss!**; **Lagrangian Dual `Block-DD`/`Mixed XOR+Block`** proves **`117/117` exact 0d UNSAT** (`Grötzsch M₄`, `Mycielski M₅ L*=1.088`, `PHP₅`, `Tseitin+3SAT` **5.7×**); **Kernelization Zoo** collapses `Tseitin-Prism`/trees/grids **`100%`**, speeds `Mini-SPN` **10.1×** & multipliers **6.2×** | **Incompressible Expander Core:** on `Diamond-3SAT`, strong backdoors are linear (`BD_2SAT = 0.514n`, `0` dynamic shatters), WJW pseudomarginals lock `Tree-DD = 0.000` (`w*(n) ≈ 0.4–0.5n`), and all 6 industrial SAT simplifiers delete **`0.00%` variables** for `n ≥ 24` (unique half-integral LP optimum $x \equiv \frac{1}{2}$ on `100%` of regular expanders) |
+| **[`11_prime_projections/`](11_prime_projections/)** *(3 tracks)* | Are prime numbers a shadow of a higher object (waves, crystals, knots, $\mathrm{GL}_2$)? Can that yield instant primes? | **500 Riemann zeros** from scratch (`2.2e-13`, `0` missed, `GUE 37×` repulsion, `10/10` blind recovery from just 16 prime powers!); **Torquato Bragg peaks** (`2905.00`) + 4D torus reproduces Lemke Oliver–Soundararajan (`−62.4σ`) to `0.63 pp`; **100% (`95/95`) bit-exact $\mathrm{GL}_2$ Langlands reciprocity** ($f_{11} \leftrightarrow E_{11}$), `669/669` Ramanujan–Hasse, Sato–Tate (`18.6×` $L_1$), & `121` Rédei Borromean prime rings! | **Projection Conservation Law:** Fourier uncertainty demands $K_{\min}(N)=0.515\,N\ln N$ harmonics ($R^2=0.986$); Bragg spectral predictor is **algebraically identical to a wheel** (`< 1e-12`, Goldston–Montgomery within `1.02%`); 26-var prime polynomial witnesses grow as a **`2↑↑4` tower** ($\log_2 u = 2.3\times 10^{58}$ bits for $p=2$, `0/100k` blind hits); Mazur knot graph is a strict **Ramanujan expander** |
 
 ---
 
@@ -74,10 +77,10 @@ flowchart TD
 git clone https://github.com/lipchanskiy/p-eq-np.git
 cd p-eq-np
 
-# List all 64 experiments grouped by the 10 logical chapters
+# List all 67 experiments grouped by the 11 logical chapters
 python3 run_lab.py --list
 
-# Run 8 fast signature experiments (~55 seconds total)
+# Run 9 fast signature experiments (~60 seconds total)
 python3 run_lab.py --showcase
 
 # Run any individual experiment by ID or keyword
@@ -103,5 +106,5 @@ Every single experiment in this repository obeys four strict rules:
 
 ## Further Reading Inside the Repo
 - Interactive Trilingual Atlas (`EN / RU / PL`) + Live Mini-Labs: [`docs/index.html`](docs/index.html)
-- Complete Technical Research Log (64 tracks, 40 hypotheses Г1–Г40): [`RESEARCH_LOG.md`](RESEARCH_LOG.md)
+- Complete Technical Research Log (67 tracks, 43 hypotheses Г1–Г43): [`RESEARCH_LOG.md`](RESEARCH_LOG.md)
 - Russian README: [`README.ru.md`](README.ru.md) · Polish README: [`README.pl.md`](README.pl.md)

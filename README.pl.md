@@ -1,12 +1,12 @@
 <div align="center">
 
 # `p-eq-np`
-### 64 sposoby, jak **NIE** udowodnić P = NP: interaktywna autopsja w czystym Pythonie
+### 67 sposobów, jak **NIE** udowodnić P = NP: interaktywna autopsja w czystym Pythonie
 
 [English](README.md) · [Русский](README.ru.md) · **Polski**
 
 [![Python 3 Stdlib Only](https://img.shields.io/badge/python-3%20stdlib%20only-3776AB?style=flat-square&logo=python&logoColor=white)](#szybki-start)
-[![Eksperymenty](https://img.shields.io/badge/zweryfikowane%20eksperymenty-64-2dd4a0?style=flat-square)](#logiczna-mapa-10-rozdziałów)
+[![Eksperymenty](https://img.shields.io/badge/zweryfikowane%20eksperymenty-67-2dd4a0?style=flat-square)](#logiczna-mapa-11-rozdziałów)
 [![Fałszywe UNSAT](https://img.shields.io/badge/fałszywe%20UNSAT-0%25-2dd4a0?style=flat-square)](#dyscyplina-anty-mirażowa)
 [![License: MIT](https://img.shields.io/badge/license-MIT-58a6ff?style=flat-square)](LICENSE)
 
@@ -17,15 +17,15 @@
 ---
 
 > **Szczere zastrzeżenie na start:** nie, to repozytorium **nie** dowodzi $P = NP$ (ani $P \neq NP$).
-> Jest to natomiast **w 100% uruchamialne laboratorium bez żadnych zewnętrznych bibliotek**, obejmujące **64 niezależne podejścia** z matematyki, informatyki teoretycznej, fizyki, biologii, 100 koncepcji z 10 nauk, chirurgicznych hybryd oraz dekompozycji/jądrowania — ułożone nie w przypadkowej kolejności chronologicznej, lecz jako **mapa przyczynowo-skutkowa**: co zadziałało, o jaką ścianę się rozbiliśmy i dlaczego każda ściana wymusiła kolejny krok.
+> Jest to natomiast **w 100% uruchamialne laboratorium bez żadnych zewnętrznych bibliotek**, obejmujące **67 niezależnych podejść** z matematyki, informatyki teoretycznej, fizyki, biologii, teorii liczb, 100 koncepcji z 10 nauk, chirurgicznych hybryd, jądrowania i projekcji liczb pierwszych — ułożone nie w przypadkowej kolejności chronologicznej, lecz jako **mapa przyczynowo-skutkowa**: co zadziałało, o jaką ścianę się rozbiliśmy i dlaczego każda ściana wymusiła kolejny krok.
 
 Wokół problemu $P$ vs $NP$ istnieje ogromna przepaść: artykuły popularnonaukowe kończą się na *„łatwiej sprawdzić Sudoku niż je rozwiązać”*, a prace naukowe to 60-stronicowe PDF-y bez jednej linijki kodu. `p-eq-np` zasypuje tę przepaść: każdą słynną barierę — od linearyzacji Macaulaya, krat LLL i holograficznego cudu Valianta `#_7`, przez macierze Kikuchiego, pętle czasowe Deutscha, kolaps `MOD_6` Williamsa, dokładny `MCSP` na wszystkich 65 536 funkcjach 4 zmiennych, wielokrotności `GCT`, przełom Babaia w `GI`, tropikalne `P ≠ NP` aż po pułapkę szyfrów Razborowa–Rudicha — możesz **uruchomić lokalnie w kilka sekund, używając wyłącznie standardowego Pythona 3**.
 
 ---
 
-## Logiczna mapa 10 rozdziałów
+## Logiczna mapa 11 rozdziałów
 
-Zainspirowana metodą **Abrahama Walda** (analizą miejsc, w których samoloty dostają trafienia, zamiast świętowania jedynie tych, które wróciły), struktura układa wszystkie 64 eksperymenty w przejrzysty łańcuch dedukcji:
+Zainspirowana metodą **Abrahama Walda** (analizą miejsc, w których samoloty dostają trafienia, zamiast świętowania jedynie tych, które wróciły), struktura układa wszystkie 67 eksperymentów w przejrzysty łańcuch dedukcji:
 
 ```mermaid
 flowchart TD
@@ -39,6 +39,7 @@ flowchart TD
     C8["08. Podwykładnicze #3-SAT i nowe granice<br/>SWAP=I-2*singlet (ETH) · Uniwersalny Gauss-CSP · Wyznacznikowy PCP i IP2"]
     C9["09. Chirurgiczne koktajle krzyżowe<br/>CC-Proj <-> GD · FL2* <-> GD x M08 (-63%!) · ZX+SDD+SWAP · Signed-PCA -> M04/4D"]
     C10["10. Dekompozycja i upraszczanie<br/>Backdoors i Shattering · Dualność Lagrange'a (117/117 0d) · Zoo jądrowania"]
+    C11["11. Liczby pierwsze jako projekcje<br/>Riemann–Weil (500 zer) · Kwazikryształ · Wielomian 26 zm., węzły i Langlands GL2"]
 
     C1 -->|"Bariery stałego stopnia i nie-Cliffordowskiej magii"| C2
     C2 -->|"6-tarczowy Diamentowy Boss (3-SAT)"| C3
@@ -49,6 +50,7 @@ flowchart TD
     C7 -->|"Jeden znak «−1» anihiluje duchy -> sprawdzamy skrzyżowania i F_p!"| C8
     C8 -->|"Ortogonalne martwe punkty -> łączymy dopełniające się silniki!"| C9
     C9 -->|"Czy można rozbić problem na niezależne części lub zredukować do jądra?"| C10
+    C10 -->|"A gdyby same liczby pierwsze były projekcją ogólniejszej abstrakcji?"| C11
 ```
 
 | Rozdział | Kluczowe pytanie | Najważniejsze przełomy | Odsłonięte fundamentalne ściany |
@@ -63,6 +65,7 @@ flowchart TD
 | **[`08_subexponential_and_new_frontiers/`](08_subexponential_and_new_frontiers/)** *(3 ścieżki)* | Czy `SWAP = I − 2·singlet` łamie `ETH`, czy jedna reguła Gaussa rozwiązuje wszystkie P-CSP i jak wyznaczniki dają PCP? | Dokładna tożsamość `SWAP = I − 2·singlet` (`row·col < 12^λ`, `20/20` `#3-SAT`!); **Uniwersalny `Gauss-Deletion`** łamie Lichtera–Pago (`2 ms`), 6 klas P-CSP, surowe `Grötzsch M4`, `Mycielski M5` (`302 ms`) i **`Diamond(36)` w 0d!**; Wyznacznikowy PCP łapie oszusta w **3 zapytania (`85%`)** | Galaktyczny próg ETH ($n_{\text{cross}} \approx 10^{71}$ na kroku 1, $10^{1.33\times 10^9}$ dla $2^{0.5n}$); urwisko `Gauss-Deletion(k=3)` przy `n=34–38` (tabele-duchy `7 ≡ 1 mod 2`); sztywność `IP₂` i prostokąt `12×5` |
 | **[`09_cross_track_hybrids/`](09_cross_track_hybrids/)** *(4 ścieżki)* | Co się stanie, gdy chirurgicznie połączymy silniki o dopełniających się martwych punktach? | **Superaddytywna synergia `1+1>2`!** `FL2* ↔ GD(k=3)` bierze **`90%` (18/20) na `Diamond(42..48)` w 0d**, a `FL2*+GD+M08` ustanawia **rekord CDCL (`−61..−63%` konfliktów, `3725×` na hybrydach XOR!)**; `CC-Proj ↔ GD` łamie **`5/5` wzajemnie ślepych hybryd** i `Diamond(36) 3/3`; `ZX+SDD/SWAP` bije wszystkich 3 rodziców `12–21×`; `Signed-PCA` skraca kroki `4D Quat-Div` `3.17×` | Synchroniczne wysychanie mostów dla `n≥38`; niezmienne $\beta \approx 0.080$ na czystym `Diamond`; `SWAP` psuje zerowanie `d-DNNF`; **Pułapka ciepłego startu** na dyskretnym `M04` (bariera `+9.11` w dolinie 1-RSB vs `+0.20`) |
 | **[`10_decomposition_and_simplification/`](10_decomposition_and_simplification/)** *(3 ścieżki)* | Czy można rozbić duży problem NP na niezależne części albo zredukować go do małego jądra? | `CS-Cut` rozbija `Tseitin-Prism V=32` na głębokości `4` (`323d` vs `CDCL TIMEOUT`) z **ściśle liniowym `#SAT` bez Gaussa!**; **Dualność Lagrange'a** dowodzi **`117/117` dokładnych 0d UNSAT** (`Grötzsch M₄`, `Mycielski M₅ L*=1.088`, `PHP₅`, `Tseitin+3SAT` **5.7×**); **Zoo jądrowania** zwija `Tseitin-Prism`/drzewa/siatki w **`100%`**, przyspiesza `Mini-SPN` **10.1×** i mnożniki **6.2×** | **Nieściśliwe jądro ekspandera:** na `Diamond-3SAT` silne backdoory są liniowe (`BD_2SAT = 0.514n`, `0` dynamicznych rozbić), pseudomarginały WJW blokują `Tree-DD = 0.000` (`w*(n) ≈ 0.4–0.5n`), a wszystkie 6 reguł SAT usuwa **`0.00%` zmiennych** dla `n ≥ 24` (jedyne półcałkowite optimum LP $x \equiv \frac{1}{2}$ na `100%` regularnych ekspanderów) |
+| **[`11_prime_projections/`](11_prime_projections/)** *(3 ścieżki)* | Czy liczby pierwsze są cieniem wyższej abstrakcji (fale, kryształy, węzły, $\mathrm{GL}_2$) i czy daje to błyskawiczne liczby pierwsze? | **500 zer Riemanna** od zera (`2.2e-13`, `0` pominiętych, odpychanie `GUE 37×`, `10/10` ślepy odzysk z 16 potęg pierwszych!); **piki Bragga Torquato** (`2905.00`) + torus 4D odtwarza Lemke Oliver–Soundararajan (`−62.4σ`) z dokładnością `0.63 pp`; **100% (`95/95`) wzajemność Langlandsa $\mathrm{GL}_2$** ($f_{11}\leftrightarrow E_{11}$), `669/669` Ramanujan–Hasse, Sato–Tate (`18.6×` $L_1$) i `121` pierścieni Boromeusza Rédeia! | **Prawo zachowania projekcji:** nieoznaczoność Fouriera wymaga $K_{\min}(N)=0.515\,N\ln N$ harmonicznych ($R^2=0.986$); predyktor Bragga jest **algebraicznie tożsamy z kołem** (`< 1e-12`, Goldston–Montgomery `1.02%`); świadkowie wielomianu 26 zm. rosną jak **wieża `2↑↑4`** ($\log_2 u = 2.3\times 10^{58}$ bitów dla $p=2$, `0/100k` trafień); graf węzłów Mazura to ścisły **ekspander Ramanujana** |
 
 ---
 
@@ -74,10 +77,10 @@ flowchart TD
 git clone https://github.com/lipchanskiy/p-eq-np.git
 cd p-eq-np
 
-# Wyświetl wszystkie 64 eksperymenty pogrupowane w 10 logicznych rozdziałów
+# Wyświetl wszystkie 67 eksperymentów pogrupowanych w 11 logicznych rozdziałów
 python3 run_lab.py --list
 
-# Uruchom 8 szybkich eksperymentów pokazowych (~55 sekund łącznie)
+# Uruchom 9 szybkich eksperymentów pokazowych (~60 sekund łącznie)
 python3 run_lab.py --showcase
 
 # Uruchom dowolny eksperyment po numerze lub nazwie
@@ -103,5 +106,5 @@ Każdy eksperyment w tym repozytorium spełnia cztery rygorystyczne zasady:
 
 ## Więcej w repozytorium
 - Interaktywny trójjęzyczny atlas (`EN / RU / PL`) + mini-laboratoria: [`docs/index.html`](docs/index.html)
-- Pełny dziennik techniczny (64 ścieżki, 40 hipotez Г1–Г40): [`RESEARCH_LOG.md`](RESEARCH_LOG.md)
+- Pełny dziennik techniczny (67 ścieżek, 43 hipotezy Г1–Г43): [`RESEARCH_LOG.md`](RESEARCH_LOG.md)
 - Wersja angielska: [`README.md`](README.md) · Wersja rosyjska: [`README.ru.md`](README.ru.md)

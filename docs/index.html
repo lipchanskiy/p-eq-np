@@ -262,7 +262,7 @@
       <div class="brand-logo">P=NP?</div>
       <div>
         <div class="brand-title">p-eq-np</div>
-        <div class="brand-sub" id="ui-subtitle">64-Experiment Autopsy in Pure Python</div>
+        <div class="brand-sub" id="ui-subtitle">67-Experiment Autopsy in Pure Python</div>
       </div>
     </div>
 
@@ -271,7 +271,7 @@
       <button class="tab-btn" data-tab="labs" id="tab-labs">3 Live Mini-Labs</button>
       <button class="tab-btn" data-tab="autopsy" id="tab-autopsy">Wald's Autopsy</button>
       <button class="tab-btn" data-tab="bosses" id="tab-bosses">Battlefield</button>
-      <button class="tab-btn" data-tab="tracks" id="tab-tracks">All 64 Tracks</button>
+      <button class="tab-btn" data-tab="tracks" id="tab-tracks">All 67 Tracks</button>
     </nav>
 
     <div class="lang-switch" id="lang-switch">
@@ -523,15 +523,15 @@ if (!['en','ru','pl'].includes(LANG)) LANG = 'en';
 
 const UI = {
   en: {
-    subtitle: "64 Ways NOT to Prove P = NP · Pure Python Atlas",
-    tabs: { atlas: "Causal Atlas (10 Chapters)", labs: "3 Live Mini-Labs", autopsy: "Wald's Autopsy", bosses: "Battlefield", tracks: "All 64 Tracks" },
-    heroTitle: "64 Experiments, 10 Logical Chapters, 0% False UNSAT",
-    heroDesc: "Instead of a chronological diary, this interactive atlas organizes 64 pure-Python attacks on P vs NP as a causal chain of deductions: what worked, which exact minimal counterexample broke it, and why that wall forced the next chapter.",
+    subtitle: "67 Ways NOT to Prove P = NP · Pure Python Atlas",
+    tabs: { atlas: "Causal Atlas (11 Chapters)", labs: "3 Live Mini-Labs", autopsy: "Wald's Autopsy", bosses: "Battlefield", tracks: "All 67 Tracks" },
+    heroTitle: "67 Experiments, 11 Logical Chapters, 0% False UNSAT",
+    heroDesc: "Instead of a chronological diary, this interactive atlas organizes 67 pure-Python attacks on P vs NP & prime projections as a causal chain of deductions: what worked, which exact minimal counterexample broke it, and why that wall forced the next chapter.",
     ctaLabs: "Play the 3 Live Browser Mini-Labs →",
     ctaAutopsy: "Abraham Wald's Failure Autopsy",
-    ctaTracks: "Explore All 64 Experiments",
+    ctaTracks: "Explore All 67 Experiments",
     kpis: [
-      { l: "Verified Experiments", v: "64 / 64", c: "c-green", s: "Pure Python 3 stdlib only · 0% false UNSAT across every sound certifier" },
+      { l: "Verified Experiments", v: "67 / 67", c: "c-green", s: "Pure Python 3 stdlib only · 0% false UNSAT across every sound certifier" },
       { l: "CDCL All-Time Record", v: "−63%", c: "c-blue", s: "FL2*↔GD⊗M08 cuts Diamond(56..72) conflicts −63% & 90% on D(42..48) in 0d!" },
       { l: "HybridSolver v2 Arena", v: "36 / 36", c: "c-amber", s: "6.87s total (11.7× faster than CDCL; 18/36 solved in 0 branches)" },
       { l: "3 Great Meta-Barriers", v: "PROVEN", c: "c-red", s: "Live BGS (25/25), Razborov-Rudich (5/5 PRF trap) & Algebrization (10/10)" }
@@ -575,22 +575,22 @@ const UI = {
     chart1Sub: "% proved UNSAT with 0 branches as number of variables n grows",
     chart2Title: "Real Wall-Clock Speedups (HybridSolver v2 vs Pure CDCL)",
     chart2Sub: "Verified end-to-end runtime speedup factor",
-    sf: { all: "Any status", win: "Breakthroughs (32)", wall: "Walls & Laws (32)" },
+    sf: { all: "Any status", win: "Breakthroughs (34)", wall: "Walls & Laws (33)" },
     searchPh: "Search by method, theorem, counterexample...",
     shown: (a, b) => `Showing ${a} of ${b} experiments`,
     more: "Details →",
     modal: { idea: "Core Idea", result: "Verified Result", lesson: "Key Lesson", openRep: "Open Report (.md)", openCode: "Open Code (.py)" }
   },
   ru: {
-    subtitle: "64 способа НЕ доказать P = NP · Атлас на чистом Python",
-    tabs: { atlas: "Карта 10 глав", labs: "3 живые мини-лабы", autopsy: "Аутопсия Вальда", bosses: "Поле боя", tracks: "Все 64 трека" },
-    heroTitle: "64 эксперимента, 10 логических глав, 0% ложных UNSAT",
-    heroDesc: "Вместо хронологического дневника этот интерактивный атлас раскладывает 64 атаки на P vs NP в причинно-следственную цепь: что сработало, какой минимальный контрпример это сломал и почему именно эта стена заставила нас перейти к следующей главе.",
+    subtitle: "67 способов НЕ доказать P = NP · Атлас на чистом Python",
+    tabs: { atlas: "Карта 11 глав", labs: "3 живые мини-лабы", autopsy: "Аутопсия Вальда", bosses: "Поле боя", tracks: "Все 67 треков" },
+    heroTitle: "67 экспериментов, 11 логических глав, 0% ложных UNSAT",
+    heroDesc: "Вместо хронологического дневника этот интерактивный атлас раскладывает 67 атак на P vs NP и проекции простых чисел в причинно-следственную цепь: что сработало, какой минимальный контрпример это сломал и почему именно эта стена заставила нас перейти к следующей главе.",
     ctaLabs: "Покликать 3 живые мини-лаборатории →",
     ctaAutopsy: "Аутопсия провалов по Вальду",
-    ctaTracks: "Каталог всех 64 треков",
+    ctaTracks: "Каталог всех 67 треков",
     kpis: [
-      { l: "Верифицировано треков", v: "64 / 64", c: "c-green", s: "Чистый Python 3 stdlib · 0% ложных UNSAT на всех сертификаторах" },
+      { l: "Верифицировано треков", v: "67 / 67", c: "c-green", s: "Чистый Python 3 stdlib · 0% ложных UNSAT на всех сертификаторах" },
       { l: "Рекорд CDCL (Коктейль 2)", v: "−63%", c: "c-blue", s: "FL2*↔GD⊗M08 режет Diamond(56..72) на −63% и берёт 90% D(42..48) в 0d!" },
       { l: "Рекорд HybridSolver v2", v: "36 / 36", c: "c-amber", s: "6.87 с суммарно (в 11.7× быстрее CDCL; 18/36 за 0 ветвлений)" },
       { l: "3 великих мета-барьера", v: "ДОКАЗАНЫ", c: "c-red", s: "Живые BGS (25/25), Разборов–Рудич (5/5 на шифре PRF) и Алгебризация (10/10)" }
@@ -634,22 +634,22 @@ const UI = {
     chart1Sub: "Доля доказательств за 0 ветвлений (%) при росте числа переменных n",
     chart2Title: "Реальное ускорение по времени (HybridSolver v2 vs Pure CDCL)",
     chart2Sub: "Во сколько раз быстрее по реальному wall-clock времени",
-    sf: { all: "Любой статус", win: "Прорывы (32)", wall: "Стены и законы (32)" },
+    sf: { all: "Любой статус", win: "Прорывы (34)", wall: "Стены и законы (33)" },
     searchPh: "Поиск по методу, теореме, контрпримеру...",
     shown: (a, b) => `Показано: ${a} из ${b} экспериментов`,
     more: "Подробнее →",
     modal: { idea: "В чём была идея", result: "Верифицированный результат", lesson: "Главный урок", openRep: "Открыть отчёт (.md)", openCode: "Открыть код (.py)" }
   },
   pl: {
-    subtitle: "64 sposoby, jak NIE udowodnić P = NP · Atlas w czystym Pythonie",
-    tabs: { atlas: "Atlas 10 rozdziałów", labs: "3 Mini-Laboratoria", autopsy: "Autopsja Walda", bosses: "Pole bitwy", tracks: "Wszystkie 64 ścieżki" },
-    heroTitle: "64 eksperymenty, 10 logicznych rozdziałów, 0% fałszywych UNSAT",
-    heroDesc: "Zamiast chaotycznego dziennika ten atlas układa 64 ataki na P vs NP w przyczynowo-skutkowy łańcuch dedukcji: co zadziałało, jaki minimalny kontrprzykład to złamał i dlaczego każda ściana wymusiła kolejny rozdział.",
+    subtitle: "67 sposobów, jak NIE udowodnić P = NP · Atlas w czystym Pythonie",
+    tabs: { atlas: "Atlas 11 rozdziałów", labs: "3 Mini-Laboratoria", autopsy: "Autopsja Walda", bosses: "Pole bitwy", tracks: "Wszystkie 67 ścieżek" },
+    heroTitle: "67 eksperymentów, 11 logicznych rozdziałów, 0% fałszywych UNSAT",
+    heroDesc: "Zamiast chaotycznego dziennika ten atlas układa 67 ataków na P vs NP i projekcje liczb pierwszych w przyczynowo-skutkowy łańcuch dedukcji: co zadziałało, jaki minimalny kontrprzykład to złamał i dlaczego każda ściana wymusiła kolejny rozdział.",
     ctaLabs: "Wypróbuj 3 żywe mini-laboratoria →",
     ctaAutopsy: "Autopsja porażek Abrahama Walda",
-    ctaTracks: "Przeglądaj wszystkie 64 eksperymenty",
+    ctaTracks: "Przeglądaj wszystkie 67 eksperymentów",
     kpis: [
-      { l: "Zweryfikowane ścieżki", v: "64 / 64", c: "c-green", s: "Czysty Python 3 stdlib · 0% fałszywych UNSAT na każdym certyfikatorze" },
+      { l: "Zweryfikowane ścieżki", v: "67 / 67", c: "c-green", s: "Czysty Python 3 stdlib · 0% fałszywych UNSAT na każdym certyfikatorze" },
       { l: "Rekord CDCL (Koktajl 2)", v: "−63%", c: "c-blue", s: "FL2*↔GD⊗M08 tnie Diamond(56..72) o −63% i bierze 90% D(42..48) w 0d!" },
       { l: "Rekord HybridSolver v2", v: "36 / 36", c: "c-amber", s: "6.87 s łącznie (11.7× szybciej niż CDCL; 18/36 w 0 rozgałęzień)" },
       { l: "3 Wielkie Meta-Bariery", v: "DOWIEDZIONE", c: "c-red", s: "Żywe BGS (25/25), Razborow–Rudich (5/5 pułapka PRF) i Algebryzacja (10/10)" }
@@ -693,7 +693,7 @@ const UI = {
     chart1Sub: "% dowodów bez rozgałęzień przy wzroście liczby zmiennych n",
     chart2Title: "Rzeczywiste przyspieszenie czasu (HybridSolver v2 vs Pure CDCL)",
     chart2Sub: "Ile razy szybciej w rzeczywistym czasie wall-clock",
-    sf: { all: "Dowolny status", win: "Przełomy (32)", wall: "Ściany i prawa (32)" },
+    sf: { all: "Dowolny status", win: "Przełomy (34)", wall: "Ściany i prawa (33)" },
     searchPh: "Szukaj metody, twierdzenia, kontrprzykładu...",
     shown: (a, b) => `Pokazano ${a} z ${b} eksperymentów`,
     more: "Szczegóły →",
@@ -780,7 +780,15 @@ const CHAPTERS = [
     q: { en: "Can we shatter a large NP problem into independent components, coordinate subproblems via dual prices, or kernelize it away?", ru: "Можно ли расщепить большую NP-задачу на независимые осколки, согласовать подзадачи двойственными ценами или сжать в ядро?", pl: "Czy można rozbić problem NP na niezależne składowe, zgrać podproblemy cenami dualnymi lub zredukować do jądra?" },
     wins: { en: "CS-Cut shatters Tseitin-Prism V=32 at depth 4 (323d vs CDCL TIMEOUT) with strictly linear #SAT without Gauss! Lagrangian Dual proves 117/117 exact 0d UNSAT (Grötzsch M₄, Mycielski M₅ L*=1.088, PHP₅, Tseitin+3SAT 5.7×); Kernelization Zoo collapses Prism/trees/grids 100%, speeds Mini-SPN 10.1× & multipliers 6.2×.", ru: "CS-Cut рвёт Tseitin-Prism V=32 на глубине 4 (323d vs CDCL TIMEOUT) со строго линейным #SAT без Гаусса! Лагранжева декомпозиция дала 117/117 точных 0d UNSAT (M₄, M₅ L*=1.088, PHP₅, Tseitin+3SAT 5.7×); Зоопарк ядеризации сжимает призмы/деревья/решётки на 100%, ускоряет Mini-SPN в 10.1× и умножители в 6.2×.", pl: "CS-Cut rozbija Tseitin-Prism V=32 na głębokości 4 (323d vs TIMEOUT CDCL) ze ściśle liniowym #SAT bez Gaussa! Dualność Lagrange'a daje 117/117 dokładnych 0d UNSAT (M₄, M₅ L*=1.088, PHP₅, Tseitin+3SAT 5.7×); Zoo jądrowania zwija pryzmy/drzewa/siatki w 100% i przyspiesza Mini-SPN 10.1×." },
     wall: { en: "Incompressible Expander Core: on Diamond-3SAT, all 5 strong backdoors are linear (BD_2SAT=0.514n, 0 dynamic shatters), WJW pseudomarginals lock Tree-DD=0.000 (w*(n)≈0.4–0.5n), and all 6 industrial SAT simplifiers delete 0.00% variables for n≥24 (unique half-integral LP optimum x≡1/2 on 100% of regular expanders).", ru: "Несжимаемое ядро экспандера: на Diamond-3SAT все 5 сильных бэкдоров линейны (BD_2SAT=0.514n, 0 динамических расщеплений), псевдомаргиналы WJW запирают Tree-DD=0.000 (w*(n)≈0.4–0.5n), а все 6 SAT-упрощений удаляют 0.00% переменных при n≥24 (единственный полуцелый LP-оптимум x≡1/2 на 100% экспандеров).", pl: "Nieściśliwe jądro ekspandera: na Diamond-3SAT wszystkie 5 silnych backdoorów jest liniowe (BD_2SAT=0.514n, 0 rozbić), pseudomarginały WJW blokują Tree-DD=0.000 (w*(n)≈0.4–0.5n), a wszystkie 6 reguł SAT usuwa 0.00% zmiennych dla n≥24 (jedyne półcałkowite optimum LP x≡1/2)." },
-    arrow: { en: "Open Frontier (64 verified tracks across 10 chapters) — fork p-eq-np to test your next idea!", ru: "Открытый фронтир (64 верифицированных трека в 10 главах) — форкай p-eq-np и проверяй следующую идею!", pl: "Otwarty front (64 zweryfikowane ścieżki w 10 rozdziałach) — zforkuj p-eq-np i przetestuj kolejny pomysł!" }
+    arrow: { en: "What if prime numbers themselves are a shadow of a simpler higher object — waves, crystals, knots, or GL₂?", ru: "А что если сами простые числа — это проекция более простой высшей абстракции (волн, кристалла, узлов или GL₂)?", pl: "A gdyby same liczby pierwsze były cieniem prostszego obiektu — fal, kryształu, węzłów lub GL₂?" }
+  },
+  {
+    id: "11_prime_projections", num: "11", count: 3,
+    title: { en: "Primes as Higher Projections (Riemann, Quasicrystals, Knots & Langlands GL₂)", ru: "Простые числа как проекции (Риман, Квазикристаллы, Узлы и Ленглендс GL₂)", pl: "Liczby pierwsze jako projekcje (Riemann, Kwazikryształy, Węzły i Langlands GL₂)" },
+    q: { en: "Are prime numbers a projection of a higher abstraction, and can discovering that object let us compute primes almost instantaneously?", ru: "Являются ли простые числа проекцией более общей абстракции и позволяет ли она находить простые числа почти мгновенно?", pl: "Czy liczby pierwsze są projekcją ogólniejszej abstrakcji i czy pozwala ona znajdować je niemal natychmiast?" },
+    wins: { en: "500 Riemann zeros from scratch (2.2e-13, 0 missed, GUE 37× repulsion, 10/10 blind recovery from just 16 prime powers!); Torquato Bragg peaks (2905.00) + 4D torus reproduces Lemke Oliver–Soundararajan (−62.4σ) to 0.63 pp; 100% (95/95) bit-exact GL₂ Langlands reciprocity (f₁₁ ↔ E₁₁), 669/669 Ramanujan–Hasse, Sato–Tate (18.6× L₁) & 121 Rédei Borromean rings!", ru: "500 нулей Римана с нуля (2.2e-13, 0 пропущенных, GUE 37×, 10/10 слепое восстановление по 16 степеням простых!); пики Торквато (2905.00) + 4D-тор воспроизводит ЛОС (−62.4σ) до 0.63 п.п.; 100% (95/95) побитовая взаимность Ленглендса GL₂ (f₁₁ ↔ E₁₁), 669/669 Рамануджан–Хассе, Сато–Тейт (18.6× L₁) и 121 кольцо Борромео Редеи!", pl: "500 zer Riemanna od zera (2.2e-13, GUE 37×, 10/10 ślepy odzysk z 16 potęg!); piki Bragga Torquato (2905.00) + torus 4D odtwarza LOS (−62.4σ) do 0.63 pp; 100% (95/95) wzajemność Langlandsa GL₂ (f₁₁ ↔ E₁₁), Sato–Tate (18.6× L₁) i 121 pierścieni Boromeusza Rédeia!" },
+    wall: { en: "Projection Conservation Law: Fourier uncertainty forces K_min(N)=0.515·N ln N harmonics (R²=0.986); Bragg spectral predictor is algebraically identical to a wheel (<1e-12, Goldston–Montgomery 1.02%); 26-var prime polynomial witnesses grow as a 2↑↑4 tower (log₂ u = 2.3×10⁵⁸ bits for p=2, 0/100k blind hits); Mazur knot graph is a strict Ramanujan expander.", ru: "Закон сохранения проекции: неопределённость Фурье требует K_min(N)=0.515·N ln N гармоник (R²=0.986); спектральный предиктор тождественен колесу (<1e-12, Голдстон–Монтгомери 1.02%); свидетели 26-пер. полинома растут как башня 2↑↑4 (log₂ u = 2.3×10⁵⁸ бит для p=2, 0/100k попаданий); граф узлов Мазура — строгий экспандер Рамануджана.", pl: "Prawo zachowania projekcji: nieoznaczoność Fouriera wymaga K_min(N)=0.515·N ln N harmonicznych; predyktor Bragga jest tożsamy z kołem (<1e-12); świadkowie wielomianu 26 zm. rosną jak wieża 2↑↑4 (log₂ u = 2.3×10⁵⁸ bitów dla p=2); graf węzłów Mazura to ekspander Ramanujana." },
+    arrow: { en: "Open Frontier (67 verified tracks across 11 chapters) — fork p-eq-np to test your next idea!", ru: "Открытый фронтир (67 верифицированных треков в 11 главах) — форкай p-eq-np и проверяй следующую идею!", pl: "Otwarty front (67 zweryfikowanych ścieżek w 11 rozdziałach) — zforkuj p-eq-np i przetestuj kolejny pomysł!" }
   }
 ];
 
@@ -1136,7 +1144,21 @@ const TRACKS = [
   { id: 64, ch: "10_decomposition_and_simplification", name: "FPT Kernelization & Industrial SAT Simplification Zoo", type: "wall", badge: "0.00% on Diamond", dir: "kernelization_simplification_zoo", script: "experiment.py",
     idea: "Benchmark exact Vertex Cover kernelization (Max-NT, Crown, Buss, Deg-0/1/2) & 6 industrial SAT simplifiers (UP, SCC, BVE, SSR, BCE, Vivification) across 8 families + Diamond.",
     result: "125/125 VC + 65/65 SAT 100% verified (0 errors)! Kernelization shrinks trees, bipartite grids, BA & sparse ER 98.7–100%; SAT zoo collapses Tseitin-Prism 100% (304→0 conflicts), speeds Mini-SPN 10.1× & multipliers 6.2×. Yet on Diamond-3SAT (n≥24), ALL 6 rules delete STRICTLY 0.00% variables (Vivification decays 86→0 at n=60), and regular expanders / Ramsey certify a UNIQUE half-integral LP optimum x≡½ (0.0% shrink)!",
-    lesson: "Industrial simplifiers & FPT kernels vaporize structural redundancy, exposing an incompressible expander core." }
+    lesson: "Industrial simplifiers & FPT kernels vaporize structural redundancy, exposing an incompressible expander core." },
+
+  // Chapter 11
+  { id: 65, ch: "11_prime_projections", name: "Riemann–Weil Spectral Projection & Fourier Uncertainty", type: "win", badge: "500 Zeros · 2.2e-13", dir: "riemann_weil_spectral_projection", script: "experiment.py",
+    idea: "Compute nontrivial zeta zeros from scratch in pure Python, reconstruct prime spikes from waves, invert primes → zeros, and measure the exact harmonic cost for instant primes.",
+    result: "500/500 zeros computed in 0.48s (max error 2.20e-13, 0 missed via Backlund N(T)), GUE suppresses tiny gaps 37× vs Poisson. Inverse Weyl sum recovers 10/10 zeros blindly from just 16 prime powers (P≤30)! Direct W₂₀₀ hits AUC=1.000 up to 100, yet Rayleigh/Fourier uncertainty forces K_min(N) = 0.515·N ln N − 20.87 (R²=0.986; twin-prime sandwiched composites break first on 11/11 cutoffs) & Lagarias–Odlyzko O(x^(1/2+ε)) barrier.",
+    lesson: "Primes and Riemann zeros are exact Fourier duals, but wave uncertainty forbids polylog(x) extraction." },
+  { id: 66, ch: "11_prime_projections", name: "Adelic Torus & Dyson–Torquato Prime Quasicrystal", type: "wall", badge: "Bragg ≡ Wheel", dir: "adelic_torus_quasicrystal", script: "experiment.py",
+    idea: "Test the geometric cut-and-project quasicrystal & CRT adelic torus ∏ Z_p: Bragg diffraction S(q), hyperuniformity, Meissel–Lehmer π(x), and last-digit bias.",
+    result: "100% verified (π(10⁶)=78,498)! Torquato window [10⁶, 1.04×10⁶] shows razor-sharp Bragg peaks on squarefree a/q₀ (2905.00, 726.57, 183.09 vs Cramér noise ≤10.71), and a parameter-free 4D torus Z₂₁₀× reproduces Lemke Oliver–Soundararajan last-digit bias (15.35% vs 25%, −62.4σ) within 0.63 pp! Yet Bragg prediction is algebraically identical to a wheel (<1e-12), Fano obeys Goldston–Montgomery within 1.02%, and LOS removes only 0.0615 bits (R²=0.035).",
+    lesson: "The crystal projection is real, but algebraically reduces to wheel sieving with a superexponential primorial loop." },
+  { id: 67, ch: "11_prime_projections", name: "26-Var Prime Polynomial, Mazur Knots & GL₂ Langlands", type: "win", badge: "GL₂ 95/95 & 2↑↑4", dir: "diophantine_knots_langlands", script: "experiment.py",
+    idea: "Verify the exact 26-var Jones–Sato–Wada–Wiens prime polynomial, Mazur's arithmetic knot linking graph & Rédei Borromean rings, and live GL₂ Langlands reciprocity (f₁₁ ↔ E₁₁).",
+    result: "100% verified! Verified 14/14 Jones polynomial equations for p=2 across 10 60-bit primes (>10¹⁸⁰), exposing a 4-story 2↑↑4 witness tower (log₂ u = 2.318×10⁵⁸ bits for p=2; 0/100k blind hits). Mazur's knot graph is a strict Ramanujan expander with 121 Rédei Borromean rings (1386/1386 6-fold symmetry). Verified 95/95 (100%) bit-exact GL₂ reciprocity (f₁₁ ↔ E₁₁), 669/669 Ramanujan–Hasse & Sato–Tate (18.6× L₁), while q-series extraction still costs Ω(p).",
+    lesson: "Symmetry without a shortcut: Diophantine, topological & automorphic dualities reveal deep law without breaking Ω(p)/√x barriers." }
 ];
 
 /* ===== STATE & NAVIGATION ===== */
@@ -1577,7 +1599,7 @@ document.querySelectorAll('#boss-filters .filter-chip').forEach(b => b.addEventL
 /* ===== TRACKS EXPLORER ===== */
 function renderChapterFilters() {
   const wrap = document.getElementById('ch-filters');
-  wrap.innerHTML = `<button class="filter-chip ${trackChFilter==='all'?'active':''}" onclick="trackChFilter='all';renderChapterFilters();renderTracks()">All 10 Chapters</button>`
+  wrap.innerHTML = `<button class="filter-chip ${trackChFilter==='all'?'active':''}" onclick="trackChFilter='all';renderChapterFilters();renderTracks()">All 11 Chapters</button>`
     + CHAPTERS.map(c => `<button class="filter-chip ${trackChFilter===c.id?'active':''}" onclick="trackChFilter='${c.id}';renderChapterFilters();renderTracks()">Ch.${c.num}</button>`).join('');
 }
 document.querySelectorAll('#status-filters .filter-chip').forEach(b => b.addEventListener('click', () => {

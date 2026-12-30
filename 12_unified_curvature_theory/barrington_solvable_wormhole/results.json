@@ -1,0 +1,895 @@
+{
+  "track": 73,
+  "chapter": "12_unified_curvature_theory",
+  "hypothesis": "H49",
+  "title": "Barrington's Solvable Wormhole: Z_2 -> S_3 -> H_3(F_3) -> A_5",
+  "runtime_seconds": {
+    "part1_group_algebra": 0.042,
+    "part2_wormhole_vs_wall": 7.208,
+    "part3_barrington_compiler": 0.025,
+    "total": 7.287
+  },
+  "self_tests_passed": true,
+  "self_test_errors": 0,
+  "part1_group_algebra": {
+    "Z_2": {
+      "order": 2,
+      "abelian": true,
+      "associativity_verified": true,
+      "triples_checked": 8,
+      "non_commuting_pairs": 0,
+      "total_pairs": 4,
+      "non_commuting_fraction": 0.0,
+      "conjugacy_classes_count": 2,
+      "conjugacy_class_sizes": [
+        1,
+        1
+      ],
+      "center_size": 2,
+      "commutator_subgroup_size": 1,
+      "abelianization_size": 2,
+      "bits_per_var": 1.0,
+      "abelian_layer1_bits": 1.0,
+      "abelian_layer1_yield_pct": 100.0,
+      "derived_series_sizes": [
+        2,
+        1
+      ],
+      "solvable": true,
+      "derived_length": 1,
+      "lower_central_series_sizes": [
+        2,
+        1
+      ],
+      "nilpotent": true,
+      "nilpotency_class": 1,
+      "simple": true
+    },
+    "S_3": {
+      "order": 6,
+      "abelian": false,
+      "associativity_verified": true,
+      "triples_checked": 216,
+      "non_commuting_pairs": 18,
+      "total_pairs": 36,
+      "non_commuting_fraction": 0.5,
+      "conjugacy_classes_count": 3,
+      "conjugacy_class_sizes": [
+        1,
+        2,
+        3
+      ],
+      "center_size": 1,
+      "commutator_subgroup_size": 3,
+      "abelianization_size": 2,
+      "bits_per_var": 2.585,
+      "abelian_layer1_bits": 1.0,
+      "abelian_layer1_yield_pct": 38.69,
+      "derived_series_sizes": [
+        6,
+        3,
+        1
+      ],
+      "solvable": true,
+      "derived_length": 2,
+      "lower_central_series_sizes": [
+        6,
+        3,
+        3
+      ],
+      "nilpotent": false,
+      "nilpotency_class": null,
+      "simple": false
+    },
+    "H_3(F_3)": {
+      "order": 27,
+      "abelian": false,
+      "associativity_verified": true,
+      "triples_checked": 19683,
+      "non_commuting_pairs": 432,
+      "total_pairs": 729,
+      "non_commuting_fraction": 0.592593,
+      "conjugacy_classes_count": 11,
+      "conjugacy_class_sizes": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "center_size": 3,
+      "commutator_subgroup_size": 3,
+      "abelianization_size": 9,
+      "bits_per_var": 4.7549,
+      "abelian_layer1_bits": 3.1699,
+      "abelian_layer1_yield_pct": 66.67,
+      "derived_series_sizes": [
+        27,
+        3,
+        1
+      ],
+      "solvable": true,
+      "derived_length": 2,
+      "lower_central_series_sizes": [
+        27,
+        3,
+        1
+      ],
+      "nilpotent": true,
+      "nilpotency_class": 2,
+      "simple": false,
+      "non_central_first_noncomm_fraction": 0.666667
+    },
+    "A_5": {
+      "order": 60,
+      "abelian": false,
+      "associativity_verified": true,
+      "triples_checked": 216000,
+      "non_commuting_pairs": 3300,
+      "total_pairs": 3600,
+      "non_commuting_fraction": 0.916667,
+      "conjugacy_classes_count": 5,
+      "conjugacy_class_sizes": [
+        1,
+        12,
+        12,
+        15,
+        20
+      ],
+      "center_size": 1,
+      "commutator_subgroup_size": 60,
+      "abelianization_size": 1,
+      "bits_per_var": 5.9069,
+      "abelian_layer1_bits": 0.0,
+      "abelian_layer1_yield_pct": 0.0,
+      "derived_series_sizes": [
+        60,
+        60
+      ],
+      "solvable": false,
+      "derived_length": null,
+      "lower_central_series_sizes": [
+        60,
+        60
+      ],
+      "nilpotent": false,
+      "nilpotency_class": null,
+      "simple": true,
+      "cycle_type_counts": {
+        "(1, 1, 1, 1, 1)": 1,
+        "(1, 1, 3)": 20,
+        "(1, 2, 2)": 15,
+        "(5,)": 24
+      },
+      "five_cycle_count": 24
+    }
+  },
+  "part2_wormhole_vs_wall": {
+    "tseitin_2var_flat_connection": {
+      "8": {
+        "Z_2": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "S_3": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "H_3(F_3)": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "A_5": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        }
+      },
+      "12": {
+        "Z_2": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "S_3": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "H_3(F_3)": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "A_5": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        }
+      },
+      "16": {
+        "Z_2": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "S_3": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "H_3(F_3)": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "A_5": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        }
+      },
+      "24": {
+        "Z_2": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "S_3": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "H_3(F_3)": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "A_5": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        }
+      },
+      "32": {
+        "Z_2": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "S_3": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "H_3(F_3)": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        },
+        "A_5": {
+          "sat_solved": "5/5",
+          "unsat_certified": "5/5",
+          "branches": 0
+        }
+      }
+    },
+    "wormhole_3eq_fullrank": {
+      "8": {
+        "m": 12,
+        "trials": 5,
+        "Z_2": {
+          "sat": "5/5",
+          "unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 0.12
+        },
+        "S_3": {
+          "sat": "5/5",
+          "l1_unsat": "5/5",
+          "l2_unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 0.259
+        },
+        "H_3(F_3)": {
+          "sat": "5/5",
+          "l1_unsat": "5/5",
+          "l2_unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 0.325
+        },
+        "A_5_derived_reduction_pct": 0.0
+      },
+      "12": {
+        "m": 18,
+        "trials": 5,
+        "Z_2": {
+          "sat": "5/5",
+          "unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 0.283
+        },
+        "S_3": {
+          "sat": "5/5",
+          "l1_unsat": "5/5",
+          "l2_unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 0.65
+        },
+        "H_3(F_3)": {
+          "sat": "5/5",
+          "l1_unsat": "5/5",
+          "l2_unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 0.785
+        },
+        "A_5_derived_reduction_pct": 0.0
+      },
+      "16": {
+        "m": 24,
+        "trials": 5,
+        "Z_2": {
+          "sat": "5/5",
+          "unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 0.59
+        },
+        "S_3": {
+          "sat": "5/5",
+          "l1_unsat": "5/5",
+          "l2_unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 1.213
+        },
+        "H_3(F_3)": {
+          "sat": "5/5",
+          "l1_unsat": "5/5",
+          "l2_unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 1.544
+        },
+        "A_5_derived_reduction_pct": 0.0
+      },
+      "24": {
+        "m": 36,
+        "trials": 5,
+        "Z_2": {
+          "sat": "5/5",
+          "unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 1.491
+        },
+        "S_3": {
+          "sat": "5/5",
+          "l1_unsat": "5/5",
+          "l2_unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 3.389
+        },
+        "H_3(F_3)": {
+          "sat": "5/5",
+          "l1_unsat": "5/5",
+          "l2_unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 3.962
+        },
+        "A_5_derived_reduction_pct": 0.0
+      },
+      "32": {
+        "m": 48,
+        "trials": 5,
+        "Z_2": {
+          "sat": "5/5",
+          "unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 2.811
+        },
+        "S_3": {
+          "sat": "5/5",
+          "l1_unsat": "5/5",
+          "l2_unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 6.511
+        },
+        "H_3(F_3)": {
+          "sat": "5/5",
+          "l1_unsat": "5/5",
+          "l2_unsat": "5/5",
+          "branches": 0,
+          "avg_ms_per_instance": 8.147
+        },
+        "A_5_derived_reduction_pct": 0.0
+      }
+    },
+    "nilpotent_vs_solvable_boundary": [
+      {
+        "n": 16,
+        "layer1_nullity_d": 1,
+        "H_3_underdetermined_branches": 0,
+        "H_3_underdetermined_sat": true,
+        "S_3_sign_coupled_total_signs": 2,
+        "S_3_sign_coupled_compatible_signs": 1,
+        "S_3_sign_compatibility_ratio": 0.5,
+        "S_3_sign_search_branches": 1
+      },
+      {
+        "n": 16,
+        "layer1_nullity_d": 2,
+        "H_3_underdetermined_branches": 0,
+        "H_3_underdetermined_sat": true,
+        "S_3_sign_coupled_total_signs": 4,
+        "S_3_sign_coupled_compatible_signs": 2,
+        "S_3_sign_compatibility_ratio": 0.5,
+        "S_3_sign_search_branches": 3
+      },
+      {
+        "n": 16,
+        "layer1_nullity_d": 3,
+        "H_3_underdetermined_branches": 0,
+        "H_3_underdetermined_sat": true,
+        "S_3_sign_coupled_total_signs": 8,
+        "S_3_sign_coupled_compatible_signs": 1,
+        "S_3_sign_compatibility_ratio": 0.125,
+        "S_3_sign_search_branches": 7
+      },
+      {
+        "n": 16,
+        "layer1_nullity_d": 4,
+        "H_3_underdetermined_branches": 0,
+        "H_3_underdetermined_sat": true,
+        "S_3_sign_coupled_total_signs": 16,
+        "S_3_sign_coupled_compatible_signs": 2,
+        "S_3_sign_compatibility_ratio": 0.125,
+        "S_3_sign_search_branches": 15
+      }
+    ],
+    "h3_commutator_mq_gadget": {
+      "boolean_domain_verified": [
+        0,
+        1
+      ],
+      "and_truth_table_verified": "4/4",
+      "toy_mq_system_solutions": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "conclusion": "Single equation EQ(H_3) and full-rank/full-row-rank systems lie in P (0 branches), whereas general overdetermined systems with constants SysEq(H_3) encode MQ over F_3 (NP-complete, Goldmann-Russell 2002)."
+    },
+    "a5_wall_vs_wormhole": [
+      {
+        "n": 7,
+        "m": 9,
+        "propagation_seed_k": 2,
+        "Z_2": {
+          "blind_unsat_nodes": 6,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 6,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 0.1,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 4
+        },
+        "S_3": {
+          "blind_unsat_nodes": 42,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 13,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 0.23,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 36
+        },
+        "H_3(F_3)": {
+          "blind_unsat_nodes": 756,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 361,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 3.23,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 729
+        },
+        "A_5": {
+          "blind_unsat_nodes": 3660,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 2742,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 15.54,
+          "wormhole_branches": null,
+          "theoretical_search_space": 3600
+        }
+      },
+      {
+        "n": 10,
+        "m": 11,
+        "propagation_seed_k": 3,
+        "Z_2": {
+          "blind_unsat_nodes": 14,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 10,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 0.14,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 8
+        },
+        "S_3": {
+          "blind_unsat_nodes": 258,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 136,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 1.72,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 216
+        },
+        "H_3(F_3)": {
+          "blind_unsat_nodes": 20439,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 18587,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 127.66,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 19683
+        },
+        "A_5": {
+          "blind_unsat_nodes": 40001,
+          "blind_unsat_aborted": true,
+          "blind_sat_nodes": 40001,
+          "blind_sat_aborted": true,
+          "blind_unsat_ms": 257.6,
+          "wormhole_branches": null,
+          "theoretical_search_space": 216000
+        }
+      },
+      {
+        "n": 14,
+        "m": 15,
+        "propagation_seed_k": 3,
+        "Z_2": {
+          "blind_unsat_nodes": 14,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 3,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 0.19,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 8
+        },
+        "S_3": {
+          "blind_unsat_nodes": 258,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 183,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 2.55,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 216
+        },
+        "H_3(F_3)": {
+          "blind_unsat_nodes": 20439,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 17774,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 197.08,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 19683
+        },
+        "A_5": {
+          "blind_unsat_nodes": 40001,
+          "blind_unsat_aborted": true,
+          "blind_sat_nodes": 40001,
+          "blind_sat_aborted": true,
+          "blind_unsat_ms": 389.62,
+          "wormhole_branches": null,
+          "theoretical_search_space": 216000
+        }
+      },
+      {
+        "n": 20,
+        "m": 21,
+        "propagation_seed_k": 4,
+        "Z_2": {
+          "blind_unsat_nodes": 30,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 27,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 0.42,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 16
+        },
+        "S_3": {
+          "blind_unsat_nodes": 1554,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 70,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 16.85,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 1296
+        },
+        "H_3(F_3)": {
+          "blind_unsat_nodes": 40001,
+          "blind_unsat_aborted": true,
+          "blind_sat_nodes": 40001,
+          "blind_sat_aborted": true,
+          "blind_unsat_ms": 406.85,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 531441
+        },
+        "A_5": {
+          "blind_unsat_nodes": 40001,
+          "blind_unsat_aborted": true,
+          "blind_sat_nodes": 40001,
+          "blind_sat_aborted": true,
+          "blind_unsat_ms": 404.44,
+          "wormhole_branches": null,
+          "theoretical_search_space": 12960000
+        }
+      },
+      {
+        "n": 24,
+        "m": 25,
+        "propagation_seed_k": 4,
+        "Z_2": {
+          "blind_unsat_nodes": 30,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 12,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 0.55,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 16
+        },
+        "S_3": {
+          "blind_unsat_nodes": 1554,
+          "blind_unsat_aborted": false,
+          "blind_sat_nodes": 1402,
+          "blind_sat_aborted": false,
+          "blind_unsat_ms": 27.19,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 1296
+        },
+        "H_3(F_3)": {
+          "blind_unsat_nodes": 40001,
+          "blind_unsat_aborted": true,
+          "blind_sat_nodes": 40001,
+          "blind_sat_aborted": true,
+          "blind_unsat_ms": 716.09,
+          "wormhole_branches": 0,
+          "theoretical_search_space": 531441
+        },
+        "A_5": {
+          "blind_unsat_nodes": 40001,
+          "blind_unsat_aborted": true,
+          "blind_sat_nodes": 40001,
+          "blind_sat_aborted": true,
+          "blind_unsat_ms": 730.97,
+          "wormhole_branches": null,
+          "theoretical_search_space": 12960000
+        }
+      }
+    ]
+  },
+  "part3_barrington_theorem": {
+    "self_similar_commutator_census": {
+      "Z_2": {
+        "total_pairs": 4,
+        "non_commuting_pairs": 0,
+        "asymmetric_comm_conj_a": 0,
+        "barrington_self_similar_triples": 0,
+        "self_similar_by_element_order": {}
+      },
+      "S_3": {
+        "total_pairs": 36,
+        "non_commuting_pairs": 18,
+        "asymmetric_comm_conj_a": 6,
+        "barrington_self_similar_triples": 0,
+        "self_similar_by_element_order": {}
+      },
+      "H_3(F_3)": {
+        "total_pairs": 729,
+        "non_commuting_pairs": 432,
+        "asymmetric_comm_conj_a": 0,
+        "barrington_self_similar_triples": 0,
+        "self_similar_by_element_order": {}
+      },
+      "A_5": {
+        "total_pairs": 3600,
+        "non_commuting_pairs": 3300,
+        "asymmetric_comm_conj_a": 1140,
+        "barrington_self_similar_triples": 360,
+        "self_similar_by_element_order": {
+          "3": 120,
+          "5": 240
+        }
+      }
+    },
+    "barrington_witness_in_A5": {
+      "sigma1_cycle": "(0 1 2 3 4)",
+      "sigma1_perm": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "sigma2_cycle": "(0 1 3 4 2)",
+      "sigma2_perm": [
+        1,
+        3,
+        0,
+        4,
+        2
+      ],
+      "target_sigma_commutator_cycle": "(0 4 1 3 2)",
+      "target_sigma_perm": [
+        4,
+        3,
+        0,
+        2,
+        1
+      ],
+      "conjugators_in_A5": {
+        "tau1": "(1 2 4)",
+        "tau2": "(1 3 4)",
+        "tau3": "(1 3 2)",
+        "tau4": "(1 4 2)",
+        "tau_inv": "(1 3)(2 4)"
+      },
+      "all_in_same_A5_conjugacy_class": true
+    },
+    "compiled_formulas": [
+      {
+        "formula": "NOT(x0)",
+        "n_vars": 1,
+        "bp_width": 5,
+        "bp_length": 1,
+        "inputs_verified": "2/2",
+        "exact_match_pct": 100.0,
+        "true_inputs": 1,
+        "false_inputs": 1,
+        "sample_witnesses": [
+          "0"
+        ],
+        "compile_ms": 0.006,
+        "exhaustive_eval_ms": 0.027
+      },
+      {
+        "formula": "AND(x0, x1)",
+        "n_vars": 2,
+        "bp_width": 5,
+        "bp_length": 4,
+        "inputs_verified": "4/4",
+        "exact_match_pct": 100.0,
+        "true_inputs": 1,
+        "false_inputs": 3,
+        "sample_witnesses": [
+          "11"
+        ],
+        "compile_ms": 0.006,
+        "exhaustive_eval_ms": 0.016
+      },
+      {
+        "formula": "OR(x0, x1)",
+        "n_vars": 2,
+        "bp_width": 5,
+        "bp_length": 4,
+        "inputs_verified": "4/4",
+        "exact_match_pct": 100.0,
+        "true_inputs": 3,
+        "false_inputs": 1,
+        "sample_witnesses": [
+          "10",
+          "01",
+          "11"
+        ],
+        "compile_ms": 0.009,
+        "exhaustive_eval_ms": 0.015
+      },
+      {
+        "formula": "XOR(x0, x1)",
+        "n_vars": 2,
+        "bp_width": 5,
+        "bp_length": 16,
+        "inputs_verified": "4/4",
+        "exact_match_pct": 100.0,
+        "true_inputs": 2,
+        "false_inputs": 2,
+        "sample_witnesses": [
+          "10",
+          "01"
+        ],
+        "compile_ms": 0.014,
+        "exhaustive_eval_ms": 0.025
+      },
+      {
+        "formula": "3-SAT_clause(x0 v !x1 v x2)",
+        "n_vars": 3,
+        "bp_width": 5,
+        "bp_length": 10,
+        "inputs_verified": "8/8",
+        "exact_match_pct": 100.0,
+        "true_inputs": 7,
+        "false_inputs": 1,
+        "sample_witnesses": [
+          "000",
+          "100",
+          "110",
+          "001"
+        ],
+        "compile_ms": 0.011,
+        "exhaustive_eval_ms": 0.036
+      },
+      {
+        "formula": "MAJ_3(x0, x1, x2)",
+        "n_vars": 3,
+        "bp_width": 5,
+        "bp_length": 28,
+        "inputs_verified": "8/8",
+        "exact_match_pct": 100.0,
+        "true_inputs": 4,
+        "false_inputs": 4,
+        "sample_witnesses": [
+          "110",
+          "101",
+          "011",
+          "111"
+        ],
+        "compile_ms": 0.019,
+        "exhaustive_eval_ms": 0.084
+      },
+      {
+        "formula": "Unique3SAT_4 (8 clauses, 1 sol)",
+        "n_vars": 4,
+        "bp_width": 5,
+        "bp_length": 640,
+        "inputs_verified": "16/16",
+        "exact_match_pct": 100.0,
+        "true_inputs": 1,
+        "false_inputs": 15,
+        "sample_witnesses": [
+          "1011"
+        ],
+        "compile_ms": 0.27,
+        "exhaustive_eval_ms": 2.568
+      },
+      {
+        "formula": "Diamond6_3SAT_SAT (8 clauses)",
+        "n_vars": 6,
+        "bp_width": 5,
+        "bp_length": 640,
+        "inputs_verified": "64/64",
+        "exact_match_pct": 100.0,
+        "true_inputs": 16,
+        "false_inputs": 48,
+        "sample_witnesses": [
+          "100000",
+          "011000",
+          "100100",
+          "011100"
+        ],
+        "compile_ms": 0.425,
+        "exhaustive_eval_ms": 10.486
+      },
+      {
+        "formula": "Diamond6_3SAT_UNSAT (8 clauses)",
+        "n_vars": 6,
+        "bp_width": 5,
+        "bp_length": 640,
+        "inputs_verified": "64/64",
+        "exact_match_pct": 100.0,
+        "true_inputs": 0,
+        "false_inputs": 64,
+        "sample_witnesses": [],
+        "compile_ms": 0.207,
+        "exhaustive_eval_ms": 10.302
+      }
+    ],
+    "total_truth_table_evaluations_verified": 174
+  }
+}

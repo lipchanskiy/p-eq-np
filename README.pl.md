@@ -1,12 +1,12 @@
 <div align="center">
 
 # `p-eq-np`
-### 70 sposobów, jak **NIE** udowodnić P = NP: interaktywna autopsja w czystym Pythonie
+### 74 sposoby, jak **NIE** udowodnić P = NP: interaktywna autopsja w czystym Pythonie
 
 [English](README.md) · [Русский](README.ru.md) · **Polski**
 
 [![Python 3 Stdlib Only](https://img.shields.io/badge/python-3%20stdlib%20only-3776AB?style=flat-square&logo=python&logoColor=white)](#szybki-start)
-[![Eksperymenty](https://img.shields.io/badge/zweryfikowane%20eksperymenty-70-2dd4a0?style=flat-square)](#logiczna-mapa-11-rozdziałów)
+[![Eksperymenty](https://img.shields.io/badge/zweryfikowane%20eksperymenty-74-2dd4a0?style=flat-square)](#logiczna-mapa-12-rozdziałów)
 [![Fałszywe UNSAT](https://img.shields.io/badge/fałszywe%20UNSAT-0%25-2dd4a0?style=flat-square)](#dyscyplina-anty-mirażowa)
 [![License: MIT](https://img.shields.io/badge/license-MIT-58a6ff?style=flat-square)](LICENSE)
 
@@ -17,15 +17,15 @@
 ---
 
 > **Szczere zastrzeżenie na start:** nie, to repozytorium **nie** dowodzi $P = NP$ (ani $P \neq NP$).
-> Jest to natomiast **w 100% uruchamialne laboratorium bez żadnych zewnętrznych bibliotek**, obejmujące **70 niezależnych podejść** z matematyki, informatyki teoretycznej, fizyki, biologii, teorii liczb, 100 koncepcji z 10 nauk, chirurgicznych hybryd, jądrowania i projekcji liczb pierwszych — ułożone nie w przypadkowej kolejności chronologicznej, lecz jako **mapa przyczynowo-skutkowa**: co zadziałało, o jaką ścianę się rozbiliśmy i dlaczego każda ściana wymusiła kolejny krok.
+> Jest to natomiast **w 100% uruchamialne laboratorium bez żadnych zewnętrznych bibliotek**, obejmujące **74 niezależne podejścia** z matematyki, informatyki teoretycznej, fizyki, biologii, teorii liczb, 100 koncepcji z 10 nauk, projekcji liczb pierwszych oraz Zunifikowanej Teorii Nieabelowej Krzywizny Sklejania — ułożone nie w przypadkowej kolejności chronologicznej, lecz jako **mapa przyczynowo-skutkowa**: co zadziałało, o jaką ścianę się rozbiliśmy i dlaczego każda ściana wymusiła kolejny krok.
 
 Wokół problemu $P$ vs $NP$ istnieje ogromna przepaść: artykuły popularnonaukowe kończą się na *„łatwiej sprawdzić Sudoku niż je rozwiązać”*, a prace naukowe to 60-stronicowe PDF-y bez jednej linijki kodu. `p-eq-np` zasypuje tę przepaść: każdą słynną barierę — od linearyzacji Macaulaya, krat LLL i holograficznego cudu Valianta `#_7`, przez macierze Kikuchiego, pętle czasowe Deutscha, kolaps `MOD_6` Williamsa, dokładny `MCSP` na wszystkich 65 536 funkcjach 4 zmiennych, wielokrotności `GCT`, przełom Babaia w `GI`, tropikalne `P ≠ NP` aż po pułapkę szyfrów Razborowa–Rudicha — możesz **uruchomić lokalnie w kilka sekund, używając wyłącznie standardowego Pythona 3**.
 
 ---
 
-## Logiczna mapa 11 rozdziałów
+## Logiczna mapa 12 rozdziałów
 
-Zainspirowana metodą **Abrahama Walda** (analizą miejsc, w których samoloty dostają trafienia, zamiast świętowania jedynie tych, które wróciły), struktura układa wszystkie 70 eksperymentów w przejrzysty łańcuch dedukcji:
+Zainspirowana metodą **Abrahama Walda** (analizą miejsc, w których samoloty dostają trafienia, zamiast świętowania jedynie tych, które wróciły), struktura układa wszystkie 74 eksperymenty w przejrzysty łańcuch dedukcji:
 
 ```mermaid
 flowchart TD
@@ -40,6 +40,7 @@ flowchart TD
     C9["09. Chirurgiczne koktajle krzyżowe<br/>CC-Proj <-> GD · FL2* <-> GD x M08 (-63%!) · ZX+SDD+SWAP · Signed-PCA -> M04/4D"]
     C10["10. Dekompozycja i upraszczanie<br/>Backdoors i Shattering · Dualność Lagrange'a (117/117 0d) · Zoo jądrowania"]
     C11["11. Liczby pierwsze jako projekcje i nowe hybrydy<br/>Riemann–Weil · Kwazikryształ · Langlands GL2 · Theta-Kody (E8/Leech) · SWAP-Fakt. · Potok vs Shor QFT"]
+    C12["12. Zunifikowana Teoria Nieabelowej Krzywizny<br/>Zaćmienie 1919 (W_max ~ Xi^1.567) · Pączek/Lejek/Zamek · Tunel Barringtona [A5,A5]=A5 · Curv-GPS (×121!)"]
 
     C1 -->|"Bariery stałego stopnia i nie-Cliffordowskiej magii"| C2
     C2 -->|"6-tarczowy Diamentowy Boss (3-SAT)"| C3
@@ -51,6 +52,7 @@ flowchart TD
     C8 -->|"Ortogonalne martwe punkty -> łączymy dopełniające się silniki!"| C9
     C9 -->|"Czy można rozbić problem na niezależne części lub zredukować do jądra?"| C10
     C10 -->|"A gdyby same liczby pierwsze były projekcją ogólniejszej abstrakcji?"| C11
+    C11 -->|"Czy JEDNO prawo w stylu Einsteina wyjaśni wszystkie 70 ścian i przetrwa testy?"| C12
 ```
 
 | Rozdział | Kluczowe pytanie | Najważniejsze przełomy | Odsłonięte fundamentalne ściany |
@@ -66,6 +68,7 @@ flowchart TD
 | **[`09_cross_track_hybrids/`](09_cross_track_hybrids/)** *(4 ścieżki)* | Co się stanie, gdy chirurgicznie połączymy silniki o dopełniających się martwych punktach? | **Superaddytywna synergia `1+1>2`!** `FL2* ↔ GD(k=3)` bierze **`90%` (18/20) na `Diamond(42..48)` w 0d**, a `FL2*+GD+M08` ustanawia **rekord CDCL (`−61..−63%` konfliktów, `3725×` na hybrydach XOR!)**; `CC-Proj ↔ GD` łamie **`5/5` wzajemnie ślepych hybryd** i `Diamond(36) 3/3`; `ZX+SDD/SWAP` bije wszystkich 3 rodziców `12–21×`; `Signed-PCA` skraca kroki `4D Quat-Div` `3.17×` | Synchroniczne wysychanie mostów dla `n≥38`; niezmienne $\beta \approx 0.080$ na czystym `Diamond`; `SWAP` psuje zerowanie `d-DNNF`; **Pułapka ciepłego startu** na dyskretnym `M04` (bariera `+9.11` w dolinie 1-RSB vs `+0.20`) |
 | **[`10_decomposition_and_simplification/`](10_decomposition_and_simplification/)** *(3 ścieżki)* | Czy można rozbić duży problem NP na niezależne części albo zredukować go do małego jądra? | `CS-Cut` rozbija `Tseitin-Prism V=32` na głębokości `4` (`323d` vs `CDCL TIMEOUT`) z **ściśle liniowym `#SAT` bez Gaussa!**; **Dualność Lagrange'a** dowodzi **`117/117` dokładnych 0d UNSAT** (`Grötzsch M₄`, `Mycielski M₅ L*=1.088`, `PHP₅`, `Tseitin+3SAT` **5.7×**); **Zoo jądrowania** zwija `Tseitin-Prism`/drzewa/siatki w **`100%`**, przyspiesza `Mini-SPN` **10.1×** i mnożniki **6.2×** | **Nieściśliwe jądro ekspandera:** na `Diamond-3SAT` silne backdoory są liniowe (`BD_2SAT = 0.514n`, `0` dynamicznych rozbić), pseudomarginały WJW blokują `Tree-DD = 0.000` (`w*(n) ≈ 0.4–0.5n`), a wszystkie 6 reguł SAT usuwa **`0.00%` zmiennych** dla `n ≥ 24` (jedyne półcałkowite optimum LP $x \equiv \frac{1}{2}$ na `100%` regularnych ekspanderów) |
 | **[`11_prime_projections/`](11_prime_projections/)** *(6 ścieżek)* | Czy liczby pierwsze są cieniem wyższej abstrakcji (fale, kryształy, węzły, $\mathrm{GL}_2$, theta-kody, sieci SWAP, potoki adelowe)? | **500 zer Riemanna** (`2.2e-13`, `10/10` z 16 potęg pierwszych); **piki Torquato** (`2905.00`) + torus 4D (`0.63 pp` na LOS); **`95/95` (`100%`) Langlands $\mathrm{GL}_2$** ($f_{11}\leftrightarrow E_{11}$) i `121` pierścieni Boromeusza; **RH dla 4/4 kodów (`10⁻¹⁶`)** + `200/200` $E_8$ i `100/100` Leech $\tau(n)$; **dokładny Shor `QFT` (`12/12` w `1.14–1.51` próby!)** i `32.5×` kompresja pamięci `MITM` | **Prawa zachowania projekcji i przeniesień:** Fourier $0.515\,N\ln N$; Bragg $\equiv$ koło; wieża `2↑↑4` i ekspander Ramanujana; aliasing Cauchy'ego $0.839\,N\ln N$ i ślepota Hardy'ego–Littlewooda dla $Q < \operatorname{lpf}(N)$; **Bariera Przeniesień** ($\chi_{\max}=2^{b-1}$, `SWAP` gorszy `1058×`); **Ślepota Adelowa** (`KL=MI=L*=0` na `76/76` warstwach) i dekoherencja Shora $\operatorname{sinc}^2(\eta)$ |
+| **[`12_unified_curvature_theory/`](12_unified_curvature_theory/)** *(4 ścieżki)* | Czy JEDNO prawo w stylu Einsteina (Nieabelowa Krzywizna Sklejania) wyjaśnia wszystkie 70 ścian, przetrwa falsyfikację i przyspieszy solver? | **Prawo Zaćmienia 1919:** uniwersalne **$W_{\max}\approx \Xi^{1.567}$** ($R^2=0.992$, wygładzenie `22–32×`, `46.7%` trójek Masseya i soczewkowanie `−37.4%`!); **Tunel Barringtona:** `200/200` nieabelowych ekspanderów $S_3, H_3(\mathbb{F}_3)$ w **`0` rozgałęzień** vs żywy kompilator $A_5$ (`174/174`); **GPS Grawitacyjny (`Curv-GPS + Gauss`)** bije `CDCL+Gauss (VSIDS)` **`22.6×–120.9×`** (`≥687×` vs Pure!) przy $\phi\le 0.35$ i `#1` na `M₄/M₅`! | **Uściślone prawo samodomkniętej krzywizny:** naiwne $[H_1,H_2]\neq 0$ pada przez tunele rozwiązalne ($S_3, H_3$) — czarna dziura zaczyna się w **$[G,G]=G$** (`360` komutatorów w $A_5$ vs `0` w $S_3/H_3$); szew `Diamond` to `0.68n` (`Seam==Random`); `Mini-SPN` zatrzaskuje się dokładnie przy **$r^*=3$** (`ROBDD: 8→64/64`); dla jednorodnego `CV(κ)=0` GPS wraca do `1.00×` |
 
 ---
 
@@ -77,10 +80,10 @@ flowchart TD
 git clone https://github.com/lipchanskiy/p-eq-np.git
 cd p-eq-np
 
-# Wyświetl wszystkie 70 eksperymentów pogrupowanych w 11 logicznych rozdziałów
+# Wyświetl wszystkie 74 eksperymenty pogrupowane w 12 logicznych rozdziałów
 python3 run_lab.py --list
 
-# Uruchom 10 szybkich eksperymentów pokazowych (~65 sekund łącznie)
+# Uruchom 12 szybkich eksperymentów pokazowych (~80 sekund łącznie)
 python3 run_lab.py --showcase
 
 # Uruchom dowolny eksperyment po numerze lub nazwie
@@ -106,5 +109,5 @@ Każdy eksperyment w tym repozytorium spełnia cztery rygorystyczne zasady:
 
 ## Więcej w repozytorium
 - Interaktywny trójjęzyczny atlas (`EN / RU / PL`) + mini-laboratoria: [`docs/index.html`](docs/index.html)
-- Pełny dziennik techniczny (70 ścieżek, 46 hipotez Г1–Г46): [`RESEARCH_LOG.md`](RESEARCH_LOG.md)
+- Pełny dziennik techniczny (74 ścieżki, 50 hipotez Г1–Г50): [`RESEARCH_LOG.md`](RESEARCH_LOG.md)
 - Wersja angielska: [`README.md`](README.md) · Wersja rosyjska: [`README.ru.md`](README.ru.md)

@@ -3,9 +3,9 @@
 p-eq-np — Interactive Experiment Runner (Pure Python 3, zero external dependencies).
 
 Usage:
-  python3 run_lab.py --list                List all 11 chapters and 70 experiments
+  python3 run_lab.py --list                List all 12 chapters and 74 experiments
   python3 run_lab.py --chapter 01          List experiments in a specific chapter
-  python3 run_lab.py --showcase            Run 10 fast signature experiments (~65s total)
+  python3 run_lab.py --showcase            Run 12 fast signature experiments (~80s total)
   python3 run_lab.py <id_or_slug>          Run any single experiment (e.g., 31, 52, valiant)
 """
 
@@ -29,6 +29,7 @@ CHAPTERS = [
     ("09_cross_track_hybrids", "09. Surgical Cross-Track Cocktails (Superadditive Synergies & Traps)"),
     ("10_decomposition_and_simplification", "10. Decomposition & Simplification (Backdoors, Lagrangian Dual & Kernelization)"),
     ("11_prime_projections", "11. Primes as Projections (Riemann-Weil, Adelic Quasicrystal, Knots & Langlands GL2)"),
+    ("12_unified_curvature_theory", "12. Unified Non-Abelian Curvature Theory (Eclipse 1919, Barrington Wormhole & Curv-GPS)"),
 ]
 
 # (id, chapter, slug, script_relpath, title, is_showcase)
@@ -124,11 +125,17 @@ EXPERIMENTS = [
     (68, "11_prime_projections", "theta-codes",  "11_prime_projections/theta_code_macwilliams_duality/experiment.py", "Theta-Code MacWilliams & Duursma Zeta (RH for Codes, E_8/Leech 200/200 vs Hardy-Littlewood)", True),
     (69, "11_prime_projections", "swap-factor",  "11_prime_projections/charged_bit_swap_factoring/experiment.py", "Charged-Bit Factoring + SWAP-Cut (ZX-Peel, 32.5x MITM Memory vs 2^(b-1) Carry-Chain Wall)", False),
     (70, "11_prime_projections", "adelic-shor",  "11_prime_projections/adelic_flow_dual_resonator/experiment.py", "Adelic Flow Dual Resonator vs Exact Shor QFT (KL=MI=0 Blindness & sinc^2 Decoherence Law)", False),
+
+    # Chapter 12
+    (71, "12_unified_curvature_theory", "eclipse-1919", "12_unified_curvature_theory/eclipse_1919_mass_in_xor/experiment.py", "Eclipse 1919: 3-SAT Mass in Flat 3-XOR (W_max ~ Xi^1.567 R^2=0.992 & Info Lensing)", True),
+    (72, "12_unified_curvature_theory", "donut-lock",   "12_unified_curvature_theory/donut_funnel_lock_snap/experiment.py", "Donut Seam Nails (78.9x Grid vs 0.68n Diamond), Darwinian Funnel & Lock Snap (r*=3)", False),
+    (73, "12_unified_curvature_theory", "barrington",   "12_unified_curvature_theory/barrington_solvable_wormhole/experiment.py", "Barrington Wormhole: Z_2 -> S_3 -> H_3(F_3) (200/200 0d!) vs [A_5,A_5]=A_5 5-BP Compiler", False),
+    (74, "12_unified_curvature_theory", "curv-gps",     "12_unified_curvature_theory/curvature_guided_cdcl/experiment.py", "Gravity GPS: Curvature-Guided CDCL + Gauss (22-121x over Gauss-VSIDS, 1.00x on Diamond)", True),
 ]
 
 
 def list_experiments(chapter_filter=None):
-    print("\n=== p-eq-np: 70 Experiments Organized into 11 Logical Chapters ===\n")
+    print("\n=== p-eq-np: 74 Experiments Organized into 12 Logical Chapters ===\n")
     for ch_dir, ch_title in CHAPTERS:
         if chapter_filter and not ch_dir.startswith(chapter_filter):
             continue
@@ -159,9 +166,9 @@ def run_single(exp):
 def main():
     parser = argparse.ArgumentParser(description="p-eq-np zero-dependency experiment runner")
     parser.add_argument("target", nargs="?", help="Experiment ID (e.g. 31) or slug (e.g. tropical)")
-    parser.add_argument("--list", action="store_true", help="List all 70 experiments by 11 logical chapters")
-    parser.add_argument("--chapter", help="Filter list by chapter prefix (e.g. 01, 06, 11)")
-    parser.add_argument("--showcase", action="store_true", help="Run 10 fast signature experiments (~65s total)")
+    parser.add_argument("--list", action="store_true", help="List all 74 experiments by 12 logical chapters")
+    parser.add_argument("--chapter", help="Filter list by chapter prefix (e.g. 01, 06, 12)")
+    parser.add_argument("--showcase", action="store_true", help="Run 12 fast signature experiments (~80s total)")
     args = parser.parse_args()
 
     if args.list or args.chapter or (not args.target and not args.showcase):

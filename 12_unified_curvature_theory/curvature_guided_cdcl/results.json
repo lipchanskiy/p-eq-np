@@ -1,0 +1,2685 @@
+{
+  "track": "Track 74 (Chapter 12 — Hypothesis G50: Curvature-Guided CDCL)",
+  "elapsed_sec": 8.79,
+  "part1_curvature_sensor": [
+    {
+      "name": "Tseitin-Exp(24) + 8·3SAT",
+      "n_vars": 43,
+      "n_clauses": 116,
+      "n_bin": 0,
+      "n_xor_clauses": 108,
+      "n_xor_eqs": 24,
+      "n_nonab": 8,
+      "phi_nonab": 0.069,
+      "phi_xor": 0.931,
+      "phi_bin": 0.0,
+      "mean_kappa": 1.07,
+      "std_kappa": 2.746,
+      "cv_kappa": 2.5671,
+      "max_kappa": 12.0,
+      "median_kappa": 0.0,
+      "contrast_max_med": null,
+      "contrast_max_mean": 11.217,
+      "hotspot_frac": 0.1628
+    },
+    {
+      "name": "Tseitin-Prism(28) + 10·3SAT",
+      "n_vars": 49,
+      "n_clauses": 134,
+      "n_bin": 0,
+      "n_xor_clauses": 124,
+      "n_xor_eqs": 28,
+      "n_nonab": 10,
+      "phi_nonab": 0.0746,
+      "phi_xor": 0.9254,
+      "phi_bin": 0.0,
+      "mean_kappa": 1.314,
+      "std_kappa": 3.504,
+      "cv_kappa": 2.6668,
+      "max_kappa": 13.674,
+      "median_kappa": 0.0,
+      "contrast_max_med": null,
+      "contrast_max_mean": 10.407,
+      "hotspot_frac": 0.1429
+    },
+    {
+      "name": "Mini-SPN 8b (2R, Diff)",
+      "n_vars": 48,
+      "n_clauses": 240,
+      "n_bin": 32,
+      "n_xor_clauses": 96,
+      "n_xor_eqs": 32,
+      "n_nonab": 112,
+      "phi_nonab": 0.4667,
+      "phi_xor": 0.4,
+      "phi_bin": 0.1333,
+      "mean_kappa": 22.225,
+      "std_kappa": 16.035,
+      "cv_kappa": 0.7215,
+      "max_kappa": 40.485,
+      "median_kappa": 30.388,
+      "contrast_max_med": 1.332,
+      "contrast_max_mean": 1.822,
+      "hotspot_frac": 0.6667
+    },
+    {
+      "name": "Mini-SPN 8b (3R, Diff)",
+      "n_vars": 72,
+      "n_clauses": 392,
+      "n_bin": 32,
+      "n_xor_clauses": 192,
+      "n_xor_eqs": 48,
+      "n_nonab": 168,
+      "phi_nonab": 0.4286,
+      "phi_xor": 0.4898,
+      "phi_bin": 0.0816,
+      "mean_kappa": 22.186,
+      "std_kappa": 15.977,
+      "cv_kappa": 0.7201,
+      "max_kappa": 40.485,
+      "median_kappa": 30.388,
+      "contrast_max_med": 1.332,
+      "contrast_max_mean": 1.825,
+      "hotspot_frac": 0.6667
+    },
+    {
+      "name": "Multiplier 4x4 (143)",
+      "n_vars": 38,
+      "n_clauses": 162,
+      "n_bin": 49,
+      "n_xor_clauses": 56,
+      "n_xor_eqs": 18,
+      "n_nonab": 57,
+      "phi_nonab": 0.3519,
+      "phi_xor": 0.3457,
+      "phi_bin": 0.3025,
+      "mean_kappa": 13.327,
+      "std_kappa": 6.129,
+      "cv_kappa": 0.4599,
+      "max_kappa": 24.743,
+      "median_kappa": 13.196,
+      "contrast_max_med": 1.875,
+      "contrast_max_mean": 1.857,
+      "hotspot_frac": 1.0
+    },
+    {
+      "name": "Multiplier 5x5 (667)",
+      "n_vars": 63,
+      "n_clauses": 286,
+      "n_bin": 71,
+      "n_xor_clauses": 108,
+      "n_xor_eqs": 28,
+      "n_nonab": 107,
+      "phi_nonab": 0.3741,
+      "phi_xor": 0.3776,
+      "phi_bin": 0.2483,
+      "mean_kappa": 14.714,
+      "std_kappa": 6.225,
+      "cv_kappa": 0.4231,
+      "max_kappa": 24.743,
+      "median_kappa": 14.809,
+      "contrast_max_med": 1.671,
+      "contrast_max_mean": 1.682,
+      "hotspot_frac": 1.0
+    },
+    {
+      "name": "Tseitin(16) U Diamond(24)",
+      "n_vars": 48,
+      "n_clauses": 163,
+      "n_bin": 0,
+      "n_xor_clauses": 64,
+      "n_xor_eqs": 16,
+      "n_nonab": 99,
+      "phi_nonab": 0.6074,
+      "phi_xor": 0.3926,
+      "phi_bin": 0.0,
+      "mean_kappa": 12.32,
+      "std_kappa": 11.956,
+      "cv_kappa": 0.9705,
+      "max_kappa": 25.0,
+      "median_kappa": 13.561,
+      "contrast_max_med": 1.844,
+      "contrast_max_mean": 2.029,
+      "hotspot_frac": 0.5625
+    },
+    {
+      "name": "Grotzsch M4 (3-COL)",
+      "n_vars": 33,
+      "n_clauses": 104,
+      "n_bin": 93,
+      "n_xor_clauses": 0,
+      "n_xor_eqs": 0,
+      "n_nonab": 11,
+      "phi_nonab": 0.1058,
+      "phi_xor": 0.0,
+      "phi_bin": 0.8942,
+      "mean_kappa": 4.555,
+      "std_kappa": 0.201,
+      "cv_kappa": 0.0441,
+      "max_kappa": 4.969,
+      "median_kappa": 4.674,
+      "contrast_max_med": 1.063,
+      "contrast_max_mean": 1.091,
+      "hotspot_frac": 1.0
+    },
+    {
+      "name": "Mycielski M5 (3-COL)",
+      "n_vars": 69,
+      "n_clauses": 305,
+      "n_bin": 282,
+      "n_xor_clauses": 0,
+      "n_xor_eqs": 0,
+      "n_nonab": 23,
+      "phi_nonab": 0.0754,
+      "phi_xor": 0.0,
+      "phi_bin": 0.9246,
+      "mean_kappa": 5.261,
+      "std_kappa": 0.489,
+      "cv_kappa": 0.093,
+      "max_kappa": 6.408,
+      "median_kappa": 5.243,
+      "contrast_max_med": 1.222,
+      "contrast_max_mean": 1.218,
+      "hotspot_frac": 1.0
+    },
+    {
+      "name": "Pure Diamond-3SAT (n=36)",
+      "n_vars": 36,
+      "n_clauses": 144,
+      "n_bin": 0,
+      "n_xor_clauses": 0,
+      "n_xor_eqs": 0,
+      "n_nonab": 144,
+      "phi_nonab": 1.0,
+      "phi_xor": 0.0,
+      "phi_bin": 0.0,
+      "mean_kappa": 24.0,
+      "std_kappa": 0.0,
+      "cv_kappa": 0.0,
+      "max_kappa": 24.0,
+      "median_kappa": 24.0,
+      "contrast_max_med": 1.0,
+      "contrast_max_mean": 1.0,
+      "hotspot_frac": 1.0
+    }
+  ],
+  "part2_tournament": {
+    "instances": [
+      {
+        "family": "Tseitin-Exp+3SAT",
+        "name": "TsExp-V20-k6-SAT",
+        "expected": "SAT",
+        "n_vars": 37,
+        "n_clauses": 98,
+        "cv_kappa": 2.3057,
+        "phi_nonab": 0.0612,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 14,
+            "propagations": 37,
+            "total_ms": 0.41,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 14,
+            "propagations": 95,
+            "total_ms": 0.57,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 14,
+            "propagations": 37,
+            "total_ms": 1.5,
+            "gauss_conflicts": 0,
+            "gauss_units": 1,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 2,
+            "propagations": 4,
+            "total_ms": 1.06,
+            "gauss_conflicts": 0,
+            "gauss_units": 1,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Tseitin-Exp+3SAT",
+        "name": "TsExp-V20-k8-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 37,
+        "n_clauses": 100,
+        "cv_kappa": 2.2262,
+        "phi_nonab": 0.08,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 324,
+            "decisions": 455,
+            "propagations": 2989,
+            "total_ms": 14.29,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 376,
+            "decisions": 505,
+            "propagations": 5305,
+            "total_ms": 27.94,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 303,
+            "decisions": 312,
+            "propagations": 878,
+            "total_ms": 57.02,
+            "gauss_conflicts": 0,
+            "gauss_units": 2,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 4,
+            "decisions": 3,
+            "propagations": 14,
+            "total_ms": 1.25,
+            "gauss_conflicts": 0,
+            "gauss_units": 4,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Tseitin-Exp+3SAT",
+        "name": "TsExp-V24-k8-SAT",
+        "expected": "SAT",
+        "n_vars": 43,
+        "n_clauses": 116,
+        "cv_kappa": 2.4768,
+        "phi_nonab": 0.069,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 18,
+            "propagations": 43,
+            "total_ms": 0.48,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 18,
+            "propagations": 99,
+            "total_ms": 0.63,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 16,
+            "propagations": 41,
+            "total_ms": 1.79,
+            "gauss_conflicts": 0,
+            "gauss_units": 1,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 3,
+            "propagations": 4,
+            "total_ms": 1.24,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Tseitin-Exp+3SAT",
+        "name": "TsExp-V24-k10-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 43,
+        "n_clauses": 118,
+        "cv_kappa": 2.4224,
+        "phi_nonab": 0.0847,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 1026,
+            "decisions": 1631,
+            "propagations": 11981,
+            "total_ms": 77.51,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 813,
+            "decisions": 1095,
+            "propagations": 10994,
+            "total_ms": 80.08,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 181,
+            "decisions": 190,
+            "propagations": 537,
+            "total_ms": 35.48,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 4,
+            "decisions": 3,
+            "propagations": 14,
+            "total_ms": 1.48,
+            "gauss_conflicts": 0,
+            "gauss_units": 4,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Tseitin-Exp+3SAT",
+        "name": "TsExp-V28-k10-SAT",
+        "expected": "SAT",
+        "n_vars": 49,
+        "n_clauses": 134,
+        "cv_kappa": 2.7226,
+        "phi_nonab": 0.0746,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 19,
+            "propagations": 49,
+            "total_ms": 0.57,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 19,
+            "propagations": 100,
+            "total_ms": 0.67,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 5,
+            "propagations": 8,
+            "total_ms": 1.39,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 3,
+            "propagations": 5,
+            "total_ms": 1.51,
+            "gauss_conflicts": 0,
+            "gauss_units": 1,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Tseitin-Exp+3SAT",
+        "name": "TsExp-V28-k12-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 49,
+        "n_clauses": 136,
+        "cv_kappa": 2.5556,
+        "phi_nonab": 0.0882,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 1362,
+            "decisions": 2179,
+            "propagations": 15660,
+            "total_ms": 103.46,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 1390,
+            "decisions": 1988,
+            "propagations": 19437,
+            "total_ms": 161.92,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 64,
+            "decisions": 68,
+            "propagations": 333,
+            "total_ms": 10.55,
+            "gauss_conflicts": 1,
+            "gauss_units": 63,
+            "flat_finishes": 0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 4,
+            "decisions": 3,
+            "propagations": 14,
+            "total_ms": 1.6,
+            "gauss_conflicts": 0,
+            "gauss_units": 4,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Tseitin-Prism+3SAT",
+        "name": "TsPrism-V24-k6-SAT",
+        "expected": "SAT",
+        "n_vars": 43,
+        "n_clauses": 114,
+        "cv_kappa": 2.6864,
+        "phi_nonab": 0.0526,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 19,
+            "propagations": 43,
+            "total_ms": 0.49,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 19,
+            "propagations": 97,
+            "total_ms": 0.6,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 15,
+            "propagations": 34,
+            "total_ms": 1.75,
+            "gauss_conflicts": 0,
+            "gauss_units": 2,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 2,
+            "propagations": 2,
+            "total_ms": 1.1,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Tseitin-Prism+3SAT",
+        "name": "TsPrism-V24-k8-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 43,
+        "n_clauses": 116,
+        "cv_kappa": 2.4335,
+        "phi_nonab": 0.069,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 709,
+            "decisions": 936,
+            "propagations": 7498,
+            "total_ms": 41.11,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 501,
+            "decisions": 685,
+            "propagations": 5979,
+            "total_ms": 40.43,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 86,
+            "decisions": 88,
+            "propagations": 467,
+            "total_ms": 11.33,
+            "gauss_conflicts": 6,
+            "gauss_units": 78,
+            "flat_finishes": 0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 4,
+            "decisions": 3,
+            "propagations": 14,
+            "total_ms": 1.41,
+            "gauss_conflicts": 0,
+            "gauss_units": 4,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Tseitin-Prism+3SAT",
+        "name": "TsPrism-V28-k8-SAT",
+        "expected": "SAT",
+        "n_vars": 49,
+        "n_clauses": 132,
+        "cv_kappa": 2.9246,
+        "phi_nonab": 0.0606,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 19,
+            "propagations": 49,
+            "total_ms": 0.56,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 19,
+            "propagations": 99,
+            "total_ms": 0.66,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 16,
+            "propagations": 29,
+            "total_ms": 2.03,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 2,
+            "propagations": 5,
+            "total_ms": 1.35,
+            "gauss_conflicts": 0,
+            "gauss_units": 1,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Tseitin-Prism+3SAT",
+        "name": "TsPrism-V28-k10-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 49,
+        "n_clauses": 134,
+        "cv_kappa": 2.6127,
+        "phi_nonab": 0.0746,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 368,
+            "decisions": 611,
+            "propagations": 3735,
+            "total_ms": 19.27,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 359,
+            "decisions": 563,
+            "propagations": 4289,
+            "total_ms": 24.84,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 162,
+            "decisions": 169,
+            "propagations": 867,
+            "total_ms": 26.47,
+            "gauss_conflicts": 25,
+            "gauss_units": 136,
+            "flat_finishes": 0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 4,
+            "decisions": 3,
+            "propagations": 14,
+            "total_ms": 1.65,
+            "gauss_conflicts": 0,
+            "gauss_units": 4,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Tseitin-Prism+3SAT",
+        "name": "TsPrism-V32-k12-SAT",
+        "expected": "SAT",
+        "n_vars": 55,
+        "n_clauses": 152,
+        "cv_kappa": 2.7354,
+        "phi_nonab": 0.0789,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 24,
+            "propagations": 55,
+            "total_ms": 0.66,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 2,
+            "decisions": 26,
+            "propagations": 117,
+            "total_ms": 0.8,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 18,
+            "propagations": 42,
+            "total_ms": 2.61,
+            "gauss_conflicts": 0,
+            "gauss_units": 2,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 2,
+            "propagations": 3,
+            "total_ms": 1.48,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Tseitin-Prism+3SAT",
+        "name": "TsPrism-V32-k14-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 55,
+        "n_clauses": 154,
+        "cv_kappa": 2.699,
+        "phi_nonab": 0.0909,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 435,
+            "decisions": 850,
+            "propagations": 4160,
+            "total_ms": 22.71,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 434,
+            "decisions": 845,
+            "propagations": 5931,
+            "total_ms": 34.2,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 68,
+            "decisions": 72,
+            "propagations": 636,
+            "total_ms": 12.44,
+            "gauss_conflicts": 42,
+            "gauss_units": 44,
+            "flat_finishes": 0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 6,
+            "decisions": 5,
+            "propagations": 23,
+            "total_ms": 2.05,
+            "gauss_conflicts": 2,
+            "gauss_units": 2,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Mini-SPN 8b",
+        "name": "MiniSPN-8b-2R-SAT",
+        "expected": "SAT",
+        "n_vars": 48,
+        "n_clauses": 240,
+        "cv_kappa": 0.7215,
+        "phi_nonab": 0.4667,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 105,
+            "decisions": 110,
+            "propagations": 1915,
+            "total_ms": 9.38,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 98,
+            "decisions": 100,
+            "propagations": 4069,
+            "total_ms": 15.53,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 97,
+            "decisions": 103,
+            "propagations": 1841,
+            "total_ms": 17.48,
+            "gauss_conflicts": 0,
+            "gauss_units": 12,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 40,
+            "decisions": 44,
+            "propagations": 754,
+            "total_ms": 11.45,
+            "gauss_conflicts": 0,
+            "gauss_units": 5,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Mini-SPN 8b",
+        "name": "MiniSPN-8b-2R-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 88,
+        "n_clauses": 480,
+        "cv_kappa": 0.6276,
+        "phi_nonab": 0.4667,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 142,
+            "decisions": 156,
+            "propagations": 3853,
+            "total_ms": 18.62,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 95,
+            "decisions": 99,
+            "propagations": 4991,
+            "total_ms": 19.03,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 126,
+            "decisions": 142,
+            "propagations": 3446,
+            "total_ms": 41.13,
+            "gauss_conflicts": 0,
+            "gauss_units": 18,
+            "flat_finishes": 0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 136,
+            "decisions": 147,
+            "propagations": 3535,
+            "total_ms": 55.29,
+            "gauss_conflicts": 2,
+            "gauss_units": 13,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Mini-SPN 8b",
+        "name": "MiniSPN-8b-3R-SAT",
+        "expected": "SAT",
+        "n_vars": 72,
+        "n_clauses": 392,
+        "cv_kappa": 0.7201,
+        "phi_nonab": 0.4286,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 340,
+            "decisions": 403,
+            "propagations": 9261,
+            "total_ms": 46.11,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 114,
+            "decisions": 128,
+            "propagations": 4359,
+            "total_ms": 19.59,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 119,
+            "decisions": 147,
+            "propagations": 2531,
+            "total_ms": 31.72,
+            "gauss_conflicts": 1,
+            "gauss_units": 15,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 251,
+            "decisions": 286,
+            "propagations": 6571,
+            "total_ms": 86.15,
+            "gauss_conflicts": 1,
+            "gauss_units": 33,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Mini-SPN 8b",
+        "name": "MiniSPN-8b-3R-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 136,
+        "n_clauses": 784,
+        "cv_kappa": 0.659,
+        "phi_nonab": 0.4286,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 375,
+            "decisions": 406,
+            "propagations": 17410,
+            "total_ms": 82.93,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 365,
+            "decisions": 384,
+            "propagations": 28300,
+            "total_ms": 116.1,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 407,
+            "decisions": 447,
+            "propagations": 18238,
+            "total_ms": 181.96,
+            "gauss_conflicts": 1,
+            "gauss_units": 8,
+            "flat_finishes": 0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 477,
+            "decisions": 508,
+            "propagations": 21392,
+            "total_ms": 260.07,
+            "gauss_conflicts": 1,
+            "gauss_units": 19,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Multiplier",
+        "name": "Mul-4x4-143-SAT",
+        "expected": "SAT",
+        "n_vars": 38,
+        "n_clauses": 162,
+        "cv_kappa": 0.4599,
+        "phi_nonab": 0.3519,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 1,
+            "decisions": 6,
+            "propagations": 49,
+            "total_ms": 0.61,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 1,
+            "propagations": 100,
+            "total_ms": 0.67,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 1,
+            "decisions": 6,
+            "propagations": 49,
+            "total_ms": 1.61,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 4,
+            "decisions": 16,
+            "propagations": 102,
+            "total_ms": 3.45,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Multiplier",
+        "name": "Mul-4x4-197-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 38,
+        "n_clauses": 162,
+        "cv_kappa": 0.4599,
+        "phi_nonab": 0.3519,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 8,
+            "decisions": 9,
+            "propagations": 155,
+            "total_ms": 0.92,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 2,
+            "decisions": 2,
+            "propagations": 238,
+            "total_ms": 1.02,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 8,
+            "decisions": 9,
+            "propagations": 155,
+            "total_ms": 1.97,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 9,
+            "decisions": 12,
+            "propagations": 134,
+            "total_ms": 3.01,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Multiplier",
+        "name": "Mul-5x5-667-SAT",
+        "expected": "SAT",
+        "n_vars": 63,
+        "n_clauses": 286,
+        "cv_kappa": 0.4231,
+        "phi_nonab": 0.3741,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 18,
+            "decisions": 27,
+            "propagations": 447,
+            "total_ms": 2.28,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 2,
+            "decisions": 5,
+            "propagations": 415,
+            "total_ms": 1.82,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 18,
+            "decisions": 27,
+            "propagations": 447,
+            "total_ms": 5.24,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 12,
+            "decisions": 30,
+            "propagations": 252,
+            "total_ms": 8.79,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Multiplier",
+        "name": "Mul-5x5-673-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 63,
+        "n_clauses": 286,
+        "cv_kappa": 0.4231,
+        "phi_nonab": 0.3741,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 33,
+            "decisions": 48,
+            "propagations": 632,
+            "total_ms": 2.95,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 7,
+            "decisions": 7,
+            "propagations": 790,
+            "total_ms": 2.85,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 33,
+            "decisions": 48,
+            "propagations": 632,
+            "total_ms": 6.94,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 47,
+            "decisions": 65,
+            "propagations": 847,
+            "total_ms": 14.15,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Mycielski 3-COL",
+        "name": "Grotzsch-M4-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 33,
+        "n_clauses": 104,
+        "cv_kappa": 0.0441,
+        "phi_nonab": 0.1058,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 26,
+            "decisions": 25,
+            "propagations": 461,
+            "total_ms": 1.33,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 23,
+            "decisions": 23,
+            "propagations": 1057,
+            "total_ms": 2.2,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 20,
+            "decisions": 20,
+            "propagations": 313,
+            "total_ms": 1.99,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 20,
+            "decisions": 20,
+            "propagations": 299,
+            "total_ms": 3.0,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Mycielski 3-COL",
+        "name": "Grotzsch-M4-SAT",
+        "expected": "SAT",
+        "n_vars": 33,
+        "n_clauses": 101,
+        "cv_kappa": 0.0482,
+        "phi_nonab": 0.1089,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 7,
+            "propagations": 33,
+            "total_ms": 0.29,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 4,
+            "decisions": 8,
+            "propagations": 361,
+            "total_ms": 0.79,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 5,
+            "propagations": 19,
+            "total_ms": 0.7,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 2,
+            "propagations": 19,
+            "total_ms": 0.75,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Mycielski 3-COL",
+        "name": "Mycielski-M5-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 69,
+        "n_clauses": 305,
+        "cv_kappa": 0.093,
+        "phi_nonab": 0.0754,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 35,
+            "decisions": 39,
+            "propagations": 1161,
+            "total_ms": 3.3,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 23,
+            "decisions": 23,
+            "propagations": 1967,
+            "total_ms": 4.17,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 34,
+            "decisions": 36,
+            "propagations": 1045,
+            "total_ms": 4.48,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 32,
+            "decisions": 33,
+            "propagations": 1037,
+            "total_ms": 6.85,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Mycielski 3-COL",
+        "name": "Mycielski-M5-SAT",
+        "expected": "SAT",
+        "n_vars": 69,
+        "n_clauses": 245,
+        "cv_kappa": 0.1543,
+        "phi_nonab": 0.0939,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 3,
+            "decisions": 20,
+            "propagations": 151,
+            "total_ms": 0.89,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 4,
+            "decisions": 12,
+            "propagations": 636,
+            "total_ms": 1.54,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 3,
+            "decisions": 18,
+            "propagations": 147,
+            "total_ms": 1.8,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 9,
+            "propagations": 69,
+            "total_ms": 1.99,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Pure Diamond-3SAT",
+        "name": "Diamond-n36-SAT",
+        "expected": "SAT",
+        "n_vars": 36,
+        "n_clauses": 144,
+        "cv_kappa": 0.0,
+        "phi_nonab": 1.0,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 6,
+            "propagations": 36,
+            "total_ms": 0.51,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 18,
+            "decisions": 21,
+            "propagations": 676,
+            "total_ms": 2.38,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 5,
+            "propagations": 35,
+            "total_ms": 1.33,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 5,
+            "propagations": 35,
+            "total_ms": 1.31,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Pure Diamond-3SAT",
+        "name": "Diamond-n36-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 36,
+        "n_clauses": 144,
+        "cv_kappa": 0.0,
+        "phi_nonab": 1.0,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 61,
+            "decisions": 64,
+            "propagations": 710,
+            "total_ms": 3.26,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 44,
+            "decisions": 44,
+            "propagations": 1231,
+            "total_ms": 4.34,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 61,
+            "decisions": 64,
+            "propagations": 710,
+            "total_ms": 4.78,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 61,
+            "decisions": 64,
+            "propagations": 710,
+            "total_ms": 4.75,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Pure Diamond-3SAT",
+        "name": "Diamond-n44-SAT",
+        "expected": "SAT",
+        "n_vars": 44,
+        "n_clauses": 176,
+        "cv_kappa": 0.0,
+        "phi_nonab": 1.0,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 14,
+            "decisions": 23,
+            "propagations": 203,
+            "total_ms": 1.28,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 41,
+            "decisions": 43,
+            "propagations": 1646,
+            "total_ms": 5.0,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 14,
+            "decisions": 22,
+            "propagations": 202,
+            "total_ms": 2.56,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 14,
+            "decisions": 22,
+            "propagations": 202,
+            "total_ms": 2.55,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Pure Diamond-3SAT",
+        "name": "Diamond-n44-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 44,
+        "n_clauses": 176,
+        "cv_kappa": 0.0,
+        "phi_nonab": 1.0,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 62,
+            "decisions": 69,
+            "propagations": 691,
+            "total_ms": 3.41,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 46,
+            "decisions": 46,
+            "propagations": 1415,
+            "total_ms": 4.68,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 62,
+            "decisions": 69,
+            "propagations": 691,
+            "total_ms": 4.97,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 62,
+            "decisions": 69,
+            "propagations": 691,
+            "total_ms": 5.01,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          }
+        }
+      },
+      {
+        "family": "Pure Diamond-3SAT",
+        "name": "Diamond-n52-SAT",
+        "expected": "SAT",
+        "n_vars": 52,
+        "n_clauses": 208,
+        "cv_kappa": 0.0,
+        "phi_nonab": 1.0,
+        "solvers": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 154,
+            "decisions": 193,
+            "propagations": 2142,
+            "total_ms": 10.18,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "SAT",
+            "conflicts": 2,
+            "decisions": 11,
+            "propagations": 123,
+            "total_ms": 0.97,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 154,
+            "decisions": 192,
+            "propagations": 2141,
+            "total_ms": 13.47,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 154,
+            "decisions": 192,
+            "propagations": 2141,
+            "total_ms": 13.52,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 1
+          }
+        }
+      },
+      {
+        "family": "Pure Diamond-3SAT",
+        "name": "Diamond-n52-UNSAT",
+        "expected": "UNSAT",
+        "n_vars": 52,
+        "n_clauses": 208,
+        "cv_kappa": 0.0,
+        "phi_nonab": 1.0,
+        "solvers": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 122,
+            "decisions": 141,
+            "propagations": 1635,
+            "total_ms": 7.4,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "m08_martensite": {
+            "status": "UNSAT",
+            "conflicts": 104,
+            "decisions": 105,
+            "propagations": 3554,
+            "total_ms": 11.89,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 122,
+            "decisions": 141,
+            "propagations": 1635,
+            "total_ms": 10.44,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 122,
+            "decisions": 141,
+            "propagations": 1635,
+            "total_ms": 10.72,
+            "gauss_conflicts": 0,
+            "gauss_units": 0,
+            "flat_finishes": 0
+          }
+        }
+      }
+    ],
+    "family_summary": {
+      "Tseitin-Exp+3SAT": {
+        "n_inst": 6,
+        "mean_cv": 2.452,
+        "mean_phi_nonab": 0.076,
+        "pure_vsids": {
+          "solved": 6,
+          "avg_conflicts": 452.0,
+          "avg_decisions": 719.33,
+          "avg_ms": 32.79,
+          "total_flat_finishes": 0
+        },
+        "m08_martensite": {
+          "solved": 6,
+          "avg_conflicts": 429.83,
+          "avg_decisions": 606.5,
+          "avg_ms": 45.3,
+          "total_flat_finishes": 0
+        },
+        "gauss_vsids": {
+          "solved": 6,
+          "avg_conflicts": 91.33,
+          "avg_decisions": 100.83,
+          "avg_ms": 17.96,
+          "total_flat_finishes": 5
+        },
+        "curv_gps_gauss": {
+          "solved": 6,
+          "avg_conflicts": 2.0,
+          "avg_decisions": 2.83,
+          "avg_ms": 1.36,
+          "total_flat_finishes": 3
+        }
+      },
+      "Tseitin-Prism+3SAT": {
+        "n_inst": 6,
+        "mean_cv": 2.682,
+        "mean_phi_nonab": 0.071,
+        "pure_vsids": {
+          "solved": 6,
+          "avg_conflicts": 252.0,
+          "avg_decisions": 409.83,
+          "avg_ms": 14.13,
+          "total_flat_finishes": 0
+        },
+        "m08_martensite": {
+          "solved": 6,
+          "avg_conflicts": 216.0,
+          "avg_decisions": 359.5,
+          "avg_ms": 16.92,
+          "total_flat_finishes": 0
+        },
+        "gauss_vsids": {
+          "solved": 6,
+          "avg_conflicts": 52.67,
+          "avg_decisions": 63.0,
+          "avg_ms": 9.44,
+          "total_flat_finishes": 3
+        },
+        "curv_gps_gauss": {
+          "solved": 6,
+          "avg_conflicts": 2.33,
+          "avg_decisions": 2.83,
+          "avg_ms": 1.51,
+          "total_flat_finishes": 3
+        }
+      },
+      "Mini-SPN 8b": {
+        "n_inst": 4,
+        "mean_cv": 0.682,
+        "mean_phi_nonab": 0.448,
+        "pure_vsids": {
+          "solved": 4,
+          "avg_conflicts": 240.5,
+          "avg_decisions": 268.75,
+          "avg_ms": 39.26,
+          "total_flat_finishes": 0
+        },
+        "m08_martensite": {
+          "solved": 4,
+          "avg_conflicts": 168.0,
+          "avg_decisions": 177.75,
+          "avg_ms": 42.56,
+          "total_flat_finishes": 0
+        },
+        "gauss_vsids": {
+          "solved": 4,
+          "avg_conflicts": 187.25,
+          "avg_decisions": 209.75,
+          "avg_ms": 68.07,
+          "total_flat_finishes": 2
+        },
+        "curv_gps_gauss": {
+          "solved": 4,
+          "avg_conflicts": 226.0,
+          "avg_decisions": 246.25,
+          "avg_ms": 103.24,
+          "total_flat_finishes": 2
+        }
+      },
+      "Multiplier": {
+        "n_inst": 4,
+        "mean_cv": 0.442,
+        "mean_phi_nonab": 0.363,
+        "pure_vsids": {
+          "solved": 4,
+          "avg_conflicts": 15.0,
+          "avg_decisions": 22.5,
+          "avg_ms": 1.69,
+          "total_flat_finishes": 0
+        },
+        "m08_martensite": {
+          "solved": 4,
+          "avg_conflicts": 2.75,
+          "avg_decisions": 3.75,
+          "avg_ms": 1.59,
+          "total_flat_finishes": 0
+        },
+        "gauss_vsids": {
+          "solved": 4,
+          "avg_conflicts": 15.0,
+          "avg_decisions": 22.5,
+          "avg_ms": 3.94,
+          "total_flat_finishes": 2
+        },
+        "curv_gps_gauss": {
+          "solved": 4,
+          "avg_conflicts": 18.0,
+          "avg_decisions": 30.75,
+          "avg_ms": 7.35,
+          "total_flat_finishes": 2
+        }
+      },
+      "Mycielski 3-COL": {
+        "n_inst": 4,
+        "mean_cv": 0.085,
+        "mean_phi_nonab": 0.096,
+        "pure_vsids": {
+          "solved": 4,
+          "avg_conflicts": 16.0,
+          "avg_decisions": 22.75,
+          "avg_ms": 1.45,
+          "total_flat_finishes": 0
+        },
+        "m08_martensite": {
+          "solved": 4,
+          "avg_conflicts": 13.5,
+          "avg_decisions": 16.5,
+          "avg_ms": 2.17,
+          "total_flat_finishes": 0
+        },
+        "gauss_vsids": {
+          "solved": 4,
+          "avg_conflicts": 14.25,
+          "avg_decisions": 19.75,
+          "avg_ms": 2.24,
+          "total_flat_finishes": 3
+        },
+        "curv_gps_gauss": {
+          "solved": 4,
+          "avg_conflicts": 13.0,
+          "avg_decisions": 16.0,
+          "avg_ms": 3.15,
+          "total_flat_finishes": 3
+        }
+      },
+      "Pure Diamond-3SAT": {
+        "n_inst": 6,
+        "mean_cv": 0.0,
+        "mean_phi_nonab": 1.0,
+        "pure_vsids": {
+          "solved": 6,
+          "avg_conflicts": 68.83,
+          "avg_decisions": 82.67,
+          "avg_ms": 4.34,
+          "total_flat_finishes": 0
+        },
+        "m08_martensite": {
+          "solved": 6,
+          "avg_conflicts": 42.5,
+          "avg_decisions": 45.0,
+          "avg_ms": 4.88,
+          "total_flat_finishes": 0
+        },
+        "gauss_vsids": {
+          "solved": 6,
+          "avg_conflicts": 68.83,
+          "avg_decisions": 82.17,
+          "avg_ms": 6.26,
+          "total_flat_finishes": 3
+        },
+        "curv_gps_gauss": {
+          "solved": 6,
+          "avg_conflicts": 68.83,
+          "avg_decisions": 82.17,
+          "avg_ms": 6.31,
+          "total_flat_finishes": 3
+        }
+      }
+    },
+    "verification": {
+      "total_runs": 120,
+      "sat_models_verified": 60,
+      "unsat_answers_verified": 60,
+      "discrepancies": 0,
+      "false_unsat": 0
+    }
+  },
+  "part3_ablation_and_phase_diagram": {
+    "ablation": [
+      {
+        "name": "TsExp-V20-k8-UNSAT",
+        "family": "Tseitin-Exp+3SAT",
+        "modes": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 324,
+            "decisions": 455,
+            "ms": 14.29
+          },
+          "curv_only_nogauss": {
+            "status": "UNSAT",
+            "conflicts": 380,
+            "decisions": 575,
+            "ms": 26.14
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 303,
+            "decisions": 312,
+            "ms": 56.67
+          },
+          "curv_nobridge_gauss": {
+            "status": "UNSAT",
+            "conflicts": 4,
+            "decisions": 3,
+            "ms": 1.25
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 4,
+            "decisions": 3,
+            "ms": 1.34
+          }
+        }
+      },
+      {
+        "name": "TsExp-V24-k8-SAT",
+        "family": "Tseitin-Exp+3SAT",
+        "modes": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 18,
+            "ms": 0.52
+          },
+          "curv_only_nogauss": {
+            "status": "SAT",
+            "conflicts": 412,
+            "decisions": 611,
+            "ms": 30.88
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 16,
+            "ms": 1.86
+          },
+          "curv_nobridge_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 3,
+            "ms": 1.24
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 3,
+            "ms": 1.22
+          }
+        }
+      },
+      {
+        "name": "TsExp-V24-k10-UNSAT",
+        "family": "Tseitin-Exp+3SAT",
+        "modes": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 1026,
+            "decisions": 1631,
+            "ms": 76.83
+          },
+          "curv_only_nogauss": {
+            "status": "UNSAT",
+            "conflicts": 1262,
+            "decisions": 1686,
+            "ms": 106.51
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 181,
+            "decisions": 190,
+            "ms": 34.66
+          },
+          "curv_nobridge_gauss": {
+            "status": "UNSAT",
+            "conflicts": 4,
+            "decisions": 4,
+            "ms": 1.7
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 4,
+            "decisions": 3,
+            "ms": 1.4
+          }
+        }
+      },
+      {
+        "name": "TsPrism-V28-k8-SAT",
+        "family": "Tseitin-Prism+3SAT",
+        "modes": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 19,
+            "ms": 0.59
+          },
+          "curv_only_nogauss": {
+            "status": "SAT",
+            "conflicts": 265,
+            "decisions": 524,
+            "ms": 20.23
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 16,
+            "ms": 2.1
+          },
+          "curv_nobridge_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 2,
+            "ms": 1.38
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 0,
+            "decisions": 2,
+            "ms": 1.34
+          }
+        }
+      },
+      {
+        "name": "TsPrism-V28-k10-UNSAT",
+        "family": "Tseitin-Prism+3SAT",
+        "modes": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 368,
+            "decisions": 611,
+            "ms": 19.39
+          },
+          "curv_only_nogauss": {
+            "status": "UNSAT",
+            "conflicts": 314,
+            "decisions": 565,
+            "ms": 21.85
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 162,
+            "decisions": 169,
+            "ms": 25.81
+          },
+          "curv_nobridge_gauss": {
+            "status": "UNSAT",
+            "conflicts": 5,
+            "decisions": 5,
+            "ms": 2.13
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 4,
+            "decisions": 3,
+            "ms": 1.58
+          }
+        }
+      },
+      {
+        "name": "TsPrism-V32-k14-UNSAT",
+        "family": "Tseitin-Prism+3SAT",
+        "modes": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 435,
+            "decisions": 850,
+            "ms": 22.77
+          },
+          "curv_only_nogauss": {
+            "status": "UNSAT",
+            "conflicts": 425,
+            "decisions": 865,
+            "ms": 33.6
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 68,
+            "decisions": 72,
+            "ms": 12.41
+          },
+          "curv_nobridge_gauss": {
+            "status": "UNSAT",
+            "conflicts": 6,
+            "decisions": 6,
+            "ms": 2.11
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 6,
+            "decisions": 5,
+            "ms": 2.02
+          }
+        }
+      },
+      {
+        "name": "MiniSPN-8b-3R-SAT",
+        "family": "Mini-SPN 8b",
+        "modes": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 340,
+            "decisions": 403,
+            "ms": 46.2
+          },
+          "curv_only_nogauss": {
+            "status": "SAT",
+            "conflicts": 152,
+            "decisions": 181,
+            "ms": 34.47
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 119,
+            "decisions": 147,
+            "ms": 31.84
+          },
+          "curv_nobridge_gauss": {
+            "status": "SAT",
+            "conflicts": 188,
+            "decisions": 211,
+            "ms": 60.82
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 251,
+            "decisions": 286,
+            "ms": 85.01
+          }
+        }
+      },
+      {
+        "name": "MiniSPN-8b-3R-UNSAT",
+        "family": "Mini-SPN 8b",
+        "modes": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 375,
+            "decisions": 406,
+            "ms": 82.76
+          },
+          "curv_only_nogauss": {
+            "status": "UNSAT",
+            "conflicts": 519,
+            "decisions": 587,
+            "ms": 166.32
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 407,
+            "decisions": 447,
+            "ms": 182.72
+          },
+          "curv_nobridge_gauss": {
+            "status": "UNSAT",
+            "conflicts": 533,
+            "decisions": 590,
+            "ms": 303.51
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 477,
+            "decisions": 508,
+            "ms": 258.32
+          }
+        }
+      },
+      {
+        "name": "Mul-5x5-667-SAT",
+        "family": "Multiplier",
+        "modes": {
+          "pure_vsids": {
+            "status": "SAT",
+            "conflicts": 18,
+            "decisions": 27,
+            "ms": 2.35
+          },
+          "curv_only_nogauss": {
+            "status": "SAT",
+            "conflicts": 12,
+            "decisions": 30,
+            "ms": 7.03
+          },
+          "gauss_vsids": {
+            "status": "SAT",
+            "conflicts": 18,
+            "decisions": 27,
+            "ms": 5.25
+          },
+          "curv_nobridge_gauss": {
+            "status": "SAT",
+            "conflicts": 13,
+            "decisions": 30,
+            "ms": 8.76
+          },
+          "curv_gps_gauss": {
+            "status": "SAT",
+            "conflicts": 12,
+            "decisions": 30,
+            "ms": 8.82
+          }
+        }
+      },
+      {
+        "name": "Mul-5x5-673-UNSAT",
+        "family": "Multiplier",
+        "modes": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 33,
+            "decisions": 48,
+            "ms": 2.99
+          },
+          "curv_only_nogauss": {
+            "status": "UNSAT",
+            "conflicts": 47,
+            "decisions": 65,
+            "ms": 10.41
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 33,
+            "decisions": 48,
+            "ms": 6.94
+          },
+          "curv_nobridge_gauss": {
+            "status": "UNSAT",
+            "conflicts": 35,
+            "decisions": 49,
+            "ms": 11.79
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 47,
+            "decisions": 65,
+            "ms": 14.19
+          }
+        }
+      },
+      {
+        "name": "Mycielski-M5-UNSAT",
+        "family": "Mycielski 3-COL",
+        "modes": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 35,
+            "decisions": 39,
+            "ms": 3.31
+          },
+          "curv_only_nogauss": {
+            "status": "UNSAT",
+            "conflicts": 32,
+            "decisions": 35,
+            "ms": 6.01
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 34,
+            "decisions": 36,
+            "ms": 4.48
+          },
+          "curv_nobridge_gauss": {
+            "status": "UNSAT",
+            "conflicts": 34,
+            "decisions": 36,
+            "ms": 4.45
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 32,
+            "decisions": 33,
+            "ms": 6.87
+          }
+        }
+      },
+      {
+        "name": "Diamond-n44-UNSAT",
+        "family": "Pure Diamond-3SAT",
+        "modes": {
+          "pure_vsids": {
+            "status": "UNSAT",
+            "conflicts": 62,
+            "decisions": 69,
+            "ms": 3.47
+          },
+          "curv_only_nogauss": {
+            "status": "UNSAT",
+            "conflicts": 62,
+            "decisions": 69,
+            "ms": 4.34
+          },
+          "gauss_vsids": {
+            "status": "UNSAT",
+            "conflicts": 62,
+            "decisions": 69,
+            "ms": 4.99
+          },
+          "curv_nobridge_gauss": {
+            "status": "UNSAT",
+            "conflicts": 62,
+            "decisions": 69,
+            "ms": 5.0
+          },
+          "curv_gps_gauss": {
+            "status": "UNSAT",
+            "conflicts": 62,
+            "decisions": 69,
+            "ms": 5.0
+          }
+        }
+      }
+    ],
+    "phase_diagram": [
+      {
+        "phi_target": 0.0,
+        "phi_actual": 0.0,
+        "cv_kappa": 0.0,
+        "pure_vsids": {
+          "avg_conflicts": 330.4,
+          "avg_decisions": 478.6,
+          "avg_ms": 16.58
+        },
+        "gauss_vsids": {
+          "avg_conflicts": 0.0,
+          "avg_decisions": 0.0,
+          "avg_ms": 0.7
+        },
+        "curv_gps_gauss": {
+          "avg_conflicts": 0.0,
+          "avg_decisions": 0.0,
+          "avg_ms": 0.67
+        },
+        "curv_greedy_gauss": {
+          "avg_conflicts": 0.0,
+          "avg_decisions": 0.0,
+          "avg_ms": 0.66
+        },
+        "speedup_decisions_vs_pure": 479.6,
+        "speedup_decisions_vs_gauss_vsids": 1.0,
+        "speedup_conflicts_vs_pure": 331.4,
+        "speedup_conflicts_vs_gauss_vsids": 1.0
+      },
+      {
+        "phi_target": 0.05,
+        "phi_actual": 0.0526,
+        "cv_kappa": 2.6667,
+        "pure_vsids": {
+          "avg_conflicts": 1.4,
+          "avg_decisions": 20.6,
+          "avg_ms": 0.52
+        },
+        "gauss_vsids": {
+          "avg_conflicts": 0.0,
+          "avg_decisions": 14.2,
+          "avg_ms": 1.71
+        },
+        "curv_gps_gauss": {
+          "avg_conflicts": 0.0,
+          "avg_decisions": 2.0,
+          "avg_ms": 1.13
+        },
+        "curv_greedy_gauss": {
+          "avg_conflicts": 0.0,
+          "avg_decisions": 2.0,
+          "avg_ms": 1.11
+        },
+        "speedup_decisions_vs_pure": 7.2,
+        "speedup_decisions_vs_gauss_vsids": 5.067,
+        "speedup_conflicts_vs_pure": 2.4,
+        "speedup_conflicts_vs_gauss_vsids": 1.0
+      },
+      {
+        "phi_target": 0.08,
+        "phi_actual": 0.0769,
+        "cv_kappa": 2.3999,
+        "pure_vsids": {
+          "avg_conflicts": 1673.8,
+          "avg_decisions": 2746.4,
+          "avg_ms": 251.22
+        },
+        "gauss_vsids": {
+          "avg_conflicts": 464.2,
+          "avg_decisions": 482.4,
+          "avg_ms": 79.48
+        },
+        "curv_gps_gauss": {
+          "avg_conflicts": 4.0,
+          "avg_decisions": 3.0,
+          "avg_ms": 1.44
+        },
+        "curv_greedy_gauss": {
+          "avg_conflicts": 4.0,
+          "avg_decisions": 3.0,
+          "avg_ms": 1.37
+        },
+        "speedup_decisions_vs_pure": 686.85,
+        "speedup_decisions_vs_gauss_vsids": 120.85,
+        "speedup_conflicts_vs_pure": 334.96,
+        "speedup_conflicts_vs_gauss_vsids": 93.04
+      },
+      {
+        "phi_target": 0.14,
+        "phi_actual": 0.1429,
+        "cv_kappa": 2.3585,
+        "pure_vsids": {
+          "avg_conflicts": 614.0,
+          "avg_decisions": 862.8,
+          "avg_ms": 39.56
+        },
+        "gauss_vsids": {
+          "avg_conflicts": 24.2,
+          "avg_decisions": 28.0,
+          "avg_ms": 3.61
+        },
+        "curv_gps_gauss": {
+          "avg_conflicts": 4.4,
+          "avg_decisions": 4.0,
+          "avg_ms": 1.54
+        },
+        "curv_greedy_gauss": {
+          "avg_conflicts": 4.6,
+          "avg_decisions": 4.2,
+          "avg_ms": 1.53
+        },
+        "speedup_decisions_vs_pure": 172.76,
+        "speedup_decisions_vs_gauss_vsids": 5.8,
+        "speedup_conflicts_vs_pure": 113.889,
+        "speedup_conflicts_vs_gauss_vsids": 4.667
+      },
+      {
+        "phi_target": 0.22,
+        "phi_actual": 0.2174,
+        "cv_kappa": 2.3192,
+        "pure_vsids": {
+          "avg_conflicts": 384.6,
+          "avg_decisions": 574.6,
+          "avg_ms": 21.89
+        },
+        "gauss_vsids": {
+          "avg_conflicts": 7.8,
+          "avg_decisions": 15.0,
+          "avg_ms": 2.2
+        },
+        "curv_gps_gauss": {
+          "avg_conflicts": 4.0,
+          "avg_decisions": 3.6,
+          "avg_ms": 1.56
+        },
+        "curv_greedy_gauss": {
+          "avg_conflicts": 4.0,
+          "avg_decisions": 3.6,
+          "avg_ms": 1.53
+        },
+        "speedup_decisions_vs_pure": 125.13,
+        "speedup_decisions_vs_gauss_vsids": 3.478,
+        "speedup_conflicts_vs_pure": 77.12,
+        "speedup_conflicts_vs_gauss_vsids": 1.76
+      },
+      {
+        "phi_target": 0.3,
+        "phi_actual": 0.2987,
+        "cv_kappa": 0.614,
+        "pure_vsids": {
+          "avg_conflicts": 500.4,
+          "avg_decisions": 570.0,
+          "avg_ms": 41.59
+        },
+        "gauss_vsids": {
+          "avg_conflicts": 30.4,
+          "avg_decisions": 33.4,
+          "avg_ms": 5.03
+        },
+        "curv_gps_gauss": {
+          "avg_conflicts": 7.8,
+          "avg_decisions": 8.8,
+          "avg_ms": 2.75
+        },
+        "curv_greedy_gauss": {
+          "avg_conflicts": 38.6,
+          "avg_decisions": 44.6,
+          "avg_ms": 9.29
+        },
+        "speedup_decisions_vs_pure": 58.265,
+        "speedup_decisions_vs_gauss_vsids": 3.51,
+        "speedup_conflicts_vs_pure": 56.977,
+        "speedup_conflicts_vs_gauss_vsids": 3.568
+      },
+      {
+        "phi_target": 0.45,
+        "phi_actual": 0.4722,
+        "cv_kappa": 0.4009,
+        "pure_vsids": {
+          "avg_conflicts": 7.4,
+          "avg_decisions": 15.4,
+          "avg_ms": 0.84
+        },
+        "gauss_vsids": {
+          "avg_conflicts": 7.8,
+          "avg_decisions": 14.8,
+          "avg_ms": 2.22
+        },
+        "curv_gps_gauss": {
+          "avg_conflicts": 10.8,
+          "avg_decisions": 16.8,
+          "avg_ms": 3.76
+        },
+        "curv_greedy_gauss": {
+          "avg_conflicts": 11.0,
+          "avg_decisions": 16.8,
+          "avg_ms": 3.8
+        },
+        "speedup_decisions_vs_pure": 0.921,
+        "speedup_decisions_vs_gauss_vsids": 0.888,
+        "speedup_conflicts_vs_pure": 0.712,
+        "speedup_conflicts_vs_gauss_vsids": 0.746
+      },
+      {
+        "phi_target": 0.65,
+        "phi_actual": 0.6667,
+        "cv_kappa": 0.3685,
+        "pure_vsids": {
+          "avg_conflicts": 11.8,
+          "avg_decisions": 22.2,
+          "avg_ms": 1.01
+        },
+        "gauss_vsids": {
+          "avg_conflicts": 12.2,
+          "avg_decisions": 20.0,
+          "avg_ms": 2.42
+        },
+        "curv_gps_gauss": {
+          "avg_conflicts": 6.4,
+          "avg_decisions": 11.8,
+          "avg_ms": 3.09
+        },
+        "curv_greedy_gauss": {
+          "avg_conflicts": 10.4,
+          "avg_decisions": 18.6,
+          "avg_ms": 4.02
+        },
+        "speedup_decisions_vs_pure": 1.812,
+        "speedup_decisions_vs_gauss_vsids": 1.641,
+        "speedup_conflicts_vs_pure": 1.73,
+        "speedup_conflicts_vs_gauss_vsids": 1.784
+      },
+      {
+        "phi_target": 0.85,
+        "phi_actual": 0.8611,
+        "cv_kappa": 0.3344,
+        "pure_vsids": {
+          "avg_conflicts": 14.8,
+          "avg_decisions": 23.0,
+          "avg_ms": 1.13
+        },
+        "gauss_vsids": {
+          "avg_conflicts": 14.8,
+          "avg_decisions": 21.2,
+          "avg_ms": 2.3
+        },
+        "curv_gps_gauss": {
+          "avg_conflicts": 20.4,
+          "avg_decisions": 26.2,
+          "avg_ms": 5.09
+        },
+        "curv_greedy_gauss": {
+          "avg_conflicts": 19.8,
+          "avg_decisions": 26.6,
+          "avg_ms": 5.65
+        },
+        "speedup_decisions_vs_pure": 0.882,
+        "speedup_decisions_vs_gauss_vsids": 0.816,
+        "speedup_conflicts_vs_pure": 0.738,
+        "speedup_conflicts_vs_gauss_vsids": 0.738
+      },
+      {
+        "phi_target": 1.0,
+        "phi_actual": 1.0,
+        "cv_kappa": 0.0,
+        "pure_vsids": {
+          "avg_conflicts": 64.2,
+          "avg_decisions": 70.8,
+          "avg_ms": 3.33
+        },
+        "gauss_vsids": {
+          "avg_conflicts": 64.2,
+          "avg_decisions": 70.8,
+          "avg_ms": 4.86
+        },
+        "curv_gps_gauss": {
+          "avg_conflicts": 64.2,
+          "avg_decisions": 70.8,
+          "avg_ms": 4.87
+        },
+        "curv_greedy_gauss": {
+          "avg_conflicts": 78.4,
+          "avg_decisions": 92.8,
+          "avg_ms": 17.45
+        },
+        "speedup_decisions_vs_pure": 1.0,
+        "speedup_decisions_vs_gauss_vsids": 1.0,
+        "speedup_conflicts_vs_pure": 1.0,
+        "speedup_conflicts_vs_gauss_vsids": 1.0
+      }
+    ],
+    "verification": {
+      "ablation_runs": 60,
+      "ablation_sat_verified": 20,
+      "ablation_unsat_verified": 40,
+      "phase_runs": 200,
+      "phase_sat_verified": 76,
+      "phase_unsat_verified": 123,
+      "discrepancies": 0,
+      "false_unsat": 0
+    }
+  }
+}
